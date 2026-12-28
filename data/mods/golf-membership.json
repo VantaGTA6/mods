@@ -1,0 +1,37 @@
+{
+  "id": "golf-membership",
+  "name": "Golf Membership",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "caltextbooks",
+      "url": "https://github.com/caltextbooks"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "sports"
+  ],
+  "description": "Adds golf club membership to single-player.",
+  "url": "https://github.com/caltextbooks/gta6-golf-membership",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/caltextbooks/gta6-golf-membership"
+  ],
+  "related_mods": []
+}

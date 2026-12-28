@@ -1,0 +1,37 @@
+{
+  "id": "vi-ammo-capacity",
+  "name": "VI Ammo Capacity",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Nereziel",
+      "url": "https://github.com/Nereziel"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Customize ammunition carry limits and inventory capacity.",
+  "url": "https://github.com/Nereziel/vi-ammo-capacity",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Nereziel/vi-ammo-capacity"
+  ],
+  "related_mods": []
+}

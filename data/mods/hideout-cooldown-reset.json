@@ -1,0 +1,37 @@
+{
+  "id": "hideout-cooldown-reset",
+  "name": "Hideout Cooldown Reset",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "koawaa",
+      "url": "https://github.com/koawaa"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "gangs"
+  ],
+  "description": "Inspect and reset gang hideout cooldowns.",
+  "url": "https://github.com/koawaa/gta6-hideout-cooldown-reset",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/koawaa/gta6-hideout-cooldown-reset"
+  ],
+  "related_mods": []
+}

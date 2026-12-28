@@ -1,0 +1,37 @@
+{
+  "id": "volumetric-drift-smoke",
+  "name": "Volumetric Drift Smoke",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "robin00795",
+      "url": "https://github.com/robin00795"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "effects"
+  ],
+  "description": "Simulates three-dimensional tire smoke during drifts and burnouts.",
+  "url": "https://github.com/robin00795/gta6-volumetric-drift-smoke",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/robin00795/gta6-volumetric-drift-smoke"
+  ],
+  "related_mods": []
+}

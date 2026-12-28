@@ -1,0 +1,37 @@
+{
+  "id": "dualsense-edge-and-touchpad-mapper",
+  "name": "DualSense Edge and Touchpad Mapper",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "input"
+  ],
+  "description": "Maps DualSense Edge and touchpad controls.",
+  "url": "https://github.com/viper-mods/mod-dualsense-edge-mapper",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-dualsense-edge-mapper"
+  ],
+  "related_mods": []
+}

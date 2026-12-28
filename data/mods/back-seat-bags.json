@@ -1,0 +1,37 @@
+{
+  "id": "back-seat-bags",
+  "name": "Back Seat Bags",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZBGC",
+      "url": "https://github.com/ZBGC"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Store carried bags on a vehicle's rear seats.",
+  "url": "https://github.com/ZBGC/Back-Seat-Bags",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ZBGC/Back-Seat-Bags"
+  ],
+  "related_mods": []
+}

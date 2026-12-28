@@ -1,0 +1,37 @@
+{
+  "id": "sit-anywhere",
+  "name": "Sit Anywhere",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "carcinodehyde",
+      "url": "https://github.com/carcinodehyde"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "rest"
+  ],
+  "description": "Sit down and let time pass at a location of your choice.",
+  "url": "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script"
+  ],
+  "related_mods": []
+}

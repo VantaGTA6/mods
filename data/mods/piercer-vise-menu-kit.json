@@ -1,0 +1,37 @@
+{
+  "id": "piercer-vise-menu-kit",
+  "name": "Piercer VISE Menu Kit",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "PIERCER13",
+      "url": "https://github.com/PIERCER13"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "luau"
+  ],
+  "description": "Helps developers assemble menus in Luau for VISE.",
+  "url": "https://github.com/PIERCER13/piercer_vise-menu-kit",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/PIERCER13/piercer_vise-menu-kit"
+  ],
+  "related_mods": []
+}

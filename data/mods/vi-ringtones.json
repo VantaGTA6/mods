@@ -1,0 +1,37 @@
+{
+  "id": "vi-ringtones",
+  "name": "VI Ringtones",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Litchy88",
+      "url": "https://github.com/Litchy88"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "phone"
+  ],
+  "description": "Customize ringtone and text notification sounds.",
+  "url": "https://github.com/Litchy88/VI-Ringtones",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Litchy88/VI-Ringtones"
+  ],
+  "related_mods": []
+}

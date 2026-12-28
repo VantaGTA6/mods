@@ -1,0 +1,37 @@
+{
+  "id": "happy-hour",
+  "name": "Happy Hour",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "crussong",
+      "url": "https://github.com/crussong"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "phone"
+  ],
+  "description": "Control time, speed and weather from the phone.",
+  "url": "https://github.com/crussong/happy-hour",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/crussong/happy-hour"
+  ],
+  "related_mods": []
+}

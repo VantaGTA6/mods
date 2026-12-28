@@ -1,0 +1,37 @@
+{
+  "id": "unlimited-buckme-capacity",
+  "name": "Unlimited BuckMe Capacity",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "p0nx77",
+      "url": "https://github.com/p0nx77"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking"
+  ],
+  "description": "Lets players set the capacity of a BuckMe checking account.",
+  "url": "https://github.com/p0nx77/unlimited-buckme-capacity",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/p0nx77/unlimited-buckme-capacity"
+  ],
+  "related_mods": []
+}

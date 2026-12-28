@@ -1,0 +1,37 @@
+{
+  "id": "inf-vehcontrol",
+  "name": "Inf Vehcontrol",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Infinitedynamo",
+      "url": "https://github.com/Infinitedynamo"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "sirens"
+  ],
+  "description": "Control emergency vehicle lighting and sirens.",
+  "url": "https://github.com/Infinitedynamo/Inf_Vehcontrol",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Infinitedynamo/Inf_Vehcontrol"
+  ],
+  "related_mods": []
+}

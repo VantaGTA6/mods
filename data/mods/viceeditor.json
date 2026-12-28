@@ -1,0 +1,37 @@
+{
+  "id": "viceeditor",
+  "name": "ViceEditor",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "ttolerantss",
+      "url": "https://github.com/ttolerantss"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "video"
+  ],
+  "description": "Record clips with a Rockstar Editor-inspired interface.",
+  "url": "https://github.com/ttolerantss/ViceEditor",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ttolerantss/ViceEditor"
+  ],
+  "related_mods": []
+}

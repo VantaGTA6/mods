@@ -1,0 +1,37 @@
+{
+  "id": "no-hunger",
+  "name": "No Hunger",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "needs"
+  ],
+  "description": "Disables hunger loss and fatigue.",
+  "url": "https://github.com/viper-mods/mod-no-hunger",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-no-hunger"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "open-carry-weapon-wheel",
+  "name": "Open Carry Weapon Wheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "inerthel-agi",
+      "url": "https://github.com/inerthel-agi"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Brings a GTA V-style weapon wheel to GTA VI.",
+  "url": "https://github.com/inerthel-agi/open-carry",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/inerthel-agi/open-carry"
+  ],
+  "related_mods": []
+}

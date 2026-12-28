@@ -1,0 +1,37 @@
+{
+  "id": "police-radio-subtitles",
+  "name": "Police Radio Subtitles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JhonCondor",
+      "url": "https://github.com/JhonCondor"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Displays police communications as real-time captions.",
+  "url": "https://github.com/JhonCondor/RadioSubtitles",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/JhonCondor/RadioSubtitles"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "lucia-nylon",
+  "name": "Lucia Nylon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "majkremes",
+      "url": "https://github.com/majkremes"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Adds stockings, tights and socks to Lucia's wardrobe.",
+  "url": "https://github.com/majkremes/gta6-lucia-nylon-mod",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/majkremes/gta6-lucia-nylon-mod"
+  ],
+  "related_mods": []
+}

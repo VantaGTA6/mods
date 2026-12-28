@@ -1,0 +1,37 @@
+{
+  "id": "barber-unlocked",
+  "name": "Barber Unlocked",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "berkeflz-real",
+      "url": "https://github.com/berkeflz-real"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hair"
+  ],
+  "description": "Expands barber options available in story mode.",
+  "url": "https://github.com/berkeflz-real/barber-unlocked",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/berkeflz-real/barber-unlocked"
+  ],
+  "related_mods": []
+}

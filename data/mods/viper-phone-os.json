@@ -1,0 +1,37 @@
+{
+  "id": "viper-phone-os",
+  "name": "VIper Phone OS",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "phone"
+  ],
+  "description": "Open installed VIper mods and web apps from the characters’ in-game phones.",
+  "url": "https://github.com/viper-mods/mod-viper-phone-os",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-viper-phone-os"
+  ],
+  "related_mods": []
+}

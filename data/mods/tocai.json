@@ -1,0 +1,37 @@
+{
+  "id": "tocai",
+  "name": "Tocaí",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Valenza-dev",
+      "url": "https://github.com/Valenza-dev"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "phone"
+  ],
+  "description": "Play music from the in-game phone.",
+  "url": "https://github.com/Valenza-dev/tocai-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Valenza-dev/tocai-gta6"
+  ],
+  "related_mods": []
+}

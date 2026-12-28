@@ -1,0 +1,37 @@
+{
+  "id": "npc-wardrobe",
+  "name": "NPC Wardrobe",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "diskondire",
+      "url": "https://github.com/diskondire"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Provides tools for studying NPC clothing through VISE.",
+  "url": "https://github.com/diskondire/NPC-Wardrobe",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/diskondire/NPC-Wardrobe"
+  ],
+  "related_mods": []
+}

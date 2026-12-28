@@ -1,0 +1,37 @@
+{
+  "id": "wardrobe-freedom",
+  "name": "Wardrobe Freedom",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RazerCodes",
+      "url": "https://github.com/RazerCodes"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Exposes additional wardrobe toggles in story mode.",
+  "url": "https://github.com/RazerCodes/WardrobeFreedom",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/RazerCodes/WardrobeFreedom"
+  ],
+  "related_mods": []
+}

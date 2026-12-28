@@ -1,0 +1,37 @@
+{
+  "id": "vi-katana",
+  "name": "VI Katana",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "5TXdYWK",
+      "url": "https://github.com/5TXdYWK"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "melee"
+  ],
+  "description": "Adds a dedicated katana mode and melee actions.",
+  "url": "https://github.com/5TXdYWK/VI-Katana",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/5TXdYWK/VI-Katana"
+  ],
+  "related_mods": []
+}

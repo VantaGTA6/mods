@@ -1,0 +1,37 @@
+{
+  "id": "vise-nap",
+  "name": "VISE Nap",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "5TXdYWK",
+      "url": "https://github.com/5TXdYWK"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "sleep"
+  ],
+  "description": "Take an eight-hour nap on a chair or bench.",
+  "url": "https://github.com/5TXdYWK/vise-nap",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/5TXdYWK/vise-nap"
+  ],
+  "related_mods": []
+}

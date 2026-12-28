@@ -1,0 +1,37 @@
+{
+  "id": "ifruit-companion",
+  "name": "iFruit Companion",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "iggut",
+      "url": "https://github.com/iggut"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "android"
+  ],
+  "description": "Connects an Android device to the in-game phone.",
+  "url": "https://github.com/iggut/gta6-ifruit-companion",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/iggut/gta6-ifruit-companion"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "keep-hat-and-glasses",
+  "name": "Keep Hat and Glasses",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Yuskay0",
+      "url": "https://github.com/Yuskay0"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Keeps equipped headwear and glasses in place.",
+  "url": "https://github.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "heli-invert-y-axis",
+  "name": "Heli Invert Y Axis",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Shoyo99",
+      "url": "https://github.com/Shoyo99"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight"
+  ],
+  "description": "Inverts vertical control input for helicopter flights.",
+  "url": "https://github.com/Shoyo99/HeliInvertYAxis",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Shoyo99/HeliInvertYAxis"
+  ],
+  "related_mods": []
+}

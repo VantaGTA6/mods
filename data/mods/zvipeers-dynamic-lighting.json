@@ -1,0 +1,37 @@
+{
+  "id": "zvipeers-dynamic-lighting",
+  "name": "zVipeers Dynamic Lighting",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dsvipeer",
+      "url": "https://github.com/dsvipeer"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "lights"
+  ],
+  "description": "Customize individual vehicle lights in single-player.",
+  "url": "https://github.com/dsvipeer/zVipeers-Dynamic-Lighting-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dsvipeer/zVipeers-Dynamic-Lighting-GTA6"
+  ],
+  "related_mods": []
+}

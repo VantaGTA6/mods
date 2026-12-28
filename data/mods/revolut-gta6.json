@@ -1,0 +1,37 @@
+{
+  "id": "revolut-gta6",
+  "name": "Revolut GTA6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "maintress",
+      "url": "https://github.com/maintress"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking"
+  ],
+  "description": "Experimental phone app for BuckMe transfers, savings goals and vaults.",
+  "url": "https://github.com/maintress/Revolut-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/maintress/Revolut-GTA6"
+  ],
+  "related_mods": []
+}

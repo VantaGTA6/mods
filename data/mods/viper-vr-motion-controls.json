@@ -1,0 +1,39 @@
+{
+  "id": "viper-vr-motion-controls",
+  "name": "VIper VR Motion Controls",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "vr"
+  ],
+  "description": "Experimental motion controller support for the separate VIper VR project.",
+  "url": "https://github.com/viper-mods/mod-viper-vr-motion",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-viper-vr-motion"
+  ],
+  "related_mods": [
+    "viper-vr"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "enemy-cop-and-gang-radar-marker",
+  "name": "Enemy Cop and Gang Radar Marker",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "radar"
+  ],
+  "description": "Marks nearby enemies, police and gangs on the radar.",
+  "url": "https://github.com/viper-mods/mod-enemy-marker",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-enemy-marker"
+  ],
+  "related_mods": []
+}

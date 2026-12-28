@@ -1,0 +1,37 @@
+{
+  "id": "leonida-armor-co",
+  "name": "Leonida Armor Co",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KentaroEc",
+      "url": "https://github.com/KentaroEc"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "armor"
+  ],
+  "description": "Arrange vehicle armor upgrades from the phone.",
+  "url": "https://github.com/KentaroEc/leonida-armor-co",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/KentaroEc/leonida-armor-co"
+  ],
+  "related_mods": []
+}

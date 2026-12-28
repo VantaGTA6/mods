@@ -1,0 +1,37 @@
+{
+  "id": "airpods-max-vi",
+  "name": "AirPods Max VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ILemonsU",
+      "url": "https://github.com/ILemonsU"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "accessories"
+  ],
+  "description": "Adds over-ear headphones as a wearable accessory.",
+  "url": "https://github.com/ILemonsU/AirPods-Max-VI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ILemonsU/AirPods-Max-VI"
+  ],
+  "related_mods": []
+}

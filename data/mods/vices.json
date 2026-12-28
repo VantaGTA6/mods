@@ -1,0 +1,37 @@
+{
+  "id": "vices",
+  "name": "Vices",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kyrumin",
+      "url": "https://github.com/Kyrumin"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "immersion"
+  ],
+  "description": "Adds smoking and vaping interactions to the game.",
+  "url": "https://github.com/Kyrumin/gta6-vices",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Kyrumin/gta6-vices"
+  ],
+  "related_mods": []
+}

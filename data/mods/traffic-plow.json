@@ -1,0 +1,37 @@
+{
+  "id": "traffic-plow",
+  "name": "Traffic Plow",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "3150214587",
+      "url": "https://github.com/3150214587"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Uses vehicle impacts to push moving or parked cars out of the way.",
+  "url": "https://github.com/3150214587/gta6-traffic-plow",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/3150214587/gta6-traffic-plow"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "helmet-key",
+  "name": "Helmet Key",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "penicius-code",
+      "url": "https://github.com/penicius-code"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "bikes"
+  ],
+  "description": "Toggle automatic helmet use with a single key.",
+  "url": "https://github.com/penicius-code/gta6-helmet-key",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/penicius-code/gta6-helmet-key"
+  ],
+  "related_mods": []
+}

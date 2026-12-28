@@ -1,0 +1,37 @@
+{
+  "id": "mandy-s-character-studio",
+  "name": "Mandy's Character Studio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ALter-114514",
+      "url": "https://github.com/ALter-114514"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "character"
+  ],
+  "description": "Provides a studio for customizing character appearance.",
+  "url": "https://github.com/ALter-114514/MandysCharacterStudio",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ALter-114514/MandysCharacterStudio"
+  ],
+  "related_mods": []
+}

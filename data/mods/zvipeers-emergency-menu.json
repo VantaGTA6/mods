@@ -1,0 +1,37 @@
+{
+  "id": "zvipeers-emergency-menu",
+  "name": "zVipeers Emergency Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dsvipeer",
+      "url": "https://github.com/dsvipeer"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "emergency"
+  ],
+  "description": "Brings police, rescue and fire vehicles together in a menu.",
+  "url": "https://github.com/dsvipeer/zVipeers-Emergency-Menu-GTA6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dsvipeer/zVipeers-Emergency-Menu-GTA6"
+  ],
+  "related_mods": []
+}

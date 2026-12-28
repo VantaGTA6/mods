@@ -1,0 +1,37 @@
+{
+  "id": "vise-lethal",
+  "name": "VISE Lethal",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "weedude12",
+      "url": "https://github.com/weedude12"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Makes gunfire more dangerous for both sides of a fight.",
+  "url": "https://github.com/weedude12/vise-lethal",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/weedude12/vise-lethal"
+  ],
+  "related_mods": []
+}

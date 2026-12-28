@@ -1,0 +1,37 @@
+{
+  "id": "pegassi-towers-free-movement",
+  "name": "Pegassi Towers Free Movement",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "timmyty",
+      "url": "https://github.com/timmyty"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "movement"
+  ],
+  "description": "Enables sprinting, jumping and climbing inside Pegassi Towers.",
+  "url": "https://github.com/timmyty/pegassi-towers-free-movement",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/timmyty/pegassi-towers-free-movement"
+  ],
+  "related_mods": []
+}

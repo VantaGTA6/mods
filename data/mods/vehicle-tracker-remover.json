@@ -1,0 +1,37 @@
+{
+  "id": "vehicle-tracker-remover",
+  "name": "Vehicle Tracker Remover",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "vehicles"
+  ],
+  "description": "Removes tracking devices from vehicles in story mode.",
+  "url": "https://github.com/viper-mods/mod-vehicle-tracker-remover",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-vehicle-tracker-remover"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "tennis-anyone",
+  "name": "Tennis Anyone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JCdaLord",
+      "url": "https://github.com/JCdaLord"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sports"
+  ],
+  "description": "Adds playable tennis matches and tournament play.",
+  "url": "https://github.com/JCdaLord/tennis-anyone",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/JCdaLord/tennis-anyone"
+  ],
+  "related_mods": []
+}

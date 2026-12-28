@@ -1,0 +1,37 @@
+{
+  "id": "hud-manager",
+  "name": "HUD Manager",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pdkomito",
+      "url": "https://github.com/pdkomito"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "hud"
+  ],
+  "description": "Adds driving gauges, weather and character statistics to the HUD.",
+  "url": "https://github.com/pdkomito/hud-manager-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/pdkomito/hud-manager-gta6"
+  ],
+  "related_mods": []
+}

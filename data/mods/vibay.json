@@ -1,0 +1,37 @@
+{
+  "id": "vibay",
+  "name": "viBay",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lamioIsNew",
+      "url": "https://github.com/lamioIsNew"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "phone"
+  ],
+  "description": "Browse a multi-store marketplace for vehicles and other purchases on the in-game phone.",
+  "url": "https://github.com/lamioIsNew/ViBay",
+  "license": "Apache-2.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/lamioIsNew/ViBay"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "story-mode-rpc",
+  "name": "Story Mode RPC",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "ras-rap",
+      "url": "https://github.com/ras-rap"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord"
+  ],
+  "description": "Shares activity from GTA VI story mode on Discord.",
+  "url": "https://github.com/ras-rap/gta6-rpc",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ras-rap/gta6-rpc"
+  ],
+  "related_mods": []
+}

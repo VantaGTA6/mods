@@ -1,0 +1,37 @@
+{
+  "id": "apple-music-radio-for-vise",
+  "name": "Apple Music Radio for VISE",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Dowflamingow",
+      "url": "https://github.com/Dowflamingow"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Listen to Apple Music as an in-game station through VISE.",
+  "url": "https://github.com/Dowflamingow/apple-music-radio-gta6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Dowflamingow/apple-music-radio-gta6"
+  ],
+  "related_mods": []
+}

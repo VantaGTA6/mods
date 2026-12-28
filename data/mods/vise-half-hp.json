@@ -1,0 +1,37 @@
+{
+  "id": "vise-half-hp",
+  "name": "VISE Half HP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "weedude12",
+      "url": "https://github.com/weedude12"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "health"
+  ],
+  "description": "Limits recoverable health to half of the health bar.",
+  "url": "https://github.com/weedude12/vise-halfhp",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/weedude12/vise-halfhp"
+  ],
+  "related_mods": []
+}

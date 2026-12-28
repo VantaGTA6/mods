@@ -1,0 +1,37 @@
+{
+  "id": "aftermath-vi",
+  "name": "Aftermath VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ayushx309",
+      "url": "https://github.com/Ayushx309"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Reworks combat effects and injury visuals.",
+  "url": "https://github.com/Ayushx309/aftermath-vi",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Ayushx309/aftermath-vi"
+  ],
+  "related_mods": []
+}

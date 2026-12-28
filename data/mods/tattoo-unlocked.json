@@ -1,0 +1,37 @@
+{
+  "id": "tattoo-unlocked",
+  "name": "Tattoo Unlocked",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "berkeflz-real",
+      "url": "https://github.com/berkeflz-real"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "tattoos"
+  ],
+  "description": "Unlocks tattoo choices in story mode.",
+  "url": "https://github.com/berkeflz-real/tattoo-unlocked",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/berkeflz-real/tattoo-unlocked"
+  ],
+  "related_mods": []
+}

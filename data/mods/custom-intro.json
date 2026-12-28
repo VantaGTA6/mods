@@ -1,0 +1,37 @@
+{
+  "id": "custom-intro",
+  "name": "Custom Intro",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Stepan952",
+      "url": "https://github.com/Stepan952"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "intro"
+  ],
+  "description": "Replaces the default startup sequence with a custom intro.",
+  "url": "https://github.com/Stepan952/GTA6-Custom-Intro-Mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Stepan952/GTA6-Custom-Intro-Mod"
+  ],
+  "related_mods": []
+}

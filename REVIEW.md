@@ -1,4 +1,4 @@
-# Review queue · 28 December 2026
+# Review queue Â· 28 December 2026
 
 These candidates are excluded from the published count. A directory listing or video can support discovery. Require an author-controlled project page before adding an entry.
 
@@ -11,13 +11,34 @@ These candidates are excluded from the published count. A directory listing or v
 | Clementine | Verify the creator page and asset provenance. |
 | Leonida Outbreak video attributed to VexUmbra | Establish whether the demonstration is distinct from the indexed campaign. |
 | Other video-only showcases | Match the title, uploader, author and project before linking media. |
-| Orion Mod Master | Locate the maintained project and identify the current author. |
+
+## Third review on 28 December 2026
+
+Of 190 selected repositories, 180 were added. Orion Mod Master is now indexed under tunersix. The extra BrowserMod draft was outside this selection. Repository IDs, owners, project pages, release metadata and existing entries were compared. Different projects with similar names include the two Leonida Atlas maps and the two Open Carry mods (civilian reactions versus weapon selection).
+
+| Excluded from this round | Reason |
+| --- | --- |
+| GTA6 PC Drone | standalone flight prototype without game integration |
+| Mud Club Radio | unofficial port of an existing radio mod |
+| Increased Stash Bag Size | equivalent stash capacity port |
+| FaKeU TV | overlaps YuTV and retains its copyright and preview path |
+
+| Pending | Evidence needed |
+| --- | --- |
+| Liberty City GTA6 | city model provenance |
+| Ramiel GTA6 | third-party character assets |
+| Realistic Guns by Back2Back | audio redistribution rights |
+| Valenza Store | football shirt artwork rights |
+| RealPlaces | permission for the reused place list |
+| SonicVI | third-party character assets |
+
+Six new interface previews link to README images at the licensed revisions. Remaining preview candidates require separate media review. A repository license alone cannot clear third-party game art.
 
 ## Existing records
 
-- Unknown licenses at review time include Leonida Outbreak, Zombie Leonida · The Horde, Zombie Invasion, ApocalypseHook, Vice Living, SuperGTA and PandaMart. Check exact revisions before reuse.
+- Unknown licenses at review time include Leonida Outbreak, Zombie Leonida Â· The Horde, Zombie Invasion, ApocalypseHook, Vice Living, SuperGTA and PandaMart. Check exact revisions before reuse.
 - The Homestead installer is separate from the mod. The mod's terms govern its player files. The installer is not counted as a second mod.
 - The two Dead City builds share one entry. Recheck the historical GitHub mirror before adding a cross-reference.
 - The aVIary listing for Zombie Invasion and the junikka repository describe one project. The two emote wheels and the two rewind projects have separate authors and repositories.
-- Treat license changes as version-specific. Spotify Radio tracks stable 0.3.5. VINCØ tracks 1.0.0. Revisit both labels when updating.
+- Treat license changes as version-specific. Spotify Radio tracks stable 0.3.5. VINCÃ˜ tracks 1.0.0. Revisit both labels when updating.
 - Keep general-purpose process tools, distribution mirrors and multiplayer cheats out of the collection.

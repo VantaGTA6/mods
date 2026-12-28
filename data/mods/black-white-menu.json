@@ -1,0 +1,37 @@
+{
+  "id": "black-white-menu",
+  "name": "Black White Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZBGC",
+      "url": "https://github.com/ZBGC"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "interface"
+  ],
+  "description": "Changes the pause menu to black with white highlights.",
+  "url": "https://github.com/ZBGC/Black-White-Menu",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ZBGC/Black-White-Menu"
+  ],
+  "related_mods": []
+}

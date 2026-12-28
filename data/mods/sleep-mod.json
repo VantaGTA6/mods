@@ -1,0 +1,37 @@
+{
+  "id": "sleep-mod",
+  "name": "Sleep Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "altesockensuppe",
+      "url": "https://github.com/altesockensuppe"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "sleep"
+  ],
+  "description": "Choose a wake-up time and rest in a car or motel to clear fatigue.",
+  "url": "https://github.com/altesockensuppe/gta6-sleep-mod",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/altesockensuppe/gta6-sleep-mod"
+  ],
+  "related_mods": []
+}

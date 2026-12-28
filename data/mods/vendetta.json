@@ -1,0 +1,37 @@
+{
+  "id": "vendetta",
+  "name": "Vendetta",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Mbappinho",
+      "url": "https://github.com/Mbappinho"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "rivals"
+  ],
+  "description": "Enemies who survive fights become named rivals and rise through the ranks.",
+  "url": "https://github.com/Mbappinho/Vendetta-Mod",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Mbappinho/Vendetta-Mod"
+  ],
+  "related_mods": []
+}

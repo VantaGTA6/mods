@@ -1,0 +1,37 @@
+{
+  "id": "whyradio",
+  "name": "WhyRadio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "WhyGamesStudio",
+      "url": "https://github.com/WhyGamesStudio"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Adds custom radio stations on VODKA.",
+  "url": "https://github.com/WhyGamesStudio/WhyRadio-GTA-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/WhyGamesStudio/WhyRadio-GTA-VI"
+  ],
+  "related_mods": []
+}

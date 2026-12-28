@@ -1,0 +1,37 @@
+{
+  "id": "vice-poster",
+  "name": "Vice Poster",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "corocodilc-prog",
+      "url": "https://github.com/corocodilc-prog"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "photo"
+  ],
+  "description": "Turn a photo and caption into a multi-panel PNG poster.",
+  "url": "https://github.com/corocodilc-prog/vise-posterr",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/corocodilc-prog/vise-posterr"
+  ],
+  "related_mods": []
+}

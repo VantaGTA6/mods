@@ -1,0 +1,37 @@
+{
+  "id": "gallery-30",
+  "name": "Gallery 30",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "psd8p9czyk-lang",
+      "url": "https://github.com/psd8p9czyk-lang"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "garage"
+  ],
+  "description": "Display thirty vehicles in a private showroom and call for a car by phone.",
+  "url": "https://github.com/psd8p9czyk-lang/Gallery30",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/psd8p9czyk-lang/Gallery30"
+  ],
+  "related_mods": []
+}

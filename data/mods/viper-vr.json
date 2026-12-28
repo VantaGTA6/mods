@@ -1,0 +1,39 @@
+{
+  "id": "viper-vr",
+  "name": "VIper VR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "vr"
+  ],
+  "description": "Adds an OpenXR rendering path for virtual reality.",
+  "url": "https://github.com/viper-mods/mod-viper-vr",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-viper-vr"
+  ],
+  "related_mods": [
+    "viper-vr-motion-controls"
+  ]
+}

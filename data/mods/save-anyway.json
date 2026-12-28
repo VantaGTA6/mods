@@ -1,0 +1,37 @@
+{
+  "id": "save-anyway",
+  "name": "Save Anyway",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ggvhod111-code",
+      "url": "https://github.com/ggvhod111-code"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "saving"
+  ],
+  "description": "Adds position restoration and saving during missions.",
+  "url": "https://github.com/ggvhod111-code/gta6-save-anyway-vise",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ggvhod111-code/gta6-save-anyway-vise"
+  ],
+  "related_mods": []
+}

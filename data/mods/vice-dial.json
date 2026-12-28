@@ -1,0 +1,37 @@
+{
+  "id": "vice-dial",
+  "name": "Vice Dial",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RenanBucci",
+      "url": "https://github.com/RenanBucci"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Operate the radio with keyboard controls.",
+  "url": "https://github.com/RenanBucci/ViceDial",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/RenanBucci/ViceDial"
+  ],
+  "related_mods": []
+}

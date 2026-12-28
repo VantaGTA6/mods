@@ -1,0 +1,37 @@
+{
+  "id": "udi-wheel-mod",
+  "name": "UDI Wheel Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "udi-c90",
+      "url": "https://github.com/udi-c90"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "controller"
+  ],
+  "description": "Adds steering wheel support for driving in GTA VI.",
+  "url": "https://github.com/udi-c90/GTA-6-UDI-Wheel-Mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/udi-c90/GTA-6-UDI-Wheel-Mod"
+  ],
+  "related_mods": []
+}

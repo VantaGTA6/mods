@@ -1,0 +1,37 @@
+{
+  "id": "prone-restored-vi",
+  "name": "Prone Restored VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ItsReaperGirl",
+      "url": "https://github.com/ItsReaperGirl"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "movement"
+  ],
+  "description": "Restores the prone stance on PC.",
+  "url": "https://github.com/ItsReaperGirl/ProneRestored-VI",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ItsReaperGirl/ProneRestored-VI"
+  ],
+  "related_mods": []
+}

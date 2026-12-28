@@ -1,0 +1,37 @@
+{
+  "id": "vi-inverse-power",
+  "name": "VI Inverse Power",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Bepsiii",
+      "url": "https://github.com/Bepsiii"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "drift"
+  ],
+  "description": "Changes vehicle physics for controlled drifting.",
+  "url": "https://github.com/Bepsiii/VIInversePower",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Bepsiii/VIInversePower"
+  ],
+  "related_mods": []
+}

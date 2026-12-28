@@ -1,0 +1,37 @@
+{
+  "id": "endgame-mods",
+  "name": "Endgame Mods",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lisniuse",
+      "url": "https://github.com/lisniuse"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "balance"
+  ],
+  "description": "Expands carrying limits and adjusts medical supplies and BuckMe.",
+  "url": "https://github.com/lisniuse/gta6-endgame-mods",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/lisniuse/gta6-endgame-mods"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "joune-gps",
+  "name": "Joune GPS",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joune61",
+      "url": "https://github.com/Joune61"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Provides spoken navigation instructions in Turkish.",
+  "url": "https://github.com/Joune61/Joune-GPS",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Joune61/Joune-GPS"
+  ],
+  "related_mods": []
+}

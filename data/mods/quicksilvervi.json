@@ -1,0 +1,37 @@
+{
+  "id": "quicksilvervi",
+  "name": "QuicksilverVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ApolloVulpez",
+      "url": "https://github.com/ApolloVulpez"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "powers"
+  ],
+  "description": "Adds Quicksilver abilities through VISE.",
+  "url": "https://github.com/ApolloVulpez/QuicksilverVI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ApolloVulpez/QuicksilverVI"
+  ],
+  "related_mods": []
+}

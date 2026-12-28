@@ -1,0 +1,37 @@
+{
+  "id": "vise-speedometer",
+  "name": "VISE Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "5TXdYWK",
+      "url": "https://github.com/5TXdYWK"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "hud"
+  ],
+  "description": "Adds a speed gauge inspired by Underground 2.",
+  "url": "https://github.com/5TXdYWK/vise-speedometer",
+  "license": "OFL-1.1",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/5TXdYWK/vise-speedometer"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "viceestate",
+  "name": "ViceEstate",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "arsenyyt908-byte",
+      "url": "https://github.com/arsenyyt908-byte"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "property"
+  ],
+  "description": "Adds a property market and business economy.",
+  "url": "https://github.com/arsenyyt908-byte/ViceEstate",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/arsenyyt908-byte/ViceEstate"
+  ],
+  "related_mods": []
+}

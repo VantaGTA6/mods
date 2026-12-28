@@ -1,0 +1,37 @@
+{
+  "id": "race-rewind",
+  "name": "Race Rewind",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Einsli1",
+      "url": "https://github.com/Einsli1"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Rewind part of a race to retry a missed turn.",
+  "url": "https://github.com/Einsli1/GTA6-Race-Rewind",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Einsli1/GTA6-Race-Rewind"
+  ],
+  "related_mods": []
+}

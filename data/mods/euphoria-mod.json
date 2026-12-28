@@ -1,0 +1,37 @@
+{
+  "id": "euphoria-mod",
+  "name": "Euphoria Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sparklingspacess",
+      "url": "https://github.com/sparklingspacess"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "physics"
+  ],
+  "description": "Changes Euphoria character physics in GTA VI.",
+  "url": "https://github.com/sparklingspacess/worlds-first-gta6-euphoria-mod",
+  "license": "Apache-2.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sparklingspacess/worlds-first-gta6-euphoria-mod"
+  ],
+  "related_mods": []
+}

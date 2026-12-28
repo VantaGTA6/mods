@@ -1,0 +1,37 @@
+{
+  "id": "web-powers",
+  "name": "Web Powers",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tunersix",
+      "url": "https://github.com/tunersix"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "addon"
+  ],
+  "description": "Adds powers to the WebShooters mod by dreddsy.",
+  "url": "https://github.com/tunersix/gta6-web-powers",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/tunersix/gta6-web-powers"
+  ],
+  "related_mods": []
+}

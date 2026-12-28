@@ -1,0 +1,37 @@
+{
+  "id": "partner-gym-gains",
+  "name": "Partner Gym Gains",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "fitness"
+  ],
+  "description": "Synchronizes gym workouts with the player's partner.",
+  "url": "https://github.com/viper-mods/mod-partner-gym-gains",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-partner-gym-gains"
+  ],
+  "related_mods": []
+}

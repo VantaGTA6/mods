@@ -1,0 +1,37 @@
+{
+  "id": "leonida-air",
+  "name": "Leonida Air",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ywsav",
+      "url": "https://github.com/ywsav"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "flight"
+  ],
+  "description": "Adds a pilot career with aerial combat encounters.",
+  "url": "https://github.com/ywsav/leonida-air",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ywsav/leonida-air"
+  ],
+  "related_mods": []
+}

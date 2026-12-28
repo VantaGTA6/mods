@@ -1,0 +1,37 @@
+{
+  "id": "phone-camera",
+  "name": "Phone Camera",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jinxlover",
+      "url": "https://github.com/jinxlover"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "photo"
+  ],
+  "description": "Expands phone photo shoots with fourteen additional selfie options.",
+  "url": "https://github.com/jinxlover/gta-vi-phone-camera",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/jinxlover/gta-vi-phone-camera"
+  ],
+  "related_mods": []
+}

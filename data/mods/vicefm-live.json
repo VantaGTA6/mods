@@ -1,0 +1,37 @@
+{
+  "id": "vicefm-live",
+  "name": "ViceFM Live",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GabbyBoss",
+      "url": "https://github.com/GabbyBoss"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Adds an AI radio project for VISE installations.",
+  "url": "https://github.com/GabbyBoss/GTA6-Living-Vice-Mods",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/GabbyBoss/GTA6-Living-Vice-Mods"
+  ],
+  "related_mods": []
+}

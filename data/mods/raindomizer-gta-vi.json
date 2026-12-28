@@ -1,0 +1,37 @@
+{
+  "id": "raindomizer-gta-vi",
+  "name": "Raindomizer GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NWeyrichR",
+      "url": "https://github.com/NWeyrichR"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "randomizer"
+  ],
+  "description": "Randomizes elements of offline play through VISE.",
+  "url": "https://github.com/NWeyrichR/Raindomizer-GTA-VI",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/NWeyrichR/Raindomizer-GTA-VI"
+  ],
+  "related_mods": []
+}

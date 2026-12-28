@@ -1,0 +1,37 @@
+{
+  "id": "yandex-music-radio",
+  "name": "Yandex Music Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jecknaguib-pixel",
+      "url": "https://github.com/jecknaguib-pixel"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Connect Yandex Music to an in-game station.",
+  "url": "https://github.com/jecknaguib-pixel/vi-radio-yandex-music",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/jecknaguib-pixel/vi-radio-yandex-music"
+  ],
+  "related_mods": []
+}

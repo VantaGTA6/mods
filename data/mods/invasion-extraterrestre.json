@@ -1,0 +1,37 @@
+{
+  "id": "invasion-extraterrestre",
+  "name": "Invasion Extraterrestre",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zdix795-blip",
+      "url": "https://github.com/zdix795-blip"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "aliens"
+  ],
+  "description": "Adds an alien invasion scenario to GTA VI.",
+  "url": "https://github.com/zdix795-blip/invasion-extraterrestre",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/zdix795-blip/invasion-extraterrestre"
+  ],
+  "related_mods": []
+}

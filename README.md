@@ -12,7 +12,9 @@ An English-language, source-linked catalog of GTA VI community projects. Browse 
 
 ## Scope
 
-The 28 December 2026 catalog includes 323 projects across 15 categories. It covers 282 mods, 25 tools, 15 frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
+The 28 December 2026 catalog includes 503 projects across 15 categories. It covers 443 mods, 38 tools, 21 frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
+
+The catalog links to 144 upstream previews. The other 359 cards use the minimal category design. The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
 
 We checked that newly listed repositories were public, nonempty and accessible under the expected project identity. A working link does not establish compatibility, download availability or security. The language refers to the primary repository language where reported by GitHub. Version observations without release dates are undated tags. Check the upstream license and third-party notices before reusing code.
 
@@ -32,7 +34,7 @@ Edit records under `data/mods` and observations under `data/versions.json`. The 
 
 ## Publication and monitoring
 
-Choose **Settings → Pages → GitHub Actions**. The Catalog workflow checks pull requests and deploys only the validated `docs` directory on main. Run Catalog manually after changing Pages settings if necessary. Verify the deployment URL and a direct link such as [Dead City](https://vantagta6.github.io/mods/#dead-city).
+Choose **Settings Ã¢â€ â€™ Pages Ã¢â€ â€™ GitHub Actions**. The Catalog workflow checks pull requests and deploys only the validated `docs` directory on main. Run Catalog manually after changing Pages settings if necessary. Verify the deployment URL and a direct link such as [Dead City](https://vantagta6.github.io/mods/#dead-city).
 
 Daily review is configured for 12:17 UTC. It checks source and author links, lists GitHub release candidates and searches two GitHub topics for new repositories. It only produces a JSON artifact. Run `npm run monitor` for a local report in `reports/review.json`. HEAD failures, redirects and release candidates need human review. Check the first scheduled run separately from a manual run.
 

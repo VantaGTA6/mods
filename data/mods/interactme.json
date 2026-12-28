@@ -1,0 +1,37 @@
+{
+  "id": "interactme",
+  "name": "InteractME",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "diskondire",
+      "url": "https://github.com/diskondire"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "interaction"
+  ],
+  "description": "Lets mods register context-sensitive actions on a radial menu.",
+  "url": "https://github.com/diskondire/InteractME",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/diskondire/InteractME"
+  ],
+  "related_mods": []
+}

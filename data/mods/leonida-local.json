@@ -1,0 +1,37 @@
+{
+  "id": "leonida-local",
+  "name": "Leonida Local",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "trashcat710",
+      "url": "https://github.com/trashcat710"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Combines homes, jobs, cars and personal finances across six modules.",
+  "url": "https://github.com/trashcat710/tcats-aio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/trashcat710/tcats-aio"
+  ],
+  "related_mods": []
+}

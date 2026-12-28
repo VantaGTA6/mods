@@ -1,0 +1,37 @@
+{
+  "id": "no-adrenaline-effect",
+  "name": "No Adrenaline Effect",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joune61",
+      "url": "https://github.com/Joune61"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "effects"
+  ],
+  "description": "Removes the yellow tint applied by adrenaline shots.",
+  "url": "https://github.com/Joune61/No-Adrenaline-Effect",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Joune61/No-Adrenaline-Effect"
+  ],
+  "related_mods": []
+}

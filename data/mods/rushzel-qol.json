@@ -1,0 +1,37 @@
+{
+  "id": "rushzel-qol",
+  "name": "Rushzel QoL",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rushzel",
+      "url": "https://github.com/Rushzel"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Collects quality-of-life controls in a PC menu.",
+  "url": "https://github.com/Rushzel/rushzel-qol",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Rushzel/rushzel-qol"
+  ],
+  "related_mods": []
+}

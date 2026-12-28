@@ -1,0 +1,37 @@
+{
+  "id": "quickcmd",
+  "name": "QuickCMD",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "apotyonpython",
+      "url": "https://github.com/apotyonpython"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "commands"
+  ],
+  "description": "Access mod options through a command-line interface.",
+  "url": "https://github.com/apotyonpython/QuickCMD---Vise--Mod-Menu-PC--",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/apotyonpython/QuickCMD---Vise--Mod-Menu-PC--"
+  ],
+  "related_mods": []
+}

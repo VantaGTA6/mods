@@ -1,0 +1,37 @@
+{
+  "id": "chrono-mission-vault",
+  "name": "Chrono Mission Vault",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "geistngc",
+      "url": "https://github.com/geistngc"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Pause and resume the game clock during timed missions.",
+  "url": "https://github.com/geistngc/GTA-6-GTA-VI---freeze-time-chrono-mission-vault-Vodka-mod-",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/geistngc/GTA-6-GTA-VI---freeze-time-chrono-mission-vault-Vodka-mod-"
+  ],
+  "related_mods": []
+}

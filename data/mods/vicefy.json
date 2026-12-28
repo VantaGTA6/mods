@@ -1,0 +1,37 @@
+{
+  "id": "vicefy",
+  "name": "Vicefy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "phone"
+  ],
+  "description": "Combines custom radio, music on the phone and chase audio.",
+  "url": "https://github.com/viper-mods/mod-vicefy",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-vicefy"
+  ],
+  "related_mods": []
+}

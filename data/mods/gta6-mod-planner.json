@@ -1,0 +1,37 @@
+{
+  "id": "gta6-mod-planner",
+  "name": "GTA6 Mod Planner",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "MuChi2112",
+      "url": "https://github.com/MuChi2112"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Plan a vehicle build and the order of visits to different shops.",
+  "url": "https://github.com/MuChi2112/gta6-mod-planner",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/MuChi2112/gta6-mod-planner"
+  ],
+  "related_mods": []
+}

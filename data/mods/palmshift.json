@@ -1,0 +1,37 @@
+{
+  "id": "palmshift",
+  "name": "Palmshift",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Piixell",
+      "url": "https://github.com/Piixell"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "marketplace"
+  ],
+  "description": "Browse a vehicle marketplace on the iFruit phone.",
+  "url": "https://github.com/Piixell/Palmshift",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Piixell/Palmshift"
+  ],
+  "related_mods": []
+}

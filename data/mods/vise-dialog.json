@@ -1,0 +1,37 @@
+{
+  "id": "vise-dialog",
+  "name": "VISE Dialog",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "5TXdYWK",
+      "url": "https://github.com/5TXdYWK"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "dialogue"
+  ],
+  "description": "Provides a visual novel interface for character conversations.",
+  "url": "https://github.com/5TXdYWK/vise-dialog",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/5TXdYWK/vise-dialog"
+  ],
+  "related_mods": []
+}

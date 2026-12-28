@@ -1,0 +1,37 @@
+{
+  "id": "doloresgotchi",
+  "name": "Doloresgotchi",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "pet"
+  ],
+  "description": "Care for a virtual corn snake on the phone.",
+  "url": "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App"
+  ],
+  "related_mods": []
+}

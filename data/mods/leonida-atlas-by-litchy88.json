@@ -1,0 +1,37 @@
+{
+  "id": "leonida-atlas-by-litchy88",
+  "name": "Leonida Atlas by Litchy88",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Litchy88",
+      "url": "https://github.com/Litchy88"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "completion"
+  ],
+  "description": "Combines an interactive map with a completion tracker.",
+  "url": "https://github.com/Litchy88/Leonida-Atlas",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Litchy88/Leonida-Atlas"
+  ],
+  "related_mods": []
+}

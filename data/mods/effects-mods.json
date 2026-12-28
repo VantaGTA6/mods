@@ -1,0 +1,37 @@
+{
+  "id": "effects-mods",
+  "name": "Effects Mods",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rushzel",
+      "url": "https://github.com/Rushzel"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "particles"
+  ],
+  "description": "Selectively removes blood mist and changes bullet impact effects.",
+  "url": "https://github.com/Rushzel/gta6-effects-mods",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Rushzel/gta6-effects-mods"
+  ],
+  "related_mods": []
+}

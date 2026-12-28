@@ -1,0 +1,37 @@
+{
+  "id": "mobile-safehouse-rv",
+  "name": "Mobile Safehouse RV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Alexd13trich",
+      "url": "https://github.com/Alexd13trich"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing"
+  ],
+  "description": "Use a Journey RV as a mobile home without teleporting.",
+  "url": "https://github.com/Alexd13trich/gta6-mobile-safehouse-rv",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Alexd13trich/gta6-mobile-safehouse-rv"
+  ],
+  "related_mods": []
+}

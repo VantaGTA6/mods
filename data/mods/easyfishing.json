@@ -1,0 +1,37 @@
+{
+  "id": "easyfishing",
+  "name": "EasyFishing",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Koma431",
+      "url": "https://github.com/Koma431"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "fishing"
+  ],
+  "description": "Prevents fishing line breaks and removes tension checks.",
+  "url": "https://github.com/Koma431/GTA6-EasyFishing",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Koma431/GTA6-EasyFishing"
+  ],
+  "related_mods": []
+}

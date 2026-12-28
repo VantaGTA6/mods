@@ -1,0 +1,37 @@
+{
+  "id": "pengvin-korea-radio",
+  "name": "PengVIn Korea Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Pa-hub209",
+      "url": "https://github.com/Pa-hub209"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Adds twelve live Korean stations for PengVIn.",
+  "url": "https://github.com/Pa-hub209/pengvin-korea-radio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Pa-hub209/pengvin-korea-radio"
+  ],
+  "related_mods": []
+}

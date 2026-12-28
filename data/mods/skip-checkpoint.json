@@ -1,0 +1,38 @@
+{
+  "id": "skip-checkpoint",
+  "name": "Skip Checkpoint",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ywsav",
+      "url": "https://github.com/ywsav"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Skip a checkpoint during a mission.",
+  "url": "https://github.com/ywsav/skip-checkpoint",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ywsav/skip-checkpoint"
+  ],
+  "related_mods": []
+}

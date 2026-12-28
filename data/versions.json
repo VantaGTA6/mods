@@ -1480,5 +1480,689 @@
     "version": "v1.0.2",
     "date": "2026-12-25",
     "evidence": "https://github.com/Tokochev23/realistic-trunks"
+  },
+  {
+    "id": "story-mode-rpc",
+    "version": "v1.3.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/ras-rap/gta6-rpc"
+  },
+  {
+    "id": "zvipeers-dynamic-lighting",
+    "version": "v2.0.1",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/dsvipeer/zVipeers-Dynamic-Lighting-GTA6"
+  },
+  {
+    "id": "journey-mod",
+    "version": "v1.6.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/alixtron0/gta6-journey-mod"
+  },
+  {
+    "id": "easyfishing",
+    "version": "v1.0.0",
+    "date": "2026-12-13",
+    "evidence": "https://github.com/Koma431/GTA6-EasyFishing"
+  },
+  {
+    "id": "apple-music-radio-for-vise",
+    "version": "v1.0.0",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/Dowflamingow/apple-music-radio-gta6"
+  },
+  {
+    "id": "mobile-safehouse-rv",
+    "version": "v1.0.1",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/Alexd13trich/gta6-mobile-safehouse-rv"
+  },
+  {
+    "id": "race-rewind",
+    "version": "v1.0.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/Einsli1/GTA6-Race-Rewind"
+  },
+  {
+    "id": "helmet-key",
+    "version": "v0.1.0",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/penicius-code/gta6-helmet-key"
+  },
+  {
+    "id": "hud-manager",
+    "version": "v1.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/pdkomito/hud-manager-gta6"
+  },
+  {
+    "id": "web-powers",
+    "version": "v1.1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/tunersix/gta6-web-powers"
+  },
+  {
+    "id": "lucia-nylon",
+    "version": "main",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/majkremes/gta6-lucia-nylon-mod"
+  },
+  {
+    "id": "custom-intro",
+    "version": "v1.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/Stepan952/GTA6-Custom-Intro-Mod"
+  },
+  {
+    "id": "orion-mod-master",
+    "version": "v1.0.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/tunersix/orion-gta6-mod-master"
+  },
+  {
+    "id": "zvipeers-emergency-menu",
+    "version": "v1.1",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/dsvipeer/zVipeers-Emergency-Menu-GTA6"
+  },
+  {
+    "id": "hideout-cooldown-reset",
+    "version": "v3.0.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/koawaa/gta6-hideout-cooldown-reset"
+  },
+  {
+    "id": "vicefm-live",
+    "version": "v1.4.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/GabbyBoss/GTA6-Living-Vice-Mods"
+  },
+  {
+    "id": "no-helicopters-at-three-stars",
+    "version": "v1.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/jsmx35-art/gta6-no-heli-3stars"
+  },
+  {
+    "id": "real-car-names-for-pengvin",
+    "version": "v0.1.1",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/mkslzk/gta6-real-car-names"
+  },
+  {
+    "id": "nearby-secrets",
+    "version": "v1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/utachiwana/gta6-nearby-secrets"
+  },
+  {
+    "id": "vicebenchmark",
+    "version": "v1.2.0",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/pet3yy/ViceBenchmark"
+  },
+  {
+    "id": "gta6mods-site-sdk",
+    "version": "v1.0.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/gta6mods-site/sdk"
+  },
+  {
+    "id": "pengvin-korea-radio",
+    "version": "v2.1.2",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Pa-hub209/pengvin-korea-radio"
+  },
+  {
+    "id": "vice-speedometer",
+    "version": "v1.4.2",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/seguundo/velocimetro-vice"
+  },
+  {
+    "id": "udi-wheel-mod",
+    "version": "v0.9.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/udi-c90/GTA-6-UDI-Wheel-Mod"
+  },
+  {
+    "id": "vibay",
+    "version": "v0.2.0-alpha.1",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/lamioIsNew/ViBay"
+  },
+  {
+    "id": "mandom",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Voidlax/Mandom"
+  },
+  {
+    "id": "fish-market-simple",
+    "version": "v1.6.4",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/dalthran/fish-market-simple"
+  },
+  {
+    "id": "aftermath-vi",
+    "version": "v1.0.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Ayushx309/aftermath-vi"
+  },
+  {
+    "id": "trail-light",
+    "version": "v2.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/nilanshpratapanand/gta-vi-flashlight"
+  },
+  {
+    "id": "vk-music",
+    "version": "v1.1.4",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Yuskay0/VK-Music-GTA-VI"
+  },
+  {
+    "id": "quickcmd",
+    "version": "v0.5.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/apotyonpython/QuickCMD---Vise--Mod-Menu-PC--"
+  },
+  {
+    "id": "cpvice",
+    "version": "v1.3.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/zPorto/cpVICE"
+  },
+  {
+    "id": "quicksilvervi",
+    "version": "v0.3.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/ApolloVulpez/QuicksilverVI"
+  },
+  {
+    "id": "volumetric-drift-smoke",
+    "version": "v2.3",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/robin00795/gta6-volumetric-drift-smoke"
+  },
+  {
+    "id": "palmshift",
+    "version": "v2.0.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Piixell/Palmshift"
+  },
+  {
+    "id": "ifruit-companion",
+    "version": "v0.8.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/iggut/gta6-ifruit-companion"
+  },
+  {
+    "id": "police-radio-subtitles",
+    "version": "v1.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/JhonCondor/RadioSubtitles"
+  },
+  {
+    "id": "vcos",
+    "version": "v1.0.3",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/lethaltoast/vcOS"
+  },
+  {
+    "id": "prone-restored-vi",
+    "version": "v0.1.3",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/ItsReaperGirl/ProneRestored-VI"
+  },
+  {
+    "id": "gta6-last-fm",
+    "version": "v1.4.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/dumpsabfuck/gta6-lastfm"
+  },
+  {
+    "id": "phone-kit",
+    "version": "v0.3.0",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/dazacode/phone-kit"
+  },
+  {
+    "id": "wardrobe-freedom",
+    "version": "v1.2.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/RazerCodes/WardrobeFreedom"
+  },
+  {
+    "id": "vise-context-controls",
+    "version": "v0.4.3",
+    "date": "2026-12-09",
+    "evidence": "https://github.com/Claud711/vise-context-controls"
+  },
+  {
+    "id": "doloresgotchi",
+    "version": "v1.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App"
+  },
+  {
+    "id": "openvault",
+    "version": "build-9",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/S3RAPH-1M/OpenVault"
+  },
+  {
+    "id": "real-brands-vi",
+    "version": "v1.15.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/ZBGC/Real-Brands-VI"
+  },
+  {
+    "id": "viceeditor",
+    "version": "v0.1.4",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/ttolerantss/ViceEditor"
+  },
+  {
+    "id": "adaptive-fps-guardian",
+    "version": "v1.0.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian"
+  },
+  {
+    "id": "sit-anywhere",
+    "version": "v1.1.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script"
+  },
+  {
+    "id": "vise-lethal",
+    "version": "v1.0.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/weedude12/vise-lethal"
+  },
+  {
+    "id": "vise-half-hp",
+    "version": "v1.0.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/weedude12/vise-halfhp"
+  },
+  {
+    "id": "vise-manuals",
+    "version": "v1.3.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/garrisoneel/vise-manuals"
+  },
+  {
+    "id": "vise-nemesis",
+    "version": "v1.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/5TXdYWK/vise-nemesis"
+  },
+  {
+    "id": "tocai",
+    "version": "v1.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Valenza-dev/tocai-gta6"
+  },
+  {
+    "id": "vices",
+    "version": "v0.1.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/Kyrumin/gta6-vices"
+  },
+  {
+    "id": "raindomizer-gta-vi",
+    "version": "v2.49",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/NWeyrichR/Raindomizer-GTA-VI"
+  },
+  {
+    "id": "neon-speedometer",
+    "version": "v1.0",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/superkaly33-ui/velocimetro-neon-vise-2"
+  },
+  {
+    "id": "furverts",
+    "version": "v1.2.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/ImWeeabooTrash/FURVERTS"
+  },
+  {
+    "id": "golden-hour-director",
+    "version": "v1.0.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/nocturnalworship5-glitch/gta6-golden-hour-director"
+  },
+  {
+    "id": "glideline",
+    "version": "v1.0.1",
+    "date": "2026-12-13",
+    "evidence": "https://github.com/RealDCLN/glideline"
+  },
+  {
+    "id": "pear-music",
+    "version": "v0.4.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/weskerhelper/pear-music-radio"
+  },
+  {
+    "id": "gallery-30",
+    "version": "v2.9",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/psd8p9czyk-lang/Gallery30"
+  },
+  {
+    "id": "vicedrive",
+    "version": "v1.0.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur"
+  },
+  {
+    "id": "phone-camera",
+    "version": "v1.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/jinxlover/gta-vi-phone-camera"
+  },
+  {
+    "id": "painel-do-carro",
+    "version": "v1.0.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Valenza-dev/painel-do-carro-gta6"
+  },
+  {
+    "id": "flamingo",
+    "version": "v1.3.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/BlackPaw21/Flamingo"
+  },
+  {
+    "id": "joune-gps",
+    "version": "v1.2.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Joune61/Joune-GPS"
+  },
+  {
+    "id": "pear-karaoke",
+    "version": "v0.1.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/weskerhelper/pear-karaoke"
+  },
+  {
+    "id": "leonida-air",
+    "version": "v0.10.2",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/ywsav/leonida-air"
+  },
+  {
+    "id": "whyradio",
+    "version": "v0.4.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/WhyGamesStudio/WhyRadio-GTA-VI"
+  },
+  {
+    "id": "gta6-checklist",
+    "version": "v2.1.3",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/PoiSoNsosal/gta6-checklist"
+  },
+  {
+    "id": "pegassi-towers-free-movement",
+    "version": "v2.1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/timmyty/pegassi-towers-free-movement"
+  },
+  {
+    "id": "viceestate",
+    "version": "v1.0.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/arsenyyt908-byte/ViceEstate"
+  },
+  {
+    "id": "leonida-atlas-by-litchy88",
+    "version": "v1.1.4",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Litchy88/Leonida-Atlas"
+  },
+  {
+    "id": "tennis-anyone",
+    "version": "v0.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/JCdaLord/tennis-anyone"
+  },
+  {
+    "id": "monster-waves-vi",
+    "version": "v1.0.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/SH1V3R718/MonsterWavesVI"
+  },
+  {
+    "id": "vi-speedometer",
+    "version": "v1.1.2",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Litchy88/VI-Speedometer"
+  },
+  {
+    "id": "more-save-slots",
+    "version": "v1.1.2",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/PorlocK-BR/More-Save-Slots"
+  },
+  {
+    "id": "mod-settings",
+    "version": "v1.1.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/clock-worked/mod-settings"
+  },
+  {
+    "id": "vi-ringtones",
+    "version": "v1.1.2",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Litchy88/VI-Ringtones"
+  },
+  {
+    "id": "black-white-menu",
+    "version": "v1.2.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/ZBGC/Black-White-Menu"
+  },
+  {
+    "id": "minimap-blips",
+    "version": "v1.5.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/lethaltoast/MinimapBlips"
+  },
+  {
+    "id": "garage-wheel",
+    "version": "v0.21.3",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/a-morenovalls/garage-wheel"
+  },
+  {
+    "id": "mandy-s-character-studio",
+    "version": "v0.1.63",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/ALter-114514/MandysCharacterStudio"
+  },
+  {
+    "id": "airpods-max-vi",
+    "version": "v4.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/ILemonsU/AirPods-Max-VI"
+  },
+  {
+    "id": "back-seat-bags",
+    "version": "v1.0.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/ZBGC/Back-Seat-Bags"
+  },
+  {
+    "id": "stash-keeper",
+    "version": "v1.0.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/81hp/stash-keeper"
+  },
+  {
+    "id": "coil-shocker-shop",
+    "version": "v0.9.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Solilord/coil-shocker-shop"
+  },
+  {
+    "id": "no-vacancy",
+    "version": "v0.3-beta",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/marcelworld/no-vacancy"
+  },
+  {
+    "id": "crash-for-cash",
+    "version": "v0.2.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/JCdaLord/crash-for-cash"
+  },
+  {
+    "id": "vi-katana",
+    "version": "v1.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/5TXdYWK/VI-Katana"
+  },
+  {
+    "id": "atlas-menu",
+    "version": "v1.3.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Litchy88/Atlas-Menu"
+  },
+  {
+    "id": "everyone-hates-you",
+    "version": "v1.0.1",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/SH1V3R718/EveryoneHatesYou"
+  },
+  {
+    "id": "vi-inverse-power",
+    "version": "v2.5.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Bepsiii/VIInversePower"
+  },
+  {
+    "id": "enhanced-trucks",
+    "version": "v0.9.63",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/GrandBirdWatch/enhanced-trucks"
+  },
+  {
+    "id": "open-carry-weapon-wheel",
+    "version": "v1.0.2",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/inerthel-agi/open-carry"
+  },
+  {
+    "id": "ownwave",
+    "version": "v1.0.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/ShikoMT/OwnWave"
+  },
+  {
+    "id": "vi-markers",
+    "version": "v1.0.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Litchy88/VI-Markers"
+  },
+  {
+    "id": "saltfront",
+    "version": "0.2.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/arsenyyt908-byte/Saltfront"
+  },
+  {
+    "id": "bodyguard-commands",
+    "version": "v1.1.11",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/dalthran/bodyguard-commands"
+  },
+  {
+    "id": "keep-hat-and-glasses",
+    "version": "v1.0.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI"
+  },
+  {
+    "id": "skip-checkpoint",
+    "version": "v0.2.1-beta",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/ywsav/skip-checkpoint"
+  },
+  {
+    "id": "no-adrenaline-effect",
+    "version": "v1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Joune61/No-Adrenaline-Effect"
+  },
+  {
+    "id": "hat-mask-and-glasses-together",
+    "version": "v1.3.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI"
+  },
+  {
+    "id": "yandex-music-radio",
+    "version": "v0.1.5-r4",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/jecknaguib-pixel/vi-radio-yandex-music"
+  },
+  {
+    "id": "gun-locker",
+    "version": "v1.0.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/shuwarida/gun-locker"
+  },
+  {
+    "id": "vanguard-security-services",
+    "version": "V1.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/gaikiegaikie/Vanguard-Security-Services"
+  },
+  {
+    "id": "cops-control-overhaul",
+    "version": "v1.2",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/lehenanfsteven-byte/cops-control-overhaul"
+  },
+  {
+    "id": "heli-invert-y-axis",
+    "version": "v1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Shoyo99/HeliInvertYAxis"
+  },
+  {
+    "id": "vice-life",
+    "version": "v0.5.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/lolelgta/vice-life"
+  },
+  {
+    "id": "inf-vehcontrol",
+    "version": "v1.3.2",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/Infinitedynamo/Inf_Vehcontrol"
+  },
+  {
+    "id": "leonida-collectibles",
+    "version": "v1.1.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/GiggleX/LeonidaCollectibles"
+  },
+  {
+    "id": "barber-unlocked",
+    "version": "v1.0.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/berkeflz-real/barber-unlocked"
+  },
+  {
+    "id": "vi-ammo-capacity",
+    "version": "v1.0.2",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Nereziel/vi-ammo-capacity"
   }
 ]

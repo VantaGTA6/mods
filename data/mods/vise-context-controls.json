@@ -1,0 +1,37 @@
+{
+  "id": "vise-context-controls",
+  "name": "VISE Context Controls",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Claud711",
+      "url": "https://github.com/Claud711"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "input"
+  ],
+  "description": "Adds contextual mouse controls inspired by GTA V.",
+  "url": "https://github.com/Claud711/vise-context-controls",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Claud711/vise-context-controls"
+  ],
+  "related_mods": []
+}

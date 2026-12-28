@@ -1,0 +1,37 @@
+{
+  "id": "vise-manuals",
+  "name": "VISE Manuals",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "garrisoneel",
+      "url": "https://github.com/garrisoneel"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Adds a manual gearbox for VISE drivers.",
+  "url": "https://github.com/garrisoneel/vise-manuals",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/garrisoneel/vise-manuals"
+  ],
+  "related_mods": []
+}

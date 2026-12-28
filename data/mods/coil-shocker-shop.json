@@ -1,0 +1,37 @@
+{
+  "id": "coil-shocker-shop",
+  "name": "Coil Shocker Shop",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Solilord",
+      "url": "https://github.com/Solilord"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Adds the Coil Shocker and its ammunition to shops.",
+  "url": "https://github.com/Solilord/coil-shocker-shop",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Solilord/coil-shocker-shop"
+  ],
+  "related_mods": []
+}

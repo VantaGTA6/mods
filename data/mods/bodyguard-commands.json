@@ -1,0 +1,37 @@
+{
+  "id": "bodyguard-commands",
+  "name": "Bodyguard Commands",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dalthran",
+      "url": "https://github.com/dalthran"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "companion"
+  ],
+  "description": "Direct bodyguards and a sniper team through Kerosene.",
+  "url": "https://github.com/dalthran/bodyguard-commands",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dalthran/bodyguard-commands"
+  ],
+  "related_mods": []
+}

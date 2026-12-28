@@ -1,0 +1,37 @@
+{
+  "id": "luzhook",
+  "name": "Luz and LuzHook",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "acuteflower",
+      "url": "https://github.com/acuteflower"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "sdk"
+  ],
+  "description": "Manage installed mods and develop plugins with the bundled LuzHook SDK.",
+  "url": "https://github.com/acuteflower/luz",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/acuteflower/luz"
+  ],
+  "related_mods": []
+}

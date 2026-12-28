@@ -1,0 +1,37 @@
+{
+  "id": "gta6-last-fm",
+  "name": "GTA6 Last.fm",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dumpsabfuck",
+      "url": "https://github.com/dumpsabfuck"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Scrobbles tracks heard on the radio to Last.fm.",
+  "url": "https://github.com/dumpsabfuck/gta6-lastfm",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dumpsabfuck/gta6-lastfm"
+  ],
+  "related_mods": []
+}

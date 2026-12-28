@@ -1,0 +1,37 @@
+{
+  "id": "glideline",
+  "name": "Glideline",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RealDCLN",
+      "url": "https://github.com/RealDCLN"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "bikes"
+  ],
+  "description": "Enables GTA V-style gliding on motorcycles.",
+  "url": "https://github.com/RealDCLN/glideline",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/RealDCLN/glideline"
+  ],
+  "related_mods": []
+}

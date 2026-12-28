@@ -1,0 +1,37 @@
+{
+  "id": "enhanced-trucks",
+  "name": "Enhanced Trucks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GrandBirdWatch",
+      "url": "https://github.com/GrandBirdWatch"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "trucks"
+  ],
+  "description": "Adds flatbed hauling and controls for the D7700 lift.",
+  "url": "https://github.com/GrandBirdWatch/enhanced-trucks",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/GrandBirdWatch/enhanced-trucks"
+  ],
+  "related_mods": []
+}

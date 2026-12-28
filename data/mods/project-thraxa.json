@@ -1,0 +1,37 @@
+{
+  "id": "project-thraxa",
+  "name": "Project Thraxa",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "THRAGGimpactFRAME",
+      "url": "https://github.com/THRAGGimpactFRAME"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "heist"
+  ],
+  "description": "Stage a three-team heist with bots filling the open slots. Online play is a future goal.",
+  "url": "https://github.com/THRAGGimpactFRAME/project-thraxa",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/THRAGGimpactFRAME/project-thraxa"
+  ],
+  "related_mods": []
+}

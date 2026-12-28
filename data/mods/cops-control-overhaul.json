@@ -1,0 +1,37 @@
+{
+  "id": "cops-control-overhaul",
+  "name": "Cops Control Overhaul",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lehenanfsteven-byte",
+      "url": "https://github.com/lehenanfsteven-byte"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "police"
+  ],
+  "description": "Reworks police behavior in GTA VI.",
+  "url": "https://github.com/lehenanfsteven-byte/cops-control-overhaul",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/lehenanfsteven-byte/cops-control-overhaul"
+  ],
+  "related_mods": []
+}
