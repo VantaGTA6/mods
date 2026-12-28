@@ -1,0 +1,41 @@
+{
+  "id": "companion-pets",
+  "name": "Companion Pets",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "alborlin",
+      "url": "https://github.com/alborlin"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dogs",
+    "companions"
+  ],
+  "description": "Bring a dog on trips and use trained companion abilities.",
+  "url": "https://github.com/alborlin/gta6-companion-pets",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/alborlin/gta6-companion-pets"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

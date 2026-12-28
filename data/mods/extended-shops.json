@@ -1,0 +1,40 @@
+{
+  "id": "extended-shops",
+  "name": "Extended Shops",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "iMex6K",
+      "url": "https://github.com/iMex6K"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hair",
+    "clothing"
+  ],
+  "description": "Expands character styling options with looks worn by pedestrians.",
+  "url": "https://github.com/iMex6K/ExtendedShops",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/iMex6K/ExtendedShops"
+  ],
+  "related_mods": [
+    "modmee"
+  ]
+}

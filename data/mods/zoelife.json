@@ -1,0 +1,41 @@
+{
+  "id": "zoelife",
+  "name": "ZoeLife",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kingsupreme89",
+      "url": "https://github.com/kingsupreme89"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "crew",
+    "territory"
+  ],
+  "description": "Manage a street crew and territory through a dedicated phone interface.",
+  "url": "https://github.com/kingsupreme89/ZoeLife",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/kingsupreme89/ZoeLife"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

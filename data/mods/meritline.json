@@ -1,0 +1,41 @@
+{
+  "id": "meritline",
+  "name": "Meritline",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "iamdopamine",
+      "url": "https://github.com/iamdopamine"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "achievements",
+    "overlay"
+  ],
+  "description": "Tracks achievements with localized notifications in a compact overlay.",
+  "url": "https://github.com/iamdopamine/Meritline",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/iamdopamine/Meritline"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "4-players-co-op",
+  "name": "4 Players Co-op",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "vyksav",
+      "url": "https://github.com/vyksav"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "local",
+    "co-op"
+  ],
+  "description": "Play locally with a group of two to four players.",
+  "url": "https://github.com/vyksav/4PlayersCoop",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/vyksav/4PlayersCoop"
+  ],
+  "related_mods": [
+    "vi-mp",
+    "xel"
+  ]
+}

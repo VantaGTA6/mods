@@ -1,0 +1,40 @@
+{
+  "id": "leonida-interactive-map",
+  "name": "Leonida Interactive Map",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SuperReshui",
+      "url": "https://github.com/SuperReshui"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "collectibles",
+    "overlay"
+  ],
+  "description": "Explore points of interest and collectibles in an interactive map overlay.",
+  "url": "https://github.com/SuperReshui/LeonidaInteractiveMap",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/SuperReshui/LeonidaInteractiveMap"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

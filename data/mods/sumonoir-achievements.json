@@ -1,0 +1,41 @@
+{
+  "id": "sumonoir-achievements",
+  "name": "SumoNoir Achievements",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Sumo1433",
+      "url": "https://github.com/Sumo1433"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "achievements",
+    "progress"
+  ],
+  "description": "Review unlocked achievements and track completion with a checklist.",
+  "url": "https://github.com/Sumo1433/SumoNoir-Achievements",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Sumo1433/SumoNoir-Achievements"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

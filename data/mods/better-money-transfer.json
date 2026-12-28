@@ -1,0 +1,41 @@
+{
+  "id": "better-money-transfer",
+  "name": "Better Money Transfer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "neocromicon",
+      "url": "https://github.com/neocromicon"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "ATM",
+    "banking"
+  ],
+  "description": "Enter precise transfer amounts with keyboard or controller input at ATMs.",
+  "url": "https://github.com/neocromicon/BetterMoneyTransfer",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/neocromicon/BetterMoneyTransfer"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

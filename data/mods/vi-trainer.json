@@ -1,0 +1,41 @@
+{
+  "id": "vi-trainer",
+  "name": "VI Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "IkBrian",
+      "url": "https://github.com/IkBrian"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer",
+    "vehicles"
+  ],
+  "description": "Access single-player controls including vehicle spawning and movement options.",
+  "url": "https://github.com/IkBrian/VI-Trainer",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/IkBrian/VI-Trainer"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

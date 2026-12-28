@@ -1,0 +1,40 @@
+{
+  "id": "lootgoblin-tracker",
+  "name": "LootGoblin Tracker",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Matotoru",
+      "url": "https://github.com/Matotoru"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "map",
+    "tracking"
+  ],
+  "description": "Monitor completion on an interactive map designed for a second screen.",
+  "url": "https://github.com/Matotoru/LootGoblinTracker",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Matotoru/LootGoblinTracker"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

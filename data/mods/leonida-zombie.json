@@ -1,0 +1,41 @@
+{
+  "id": "leonida-zombie",
+  "name": "Leonida Zombie",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RavnVarg",
+      "url": "https://github.com/MrInvidioso"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "crafting",
+    "survival"
+  ],
+  "description": "Scavenge shops, manage supplies and defend a shelter against infected crowds.",
+  "url": "https://github.com/MrInvidioso/Leonida-Zombie",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/MrInvidioso/Leonida-Zombie"
+  ],
+  "related_mods": [
+    "dead-city",
+    "grand-theft-oxygen"
+  ]
+}

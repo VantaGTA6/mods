@@ -1,0 +1,41 @@
+{
+  "id": "leonidasub",
+  "name": "LeonidaSub",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rakanrkk",
+      "url": "https://github.com/Rakanrkk"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "dispatch",
+    "HUD"
+  ],
+  "description": "Follow police dispatch and simultaneous subtitle channels on the HUD.",
+  "url": "https://github.com/Rakanrkk/LeonidaSub",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Rakanrkk/LeonidaSub"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "lpdfr"
+  ]
+}

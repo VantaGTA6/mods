@@ -1,0 +1,40 @@
+{
+  "id": "side-mission-markers",
+  "name": "Side Mission Markers",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peron4TheWin",
+      "url": "https://github.com/Peron4TheWin"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "missions",
+    "map"
+  ],
+  "description": "Locate side activities with markers and native map description cards.",
+  "url": "https://github.com/Peron4TheWin/SideMissionMarkers",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Peron4TheWin/SideMissionMarkers"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

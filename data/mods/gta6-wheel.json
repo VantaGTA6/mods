@@ -1,0 +1,41 @@
+{
+  "id": "gta6-wheel",
+  "name": "GTA6 Wheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kipavy",
+      "url": "https://github.com/kipavy"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheel",
+    "clutch"
+  ],
+  "description": "Play with a steering wheel, clutch, H-pattern shifter and force feedback.",
+  "url": "https://github.com/kipavy/gta6-wheel",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/kipavy/gta6-wheel"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "nofilter",
+  "name": "NoFilter",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "keiranross",
+      "url": "https://github.com/keiranross"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "color",
+    "vignette"
+  ],
+  "description": "Removes the dark edge vignette and yellow-green color cast.",
+  "url": "https://github.com/keiranross/nofilter",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/keiranross/nofilter"
+  ],
+  "related_mods": [
+    "apocalypsehook"
+  ]
+}

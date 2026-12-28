@@ -1,0 +1,40 @@
+{
+  "id": "hdr-larp",
+  "name": "HDR Larp",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sov87",
+      "url": "https://github.com/sov87"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "HDR",
+    "display"
+  ],
+  "description": "Adjusts HDR output on supported PC runners.",
+  "url": "https://github.com/sov87/hdr-larp",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sov87/hdr-larp"
+  ],
+  "related_mods": [
+    "apocalypsehook"
+  ]
+}

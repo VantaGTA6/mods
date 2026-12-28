@@ -1,0 +1,41 @@
+{
+  "id": "arms-dealer",
+  "name": "Arms Dealer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TUE-HOT",
+      "url": "https://github.com/TUE-HOT"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "career",
+    "phone"
+  ],
+  "description": "Play a fictional underground trading career through a dedicated in-game phone.",
+  "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/TUE-HOT/gta6-arms-dealer-mod"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

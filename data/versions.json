@@ -136,5 +136,641 @@
     "version": "8",
     "date": null,
     "evidence": "https://aviary.at/mods/"
+  },
+  {
+    "id": "vi-cop-blips",
+    "version": "v1.2.0",
+    "date": null,
+    "evidence": "https://github.com/IkBrian/VI-CopBlips"
+  },
+  {
+    "id": "4-players-co-op",
+    "version": "v2.1.0",
+    "date": null,
+    "evidence": "https://github.com/vyksav/4PlayersCoop"
+  },
+  {
+    "id": "nofilter",
+    "version": "v1.2.0",
+    "date": null,
+    "evidence": "https://github.com/keiranross/nofilter"
+  },
+  {
+    "id": "controller-icons",
+    "version": "v0.8.11",
+    "date": null,
+    "evidence": "https://github.com/thyaguster/gta-vi-controller-icons-mod"
+  },
+  {
+    "id": "gta-vi-rich-presence",
+    "version": "v1.3.0",
+    "date": null,
+    "evidence": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence"
+  },
+  {
+    "id": "insidefm-local-zh",
+    "version": "v1.2.1",
+    "date": null,
+    "evidence": "https://github.com/JoJohanse/insideFM-local-zh"
+  },
+  {
+    "id": "gta6-vr",
+    "version": "v0.9.198",
+    "date": null,
+    "evidence": "https://github.com/vilaherba-design/gta6-vr"
+  },
+  {
+    "id": "vicewaves",
+    "version": "v0.8.5",
+    "date": null,
+    "evidence": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6"
+  },
+  {
+    "id": "yandaxi",
+    "version": "v0.5.0",
+    "date": null,
+    "evidence": "https://github.com/benzobak83/Yandaxi"
+  },
+  {
+    "id": "viper-mod-manager",
+    "version": "v0.3.15",
+    "date": null,
+    "evidence": "https://github.com/viper-community/viper-mod-manager"
+  },
+  {
+    "id": "radio-wheel",
+    "version": "v0.12.1",
+    "date": null,
+    "evidence": "https://github.com/qub3d2/gta6-radio-wheel"
+  },
+  {
+    "id": "simple-camera-vi",
+    "version": "v0.5.1",
+    "date": null,
+    "evidence": "https://github.com/crxhvrd/simplecameraVI"
+  },
+  {
+    "id": "radio-swap-vi",
+    "version": "v0.3.2",
+    "date": null,
+    "evidence": "https://github.com/ThiagoTodeschini/radio-swap-vi"
+  },
+  {
+    "id": "vice-restoration",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/HailLucifer666/Vice-Restoration"
+  },
+  {
+    "id": "manualvi",
+    "version": "v2.1.0",
+    "date": null,
+    "evidence": "https://github.com/Lqpv/ManualVI"
+  },
+  {
+    "id": "leonida-voices",
+    "version": "v1.11.2",
+    "date": null,
+    "evidence": "https://github.com/ssyst3mfr/leonida-voices"
+  },
+  {
+    "id": "overkill-vi",
+    "version": "v2.0.0",
+    "date": null,
+    "evidence": "https://github.com/WinterMeat/OverkillVI"
+  },
+  {
+    "id": "extended-shops",
+    "version": "v1.3.4",
+    "date": null,
+    "evidence": "https://github.com/iMex6K/ExtendedShops"
+  },
+  {
+    "id": "leonida-map-tracker",
+    "version": "v1.48",
+    "date": null,
+    "evidence": "https://github.com/dimouch-design/Leonida-Map-Tracker"
+  },
+  {
+    "id": "leonida-interactive-map",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/SuperReshui/LeonidaInteractiveMap"
+  },
+  {
+    "id": "noclip-fpv-drone",
+    "version": "v1.0.1",
+    "date": null,
+    "evidence": "https://github.com/noclipfpv/noclip-fpv-drone"
+  },
+  {
+    "id": "vice-mission-replay",
+    "version": "v1.8.1",
+    "date": null,
+    "evidence": "https://github.com/bwcon/vice-mission-replay"
+  },
+  {
+    "id": "brian-s-boatworks-marina",
+    "version": "v2.0.2",
+    "date": null,
+    "evidence": "https://github.com/sjackp/brians-boatworks-marina"
+  },
+  {
+    "id": "glove-compartment",
+    "version": "v2.1.2",
+    "date": null,
+    "evidence": "https://github.com/sjackp/glove-compartment"
+  },
+  {
+    "id": "home-sweet-home",
+    "version": "v0.4.2",
+    "date": null,
+    "evidence": "https://github.com/sjackp/Home-Sweet-Home"
+  },
+  {
+    "id": "too-much-baggage",
+    "version": "v2.1.2",
+    "date": null,
+    "evidence": "https://github.com/sjackp/Too-Much-Baggage"
+  },
+  {
+    "id": "sorry-officer",
+    "version": "v1.3.1",
+    "date": null,
+    "evidence": "https://github.com/keiranross/SorryOfficer"
+  },
+  {
+    "id": "leonida-fpv",
+    "version": "v1.3.0",
+    "date": null,
+    "evidence": "https://github.com/0x-denzel/LeonidaFPV"
+  },
+  {
+    "id": "agiis-euphoria",
+    "version": "v7.6.4",
+    "date": null,
+    "evidence": "https://github.com/Agnaren/agiis-euphoria"
+  },
+  {
+    "id": "aviary",
+    "version": "v0.1.22",
+    "date": null,
+    "evidence": "https://github.com/CrumbleCode/aVIary"
+  },
+  {
+    "id": "vice-wars",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/CrumbleCode/vice-wars"
+  },
+  {
+    "id": "leonida-registry",
+    "version": "v0.4.0",
+    "date": null,
+    "evidence": "https://github.com/bradl3y21/leonida-registry"
+  },
+  {
+    "id": "gta6-rent-mod",
+    "version": "v1.0",
+    "date": null,
+    "evidence": "https://github.com/extralifemike/gta6-rent-mod"
+  },
+  {
+    "id": "vi-presence",
+    "version": "v1.6.0",
+    "date": null,
+    "evidence": "https://github.com/IkBrian/VI-Presence"
+  },
+  {
+    "id": "lightbar",
+    "version": "v1.4.0",
+    "date": null,
+    "evidence": "https://github.com/keiranross/lightbar"
+  },
+  {
+    "id": "leonidasub",
+    "version": "v1.2.0",
+    "date": null,
+    "evidence": "https://github.com/Rakanrkk/LeonidaSub"
+  },
+  {
+    "id": "show-me-the-logos",
+    "version": "1.0.1",
+    "date": null,
+    "evidence": "https://github.com/rubidadium/show-me-the-logos"
+  },
+  {
+    "id": "bank-heist-mod",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/SIEMIPIER/Bank-Heist-Mod"
+  },
+  {
+    "id": "palm",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/signup098ezxs/Palm"
+  },
+  {
+    "id": "rotating-quicksave",
+    "version": "v0.1.12",
+    "date": null,
+    "evidence": "https://github.com/JiggsNephron/rotating-quicksave"
+  },
+  {
+    "id": "safeexit",
+    "version": "v1.0.1",
+    "date": null,
+    "evidence": "https://github.com/hamzahadu/SafeExit"
+  },
+  {
+    "id": "larp-ffb",
+    "version": "v3.1.0",
+    "date": null,
+    "evidence": "https://github.com/gorys4121/Larp-FFB-mod"
+  },
+  {
+    "id": "fp-drivecam",
+    "version": "v0.6.3",
+    "date": null,
+    "evidence": "https://github.com/reqlay/fp-drivecam"
+  },
+  {
+    "id": "dispatch-life",
+    "version": "v4.3.0",
+    "date": null,
+    "evidence": "https://github.com/HUKZSH/Dispatch-Life"
+  },
+  {
+    "id": "zoelife",
+    "version": "build13",
+    "date": null,
+    "evidence": "https://github.com/kingsupreme89/ZoeLife"
+  },
+  {
+    "id": "leonida-exchange",
+    "version": "v1.4.1",
+    "date": null,
+    "evidence": "https://github.com/Geovannisz/leonida-exchange"
+  },
+  {
+    "id": "evail-s-drivehud",
+    "version": "v2.2.2",
+    "date": null,
+    "evidence": "https://github.com/evaildev/DriveHUD"
+  },
+  {
+    "id": "vibrant",
+    "version": "v0.15.9",
+    "date": null,
+    "evidence": "https://github.com/properrrr/VIbrant"
+  },
+  {
+    "id": "hdr-larp",
+    "version": "v1.6.0",
+    "date": null,
+    "evidence": "https://github.com/sov87/hdr-larp"
+  },
+  {
+    "id": "gamesub-overlay",
+    "version": "v0.2.2",
+    "date": null,
+    "evidence": "https://github.com/jimokulou2-ops/gamesub-overlay"
+  },
+  {
+    "id": "meritline",
+    "version": "v1.8.2",
+    "date": null,
+    "evidence": "https://github.com/iamdopamine/Meritline"
+  },
+  {
+    "id": "sumonoir-achievements",
+    "version": "v3.2.1",
+    "date": null,
+    "evidence": "https://github.com/Sumo1433/SumoNoir-Achievements"
+  },
+  {
+    "id": "local-interactive",
+    "version": "v5.2.0",
+    "date": null,
+    "evidence": "https://github.com/Kindeeer/Local-Interactive"
+  },
+  {
+    "id": "lootgoblin-tracker",
+    "version": "v1.7.0",
+    "date": null,
+    "evidence": "https://github.com/Matotoru/LootGoblinTracker"
+  },
+  {
+    "id": "ifruit-store",
+    "version": "v0.2.0",
+    "date": null,
+    "evidence": "https://github.com/ScymicX/iFruit-Store"
+  },
+  {
+    "id": "leonidacord",
+    "version": "v1.1.1",
+    "date": null,
+    "evidence": "https://github.com/itzdaimy/LeonidaCord"
+  },
+  {
+    "id": "palmline",
+    "version": "v0.2.1",
+    "date": null,
+    "evidence": "https://github.com/Raxu14/palmline"
+  },
+  {
+    "id": "x3vice",
+    "version": "v0.5.0",
+    "date": null,
+    "evidence": "https://github.com/Alexr03/x3Vice"
+  },
+  {
+    "id": "mktrainervi",
+    "version": "v0.3.0",
+    "date": null,
+    "evidence": "https://github.com/mikakod/MKTrainerVI"
+  },
+  {
+    "id": "vi-trainer",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/IkBrian/VI-Trainer"
+  },
+  {
+    "id": "menyoo-dx12",
+    "version": "v4.3.2",
+    "date": null,
+    "evidence": "https://github.com/joeplenty/menyoo-dx12"
+  },
+  {
+    "id": "kerosene-multiplayer",
+    "version": "1.5.0",
+    "date": null,
+    "evidence": "https://github.com/Satanas1275/Kerosene-multiplayer"
+  },
+  {
+    "id": "zpefm",
+    "version": "v2.0.0",
+    "date": null,
+    "evidence": "https://github.com/NickStemerdink/ZPEFM"
+  },
+  {
+    "id": "persistent-bodyguard",
+    "version": "v1.2.0",
+    "date": null,
+    "evidence": "https://github.com/affifuddin-hazam/persistent-bodyguard"
+  },
+  {
+    "id": "persistent-cars",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/affifuddin-hazam/persistent-cars"
+  },
+  {
+    "id": "gta6-wheel",
+    "version": "v0.9.1",
+    "date": null,
+    "evidence": "https://github.com/kipavy/gta6-wheel"
+  },
+  {
+    "id": "jacked",
+    "version": "v2.0.0",
+    "date": null,
+    "evidence": "https://github.com/jurrebuunk/jacked"
+  },
+  {
+    "id": "vicesub",
+    "version": "v0.2.18",
+    "date": null,
+    "evidence": "https://github.com/KeJunMao/ViceSub"
+  },
+  {
+    "id": "vault-breach",
+    "version": "v2.5.0-beta",
+    "date": null,
+    "evidence": "https://github.com/YeokiNoewChi/vault-sticky-bombs"
+  },
+  {
+    "id": "arms-dealer",
+    "version": "2.35",
+    "date": null,
+    "evidence": "https://github.com/TUE-HOT/gta6-arms-dealer-mod"
+  },
+  {
+    "id": "groove-anywhere",
+    "version": "v1.3.0",
+    "date": null,
+    "evidence": "https://github.com/realdegrees/GrooveAnywhere"
+  },
+  {
+    "id": "helpme",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/keiranross/HelpMe"
+  },
+  {
+    "id": "leonida-map",
+    "version": "v3.0.3",
+    "date": null,
+    "evidence": "https://github.com/ShikoMT/leonida-map-gtavi"
+  },
+  {
+    "id": "cinecam",
+    "version": "v2.1.2",
+    "date": null,
+    "evidence": "https://github.com/etaif725/CineCam"
+  },
+  {
+    "id": "fight-club-vi",
+    "version": "0.6.0-beta",
+    "date": null,
+    "evidence": "https://github.com/eyedeuh/Fight-Club-VI"
+  },
+  {
+    "id": "side-mission-markers",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/Peron4TheWin/SideMissionMarkers"
+  },
+  {
+    "id": "gta6wheel",
+    "version": "v0.14.0-preview",
+    "date": null,
+    "evidence": "https://github.com/benzobak83/GTA6Wheel"
+  },
+  {
+    "id": "gtavi-achievement-notifier",
+    "version": "v1.2.0",
+    "date": null,
+    "evidence": "https://github.com/uWaazy/GTAVI-Achievement-Notifier"
+  },
+  {
+    "id": "real-garages-vi",
+    "version": "v0.23.1",
+    "date": null,
+    "evidence": "https://github.com/korpsicle/real-garages-vi"
+  },
+  {
+    "id": "ofhorse",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/keiranross/Ofhorse"
+  },
+  {
+    "id": "youtube-music-radio",
+    "version": "v0.4.2",
+    "date": null,
+    "evidence": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio"
+  },
+  {
+    "id": "neon-weapon-wheel",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/lima-ux/neon-weapon-wheel"
+  },
+  {
+    "id": "volume-tiers",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/realdegrees/VolumeTiers"
+  },
+  {
+    "id": "companion-pets",
+    "version": "v1.3.0",
+    "date": null,
+    "evidence": "https://github.com/alborlin/gta6-companion-pets"
+  },
+  {
+    "id": "keep-headphones",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/realdegrees/KeepHeadphones"
+  },
+  {
+    "id": "gallery-exporter",
+    "version": "v1",
+    "date": null,
+    "evidence": "https://github.com/kzolka/GalleryExporter"
+  },
+  {
+    "id": "riptide",
+    "version": "v1.26.3",
+    "date": null,
+    "evidence": "https://github.com/Dev-gu/Riptide"
+  },
+  {
+    "id": "vice-hustling",
+    "version": "1.7.1",
+    "date": null,
+    "evidence": "https://github.com/Sylvester404/VICEHUSTLING"
+  },
+  {
+    "id": "flying-cars-gtavi",
+    "version": "v1.1.0",
+    "date": null,
+    "evidence": "https://github.com/iMex6K/FlyingCarsGTAVI"
+  },
+  {
+    "id": "vicecam",
+    "version": "v1.2.2",
+    "date": null,
+    "evidence": "https://github.com/PEVsufferer/ViceCam"
+  },
+  {
+    "id": "imz-map-editor",
+    "version": "v1.0.2",
+    "date": null,
+    "evidence": "https://github.com/TheImZguy/IMZMapEditor"
+  },
+  {
+    "id": "radio-volume-control",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/SpurgtFuglen/Radio-Volume-Control"
+  },
+  {
+    "id": "rocket-motorcycle-glider",
+    "version": "v1.0.0",
+    "date": null,
+    "evidence": "https://github.com/codeswooten/rocket-powered-motorcycle-glider"
+  },
+  {
+    "id": "open-all-interiors",
+    "version": "v1",
+    "date": null,
+    "evidence": "https://github.com/AvixWinner/open-all-interiors"
+  },
+  {
+    "id": "leonida-zombie",
+    "version": "v2.0.0",
+    "date": null,
+    "evidence": "https://github.com/MrInvidioso/Leonida-Zombie"
+  },
+  {
+    "id": "lively-npcs",
+    "version": "v1.6.0",
+    "date": null,
+    "evidence": "https://github.com/mirrox1337/lively-npcs"
+  },
+  {
+    "id": "leonida-tcg",
+    "version": "v1.3",
+    "date": null,
+    "evidence": "https://github.com/NeuralAgent001/LeonidaTCG"
+  },
+  {
+    "id": "slopcast",
+    "version": "v1.4.2",
+    "date": null,
+    "evidence": "https://github.com/isidrosantiago/slopcast"
+  },
+  {
+    "id": "better-driving",
+    "version": "v1.7.4",
+    "date": null,
+    "evidence": "https://github.com/mirrox1337/better-driving"
+  },
+  {
+    "id": "gtamari",
+    "version": "v0.1.2",
+    "date": null,
+    "evidence": "https://github.com/StackOwOFlow/GTAmari"
+  },
+  {
+    "id": "sandevistan-gta6",
+    "version": "2.7.6",
+    "date": null,
+    "evidence": "https://github.com/xkaj40141/Sandevistan-GTA6"
+  },
+  {
+    "id": "disc-golf",
+    "version": "v0.2.0",
+    "date": null,
+    "evidence": "https://github.com/extralifemike/gta6-discgolf"
+  },
+  {
+    "id": "load-where-saved",
+    "version": "v1.3.0",
+    "date": null,
+    "evidence": "https://github.com/utachiwana/gta6-load-where-saved"
+  },
+  {
+    "id": "auxvi",
+    "version": "v0.10.1",
+    "date": null,
+    "evidence": "https://github.com/MenfaMAN/auxvi"
+  },
+  {
+    "id": "better-money-transfer",
+    "version": "v0.2.2",
+    "date": null,
+    "evidence": "https://github.com/neocromicon/BetterMoneyTransfer"
+  },
+  {
+    "id": "pool",
+    "version": "v3.0.0",
+    "date": null,
+    "evidence": "https://github.com/jayem1427/pool-plus"
   }
 ]

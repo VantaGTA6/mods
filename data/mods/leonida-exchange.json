@@ -1,0 +1,41 @@
+{
+  "id": "leonida-exchange",
+  "name": "Leonida Exchange",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Geovannisz",
+      "url": "https://github.com/Geovannisz"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "markets",
+    "phone"
+  ],
+  "description": "Trade on fictional stock and cryptocurrency markets from the phone.",
+  "url": "https://github.com/Geovannisz/leonida-exchange",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Shell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Geovannisz/leonida-exchange"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

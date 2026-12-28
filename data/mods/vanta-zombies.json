@@ -1,0 +1,41 @@
+{
+  "id": "vanta-zombies",
+  "name": "Vanta Zombies",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VantaGTA6",
+      "url": "https://github.com/VantaGTA6"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "infected",
+    "hordes"
+  ],
+  "description": "Survive roaming infected crowds that investigate noise and chase visible targets.",
+  "url": "https://github.com/VantaGTA6/zombies",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/VantaGTA6/zombies"
+  ],
+  "related_mods": [
+    "dead-city",
+    "grand-theft-oxygen"
+  ]
+}

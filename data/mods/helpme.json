@@ -1,0 +1,41 @@
+{
+  "id": "helpme",
+  "name": "HelpMe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "keiranross",
+      "url": "https://github.com/keiranross"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "dispatch",
+    "phone"
+  ],
+  "description": "Call for police, firefighters or an ambulance from the phone.",
+  "url": "https://github.com/keiranross/HelpMe",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/keiranross/HelpMe"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "lpdfr"
+  ]
+}

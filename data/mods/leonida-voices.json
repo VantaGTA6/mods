@@ -1,0 +1,41 @@
+{
+  "id": "leonida-voices",
+  "name": "Leonida Voices",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ssyst3mfr",
+      "url": "https://github.com/ssyst3mfr"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "voice",
+    "NPCs"
+  ],
+  "description": "Speak to pedestrians and hear their responses in character.",
+  "url": "https://github.com/ssyst3mfr/leonida-voices",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ssyst3mfr/leonida-voices"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "persistent-bodyguard",
+  "name": "Persistent Bodyguard",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "affifuddin-hazam",
+      "url": "https://github.com/affifuddin-hazam"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "companions",
+    "guards"
+  ],
+  "description": "Hire and station guards who retain their assignments across loads.",
+  "url": "https://github.com/affifuddin-hazam/persistent-bodyguard",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/affifuddin-hazam/persistent-bodyguard"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

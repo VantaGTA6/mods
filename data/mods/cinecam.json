@@ -1,0 +1,41 @@
+{
+  "id": "cinecam",
+  "name": "CineCam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "etaif725",
+      "url": "https://github.com/etaif725"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "camera",
+    "GPS"
+  ],
+  "description": "Adjust driving camera angles and follow three-dimensional navigation arrows.",
+  "url": "https://github.com/etaif725/CineCam",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/etaif725/CineCam"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

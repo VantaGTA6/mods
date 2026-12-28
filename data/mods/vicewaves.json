@@ -1,0 +1,41 @@
+{
+  "id": "vicewaves",
+  "name": "ViceWaves",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "felizardoneto23-dev",
+      "url": "https://github.com/felizardoneto23-dev"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio",
+    "podcasts"
+  ],
+  "description": "Brings custom radio, podcasts and nightclub spaces to Leonida.",
+  "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/felizardoneto23-dev/ViceWaves-GTA6"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

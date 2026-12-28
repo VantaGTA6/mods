@@ -1,0 +1,40 @@
+{
+  "id": "local-interactive",
+  "name": "Local Interactive",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kindeeer",
+      "url": "https://github.com/Kindeeer"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "map",
+    "progress"
+  ],
+  "description": "Pairs a completion checklist with an interactive map.",
+  "url": "https://github.com/Kindeeer/Local-Interactive",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Kindeeer/Local-Interactive"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

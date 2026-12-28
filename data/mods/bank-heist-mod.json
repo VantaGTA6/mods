@@ -1,0 +1,41 @@
+{
+  "id": "bank-heist-mod",
+  "name": "Bank Heist Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SIEMIPIER",
+      "url": "https://github.com/SIEMIPIER"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "heists",
+    "vaults"
+  ],
+  "description": "Take on vault heists across Leonida with alarms and a drilling minigame.",
+  "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/SIEMIPIER/Bank-Heist-Mod"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

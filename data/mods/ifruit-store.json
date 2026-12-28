@@ -1,0 +1,41 @@
+{
+  "id": "ifruit-store",
+  "name": "iFruit Store",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "ScymicX",
+      "url": "https://github.com/ScymicX"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "SDK",
+    "phone"
+  ],
+  "description": "Provides a local app store and tools for developing phone apps.",
+  "url": "https://github.com/ScymicX/iFruit-Store",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ScymicX/iFruit-Store"
+  ],
+  "related_mods": [
+    "vicehook",
+    "vise"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "groove-anywhere",
+  "name": "Groove Anywhere",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "realdegrees",
+      "url": "https://github.com/realdegrees"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "dance",
+    "music"
+  ],
+  "description": "Dance along with headphones, vehicle radio or music playing in shops.",
+  "url": "https://github.com/realdegrees/GrooveAnywhere",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/realdegrees/GrooveAnywhere"
+  ],
+  "related_mods": [
+    "gta6-emotes",
+    "vi-emotes"
+  ]
+}

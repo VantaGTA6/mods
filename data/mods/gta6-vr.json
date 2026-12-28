@@ -1,0 +1,41 @@
+{
+  "id": "gta6-vr",
+  "name": "GTA6 VR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "vilaherba-design",
+      "url": "https://github.com/vilaherba-design"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "VR",
+    "headset"
+  ],
+  "description": "An experimental virtual reality project for Quest 3 users with Virtual Desktop.",
+  "url": "https://github.com/vilaherba-design/gta6-vr",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/vilaherba-design/gta6-vr"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

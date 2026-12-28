@@ -1,0 +1,40 @@
+{
+  "id": "leonida-map",
+  "name": "Leonida Map",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ShikoMT",
+      "url": "https://github.com/ShikoMT"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "GPS",
+    "map"
+  ],
+  "description": "Browse Leonida in two or three dimensions with live GPS tracking.",
+  "url": "https://github.com/ShikoMT/leonida-map-gtavi",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ShikoMT/leonida-map-gtavi"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

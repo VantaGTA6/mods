@@ -1,0 +1,41 @@
+{
+  "id": "noclip-fpv-drone",
+  "name": "Noclip FPV Drone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "noclipfpv",
+      "url": "https://github.com/noclipfpv"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "drone",
+    "FPV"
+  ],
+  "description": "Fly a drone from a first-person camera perspective.",
+  "url": "https://github.com/noclipfpv/noclip-fpv-drone",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/noclipfpv/noclip-fpv-drone"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "real-garages-vi",
+  "name": "Real Garages VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "korpsicle",
+      "url": "https://github.com/korpsicle"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage",
+    "parking"
+  ],
+  "description": "Expand vehicle storage through an in-world garage registry.",
+  "url": "https://github.com/korpsicle/real-garages-vi",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/korpsicle/real-garages-vi"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

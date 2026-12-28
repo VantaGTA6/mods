@@ -1,0 +1,41 @@
+{
+  "id": "fp-drivecam",
+  "name": "FP DriveCam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "reqlay",
+      "url": "https://github.com/reqlay"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "camera",
+    "driving"
+  ],
+  "description": "Changes the first-person driving view with a dynamic camera.",
+  "url": "https://github.com/reqlay/fp-drivecam",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/reqlay/fp-drivecam"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

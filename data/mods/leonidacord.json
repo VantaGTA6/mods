@@ -1,0 +1,41 @@
+{
+  "id": "leonidacord",
+  "name": "LeonidaCord",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "itzdaimy",
+      "url": "https://github.com/itzdaimy"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord",
+    "presence"
+  ],
+  "description": "Connect GTA VI activity with Discord Rich Presence.",
+  "url": "https://github.com/itzdaimy/LeonidaCord",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/itzdaimy/LeonidaCord"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

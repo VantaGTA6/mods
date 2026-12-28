@@ -1,0 +1,41 @@
+{
+  "id": "vice-wars",
+  "name": "Vice Wars",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CrumbleCode",
+      "url": "https://github.com/CrumbleCode"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "gangs",
+    "territory"
+  ],
+  "description": "Fight rival crews for control of the city one block at a time.",
+  "url": "https://github.com/CrumbleCode/vice-wars",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/CrumbleCode/vice-wars"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

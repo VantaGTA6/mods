@@ -1,0 +1,41 @@
+{
+  "id": "gallery-exporter",
+  "name": "Gallery Exporter",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "kzolka",
+      "url": "https://github.com/kzolka"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "photos",
+    "phone"
+  ],
+  "description": "Export photos stored in the in-game phone gallery.",
+  "url": "https://github.com/kzolka/GalleryExporter",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/kzolka/GalleryExporter"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

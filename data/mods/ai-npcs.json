@@ -1,0 +1,41 @@
+{
+  "id": "ai-npcs",
+  "name": "AI NPCs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AvixWinner",
+      "url": "https://github.com/AvixWinner"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "voice",
+    "NPCs"
+  ],
+  "description": "Use a microphone to talk with pedestrians and hear spoken replies.",
+  "url": "https://github.com/AvixWinner/ai-npcs",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/AvixWinner/ai-npcs"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vi-stance",
+  "name": "VI Stance",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "embrayage",
+      "url": "https://github.com/embrayage"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "suspension",
+    "customization"
+  ],
+  "description": "Adjust front and rear ride height and track width independently.",
+  "url": "https://github.com/embrayage/VI-Stance",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/embrayage/VI-Stance"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "volume-tiers",
+  "name": "Volume Tiers",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "realdegrees",
+      "url": "https://github.com/realdegrees"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "audio",
+    "headphones"
+  ],
+  "description": "Switch between three volume levels for headphones and vehicle radios.",
+  "url": "https://github.com/realdegrees/VolumeTiers",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/realdegrees/VolumeTiers"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

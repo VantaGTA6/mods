@@ -1,0 +1,41 @@
+{
+  "id": "larp-ffb",
+  "name": "Larp FFB",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gorys4121",
+      "url": "https://github.com/gorys4121"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "steering wheel",
+    "pedals"
+  ],
+  "description": "Use a steering wheel with analog pedals, a shifter and handbrake.",
+  "url": "https://github.com/gorys4121/Larp-FFB-mod",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/gorys4121/Larp-FFB-mod"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

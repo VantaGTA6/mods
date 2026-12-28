@@ -1,0 +1,41 @@
+{
+  "id": "show-me-the-logos",
+  "name": "Show Me the Logos",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rubidadium",
+      "url": "https://github.com/rubidadium"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "districts",
+    "HUD"
+  ],
+  "description": "Display district logos whenever you return to an area.",
+  "url": "https://github.com/rubidadium/show-me-the-logos",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/rubidadium/show-me-the-logos"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

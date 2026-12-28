@@ -1,0 +1,41 @@
+{
+  "id": "x3vice",
+  "name": "x3Vice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Alexr03",
+      "url": "https://github.com/Alexr03"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu",
+    "trainer"
+  ],
+  "description": "An in-game menu for accessing trainer options during play.",
+  "url": "https://github.com/Alexr03/x3Vice",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Alexr03/x3Vice"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

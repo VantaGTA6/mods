@@ -1,0 +1,41 @@
+{
+  "id": "vicesub",
+  "name": "ViceSub",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KeJunMao",
+      "url": "https://github.com/KeJunMao"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "translation",
+    "radio"
+  ],
+  "description": "Read bilingual subtitles for radio broadcasts in real time.",
+  "url": "https://github.com/KeJunMao/ViceSub",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Go"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/KeJunMao/ViceSub"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

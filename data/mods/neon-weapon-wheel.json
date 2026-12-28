@@ -1,0 +1,41 @@
+{
+  "id": "neon-weapon-wheel",
+  "name": "Neon Weapon Wheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lima-ux",
+      "url": "https://github.com/lima-ux"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "HUD",
+    "weapons"
+  ],
+  "description": "Give the weapon selector a cleaner look with a neon ring.",
+  "url": "https://github.com/lima-ux/neon-weapon-wheel",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/lima-ux/neon-weapon-wheel"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

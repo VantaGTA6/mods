@@ -1,0 +1,41 @@
+{
+  "id": "vehicle-forge",
+  "name": "Vehicle Forge",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "zexrox",
+      "url": "https://github.com/zexrox"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "vehicles",
+    "SDK"
+  ],
+  "description": "Build vehicle add-ons with an integrated resource reader.",
+  "url": "https://github.com/zexrox/vehicle-forge",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/zexrox/vehicle-forge"
+  ],
+  "related_mods": [
+    "vicehook",
+    "vise"
+  ]
+}

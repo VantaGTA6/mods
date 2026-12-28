@@ -1,0 +1,41 @@
+{
+  "id": "vice-restoration",
+  "name": "Vice Restoration",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HailLucifer666",
+      "url": "https://github.com/HailLucifer666"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sandbox",
+    "classic"
+  ],
+  "description": "Restores sandbox rules inspired by earlier GTA games.",
+  "url": "https://github.com/HailLucifer666/Vice-Restoration",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/HailLucifer666/Vice-Restoration"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

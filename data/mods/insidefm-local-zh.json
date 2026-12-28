@@ -1,0 +1,41 @@
+{
+  "id": "insidefm-local-zh",
+  "name": "insideFM Local ZH",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JoJohanse",
+      "url": "https://github.com/JoJohanse"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "subtitles",
+    "translation"
+  ],
+  "description": "Displays two languages side by side in a live subtitle overlay.",
+  "url": "https://github.com/JoJohanse/insideFM-local-zh",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/JoJohanse/insideFM-local-zh"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

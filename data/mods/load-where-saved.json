@@ -1,0 +1,41 @@
+{
+  "id": "load-where-saved",
+  "name": "Load Where Saved",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "utachiwana",
+      "url": "https://github.com/utachiwana"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "saves",
+    "vehicles"
+  ],
+  "description": "Restore the player location, vehicles, weather and time from a save.",
+  "url": "https://github.com/utachiwana/gta6-load-where-saved",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/utachiwana/gta6-load-where-saved"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

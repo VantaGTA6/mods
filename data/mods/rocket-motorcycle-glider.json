@@ -1,0 +1,41 @@
+{
+  "id": "rocket-motorcycle-glider",
+  "name": "Rocket Motorcycle Glider",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "codeswooten",
+      "url": "https://github.com/codeswooten"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight",
+    "motorcycles"
+  ],
+  "description": "Equip motorcycles with gliding wings and rocket-assisted flight.",
+  "url": "https://github.com/codeswooten/rocket-powered-motorcycle-glider",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/codeswooten/rocket-powered-motorcycle-glider"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

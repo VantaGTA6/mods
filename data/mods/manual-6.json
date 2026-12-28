@@ -1,0 +1,41 @@
+{
+  "id": "manual-6",
+  "name": "Manual 6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jackonick",
+      "url": "https://github.com/jackonick"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "controller",
+    "gearbox"
+  ],
+  "description": "Shift the vehicle's transmission manually with a game controller.",
+  "url": "https://github.com/jackonick/Manual-6",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/jackonick/Manual-6"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

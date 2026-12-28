@@ -1,0 +1,41 @@
+{
+  "id": "lightbar",
+  "name": "Lightbar",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "keiranross",
+      "url": "https://github.com/keiranross"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "siren",
+    "vehicles"
+  ],
+  "description": "Toggle emergency lights independently before switching on the siren.",
+  "url": "https://github.com/keiranross/lightbar",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/keiranross/lightbar"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "lpdfr"
+  ]
+}

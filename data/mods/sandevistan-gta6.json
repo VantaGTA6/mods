@@ -1,0 +1,41 @@
+{
+  "id": "sandevistan-gta6",
+  "name": "Sandevistan GTA6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xkaj40141",
+      "url": "https://github.com/xkaj40141"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "slow motion",
+    "afterimages"
+  ],
+  "description": "Trigger slow motion with three-dimensional afterimages and a recall animation.",
+  "url": "https://github.com/xkaj40141/Sandevistan-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/xkaj40141/Sandevistan-GTA6"
+  ],
+  "related_mods": [
+    "dragon-mode",
+    "supergta"
+  ]
+}

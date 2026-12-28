@@ -1,0 +1,40 @@
+{
+  "id": "vibrant",
+  "name": "VIbrant",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "properrrr",
+      "url": "https://github.com/properrrr"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lights",
+    "reflections"
+  ],
+  "description": "Changes emergency lighting, strobe effects and nearby reflections.",
+  "url": "https://github.com/properrrr/VIbrant",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/properrrr/VIbrant"
+  ],
+  "related_mods": [
+    "apocalypsehook"
+  ]
+}

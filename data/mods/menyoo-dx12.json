@@ -1,0 +1,41 @@
+{
+  "id": "menyoo-dx12",
+  "name": "Menyoo DX12",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "joeplenty",
+      "url": "https://github.com/joeplenty"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "co-op",
+    "editor"
+  ],
+  "description": "Edit object placement and vehicles with a DirectX overlay and co-op options.",
+  "url": "https://github.com/joeplenty/menyoo-dx12",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/joeplenty/menyoo-dx12"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

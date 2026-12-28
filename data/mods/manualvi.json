@@ -1,0 +1,41 @@
+{
+  "id": "manualvi",
+  "name": "ManualVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lqpv",
+      "url": "https://github.com/Lqpv"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "gearbox",
+    "driving"
+  ],
+  "description": "Drive with a six-speed manual transmission and an on-screen gear indicator.",
+  "url": "https://github.com/Lqpv/ManualVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Lqpv/ManualVI"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

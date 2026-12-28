@@ -1,0 +1,41 @@
+{
+  "id": "flying-cars-gtavi",
+  "name": "Flying Cars GTAVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "iMex6K",
+      "url": "https://github.com/iMex6K"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight",
+    "cars"
+  ],
+  "description": "Turn road vehicles into flying cars through an in-game phone call.",
+  "url": "https://github.com/iMex6K/FlyingCarsGTAVI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/iMex6K/FlyingCarsGTAVI"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

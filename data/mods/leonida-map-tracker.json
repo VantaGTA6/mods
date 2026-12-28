@@ -1,0 +1,41 @@
+{
+  "id": "leonida-map-tracker",
+  "name": "Leonida Map Tracker",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dimouch-design",
+      "url": "https://github.com/dimouch-design"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "collectibles",
+    "progress"
+  ],
+  "description": "Tracks collectibles and completion directly on the map and minimap.",
+  "url": "https://github.com/dimouch-design/Leonida-Map-Tracker",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dimouch-design/Leonida-Map-Tracker"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ofhorse",
+  "name": "Ofhorse",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "keiranross",
+      "url": "https://github.com/keiranross"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "horses",
+    "riding"
+  ],
+  "description": "Call a horse and ride through Leonida on horseback.",
+  "url": "https://github.com/keiranross/Ofhorse",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/keiranross/Ofhorse"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

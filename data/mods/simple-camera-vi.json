@@ -1,0 +1,42 @@
+{
+  "id": "simple-camera-vi",
+  "name": "Simple Camera VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "crxhvrd",
+      "url": "https://github.com/crxhvrd"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera",
+    "photography"
+  ],
+  "description": "Brings the Simple Camera project to VISE and ViceHook.",
+  "url": "https://github.com/crxhvrd/simplecameraVI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/crxhvrd/simplecameraVI"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

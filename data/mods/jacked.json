@@ -1,0 +1,41 @@
+{
+  "id": "jacked",
+  "name": "Jacked",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jurrebuunk",
+      "url": "https://github.com/jurrebuunk"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio",
+    "phone"
+  ],
+  "description": "Control a compatible custom radio station from the in-game phone.",
+  "url": "https://github.com/jurrebuunk/jacked",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/jurrebuunk/jacked"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

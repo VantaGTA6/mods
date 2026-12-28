@@ -1,0 +1,41 @@
+{
+  "id": "controller-icons",
+  "name": "Controller Icons",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "thyaguster",
+      "url": "https://github.com/thyaguster"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "input",
+    "hud"
+  ],
+  "description": "Choose button prompts for a controller or a keyboard and mouse.",
+  "url": "https://github.com/thyaguster/gta-vi-controller-icons-mod",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/thyaguster/gta-vi-controller-icons-mod"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "palm",
+  "name": "Palm",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "signup098ezxs",
+      "url": "https://github.com/signup098ezxs"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager",
+    "compatibility"
+  ],
+  "description": "Find PC mods and check their requirements against your setup.",
+  "url": "https://github.com/signup098ezxs/Palm",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/signup098ezxs/Palm"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

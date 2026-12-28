@@ -1,0 +1,41 @@
+{
+  "id": "better-driving",
+  "name": "Better Driving",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mirrox1337",
+      "url": "https://github.com/mirrox1337"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "handling",
+    "transmission"
+  ],
+  "description": "Adjust vehicle launches and cornering with speed hold and a sport gearbox.",
+  "url": "https://github.com/mirrox1337/better-driving",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/mirrox1337/better-driving"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

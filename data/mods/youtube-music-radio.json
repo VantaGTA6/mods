@@ -1,0 +1,41 @@
+{
+  "id": "youtube-music-radio",
+  "name": "YouTube Music Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Fantastic-Dave",
+      "url": "https://github.com/Fantastic-Dave"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlists",
+    "radio"
+  ],
+  "description": "Browse YouTube Music playlists from a station on the radio wheel.",
+  "url": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

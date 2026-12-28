@@ -1,0 +1,41 @@
+{
+  "id": "gta6wheel",
+  "name": "GTA6Wheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "benzobak83",
+      "url": "https://github.com/benzobak83"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheel",
+    "pedals"
+  ],
+  "description": "Connect a steering wheel and pedals for offline driving on Windows.",
+  "url": "https://github.com/benzobak83/GTA6Wheel",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/benzobak83/GTA6Wheel"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "aviary",
+  "name": "aVIary",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "CrumbleCode",
+      "url": "https://github.com/CrumbleCode"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager",
+    "mods"
+  ],
+  "description": "A desktop mod manager for organizing GTA VI projects on PC.",
+  "url": "https://github.com/CrumbleCode/aVIary",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/CrumbleCode/aVIary"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

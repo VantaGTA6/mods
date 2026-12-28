@@ -1,0 +1,41 @@
+{
+  "id": "gtavi-achievement-notifier",
+  "name": "GTAVI Achievement Notifier",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "uWaazy",
+      "url": "https://github.com/uWaazy"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "achievements",
+    "notifications"
+  ],
+  "description": "Displays achievement notifications through a standalone overlay.",
+  "url": "https://github.com/uWaazy/GTAVI-Achievement-Notifier",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/uWaazy/GTAVI-Achievement-Notifier"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

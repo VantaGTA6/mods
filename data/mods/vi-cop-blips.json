@@ -1,0 +1,41 @@
+{
+  "id": "vi-cop-blips",
+  "name": "VI Cop Blips",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "IkBrian",
+      "url": "https://github.com/IkBrian"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "police",
+    "map"
+  ],
+  "description": "Adds red and blue police markers to the minimap.",
+  "url": "https://github.com/IkBrian/VI-CopBlips",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/IkBrian/VI-CopBlips"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "lpdfr"
+  ]
+}

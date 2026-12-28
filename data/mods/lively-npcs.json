@@ -1,0 +1,41 @@
+{
+  "id": "lively-npcs",
+  "name": "Lively NPCs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mirrox1337",
+      "url": "https://github.com/mirrox1337"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "traffic",
+    "pedestrians"
+  ],
+  "description": "Street activity changes with weather, time of day and police attention.",
+  "url": "https://github.com/mirrox1337/lively-npcs",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/mirrox1337/lively-npcs"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

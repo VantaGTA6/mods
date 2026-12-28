@@ -1,0 +1,41 @@
+{
+  "id": "vice-mission-replay",
+  "name": "Vice Mission Replay",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bwcon",
+      "url": "https://github.com/bwcon"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions",
+    "replay"
+  ],
+  "description": "Revisit completed story missions and replay them from the beginning.",
+  "url": "https://github.com/bwcon/vice-mission-replay",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/bwcon/vice-mission-replay"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

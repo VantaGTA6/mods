@@ -1,0 +1,40 @@
+{
+  "id": "open-all-interiors",
+  "name": "Open All Interiors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AvixWinner",
+      "url": "https://github.com/AvixWinner"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "interiors",
+    "exploration"
+  ],
+  "description": "Explore additional building interiors in free roam.",
+  "url": "https://github.com/AvixWinner/open-all-interiors",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/AvixWinner/open-all-interiors"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

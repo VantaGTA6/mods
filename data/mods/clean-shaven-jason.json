@@ -1,0 +1,40 @@
+{
+  "id": "clean-shaven-jason",
+  "name": "Clean Shaven Jason",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Trauma-Mama",
+      "url": "https://github.com/Trauma-Mama"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "grooming",
+    "mirror"
+  ],
+  "description": "Shave at the home mirror and keep the character's appearance per save.",
+  "url": "https://github.com/Trauma-Mama/clean-shaven-jason",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Trauma-Mama/clean-shaven-jason"
+  ],
+  "related_mods": [
+    "modmee"
+  ]
+}

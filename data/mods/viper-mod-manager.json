@@ -1,0 +1,41 @@
+{
+  "id": "viper-mod-manager",
+  "name": "VIper Mod Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "viper-community",
+      "url": "https://github.com/viper-community"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager",
+    "overlay"
+  ],
+  "description": "Manage PC mods and access trainer controls from an overlay.",
+  "url": "https://github.com/viper-community/viper-mod-manager",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-community/viper-mod-manager"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

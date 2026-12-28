@@ -1,0 +1,41 @@
+{
+  "id": "overkill-vi",
+  "name": "Overkill VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "WinterMeat",
+      "url": "https://github.com/WinterMeat"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "physics",
+    "reactions"
+  ],
+  "description": "Changes impact reactions for explosions and heavy vehicle collisions.",
+  "url": "https://github.com/WinterMeat/OverkillVI",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/WinterMeat/OverkillVI"
+  ],
+  "related_mods": [
+    "gta6-emotes",
+    "vi-emotes"
+  ]
+}

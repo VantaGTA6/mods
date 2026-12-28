@@ -1,0 +1,41 @@
+{
+  "id": "agiis-euphoria",
+  "name": "Agiis Euphoria",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Agnaren",
+      "url": "https://github.com/Agnaren"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "ragdoll",
+    "physics"
+  ],
+  "description": "Adjusts ragdoll motion and injury reactions in combat.",
+  "url": "https://github.com/Agnaren/agiis-euphoria",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Agnaren/agiis-euphoria"
+  ],
+  "related_mods": [
+    "gta6-emotes",
+    "vi-emotes"
+  ]
+}

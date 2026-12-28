@@ -1,0 +1,41 @@
+{
+  "id": "disc-golf",
+  "name": "Disc Golf",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "extralifemike",
+      "url": "https://github.com/extralifemike"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sports",
+    "golf"
+  ],
+  "description": "Play a nine-hole disc golf course and track scores on the phone.",
+  "url": "https://github.com/extralifemike/gta6-discgolf",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/extralifemike/gta6-discgolf"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

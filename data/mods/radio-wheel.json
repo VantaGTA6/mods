@@ -1,0 +1,41 @@
+{
+  "id": "radio-wheel",
+  "name": "Radio Wheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "qub3d2",
+      "url": "https://github.com/qub3d2"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "stations",
+    "interface"
+  ],
+  "description": "Browse stations, tracks and podcasts through a redesigned radio wheel.",
+  "url": "https://github.com/qub3d2/gta6-radio-wheel",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/qub3d2/gta6-radio-wheel"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

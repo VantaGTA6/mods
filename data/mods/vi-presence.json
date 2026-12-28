@@ -1,0 +1,41 @@
+{
+  "id": "vi-presence",
+  "name": "VI Presence",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "IkBrian",
+      "url": "https://github.com/IkBrian"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord",
+    "activity"
+  ],
+  "description": "Share your current area, mission and vehicle through Discord activity.",
+  "url": "https://github.com/IkBrian/VI-Presence",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/IkBrian/VI-Presence"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

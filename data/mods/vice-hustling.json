@@ -1,0 +1,41 @@
+{
+  "id": "vice-hustling",
+  "name": "Vice Hustling",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sylvester404",
+      "url": "https://github.com/Sylvester404"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "career",
+    "phone"
+  ],
+  "description": "Follow a fictional street career with phone orders and deliveries.",
+  "url": "https://github.com/Sylvester404/VICEHUSTLING",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Sylvester404/VICEHUSTLING"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

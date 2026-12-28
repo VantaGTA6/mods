@@ -1,0 +1,40 @@
+{
+  "id": "too-much-baggage",
+  "name": "Too Much Baggage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "bags",
+    "customization"
+  ],
+  "description": "Choose between nineteen appearances for the stash bag.",
+  "url": "https://github.com/sjackp/Too-Much-Baggage",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sjackp/Too-Much-Baggage"
+  ],
+  "related_mods": [
+    "modmee"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "zpefm",
+  "name": "ZPEFM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NickStemerdink",
+      "url": "https://github.com/NickStemerdink"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "gravity",
+    "physics"
+  ],
+  "description": "Experiment with a gravity gun during offline free roam.",
+  "url": "https://github.com/NickStemerdink/ZPEFM",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/NickStemerdink/ZPEFM"
+  ],
+  "related_mods": [
+    "dragon-mode",
+    "supergta"
+  ]
+}

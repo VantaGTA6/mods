@@ -1,0 +1,41 @@
+{
+  "id": "auxvi",
+  "name": "auxVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MenfaMAN",
+      "url": "https://github.com/MenfaMAN"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio",
+    "Spotify"
+  ],
+  "description": "Browse Spotify playlists, albums and podcasts in the vehicle radio menu.",
+  "url": "https://github.com/MenfaMAN/auxvi",
+  "license": "AGPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/MenfaMAN/auxvi"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

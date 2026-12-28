@@ -1,0 +1,41 @@
+{
+  "id": "radio-volume-control",
+  "name": "Radio Volume Control",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SpurgtFuglen",
+      "url": "https://github.com/SpurgtFuglen"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "volume",
+    "radio"
+  ],
+  "description": "Adjust the volume of the radio while driving.",
+  "url": "https://github.com/SpurgtFuglen/Radio-Volume-Control",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/SpurgtFuglen/Radio-Volume-Control"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

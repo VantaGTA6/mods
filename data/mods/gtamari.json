@@ -1,0 +1,41 @@
+{
+  "id": "gtamari",
+  "name": "GTAmari",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "StackOwOFlow",
+      "url": "https://github.com/StackOwOFlow"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "arcade",
+    "physics"
+  ],
+  "description": "An arcade gameplay experiment inspired by rolling collection games.",
+  "url": "https://github.com/StackOwOFlow/GTAmari",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/StackOwOFlow/GTAmari"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

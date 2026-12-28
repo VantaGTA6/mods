@@ -1,0 +1,41 @@
+{
+  "id": "riptide",
+  "name": "Riptide",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Dev-gu",
+      "url": "https://github.com/Dev-gu"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "building",
+    "spawner"
+  ],
+  "description": "Build scenes and preview objects before placing them in story mode.",
+  "url": "https://github.com/Dev-gu/Riptide",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Dev-gu/Riptide"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

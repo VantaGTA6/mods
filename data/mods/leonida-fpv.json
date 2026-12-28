@@ -1,0 +1,41 @@
+{
+  "id": "leonida-fpv",
+  "name": "Leonida FPV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "0x-denzel",
+      "url": "https://github.com/0x-denzel"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "drone",
+    "camera"
+  ],
+  "description": "Pilot a camera drone or practice acrobatic flight with a controller.",
+  "url": "https://github.com/0x-denzel/LeonidaFPV",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/0x-denzel/LeonidaFPV"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

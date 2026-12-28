@@ -1,0 +1,41 @@
+{
+  "id": "brian-s-boatworks-marina",
+  "name": "Brian's Boatworks & Marina",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "boats",
+    "marina"
+  ],
+  "description": "Own and customize boats through a dedicated marina.",
+  "url": "https://github.com/sjackp/brians-boatworks-marina",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sjackp/brians-boatworks-marina"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

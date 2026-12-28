@@ -1,0 +1,41 @@
+{
+  "id": "vicecam",
+  "name": "ViceCam",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "PEVsufferer",
+      "url": "https://github.com/PEVsufferer"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "freecam",
+    "cinematics"
+  ],
+  "description": "Move a free camera through waypoint tours and monitor performance.",
+  "url": "https://github.com/PEVsufferer/ViceCam",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/PEVsufferer/ViceCam"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

@@ -12,20 +12,9 @@ An English-language, source-linked catalog of GTA VI community projects. Browse 
 
 ## Scope
 
-The first editorial review on 27 December 2026 covers 39 mods, three frameworks, two tools and one multiplayer platform. The goal is 100 distinct mods. Every entry has a publisher-controlled project page. We link to project pages and do not distribute mods, game files, media or installers. No game execution or security review is implied.
+The 28 December 2026 catalog includes 159 projects across 15 categories. It covers 136 mods, 17 tools, five frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
 
-| Category | Entries | Category | Entries |
-| --- | ---: | --- | ---: |
-| Roleplay & Life | 7 | Zombies & Survival | 7 |
-| Gameplay | 5 | Trainers & Menus | 5 |
-| Superpowers | 3 | Vehicles | 3 |
-| Music & Radio | 2 | Animations | 2 |
-| Multiplayer | 2 | Police & Emergency | 2 |
-| SDKs & Libraries | 2 | Tools & Utilities | 2 |
-| Characters & Clothing | 1 | Graphics & Environment | 1 |
-| Maps & Interiors | 1 | Total | 45 |
-
-Evidence labels describe the main source of each entry. This snapshot has 28 author descriptions, 15 dated release records, one demo and one prototype. No entries were tested in game by Vanta. A documented version may exist without a known release date. Source availability and licensing are separate. A license label refers to the documented project or version only. Follow upstream terms.
+We checked that newly listed repositories were public, nonempty and accessible under the expected project identity. A working link does not establish compatibility, download availability or security. The language refers to the primary repository language where reported by GitHub. Version observations without release dates are undated tags. Check the upstream license and third-party notices before reusing code.
 
 ## Run locally
 

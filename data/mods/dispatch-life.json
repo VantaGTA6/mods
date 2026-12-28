@@ -1,0 +1,41 @@
+{
+  "id": "dispatch-life",
+  "name": "Dispatch Life",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HUKZSH",
+      "url": "https://github.com/HUKZSH"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs",
+    "garages"
+  ],
+  "description": "Adds jobs, car showrooms and a garage to story mode.",
+  "url": "https://github.com/HUKZSH/Dispatch-Life",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/HUKZSH/Dispatch-Life"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

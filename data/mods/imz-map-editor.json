@@ -1,0 +1,40 @@
+{
+  "id": "imz-map-editor",
+  "name": "IMZ Map Editor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TheImZguy",
+      "url": "https://github.com/TheImZguy"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "editor",
+    "props"
+  ],
+  "description": "Place vehicles, pedestrians and props from a free camera.",
+  "url": "https://github.com/TheImZguy/IMZMapEditor",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/TheImZguy/IMZMapEditor"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}

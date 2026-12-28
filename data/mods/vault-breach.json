@@ -1,0 +1,41 @@
+{
+  "id": "vault-breach",
+  "name": "Vault Breach",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "YeokiNoewChi",
+      "url": "https://github.com/YeokiNoewChi"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "vaults",
+    "heists"
+  ],
+  "description": "Adds a contextual vault interaction for single-player heists.",
+  "url": "https://github.com/YeokiNoewChi/vault-sticky-bombs",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/YeokiNoewChi/vault-sticky-bombs"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

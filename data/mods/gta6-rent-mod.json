@@ -1,0 +1,41 @@
+{
+  "id": "gta6-rent-mod",
+  "name": "GTA6 Rent Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "extralifemike",
+      "url": "https://github.com/extralifemike"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "property",
+    "rent"
+  ],
+  "description": "Purchase shops and houses to earn rental income in story mode.",
+  "url": "https://github.com/extralifemike/gta6-rent-mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/extralifemike/gta6-rent-mod"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "garage-lens",
+  "name": "Garage Lens",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GreyTheImp",
+      "url": "https://github.com/GreyTheImp"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "preview",
+    "garage"
+  ],
+  "description": "Adds automatic vehicle previews to the Scooter Bros interface.",
+  "url": "https://github.com/GreyTheImp/Garage-Lens",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/GreyTheImp/Garage-Lens"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

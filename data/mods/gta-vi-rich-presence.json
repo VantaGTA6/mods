@@ -1,0 +1,41 @@
+{
+  "id": "gta-vi-rich-presence",
+  "name": "GTA VI Rich Presence",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "michaelpopi1",
+      "url": "https://github.com/michaelpopi1"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord",
+    "status"
+  ],
+  "description": "Show spoiler-free gameplay activity on your Discord profile.",
+  "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/michaelpopi1/GTA-VI-Rich-Presence"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

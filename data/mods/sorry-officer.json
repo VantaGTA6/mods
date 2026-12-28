@@ -1,0 +1,41 @@
+{
+  "id": "sorry-officer",
+  "name": "Sorry Officer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "keiranross",
+      "url": "https://github.com/keiranross"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "traffic",
+    "police"
+  ],
+  "description": "Police can pull drivers over for speeding and running red lights.",
+  "url": "https://github.com/keiranross/SorryOfficer",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/keiranross/SorryOfficer"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "lpdfr"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "yandaxi",
+  "name": "Yandaxi",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "benzobak83",
+      "url": "https://github.com/benzobak83"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "taxi",
+    "jobs"
+  ],
+  "description": "Take rideshare requests and work as a taxi driver in story mode.",
+  "url": "https://github.com/benzobak83/Yandaxi",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/benzobak83/Yandaxi"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

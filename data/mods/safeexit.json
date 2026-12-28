@@ -1,0 +1,41 @@
+{
+  "id": "safeexit",
+  "name": "SafeExit",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "hamzahadu",
+      "url": "https://github.com/hamzahadu"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves",
+    "exit"
+  ],
+  "description": "Adds a dedicated exit menu and safeguards against accidental exits.",
+  "url": "https://github.com/hamzahadu/SafeExit",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/hamzahadu/SafeExit"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

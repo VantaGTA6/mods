@@ -1,0 +1,41 @@
+{
+  "id": "rotating-quicksave",
+  "name": "Rotating Quicksave",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "JiggsNephron",
+      "url": "https://github.com/JiggsNephron"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves",
+    "autosave"
+  ],
+  "description": "Rotate quick saves across slots and enable optional timed saves.",
+  "url": "https://github.com/JiggsNephron/rotating-quicksave",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/JiggsNephron/rotating-quicksave"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

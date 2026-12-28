@@ -1,0 +1,41 @@
+{
+  "id": "leonida-tcg",
+  "name": "Leonida TCG",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NeuralAgent001",
+      "url": "https://github.com/NeuralAgent001"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "cards",
+    "collectibles"
+  ],
+  "description": "Buy booster packs at pawn shops and collect trading cards across multiple sets.",
+  "url": "https://github.com/NeuralAgent001/LeonidaTCG",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/NeuralAgent001/LeonidaTCG"
+  ],
+  "related_mods": [
+    "deep-pockets",
+    "enrage-vi"
+  ]
+}

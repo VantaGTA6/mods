@@ -1,0 +1,40 @@
+{
+  "id": "glove-compartment",
+  "name": "Glove Compartment",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "gloves",
+    "outfits"
+  ],
+  "description": "Expands the selection of wearable gloves with additional character styles.",
+  "url": "https://github.com/sjackp/glove-compartment",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sjackp/glove-compartment"
+  ],
+  "related_mods": [
+    "modmee"
+  ]
+}

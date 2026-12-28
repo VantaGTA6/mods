@@ -1,0 +1,41 @@
+{
+  "id": "slopcast",
+  "name": "Slopcast",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "isidrosantiago",
+      "url": "https://github.com/isidrosantiago"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio",
+    "stations"
+  ],
+  "description": "Create personalized radio stations for the in-car player.",
+  "url": "https://github.com/isidrosantiago/slopcast",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/isidrosantiago/slopcast"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

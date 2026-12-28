@@ -1,0 +1,41 @@
+{
+  "id": "gamesub-overlay",
+  "name": "GameSub Overlay",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "jimokulou2-ops",
+      "url": "https://github.com/jimokulou2-ops"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "subtitles",
+    "audio"
+  ],
+  "description": "Matches subtitles to gameplay through audio fingerprinting.",
+  "url": "https://github.com/jimokulou2-ops/gamesub-overlay",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/jimokulou2-ops/gamesub-overlay"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "truekeys"
+  ]
+}

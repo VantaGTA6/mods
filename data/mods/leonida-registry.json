@@ -1,0 +1,41 @@
+{
+  "id": "leonida-registry",
+  "name": "Leonida Registry",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bradl3y21",
+      "url": "https://github.com/bradl3y21"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "boats",
+    "aircraft"
+  ],
+  "description": "Manage aircraft and boat ownership through the in-game phone.",
+  "url": "https://github.com/bradl3y21/leonida-registry",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/bradl3y21/leonida-registry"
+  ],
+  "related_mods": [
+    "taxi-leonida",
+    "vise-skate"
+  ]
+}

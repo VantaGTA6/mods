@@ -1,0 +1,41 @@
+{
+  "id": "keep-headphones",
+  "name": "Keep Headphones",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "realdegrees",
+      "url": "https://github.com/realdegrees"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "headphones",
+    "vehicles"
+  ],
+  "description": "Keep wearing headphones when entering a vehicle with a radio.",
+  "url": "https://github.com/realdegrees/KeepHeadphones",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/realdegrees/KeepHeadphones"
+  ],
+  "related_mods": [
+    "custom-radio",
+    "spotify-radio"
+  ]
+}

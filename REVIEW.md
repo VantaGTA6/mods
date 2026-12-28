@@ -1,13 +1,11 @@
-# Review queue · 27 December 2026
+# Review queue · 28 December 2026
 
 These candidates are excluded from the published count. A directory listing or video can support discovery. Require an author-controlled project page before adding an entry.
 
 | Candidate | Next check |
 | --- | --- |
-| Leonida Zombie | Confirm the original RavnVarg page. Keep it separate from Outbreak and The Horde. |
 | FieldKit RPG System | Reconcile the FieldKit and Feild Kit spellings, identify the author and original distribution. |
 | DeadVice | Verify current ownership and availability of the ItsSunJay project. |
-| Lively NPCs, Leonida TCG, Slopcast | Check the original repositories and current release notes before indexing. |
 | Vice Appetite | Confirm publisher identity and link to the author's VISE project. |
 | Dragon Ball Z Kakaroto | Verify the GitLab project directly and confirm the scope of the source license. |
 | Clementine | Verify the creator page and asset provenance. |

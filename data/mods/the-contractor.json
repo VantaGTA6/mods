@@ -1,0 +1,41 @@
+{
+  "id": "the-contractor",
+  "name": "The Contractor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZazaTsar",
+      "url": "https://github.com/ZazaTsar"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "contracts",
+    "stealth"
+  ],
+  "description": "Take on discreet assignments with disguises and stealth objectives.",
+  "url": "https://github.com/ZazaTsar/the-contractor",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ZazaTsar/the-contractor"
+  ],
+  "related_mods": [
+    "another-life",
+    "homestead"
+  ]
+}

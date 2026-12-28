@@ -1,0 +1,40 @@
+{
+  "id": "home-sweet-home",
+  "name": "Home Sweet Home",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "house",
+    "interiors"
+  ],
+  "description": "Restores the Key Lento house and its interior after the first chapter.",
+  "url": "https://github.com/sjackp/Home-Sweet-Home",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sjackp/Home-Sweet-Home"
+  ],
+  "related_mods": [
+    "leonida-motels"
+  ]
+}
