@@ -4,7 +4,7 @@ const all = window.catalog
 const byId = new Map(all.map(m=>[m.id,m]))
 const fields = {kind:'Project type',mode:'Play mode',framework:'Framework / loader',stage:'Stage',source:'Source code',
   compatible_builds:'Target build',language:'Language',license:'License',verification:'Evidence'}
-const featured = ['dead-city','homestead','lpdfr','tenet-vi','custom-radio','immersive-camping','vise-skate','supergta','vise']
+const featured = ['immersive-camping','dragon-mode','twelve-o-clock','4-players-co-op','surfnida','coil-fsd','flying-cars-gtavi','outfit-bag','hl2-mashup','dead-city','homestead','lpdfr','tenet-vi','custom-radio','vise-skate','supergta','vise']
 const icons = {
   'Zombies & Survival':['#68dbac','M12 2v20M2 12h20 M9 9h6v6H9z M6 6a8.5 8.5 0 1 0 12 0A8.5 8.5 0 0 0 6 6'],
   'Roleplay & Life':['#c29afc','M3 10l9-7 9 7v10H3z M10 20v-7h4v7'],
@@ -109,13 +109,35 @@ function filterLabel(k,v){
   if(k==='kind')return ({Mod:'Mods',Tool:'Tools',Platform:'Multiplayer platforms',Framework:'Developer frameworks'})[v]||v
   return v==='unknown'?'Not specified':v
 }
-function artwork(m){
+const previews=window.previews||{}
+const lazyPreview=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries){
+    if(!isIntersecting)continue
+    lazyPreview.unobserve(target)
+    target.src=target.dataset.src
+  }
+},{rootMargin:'120px'})
+function artwork(m,detail=false){
   const wrap=el('div','art')
+  const src=previews[m.id]
+  const fallback=()=>{
+    wrap.classList.add('noPreview')
+    const badge=icon(m.category)
+    badge.style.color=icons[m.category]?.[0]||'var(--accent)'
+    wrap.prepend(badge)
+  }
+  if(!src){fallback();return wrap}
   const img=document.createElement('img')
-  img.alt=''
-  img.loading='lazy'
-  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(art(m).replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" '))
+  img.alt=detail?m.name+' project preview':''
+  img.referrerPolicy='no-referrer'
+  img.decoding='async'
+  img.onerror=()=>{img.remove();fallback()}
   wrap.append(img)
+  if(detail)img.src=src
+  else{
+    img.dataset.src=src
+    lazyPreview.observe(img)
+  }
   return wrap
 }
 function card(m){
@@ -180,6 +202,7 @@ function matches(filters,cat=category,ignore=''){
 }
 function order(a,b){
   if($('order').value==='featured'){
+    if(!!previews[a.id]!==!!previews[b.id])return previews[a.id]?-1:1
     const rank=m=>featured.includes(m.id)?featured.indexOf(m.id):featured.length
     if(rank(a)!==rank(b))return rank(a)-rank(b)
   }
@@ -334,7 +357,7 @@ function openProject(m){
   $('position').textContent=i<0?'':(i+1)+' / '+items.length
   document.title=m.name+' · Vanta Mods'
   const root=$('project'),body=el('div','body')
-  const banner=artwork(m)
+  const banner=artwork(m,true)
   banner.append(bookmark(m))
   const title=el('h2','',m.name)
   title.id='title'
@@ -367,6 +390,7 @@ function openProject(m){
     const label=url.includes('/LICENSE')?'License':url.includes('/releases')?'Release notes':url.endsWith('CHANGELOG.md')?'Changelog':new URL(url).hostname
     sources.append(link(label+' ↗',url))
   }
+  if(previews[m.id])sources.append(link('Original preview',previews[m.id]))
   body.append(sources)
   if(m.related_mods.length){
     const related=el('div','sources')

@@ -8,6 +8,14 @@ async function test(){
     pipe:true,headless:true,args:process.env.CI?['--no-sandbox']:[]})
   try{
     const page=await browser.newPage()
+    // Keep UI checks independent of upstream availability.
+    await page.setRequestInterception(true)
+    page.on('request',r=>{
+      if(r.url().startsWith('https://raw.githubusercontent.com/')){
+        return r.respond({contentType:'image/svg+xml',body:require('fs').readFileSync('docs/mark.svg')})
+      }
+      return r.continue()
+    })
     const errors=[]
     page.on('pageerror',e=>errors.push(e.message))
     page.on('requestfailed',r=>errors.push(r.url().slice(0,100)))
@@ -32,6 +40,13 @@ async function test(){
       await check(size)
       await fits()
       await page.waitForFunction(()=>document.querySelector('.card img').naturalWidth>0)
+      await page.evaluate(()=>{
+        const img=document.querySelector('.card img')
+        const slot=img.parentElement
+        img.dispatchEvent(new Event('error'))
+        if(slot.querySelector('img')||!slot.querySelector('.icon'))throw Error('Missing fallback')
+      })
+      assert.ok(await page.$('.card .noPreview .icon'))
       await click('#grid')
       if(width<=850)await click('#choose')
       await click('[data-category="Zombies & Survival"]')

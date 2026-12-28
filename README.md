@@ -28,7 +28,7 @@ npm test
 npm run ui
 ```
 
-Edit records under `data/mods` and observations under `data/versions.json`. The build validates both schemas, canonical identities, allowed URLs, related IDs, categories and release evidence before generating `docs/data.js`. The UI has no network dependencies. Source files use LF line endings.
+Edit records under `data/mods` and observations under `data/versions.json`. The build validates both schemas, canonical identities, allowed URLs, related IDs, categories and release evidence before generating `docs/data.js`. The catalog works offline. Optional previews load on demand from raw.githubusercontent.com with no referrer. Each URL in docs/previews.js must point to a visually reviewed image from the project README pinned to a commit in that same repository. Missing images fall back to a category icon. Source files use LF line endings.
 
 ## Publication and monitoring
 
