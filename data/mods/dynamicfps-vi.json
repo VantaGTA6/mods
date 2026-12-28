@@ -1,0 +1,40 @@
+{
+  "id": "dynamicfps-vi",
+  "name": "DynamicFPS VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bnoeu",
+      "url": "https://github.com/bnoeu"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "performance"
+  ],
+  "description": "Dynamically adjusts performance to stabilize frame rates.",
+  "url": "https://github.com/bnoeu/DynamicFPS-VI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/bnoeu/DynamicFPS-VI"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

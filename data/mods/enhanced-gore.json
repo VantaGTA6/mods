@@ -1,0 +1,40 @@
+{
+  "id": "enhanced-gore",
+  "name": "Enhanced Gore",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ChuangHoward902",
+      "url": "https://github.com/ChuangHoward902"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "combat"
+  ],
+  "description": "Changes injury effects during combat.",
+  "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ChuangHoward902/gta6-enhanced-gore"
+  ],
+  "related_mods": [
+    "agiis-euphoria",
+    "groove-anywhere"
+  ]
+}

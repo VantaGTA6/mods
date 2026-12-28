@@ -1,0 +1,40 @@
+{
+  "id": "local-radio",
+  "name": "Local Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hech765",
+      "url": "https://github.com/hech765"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Organize local music into multiple radio stations.",
+  "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/hech765/GTA6-Local-Radio-Mod"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

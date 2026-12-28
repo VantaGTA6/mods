@@ -1,0 +1,40 @@
+{
+  "id": "real-iphone",
+  "name": "Real iPhone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZBGC",
+      "url": "https://github.com/ZBGC"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "phone"
+  ],
+  "description": "Gives the in-game phone an iPhone 18 Pro interface.",
+  "url": "https://github.com/ZBGC/Real-iPhone",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ZBGC/Real-iPhone"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

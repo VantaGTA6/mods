@@ -1,0 +1,40 @@
+{
+  "id": "lucia-nordic-preset",
+  "name": "Lucia Nordic Preset",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mirrox1337",
+      "url": "https://github.com/mirrox1337"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "presets"
+  ],
+  "description": "Includes eight Lucia appearance presets for Villain Wear.",
+  "url": "https://github.com/mirrox1337/lucia-nordic-preset",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/mirrox1337/lucia-nordic-preset"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

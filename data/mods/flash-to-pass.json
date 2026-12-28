@@ -1,0 +1,41 @@
+{
+  "id": "flash-to-pass",
+  "name": "Flash to Pass",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NoseeMods",
+      "url": "https://github.com/NoseeMods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "lights"
+  ],
+  "description": "Flash the headlights when overtaking other vehicles.",
+  "url": "https://github.com/NoseeMods/nosee-flash-to-pass",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/NoseeMods/nosee-flash-to-pass"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

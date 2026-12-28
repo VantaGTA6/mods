@@ -1,0 +1,40 @@
+{
+  "id": "mirror-styles",
+  "name": "Mirror Styles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hair"
+  ],
+  "description": "Switch between purchased hairstyles and beard styles at a mirror.",
+  "url": "https://github.com/Vausito/mirror-styles",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Vausito/mirror-styles"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

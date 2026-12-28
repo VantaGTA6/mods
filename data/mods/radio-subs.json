@@ -1,0 +1,40 @@
+{
+  "id": "radio-subs",
+  "name": "Radio Subs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kronik19",
+      "url": "https://github.com/Kronik19"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Displays subtitles for radio broadcasts on VODKA.",
+  "url": "https://github.com/Kronik19/radio-subs",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Kronik19/radio-subs"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vice-mod-menu",
+  "name": "Vice Mod Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kuroosh",
+      "url": "https://github.com/Kuroosh"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "ps5"
+  ],
+  "description": "Provides a PS5 overlay with a spawner for 254 vehicles.",
+  "url": "https://github.com/Kuroosh/vice-mod-menu-ps5",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Kuroosh/vice-mod-menu-ps5"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

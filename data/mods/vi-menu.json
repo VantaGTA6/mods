@@ -1,0 +1,40 @@
+{
+  "id": "vi-menu",
+  "name": "VI Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dazacode",
+      "url": "https://github.com/dazacode"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Provides more than 190 menu features for GTA VI.",
+  "url": "https://github.com/dazacode/vi-menu",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dazacode/vi-menu"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

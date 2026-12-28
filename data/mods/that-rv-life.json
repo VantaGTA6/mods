@@ -1,0 +1,40 @@
+{
+  "id": "that-rv-life",
+  "name": "That RV Life",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ItsOutlawzs",
+      "url": "https://github.com/ItsOutlawzs"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "camping"
+  ],
+  "description": "Turns an RV into a mobile safehouse.",
+  "url": "https://github.com/ItsOutlawzs/That-RV-Life",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ItsOutlawzs/That-RV-Life"
+  ],
+  "related_mods": [
+    "dead-city",
+    "grand-theft-oxygen"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "novehicleautocenter",
+  "name": "NoVehicleAutoCenter",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sebastttt",
+      "url": "https://github.com/sebastttt"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "camera"
+  ],
+  "description": "Stops the driving camera from automatically centering.",
+  "url": "https://github.com/sebastttt/NoVehicleAutoCenter",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sebastttt/NoVehicleAutoCenter"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

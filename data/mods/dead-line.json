@@ -1,0 +1,40 @@
+{
+  "id": "dead-line",
+  "name": "Dead Line",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Adds ten payphone contracts across Leonida.",
+  "url": "https://github.com/KingofKFCJamal/Dead-Line-GTA6",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/KingofKFCJamal/Dead-Line-GTA6"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

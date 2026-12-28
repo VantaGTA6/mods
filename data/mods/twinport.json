@@ -1,0 +1,40 @@
+{
+  "id": "twinport",
+  "name": "Twinport",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tadikwa",
+      "url": "https://github.com/tadikwa"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Brings local split-screen play to GTA VI.",
+  "url": "https://github.com/tadikwa/twinport",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/tadikwa/twinport"
+  ],
+  "related_mods": [
+    "4-players-co-op",
+    "kerosene-multiplayer"
+  ]
+}

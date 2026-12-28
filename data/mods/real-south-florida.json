@@ -1,0 +1,40 @@
+{
+  "id": "real-south-florida",
+  "name": "Real South Florida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZBGC",
+      "url": "https://github.com/ZBGC"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "locations"
+  ],
+  "description": "Replaces fictional place names with South Florida locations.",
+  "url": "https://github.com/ZBGC/Real-South-Florida",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ZBGC/Real-South-Florida"
+  ],
+  "related_mods": [
+    "home-sweet-home",
+    "imz-map-editor"
+  ]
+}

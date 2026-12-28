@@ -1,0 +1,40 @@
+{
+  "id": "football-shirts-pack",
+  "name": "Football Shirts Pack",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MitXMad",
+      "url": "https://github.com/MitXMad"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Adds football shirts for both protagonists.",
+  "url": "https://github.com/MitXMad/football-shirts-pack",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/MitXMad/football-shirts-pack"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

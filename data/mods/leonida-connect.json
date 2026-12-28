@@ -1,0 +1,40 @@
+{
+  "id": "leonida-connect",
+  "name": "Leonida Connect",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ch0uffe",
+      "url": "https://github.com/Ch0uffe"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Adds a street dealing activity to story mode.",
+  "url": "https://github.com/Ch0uffe/gta_leonida_connect",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Ch0uffe/gta_leonida_connect"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

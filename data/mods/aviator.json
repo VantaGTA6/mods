@@ -1,0 +1,40 @@
+{
+  "id": "aviator",
+  "name": "AVIator",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "larrys-systems",
+      "url": "https://github.com/larrys-systems"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight"
+  ],
+  "description": "Changes helicopter handling for more realistic flight.",
+  "url": "https://github.com/larrys-systems/AVIator",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/larrys-systems/AVIator"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

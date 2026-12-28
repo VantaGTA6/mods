@@ -1,0 +1,40 @@
+{
+  "id": "carcontrols",
+  "name": "CarControls",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sebastttt",
+      "url": "https://github.com/sebastttt"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "input"
+  ],
+  "description": "Brings GTA V-style PC driving inputs to GTA VI.",
+  "url": "https://github.com/sebastttt/CarControls",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sebastttt/CarControls"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

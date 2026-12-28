@@ -1,0 +1,41 @@
+{
+  "id": "nosee-mod-menu",
+  "name": "Nosee Mod Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NoseeMods",
+      "url": "https://github.com/NoseeMods"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "settings"
+  ],
+  "description": "Collects mod settings in an in-game menu.",
+  "url": "https://github.com/NoseeMods/nosee-mod-menu",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/NoseeMods/nosee-mod-menu"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "moonpool-mod-manager",
+  "name": "Moonpool Mod Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "superepicfuntime",
+      "url": "https://github.com/superepicfuntime"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager"
+  ],
+  "description": "Stage changes, deploy mods and roll back an installation.",
+  "url": "https://github.com/superepicfuntime/MoonpoolModManager",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/superepicfuntime/MoonpoolModManager"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

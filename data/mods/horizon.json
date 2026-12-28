@@ -1,0 +1,40 @@
+{
+  "id": "horizon",
+  "name": "Horizon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RoCk3T-L",
+      "url": "https://github.com/RoCk3T-L"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Tune vehicles through an ASI plugin for GTA VI.",
+  "url": "https://github.com/RoCk3T-L/horizon",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/RoCk3T-L/horizon"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

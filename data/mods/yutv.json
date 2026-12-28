@@ -1,0 +1,40 @@
+{
+  "id": "yutv",
+  "name": "YuTV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Yuskay0",
+      "url": "https://github.com/Yuskay0"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Watch YouTube, Twitch and movies on in-game televisions.",
+  "url": "https://github.com/Yuskay0/YuTV-GTA-VI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Yuskay0/YuTV-GTA-VI"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "local-music-player",
+  "name": "Local Music Player",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "whovswho802-lang",
+      "url": "https://github.com/whovswho802-lang"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Play locally stored songs through VIper.",
+  "url": "https://github.com/whovswho802-lang/gta6-local-music-mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/whovswho802-lang/gta6-local-music-mod"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

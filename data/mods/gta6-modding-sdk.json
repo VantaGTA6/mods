@@ -1,0 +1,40 @@
+{
+  "id": "gta6-modding-sdk",
+  "name": "GTA6 Modding SDK",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "liam-mcelhaney122",
+      "url": "https://github.com/liam-mcelhaney122"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "sdk"
+  ],
+  "description": "Supports development of single-player mods.",
+  "url": "https://github.com/liam-mcelhaney122/gta6-modding-sdk",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/liam-mcelhaney122/gta6-modding-sdk"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

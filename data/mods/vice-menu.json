@@ -1,0 +1,40 @@
+{
+  "id": "vice-menu",
+  "name": "Vice Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Exanety",
+      "url": "https://github.com/Exanety"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "kerosene"
+  ],
+  "description": "Adapts Kerosene into a story mode menu for PC ports.",
+  "url": "https://github.com/Exanety/vice-menu",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Exanety/vice-menu"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

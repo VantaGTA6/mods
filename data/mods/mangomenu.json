@@ -1,0 +1,40 @@
+{
+  "id": "mangomenu",
+  "name": "MangoMenu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lorkydey",
+      "url": "https://github.com/Lorkydey"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Adds an in-game menu for GTA VI.",
+  "url": "https://github.com/Lorkydey/MangoMenu",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Lorkydey/MangoMenu"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

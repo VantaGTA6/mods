@@ -1,0 +1,40 @@
+{
+  "id": "mod-loader-extension",
+  "name": "Mod Loader Extension",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "mexht",
+      "url": "https://github.com/mexht"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "loader"
+  ],
+  "description": "Extends mod loading to archives and loose files.",
+  "url": "https://github.com/mexht/mod-loader-ext",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/mexht/mod-loader-ext"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

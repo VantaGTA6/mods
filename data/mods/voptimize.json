@@ -1,0 +1,40 @@
+{
+  "id": "voptimize",
+  "name": "VOptimize",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "KiwiOnGit",
+      "url": "https://github.com/KiwiOnGit"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "performance"
+  ],
+  "description": "Profiles rendering phases and offers performance adjustments.",
+  "url": "https://github.com/KiwiOnGit/VOptimize",
+  "license": "GPL-2.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/KiwiOnGit/VOptimize"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

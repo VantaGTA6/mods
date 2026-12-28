@@ -1,0 +1,40 @@
+{
+  "id": "spidervi",
+  "name": "SpiderVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "meowyami",
+      "url": "https://github.com/meowyami"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "movement"
+  ],
+  "description": "Combines web swinging, wall running and web-based combat.",
+  "url": "https://github.com/meowyami/SpiderVI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/meowyami/SpiderVI"
+  ],
+  "related_mods": [
+    "dragon-mode",
+    "sandevistan-gta6"
+  ]
+}

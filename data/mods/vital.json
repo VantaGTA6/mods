@@ -1,0 +1,40 @@
+{
+  "id": "vital",
+  "name": "VItal",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "properrrr",
+      "url": "https://github.com/properrrr"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "updates"
+  ],
+  "description": "Checks for updates to GTA VI mods.",
+  "url": "https://github.com/properrrr/VItal",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Go"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/properrrr/VItal"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

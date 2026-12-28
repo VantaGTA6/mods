@@ -1,0 +1,40 @@
+{
+  "id": "uncrashed-bridge",
+  "name": "Uncrashed Bridge",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lavagnou",
+      "url": "https://github.com/Lavagnou"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "drone"
+  ],
+  "description": "Links GTA VI to a running copy of Uncrashed for FPV drone flight.",
+  "url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

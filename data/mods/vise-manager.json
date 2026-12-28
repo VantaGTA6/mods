@@ -1,0 +1,40 @@
+{
+  "id": "vise-manager",
+  "name": "VIse Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "nobodyttk",
+      "url": "https://github.com/nobodyttk"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager"
+  ],
+  "description": "Manages mods for community PC runtimes on Windows.",
+  "url": "https://github.com/nobodyttk/VIse-Manager",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/nobodyttk/VIse-Manager"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

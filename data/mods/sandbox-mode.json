@@ -1,0 +1,40 @@
+{
+  "id": "sandbox-mode",
+  "name": "Sandbox Mode",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Mickstad",
+      "url": "https://github.com/Mickstad"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sandbox"
+  ],
+  "description": "Runs mods in a separate start-screen sandbox without saving progress.",
+  "url": "https://github.com/Mickstad/sandbox-mode",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Mickstad/sandbox-mode"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

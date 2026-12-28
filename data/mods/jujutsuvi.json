@@ -1,0 +1,40 @@
+{
+  "id": "jujutsuvi",
+  "name": "JujutsuVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Keel62155",
+      "url": "https://github.com/Keel62155"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "powers"
+  ],
+  "description": "Adds abilities inspired by Jujutsu Kaisen.",
+  "url": "https://github.com/Keel62155/JujutsuVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Keel62155/JujutsuVI"
+  ],
+  "related_mods": [
+    "dragon-mode",
+    "sandevistan-gta6"
+  ]
+}

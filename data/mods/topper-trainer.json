@@ -1,0 +1,40 @@
+{
+  "id": "topper-trainer",
+  "name": "Topper Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "d1ll3x3",
+      "url": "https://github.com/d1ll3x3"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "pengvin"
+  ],
+  "description": "Adds a trainer for players using PengVIn.",
+  "url": "https://github.com/d1ll3x3/Topper-Trainer",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/d1ll3x3/Topper-Trainer"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

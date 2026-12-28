@@ -1,0 +1,40 @@
+{
+  "id": "model-replacement",
+  "name": "Model Replacement",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "models"
+  ],
+  "description": "Swap character and NPC models with VIper.",
+  "url": "https://github.com/viper-mods/mod-model-replacement",
+  "license": "LGPL-2.1",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-model-replacement"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

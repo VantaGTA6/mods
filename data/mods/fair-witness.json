@@ -1,0 +1,40 @@
+{
+  "id": "fair-witness",
+  "name": "Fair Witness",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PrometheusOW",
+      "url": "https://github.com/PrometheusOW"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "witnesses"
+  ],
+  "description": "Changes how eyewitnesses respond to acts of self-defense.",
+  "url": "https://github.com/PrometheusOW/FairWitness",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/PrometheusOW/FairWitness"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "helpme"
+  ]
+}

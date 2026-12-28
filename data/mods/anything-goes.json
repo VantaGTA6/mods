@@ -1,0 +1,40 @@
+{
+  "id": "anything-goes",
+  "name": "Anything Goes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "0KZ00MER",
+      "url": "https://github.com/0KZ00MER"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "police"
+  ],
+  "description": "Lets players keep stolen police vehicles.",
+  "url": "https://github.com/0KZ00MER/Anything-Goes",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/0KZ00MER/Anything-Goes"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

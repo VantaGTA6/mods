@@ -1,0 +1,40 @@
+{
+  "id": "invisible-boatmobile",
+  "name": "Invisible Boatmobile",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DustinRepo",
+      "url": "https://github.com/DustinRepo"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "vehicles"
+  ],
+  "description": "Makes the player's Feroci invisible.",
+  "url": "https://github.com/DustinRepo/GTAVI-Invisible-Boatmobile",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/DustinRepo/GTAVI-Invisible-Boatmobile"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

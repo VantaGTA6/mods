@@ -1,0 +1,40 @@
+{
+  "id": "four-wheel-motel",
+  "name": "Four Wheel Motel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "crussong",
+      "url": "https://github.com/crussong"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "sleep"
+  ],
+  "description": "Lets the player sleep in a vehicle during story mode.",
+  "url": "https://github.com/crussong/four-wheel-motel",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/crussong/four-wheel-motel"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

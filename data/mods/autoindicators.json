@@ -1,0 +1,40 @@
+{
+  "id": "autoindicators",
+  "name": "AutoIndicators",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LoronsoDev",
+      "url": "https://github.com/LoronsoDev"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "signals"
+  ],
+  "description": "Uses the GPS route to trigger turn signals. The repository also includes RadioVolume.",
+  "url": "https://github.com/LoronsoDev/gta6-vise-mods",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/LoronsoDev/gta6-vise-mods"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

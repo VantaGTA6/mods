@@ -1,0 +1,40 @@
+{
+  "id": "ragdoll-on-demand",
+  "name": "Ragdoll On Demand",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "movement"
+  ],
+  "description": "Trigger ragdoll physics manually while on foot.",
+  "url": "https://github.com/viper-mods/mod-ragdoll-on-demand",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-ragdoll-on-demand"
+  ],
+  "related_mods": [
+    "agiis-euphoria",
+    "groove-anywhere"
+  ]
+}

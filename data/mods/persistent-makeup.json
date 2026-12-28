@@ -1,0 +1,40 @@
+{
+  "id": "persistent-makeup",
+  "name": "Persistent Makeup",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "cosmetics"
+  ],
+  "description": "Keeps character makeup applied across changes.",
+  "url": "https://github.com/Vausito/persistent-makeup",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Vausito/persistent-makeup"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

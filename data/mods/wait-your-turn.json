@@ -1,0 +1,40 @@
+{
+  "id": "wait-your-turn",
+  "name": "Wait Your Turn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dydrmr",
+      "url": "https://github.com/dydrmr"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Changes how drivers queue behind the player.",
+  "url": "https://github.com/dydrmr/WaitYourTurn",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dydrmr/WaitYourTurn"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

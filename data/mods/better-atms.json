@@ -1,0 +1,40 @@
+{
+  "id": "better-atms",
+  "name": "Better ATMs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "clock-worked",
+      "url": "https://github.com/clock-worked"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking"
+  ],
+  "description": "Enter precise amounts at cash machines.",
+  "url": "https://github.com/clock-worked/better-atms",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/clock-worked/better-atms"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

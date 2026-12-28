@@ -1,0 +1,40 @@
+{
+  "id": "gta-iv-engine-control",
+  "name": "GTA IV Engine Control",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MIKI785",
+      "url": "https://github.com/MIKI785"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "engine"
+  ],
+  "description": "Changes engine controls to follow GTA IV conventions.",
+  "url": "https://github.com/MIKI785/gtaiv-engine-control",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/MIKI785/gtaiv-engine-control"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

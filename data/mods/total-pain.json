@@ -1,0 +1,40 @@
+{
+  "id": "total-pain",
+  "name": "Total Pain",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "realityoverlaystudio",
+      "url": "https://github.com/realityoverlaystudio"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "movement"
+  ],
+  "description": "Adds dives and combat rolls to on-foot movement.",
+  "url": "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD"
+  ],
+  "related_mods": [
+    "agiis-euphoria",
+    "groove-anywhere"
+  ]
+}

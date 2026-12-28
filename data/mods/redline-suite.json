@@ -1,0 +1,40 @@
+{
+  "id": "redline-suite",
+  "name": "Redline Suite",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ywsav",
+      "url": "https://github.com/ywsav"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Combines engine audio changes with turbo and exhaust effects.",
+  "url": "https://github.com/ywsav/redline-suite",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ywsav/redline-suite"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

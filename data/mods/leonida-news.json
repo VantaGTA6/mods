@@ -1,0 +1,40 @@
+{
+  "id": "leonida-news",
+  "name": "Leonida News",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Audacity6L",
+      "url": "https://github.com/Audacity6L"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "news"
+  ],
+  "description": "Turns police pursuits and shootouts into local news stories.",
+  "url": "https://github.com/Audacity6L/Leonida-News",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Audacity6L/Leonida-News"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

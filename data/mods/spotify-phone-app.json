@@ -1,0 +1,40 @@
+{
+  "id": "spotify-phone-app",
+  "name": "Spotify Phone App",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LimPack1",
+      "url": "https://github.com/LimPack1"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "phone"
+  ],
+  "description": "Access Spotify through the character's phone.",
+  "url": "https://github.com/LimPack1/Spotify-app-mod-GTVI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/LimPack1/Spotify-app-mod-GTVI"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

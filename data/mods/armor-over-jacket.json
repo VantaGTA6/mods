@@ -1,0 +1,40 @@
+{
+  "id": "armor-over-jacket",
+  "name": "Armor Over Jacket",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kAly-59",
+      "url": "https://github.com/kAly-59"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Keeps jackets visible when equipping body armor.",
+  "url": "https://github.com/kAly-59/armor-over-jacket",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/kAly-59/armor-over-jacket"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

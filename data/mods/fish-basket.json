@@ -1,0 +1,40 @@
+{
+  "id": "fish-basket",
+  "name": "Fish Basket",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Patasnijak",
+      "url": "https://github.com/Patasnijak"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "fishing"
+  ],
+  "description": "Grill or sell the fish you catch.",
+  "url": "https://github.com/Patasnijak/fish-basket",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Patasnijak/fish-basket"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

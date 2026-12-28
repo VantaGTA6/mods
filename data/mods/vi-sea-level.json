@@ -1,0 +1,40 @@
+{
+  "id": "vi-sea-level",
+  "name": "VI Sea Level",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "IkBrian",
+      "url": "https://github.com/IkBrian"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "water"
+  ],
+  "description": "Changes the ocean level around Leonida.",
+  "url": "https://github.com/IkBrian/VI-SeaLevel",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/IkBrian/VI-SeaLevel"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

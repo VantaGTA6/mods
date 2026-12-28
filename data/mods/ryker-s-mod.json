@@ -1,0 +1,40 @@
+{
+  "id": "ryker-s-mod",
+  "name": "Ryker's Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rykerrrrr",
+      "url": "https://github.com/rykerrrrr"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sandbox"
+  ],
+  "description": "An experimental sandbox for GTA VI.",
+  "url": "https://github.com/rykerrrrr/rykers-mod",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/rykerrrrr/rykers-mod"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

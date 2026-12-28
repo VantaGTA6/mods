@@ -1,0 +1,40 @@
+{
+  "id": "smart-trunk",
+  "name": "Smart Trunk",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jnsdias",
+      "url": "https://github.com/jnsdias"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Organizes loot bags in vehicle trunks.",
+  "url": "https://github.com/jnsdias/smart-trunk",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/jnsdias/smart-trunk"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

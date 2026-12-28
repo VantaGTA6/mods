@@ -1,0 +1,40 @@
+{
+  "id": "more-saved-outfits-and-rename",
+  "name": "More Saved Outfits and Rename",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Expands outfit storage and lets players rename saved looks.",
+  "url": "https://github.com/Vausito/more-saved-outfits-and-rename",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Vausito/more-saved-outfits-and-rename"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

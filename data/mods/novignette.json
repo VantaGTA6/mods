@@ -1,0 +1,40 @@
+{
+  "id": "novignette",
+  "name": "NoVignette",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sebastttt",
+      "url": "https://github.com/sebastttt"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "camera"
+  ],
+  "description": "Removes the radial darkening around the edges of the image.",
+  "url": "https://github.com/sebastttt/NoVignette",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sebastttt/NoVignette"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

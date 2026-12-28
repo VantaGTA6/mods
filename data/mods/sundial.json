@@ -1,0 +1,40 @@
+{
+  "id": "sundial",
+  "name": "Sundial",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JGtm",
+      "url": "https://github.com/JGtm"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "time"
+  ],
+  "description": "Slows the passage of time around sunset.",
+  "url": "https://github.com/JGtm/Sundial",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/JGtm/Sundial"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

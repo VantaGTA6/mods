@@ -1,0 +1,40 @@
+{
+  "id": "chaos-vi",
+  "name": "Chaos VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ghostdudes",
+      "url": "https://github.com/Ghostdudes"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Lets Twitch and TikTok viewers vote on chaos events.",
+  "url": "https://github.com/Ghostdudes/Chaos-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Ghostdudes/Chaos-VI"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

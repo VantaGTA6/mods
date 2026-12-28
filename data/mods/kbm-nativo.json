@@ -1,0 +1,40 @@
+{
+  "id": "kbm-nativo",
+  "name": "KBM Nativo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Raavve",
+      "url": "https://github.com/Raavve"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "input"
+  ],
+  "description": "Adds keyboard and mouse support.",
+  "url": "https://github.com/Raavve/KBM-Nativo",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "HLSL"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Raavve/KBM-Nativo"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

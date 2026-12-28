@@ -1,0 +1,40 @@
+{
+  "id": "extended-trunk-outfits",
+  "name": "Extended Trunk Outfits",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Raises the number of outfits available from the trunk beyond five.",
+  "url": "https://github.com/Vausito/extended-trunk-outfits",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Vausito/extended-trunk-outfits"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "shelllifevi",
+  "name": "ShellLifeVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "V4XI5",
+      "url": "https://github.com/V4XI5"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "effects"
+  ],
+  "description": "Keeps ejected shell casings in the scene for two minutes.",
+  "url": "https://github.com/V4XI5/ShellLifeVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/V4XI5/ShellLifeVI"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

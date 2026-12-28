@@ -1,0 +1,40 @@
+{
+  "id": "victory-teleport-map",
+  "name": "VIctory Teleport Map",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "demoz53",
+      "url": "https://github.com/demoz53"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "teleport"
+  ],
+  "description": "Click a map location to teleport there on VIctory.",
+  "url": "https://github.com/demoz53/victory-teleport-map",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/demoz53/victory-teleport-map"
+  ],
+  "related_mods": [
+    "home-sweet-home",
+    "imz-map-editor"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bloodline-vi",
+  "name": "Bloodline VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VERSACHIinc",
+      "url": "https://github.com/VERSACHIinc"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "effects"
+  ],
+  "description": "Changes blood effects for more realistic combat visuals.",
+  "url": "https://github.com/VERSACHIinc/Bloodline-VI",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/VERSACHIinc/Bloodline-VI"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

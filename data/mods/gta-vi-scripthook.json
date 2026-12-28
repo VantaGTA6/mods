@@ -1,0 +1,40 @@
+{
+  "id": "gta-vi-scripthook",
+  "name": "GTA VI ScriptHook",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "larpingvibecoder",
+      "url": "https://github.com/larpingvibecoder"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "sdk"
+  ],
+  "description": "Provides a plugin SDK for C, C++ and Rust alongside a trainer.",
+  "url": "https://github.com/larpingvibecoder/gta-vi-scripthook",
+  "license": "Apache-2.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/larpingvibecoder/gta-vi-scripthook"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

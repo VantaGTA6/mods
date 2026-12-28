@@ -1,0 +1,40 @@
+{
+  "id": "better-shopping",
+  "name": "Better Shopping",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "clock-worked",
+      "url": "https://github.com/clock-worked"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "shopping"
+  ],
+  "description": "Identifies clothes the player already owns while shopping.",
+  "url": "https://github.com/clock-worked/better-shopping",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/clock-worked/better-shopping"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

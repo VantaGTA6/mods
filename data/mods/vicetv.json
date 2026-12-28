@@ -1,0 +1,40 @@
+{
+  "id": "vicetv",
+  "name": "ViceTV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xolde50-spec",
+      "url": "https://github.com/xolde50-spec"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Access YouTube and Twitch inside GTA VI.",
+  "url": "https://github.com/xolde50-spec/ViceTV",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/xolde50-spec/ViceTV"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

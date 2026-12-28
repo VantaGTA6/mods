@@ -1,0 +1,40 @@
+{
+  "id": "vi-radio-apple-music",
+  "name": "VI Radio Apple Music",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Emerydomic",
+      "url": "https://github.com/Emerydomic"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Connects Apple Music to the in-game radio.",
+  "url": "https://github.com/Emerydomic/VI-Radio-Apple-Music",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Emerydomic/VI-Radio-Apple-Music"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

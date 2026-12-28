@@ -1,0 +1,40 @@
+{
+  "id": "vicetune",
+  "name": "ViceTune",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joao-Pedro-Checco",
+      "url": "https://github.com/Joao-Pedro-Checco"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Adds a customizable in-game music player.",
+  "url": "https://github.com/Joao-Pedro-Checco/vicetune",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Joao-Pedro-Checco/vicetune"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

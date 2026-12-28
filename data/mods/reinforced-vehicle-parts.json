@@ -1,0 +1,40 @@
+{
+  "id": "reinforced-vehicle-parts",
+  "name": "Reinforced Vehicle Parts",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "maltyjava",
+      "url": "https://github.com/maltyjava"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "durability"
+  ],
+  "description": "Adds a durability shop tab with reinforced panels, bumpers and chassis.",
+  "url": "https://github.com/maltyjava/VI-Reinforced-Vehicle-Parts",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/maltyjava/VI-Reinforced-Vehicle-Parts"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

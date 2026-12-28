@@ -1,0 +1,40 @@
+{
+  "id": "tidal-phone",
+  "name": "TIDAL Phone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Chrs2324",
+      "url": "https://github.com/Chrs2324"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "phone"
+  ],
+  "description": "Adds an unofficial TIDAL app to the phone.",
+  "url": "https://github.com/Chrs2324/tidal-phone",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Chrs2324/tidal-phone"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "gta-vi-rpc",
+  "name": "GTA VI RPC",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "c4k3ss",
+      "url": "https://github.com/c4k3ss"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord"
+  ],
+  "description": "Shows the player's current area in Discord Rich Presence.",
+  "url": "https://github.com/c4k3ss/GTA-VI-RPC",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/c4k3ss/GTA-VI-RPC"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

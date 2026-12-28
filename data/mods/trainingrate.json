@@ -1,0 +1,40 @@
+{
+  "id": "trainingrate",
+  "name": "TrainingRate",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "huanyu-QAQ",
+      "url": "https://github.com/huanyu-QAQ"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "skills"
+  ],
+  "description": "Adjusts progression rates for strength, cardio and focus.",
+  "url": "https://github.com/huanyu-QAQ/TrainingRate",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/huanyu-QAQ/TrainingRate"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

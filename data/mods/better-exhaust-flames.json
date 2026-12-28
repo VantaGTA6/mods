@@ -1,0 +1,40 @@
+{
+  "id": "better-exhaust-flames",
+  "name": "Better Exhaust Flames",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dtrack2",
+      "url": "https://github.com/dtrack2"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "exhaust"
+  ],
+  "description": "Reworks flames from vehicle exhausts.",
+  "url": "https://github.com/dtrack2/better-exhaust-flames",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dtrack2/better-exhaust-flames"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

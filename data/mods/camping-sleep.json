@@ -1,0 +1,40 @@
+{
+  "id": "camping-sleep",
+  "name": "Camping Sleep",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "6Yolo6",
+      "url": "https://github.com/6Yolo6"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "camping"
+  ],
+  "description": "Lets players sleep while camping.",
+  "url": "https://github.com/6Yolo6/camping-sleep",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/6Yolo6/camping-sleep"
+  ],
+  "related_mods": [
+    "dead-city",
+    "grand-theft-oxygen"
+  ]
+}

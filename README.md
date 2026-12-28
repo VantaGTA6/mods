@@ -12,7 +12,7 @@ An English-language, source-linked catalog of GTA VI community projects. Browse 
 
 ## Scope
 
-The 28 December 2026 catalog includes 159 projects across 15 categories. It covers 136 mods, 17 tools, five frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
+The 28 December 2026 catalog includes 323 projects across 15 categories. It covers 282 mods, 25 tools, 15 frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
 
 We checked that newly listed repositories were public, nonempty and accessible under the expected project identity. A working link does not establish compatibility, download availability or security. The language refers to the primary repository language where reported by GitHub. Version observations without release dates are undated tags. Check the upstream license and third-party notices before reusing code.
 

@@ -1,0 +1,40 @@
+{
+  "id": "honor-editor",
+  "name": "Honor Editor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "noburuboer",
+      "url": "https://github.com/noburuboer"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "reputation"
+  ],
+  "description": "Pick criminal profiles for Jason and Lucia.",
+  "url": "https://github.com/noburuboer/gta6-honor-editor",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/noburuboer/gta6-honor-editor"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

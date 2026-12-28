@@ -1,0 +1,40 @@
+{
+  "id": "vicerpf-modloader",
+  "name": "vicerpf Modloader",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "0x000NULL",
+      "url": "https://github.com/0x000NULL"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "archives"
+  ],
+  "description": "Loads modifications through rebuilt game archives.",
+  "url": "https://github.com/0x000NULL/vicerpf-modloader",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/0x000NULL/vicerpf-modloader"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

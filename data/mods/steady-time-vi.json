@@ -1,0 +1,40 @@
+{
+  "id": "steady-time-vi",
+  "name": "Steady Time VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dydrmr",
+      "url": "https://github.com/dydrmr"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "time"
+  ],
+  "description": "Regulates the speed of the in-game clock.",
+  "url": "https://github.com/dydrmr/steady-time-vi",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dydrmr/steady-time-vi"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

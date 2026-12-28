@@ -1,0 +1,40 @@
+{
+  "id": "keystone",
+  "name": "Keystone",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "dazacode",
+      "url": "https://github.com/dazacode"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "loader"
+  ],
+  "description": "Provides a loading layer for GTA VI mods.",
+  "url": "https://github.com/dazacode/keystone",
+  "license": "Apache-2.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/dazacode/keystone"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

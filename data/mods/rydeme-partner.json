@@ -1,0 +1,40 @@
+{
+  "id": "rydeme-partner",
+  "name": "RydeME Partner",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "diskondire",
+      "url": "https://github.com/diskondire"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "taxi"
+  ],
+  "description": "Build a driving career taking fares from passengers.",
+  "url": "https://github.com/diskondire/RydeME-Partner",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/diskondire/RydeME-Partner"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

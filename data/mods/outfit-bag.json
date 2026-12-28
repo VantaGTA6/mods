@@ -1,0 +1,40 @@
+{
+  "id": "outfit-bag",
+  "name": "Outfit Bag",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "1FalseMemory",
+      "url": "https://github.com/1FalseMemory"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Carry three complete looks in a bag and change outfits and hair away from home.",
+  "url": "https://github.com/1FalseMemory/Outfit-Bag",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/1FalseMemory/Outfit-Bag"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

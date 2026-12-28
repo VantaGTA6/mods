@@ -1,0 +1,40 @@
+{
+  "id": "deezer-radio",
+  "name": "Deezer Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Johan0o0",
+      "url": "https://github.com/Johan0o0"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Puts Deezer on the radio dial as a selectable station.",
+  "url": "https://github.com/Johan0o0/GTA-VI-Deezer-Radio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Johan0o0/GTA-VI-Deezer-Radio"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

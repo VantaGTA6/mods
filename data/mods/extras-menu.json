@@ -1,0 +1,40 @@
+{
+  "id": "extras-menu",
+  "name": "Extras Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "menu"
+  ],
+  "description": "Adds an Extras entry to the single-player interface.",
+  "url": "https://github.com/Vausito/extras-menu",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Vausito/extras-menu"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "impulse-triggers-vi",
+  "name": "Impulse Triggers VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "okone1995",
+      "url": "https://github.com/okone1995"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "controller"
+  ],
+  "description": "Adds feedback to Xbox controller triggers.",
+  "url": "https://github.com/okone1995/ImpulseTriggersVI",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/okone1995/ImpulseTriggersVI"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

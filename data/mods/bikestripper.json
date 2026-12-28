@@ -1,0 +1,40 @@
+{
+  "id": "bikestripper",
+  "name": "BikeStripper",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "admmurph",
+      "url": "https://github.com/admmurph"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "bikes"
+  ],
+  "description": "Adds motorcycle customization options for mirrors and license plates.",
+  "url": "https://github.com/admmurph/BikeStripper",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/admmurph/BikeStripper"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

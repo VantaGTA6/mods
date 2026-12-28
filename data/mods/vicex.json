@@ -1,0 +1,40 @@
+{
+  "id": "vicex",
+  "name": "ViceX",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DracoZs",
+      "url": "https://github.com/DracoZs"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Offers a multilingual story mode trainer for PC.",
+  "url": "https://github.com/DracoZs/ViceX",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/DracoZs/ViceX"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

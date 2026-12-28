@@ -1,0 +1,40 @@
+{
+  "id": "surfnida",
+  "name": "Surfnida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xuzxultue",
+      "url": "https://github.com/xuzxultue"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sports"
+  ],
+  "description": "Adds surfing to Leonida's coastal activities.",
+  "url": "https://github.com/xuzxultue/Surfnida",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/xuzxultue/Surfnida"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "couch-co-op",
+  "name": "Couch Co-op",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Lets two people share one screen in local co-op.",
+  "url": "https://github.com/viper-mods/mod-couch-coop",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/mod-couch-coop"
+  ],
+  "related_mods": [
+    "4-players-co-op",
+    "kerosene-multiplayer"
+  ]
+}

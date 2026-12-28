@@ -1,0 +1,40 @@
+{
+  "id": "honest-races",
+  "name": "Honest Races",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "utachiwana",
+      "url": "https://github.com/utachiwana"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Removes rubber-banding from races.",
+  "url": "https://github.com/utachiwana/gta6-honest-races",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/utachiwana/gta6-honest-races"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

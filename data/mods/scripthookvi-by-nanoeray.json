@@ -1,0 +1,40 @@
+{
+  "id": "scripthookvi-by-nanoeray",
+  "name": "ScriptHookVI by nanoeray",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "nanoeray",
+      "url": "https://github.com/nanoeray"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "cpp"
+  ],
+  "description": "Exposes a C++ API for darner and larp with a sample trainer.",
+  "url": "https://github.com/nanoeray/ScriptHookVI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/nanoeray/ScriptHookVI"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

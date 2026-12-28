@@ -1,0 +1,40 @@
+{
+  "id": "mtvi",
+  "name": "MTVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MART1NVNNNN",
+      "url": "https://github.com/MART1NVNNNN"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Adds steering, force feedback and gear controls.",
+  "url": "https://github.com/MART1NVNNNN/MTVI",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/MART1NVNNNN/MTVI"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

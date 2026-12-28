@@ -1,0 +1,40 @@
+{
+  "id": "mandy-s-relove",
+  "name": "Mandy's ReLove",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Chaneklaus",
+      "url": "https://github.com/Chaneklaus"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "story"
+  ],
+  "description": "Puts Mandy in Lucia's role during story mode.",
+  "url": "https://github.com/Chaneklaus/Mandys-ReLove",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Chaneklaus/Mandys-ReLove"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

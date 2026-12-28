@@ -1,0 +1,41 @@
+{
+  "id": "netease-radio",
+  "name": "NetEase Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VideoStarVox",
+      "url": "https://github.com/VideoStarVox"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Brings NetEase music to the in-game radio.",
+  "url": "https://github.com/VideoStarVox/gtavi-netease-radio",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/VideoStarVox/gtavi-netease-radio"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

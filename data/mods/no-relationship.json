@@ -1,0 +1,40 @@
+{
+  "id": "no-relationship",
+  "name": "No Relationship",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "noburuboer",
+      "url": "https://github.com/noburuboer"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "story"
+  ],
+  "description": "Keeps Jason and Lucia at the Hot Together relationship level.",
+  "url": "https://github.com/noburuboer/gta6-no-relationship",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/noburuboer/gta6-no-relationship"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

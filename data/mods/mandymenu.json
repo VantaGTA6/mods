@@ -1,0 +1,40 @@
+{
+  "id": "mandymenu",
+  "name": "MandyMenu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tsuremen2",
+      "url": "https://github.com/tsuremen2"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Adds an in-game menu for the Xbox Series build.",
+  "url": "https://github.com/tsuremen2/MandyMenu",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/tsuremen2/MandyMenu"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

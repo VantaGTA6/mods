@@ -1,0 +1,40 @@
+{
+  "id": "auto-jacket-restore",
+  "name": "Auto Jacket Restore",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kAly-59",
+      "url": "https://github.com/kAly-59"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Automatically puts the player's jacket back on.",
+  "url": "https://github.com/kAly-59/auto-jacket-restore",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/kAly-59/auto-jacket-restore"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

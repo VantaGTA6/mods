@@ -1,0 +1,40 @@
+{
+  "id": "endless-beatdown",
+  "name": "Endless Beatdown",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sejobeciragic16-creator",
+      "url": "https://github.com/sejobeciragic16-creator"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "melee"
+  ],
+  "description": "Extends hand-to-hand fights in GTA VI.",
+  "url": "https://github.com/sejobeciragic16-creator/EndlessBeatdown",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sejobeciragic16-creator/EndlessBeatdown"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

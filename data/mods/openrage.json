@@ -1,0 +1,40 @@
+{
+  "id": "openrage",
+  "name": "openRAGE",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Two-Play",
+      "url": "https://github.com/Two-Play"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "assets"
+  ],
+  "description": "Explore RAGE assets on Windows, Linux and macOS.",
+  "url": "https://github.com/Two-Play/openRAGE",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Two-Play/openRAGE"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

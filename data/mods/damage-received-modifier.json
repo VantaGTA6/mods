@@ -1,0 +1,40 @@
+{
+  "id": "damage-received-modifier",
+  "name": "Damage Received Modifier",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Senescento",
+      "url": "https://github.com/Senescento"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Adjusts how much damage the player takes.",
+  "url": "https://github.com/Senescento/VI-DamageReceivedModifier",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Senescento/VI-DamageReceivedModifier"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

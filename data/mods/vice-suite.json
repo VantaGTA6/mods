@@ -1,0 +1,40 @@
+{
+  "id": "vice-suite",
+  "name": "Vice Suite",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "voidgrain",
+      "url": "https://github.com/voidgrain"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "ps5"
+  ],
+  "description": "Provides a story mode trainer for PS5.",
+  "url": "https://github.com/voidgrain/vice-suite",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/voidgrain/vice-suite"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

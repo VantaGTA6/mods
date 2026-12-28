@@ -1,0 +1,40 @@
+{
+  "id": "one-world",
+  "name": "One World",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AwesomeClan",
+      "url": "https://github.com/AwesomeClan"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Offers two-player sessions on larp.",
+  "url": "https://github.com/AwesomeClan/one-world",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/AwesomeClan/one-world"
+  ],
+  "related_mods": [
+    "4-players-co-op",
+    "kerosene-multiplayer"
+  ]
+}

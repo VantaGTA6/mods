@@ -1,0 +1,40 @@
+{
+  "id": "m0-mod-menu",
+  "name": "M0 Mod Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AntiDajjal",
+      "url": "https://github.com/AntiDajjal"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Groups trainer options in a single mod menu.",
+  "url": "https://github.com/AntiDajjal/m0-mod-menu",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/AntiDajjal/m0-mod-menu"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

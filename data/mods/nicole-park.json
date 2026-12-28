@@ -1,0 +1,40 @@
+{
+  "id": "nicole-park",
+  "name": "Nicole Park",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "inerthel-agi",
+      "url": "https://github.com/inerthel-agi"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "story"
+  ],
+  "description": "Replaces Lucia with Nicole Park in story mode.",
+  "url": "https://github.com/inerthel-agi/nicole-park",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/inerthel-agi/nicole-park"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

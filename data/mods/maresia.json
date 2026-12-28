@@ -1,0 +1,41 @@
+{
+  "id": "maresia",
+  "name": "Maresia",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sadvoq",
+      "url": "https://github.com/sadvoq"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "linux"
+  ],
+  "description": "Offers a story mode menu on Linux through PengVIn.",
+  "url": "https://github.com/sadvoq/maresia",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sadvoq/maresia"
+  ],
+  "related_mods": [
+    "gta6trainer",
+    "kerosene"
+  ]
+}

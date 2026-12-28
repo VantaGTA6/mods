@@ -1,0 +1,40 @@
+{
+  "id": "eatme",
+  "name": "EatMe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "food"
+  ],
+  "description": "Order food by phone and keep deliveries in the fridge.",
+  "url": "https://github.com/Vausito/eatme",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Vausito/eatme"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

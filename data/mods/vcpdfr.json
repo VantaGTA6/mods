@@ -1,0 +1,40 @@
+{
+  "id": "vcpdfr",
+  "name": "VCPDFR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TheLinuxChoiceee",
+      "url": "https://github.com/TheLinuxChoiceee"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Lets the player go on police duty in story mode.",
+  "url": "https://github.com/TheLinuxChoiceee/VCPDFR",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/TheLinuxChoiceee/VCPDFR"
+  ],
+  "related_mods": [
+    "florinida-fr",
+    "helpme"
+  ]
+}

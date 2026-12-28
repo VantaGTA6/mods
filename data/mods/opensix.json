@@ -1,0 +1,40 @@
+{
+  "id": "opensix",
+  "name": "OpenSix",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "mybugga",
+      "url": "https://github.com/mybugga"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "modding"
+  ],
+  "description": "Browse assets and manage mods across several RAGE games.",
+  "url": "https://github.com/mybugga/OpenSix",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/mybugga/OpenSix"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

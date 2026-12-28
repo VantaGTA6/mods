@@ -1,0 +1,41 @@
+{
+  "id": "nosee-ink",
+  "name": "Nosee Ink",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NoseeMods",
+      "url": "https://github.com/NoseeMods"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "tattoos"
+  ],
+  "description": "Adds tattoo studio options for character customization.",
+  "url": "https://github.com/NoseeMods/nosee-ink",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/NoseeMods/nosee-ink"
+  ],
+  "related_mods": [
+    "clean-shaven-jason",
+    "extended-shops"
+  ]
+}

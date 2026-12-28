@@ -1,0 +1,40 @@
+{
+  "id": "vicelan",
+  "name": "ViceLan",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CeDiBuG",
+      "url": "https://github.com/CeDiBuG"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "lan"
+  ],
+  "description": "Connects players on a local network.",
+  "url": "https://github.com/CeDiBuG/ViceLan",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/CeDiBuG/ViceLan"
+  ],
+  "related_mods": [
+    "4-players-co-op",
+    "kerosene-multiplayer"
+  ]
+}

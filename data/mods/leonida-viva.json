@@ -1,0 +1,40 @@
+{
+  "id": "leonida-viva",
+  "name": "Leonida Viva",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "XAndromedaXR",
+      "url": "https://github.com/XAndromedaXR"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Adds extreme weather including tornadoes and hurricanes.",
+  "url": "https://github.com/XAndromedaXR/leonida-viva",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/XAndromedaXR/leonida-viva"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

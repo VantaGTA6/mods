@@ -1,0 +1,40 @@
+{
+  "id": "vicewide",
+  "name": "ViceWide",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HukeGIT",
+      "url": "https://github.com/HukeGIT"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "ultrawide"
+  ],
+  "description": "Adjusts camera framing for ultrawide displays.",
+  "url": "https://github.com/HukeGIT/ViceWide",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/HukeGIT/ViceWide"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "viper",
+  "name": "VIper",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "viper-community",
+      "url": "https://github.com/viper-community"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "loader"
+  ],
+  "description": "Provides a loader for PC mods.",
+  "url": "https://github.com/viper-community/viper",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-community/viper"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

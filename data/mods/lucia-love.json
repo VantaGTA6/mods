@@ -1,0 +1,40 @@
+{
+  "id": "lucia-love",
+  "name": "Lucia Love",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Shivarobin",
+      "url": "https://github.com/Shivarobin"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dating"
+  ],
+  "description": "Adds NPC dating to story mode.",
+  "url": "https://github.com/Shivarobin/lucia-love",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Shivarobin/lucia-love"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

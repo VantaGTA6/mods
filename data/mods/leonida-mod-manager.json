@@ -1,0 +1,40 @@
+{
+  "id": "leonida-mod-manager",
+  "name": "Leonida Mod Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "krystiansatlawa-debug",
+      "url": "https://github.com/krystiansatlawa-debug"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager"
+  ],
+  "description": "Offers a Polish-language mod manager for VODKA.",
+  "url": "https://github.com/krystiansatlawa-debug/Leonida-Mod-Manager",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/krystiansatlawa-debug/Leonida-Mod-Manager"
+  ],
+  "related_mods": [
+    "astra-xo",
+    "aviary"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "extended-radio",
+  "name": "Extended Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "0xavion",
+      "url": "https://github.com/0xavion"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Adds a custom station to the radio lineup.",
+  "url": "https://github.com/0xavion/extended-radio",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/0xavion/extended-radio"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

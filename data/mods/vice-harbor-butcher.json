@@ -1,0 +1,40 @@
+{
+  "id": "vice-harbor-butcher",
+  "name": "Vice Harbor Butcher",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sumo1433",
+      "url": "https://github.com/Sumo1433"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "story"
+  ],
+  "description": "Adds a crime storyline inspired by Dexter.",
+  "url": "https://github.com/Sumo1433/vice-harbor-butcher",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Sumo1433/vice-harbor-butcher"
+  ],
+  "related_mods": [
+    "bank-heist-mod",
+    "deep-pockets"
+  ]
+}

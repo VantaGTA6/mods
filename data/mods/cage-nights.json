@@ -1,0 +1,40 @@
+{
+  "id": "cage-nights",
+  "name": "Cage Nights",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SilentProvider244",
+      "url": "https://github.com/SilentProvider244"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "fighting"
+  ],
+  "description": "Enter underground cage fights on PengVIn.",
+  "url": "https://github.com/SilentProvider244/cage-nights",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/SilentProvider244/cage-nights"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

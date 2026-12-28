@@ -1,0 +1,40 @@
+{
+  "id": "vodka-radio-mod",
+  "name": "VODKA Radio Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pwndr",
+      "url": "https://github.com/pwndr"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Adds a custom radio station for local tracks.",
+  "url": "https://github.com/pwndr/VODKA-Radio-Mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/pwndr/VODKA-Radio-Mod"
+  ],
+  "related_mods": [
+    "auxvi",
+    "custom-radio"
+  ]
+}

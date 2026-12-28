@@ -1,0 +1,40 @@
+{
+  "id": "real-miami-signage",
+  "name": "Real Miami Signage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZBGC",
+      "url": "https://github.com/ZBGC"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "signs"
+  ],
+  "description": "Replaces world signage with Miami-inspired designs.",
+  "url": "https://github.com/ZBGC/Real-Miami-Signage",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ZBGC/Real-Miami-Signage"
+  ],
+  "related_mods": [
+    "home-sweet-home",
+    "imz-map-editor"
+  ]
+}

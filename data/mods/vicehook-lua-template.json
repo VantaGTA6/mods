@@ -1,0 +1,40 @@
+{
+  "id": "vicehook-lua-template",
+  "name": "ViceHook Lua Template",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "0x000NULL",
+      "url": "https://github.com/0x000NULL"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "lua"
+  ],
+  "description": "Provides a starting point for ViceMenu scripts on ViceHook.",
+  "url": "https://github.com/0x000NULL/vicehook-lua-template",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/0x000NULL/vicehook-lua-template"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}

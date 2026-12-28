@@ -1,0 +1,40 @@
+{
+  "id": "coil-fsd",
+  "name": "Coil FSD",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sephirods",
+      "url": "https://github.com/sephirods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Adds automated driving as a standalone mod.",
+  "url": "https://github.com/sephirods/coil-fsd",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/sephirods/coil-fsd"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

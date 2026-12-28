@@ -1,0 +1,40 @@
+{
+  "id": "twelve-o-clock",
+  "name": "Twelve O'Clock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ywsav",
+      "url": "https://github.com/ywsav"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "bikes"
+  ],
+  "description": "Control slow motorcycle wheelies up to a vertical position.",
+  "url": "https://github.com/ywsav/twelve-oclock",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ywsav/twelve-oclock"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

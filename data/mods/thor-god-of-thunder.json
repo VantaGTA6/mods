@@ -1,0 +1,40 @@
+{
+  "id": "thor-god-of-thunder",
+  "name": "Thor God of Thunder",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mikeydv0",
+      "url": "https://github.com/mikeydv0"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "powers"
+  ],
+  "description": "Brings thunder-themed abilities to GTA VI.",
+  "url": "https://github.com/mikeydv0/thor-god-of-thunder",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/mikeydv0/thor-god-of-thunder"
+  ],
+  "related_mods": [
+    "dragon-mode",
+    "sandevistan-gta6"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vicehud-native",
+  "name": "ViceHUD Native",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "a872617",
+      "url": "https://github.com/a872617"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "hud"
+  ],
+  "description": "Adjusts the subtitle display on PS5.",
+  "url": "https://github.com/a872617/ViceHUD-Native",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/a872617/ViceHUD-Native"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

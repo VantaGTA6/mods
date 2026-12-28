@@ -1,0 +1,40 @@
+{
+  "id": "vi-snow",
+  "name": "VI Snow",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "IkBrian",
+      "url": "https://github.com/IkBrian"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Enables the built-in snow effects with a shortcut.",
+  "url": "https://github.com/IkBrian/VI-Snow",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/IkBrian/VI-Snow"
+  ],
+  "related_mods": [
+    "apocalypsehook",
+    "hdr-larp"
+  ]
+}

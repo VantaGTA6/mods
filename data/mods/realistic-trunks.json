@@ -1,0 +1,40 @@
+{
+  "id": "realistic-trunks",
+  "name": "Realistic Trunks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Tokochev23",
+      "url": "https://github.com/Tokochev23"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Changes cargo capacities for 178 vehicles.",
+  "url": "https://github.com/Tokochev23/realistic-trunks",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/Tokochev23/realistic-trunks"
+  ],
+  "related_mods": [
+    "better-driving",
+    "brian-s-boatworks-marina"
+  ]
+}

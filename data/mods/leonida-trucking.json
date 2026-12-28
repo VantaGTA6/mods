@@ -1,0 +1,40 @@
+{
+  "id": "leonida-trucking",
+  "name": "Leonida Trucking",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "freight"
+  ],
+  "description": "Take on freight deliveries as a truck driver.",
+  "url": "https://github.com/viper-mods/leonida-trucking",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/viper-mods/leonida-trucking"
+  ],
+  "related_mods": [
+    "ai-npcs",
+    "another-life"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ml6",
+  "name": "ML6",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "ClumsyPandal1",
+      "url": "https://github.com/ClumsyPandal1"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "ps5"
+  ],
+  "description": "Provides mod management for PS5.",
+  "url": "https://github.com/ClumsyPandal1/ML6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/ClumsyPandal1/ML6"
+  ],
+  "related_mods": [
+    "ifruit-store",
+    "vehicle-forge"
+  ]
+}
