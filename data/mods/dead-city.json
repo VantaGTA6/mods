@@ -1,0 +1,43 @@
+{
+  "id": "dead-city",
+  "name": "Dead City",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Swat",
+      "url": "https://git.gtahub.st/Swat"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "noise",
+    "traffic"
+  ],
+  "description": "Explore deserted streets full of abandoned cars and police barricades. Hordes follow the sound of engines, footsteps and gunfire. The author warns against saving while it is active.",
+  "url": "https://git.gtahub.st/Swat/DeadCity",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://git.gtahub.st/Swat/DeadCity"
+  ],
+  "related_mods": [
+    "leonida-undead",
+    "kerosene"
+  ]
+}

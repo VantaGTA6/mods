@@ -1,0 +1,39 @@
+{
+  "id": "astra-xo",
+  "name": "Astra XO",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "jazzbuzz",
+      "url": "https://github.com/jazzbuzz"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves",
+    "PS5"
+  ],
+  "description": "A PS5 save editor with backup and restore options for character outfits, vehicles and other saved progress.",
+  "url": "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
+    "https://github.com/jazzbuzz/astraxo-gta6-save-editor/releases"
+  ],
+  "related_mods": []
+}

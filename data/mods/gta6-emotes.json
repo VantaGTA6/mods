@@ -1,0 +1,40 @@
+{
+  "id": "gta6-emotes",
+  "name": "GTA 6 Emotes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dreddsy",
+      "url": "https://github.com/dreddsy"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "dance",
+    "poses"
+  ],
+  "description": "A configurable emote selector with a Luau settings file for changing how the wheel works.",
+  "url": "https://github.com/dreddsy/GTA-6-Emotes",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/dreddsy/GTA-6-Emotes"
+  ],
+  "related_mods": [
+    "vi-emotes"
+  ]
+}

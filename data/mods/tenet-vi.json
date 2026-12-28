@@ -1,0 +1,41 @@
+{
+  "id": "tenet-vi",
+  "name": "Tenet-VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Wilnox23",
+      "url": "https://github.com/Wilnox23"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "time",
+    "rewind"
+  ],
+  "description": "Rewind up to fifteen seconds of world activity, look around during playback and resume from a chosen moment.",
+  "url": "https://github.com/Wilnox23/Tenet-VI",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/Wilnox23/Tenet-VI",
+    "https://github.com/Wilnox23/Tenet-VI/releases"
+  ],
+  "related_mods": [
+    "rewindvi"
+  ]
+}

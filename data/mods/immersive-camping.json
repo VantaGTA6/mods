@@ -1,0 +1,42 @@
+{
+  "id": "immersive-camping",
+  "name": "Immersive Camping",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Zlizz3R",
+      "url": "https://github.com/Zlizz3R"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "outdoors",
+    "camping"
+  ],
+  "description": "Pitch camp and deal with local rangers who remember previous encounters. A permit can change how a visit plays out.",
+  "url": "https://github.com/Zlizz3R/Immersive-Camping",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 0.9.0+"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/Zlizz3R/Immersive-Camping"
+  ],
+  "related_mods": [
+    "homestead"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vice-living",
+  "name": "Vice Living",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pictoe",
+      "url": "https://github.com/pictoe"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing",
+    "business"
+  ],
+  "description": "Use the in-game phone to buy property, furnish a home and manage cars and businesses.",
+  "url": "https://github.com/pictoe/vice-living",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/pictoe/vice-living"
+  ],
+  "related_mods": [
+    "homestead",
+    "leonida-account"
+  ]
+}

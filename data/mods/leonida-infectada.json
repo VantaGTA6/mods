@@ -1,0 +1,42 @@
+{
+  "id": "leonida-infectada",
+  "name": "Leonida Infectada",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Buzzacar0",
+      "url": "https://github.com/Buzzacar0"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "open world"
+  ],
+  "description": "An add-on for Buzzacaro Menu that turns open-world encounters into fights against infected crowds.",
+  "url": "https://github.com/Buzzacar0/infeccao",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "Buzzacaro Menu"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/Buzzacar0/infeccao"
+  ],
+  "related_mods": [
+    "leonida-undead"
+  ]
+}

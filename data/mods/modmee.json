@@ -1,0 +1,38 @@
+{
+  "id": "modmee",
+  "name": "Modmee Character Editor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Modmee",
+      "url": "https://github.com/Modmee"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing",
+    "customization"
+  ],
+  "description": "Adjust a character's appearance, tune clothing fit and save complete looks for later.",
+  "url": "https://github.com/Modmee/modmee-character-editor",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/Modmee/modmee-character-editor"
+  ],
+  "related_mods": []
+}

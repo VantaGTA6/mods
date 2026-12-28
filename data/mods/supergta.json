@@ -1,0 +1,41 @@
+{
+  "id": "supergta",
+  "name": "SuperGTA",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "iDannyMZ",
+      "url": "https://github.com/iDannyMZ"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "flight",
+    "strength"
+  ],
+  "description": "A single-player powers menu for flying, using enhanced strength and aiming heat vision.",
+  "url": "https://github.com/iDannyMZ/SuperGTA",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/iDannyMZ/SuperGTA",
+    "https://aviary.at/mods/"
+  ],
+  "related_mods": [
+    "webshooters"
+  ]
+}

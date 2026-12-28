@@ -1,0 +1,40 @@
+{
+  "id": "rewindvi",
+  "name": "RewindVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "thomasScratch",
+      "url": "https://github.com/thomasScratch"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "time",
+    "checkpoints"
+  ],
+  "description": "Freeze the action, slow time and revisit saved positions during sandbox play.",
+  "url": "https://github.com/thomasScratch/RewindVI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/thomasScratch/RewindVI"
+  ],
+  "related_mods": [
+    "tenet-vi"
+  ]
+}

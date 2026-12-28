@@ -1,0 +1,41 @@
+{
+  "id": "lpdfr",
+  "name": "LPDFR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LPDFRMOD",
+      "url": "https://github.com/LPDFRMOD"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol",
+    "roleplay"
+  ],
+  "description": "Patrol Vice City as a police officer in an early test build derived from VCPDFR.",
+  "url": "https://github.com/LPDFRMOD/LPDFR",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/LPDFRMOD/LPDFR",
+    "https://github.com/LPDFRMOD/LPDFR/releases"
+  ],
+  "related_mods": [
+    "florinida-fr"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "enrage-vi",
+  "name": "enRAGE VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "peva3",
+      "url": "https://github.com/peva3"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "NPCs",
+    "rivals"
+  ],
+  "description": "Rival crews remember grudges. Track conflicts from the phone and find gang hideouts across the map.",
+  "url": "https://github.com/peva3/enrage-vi",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/peva3/enrage-vi"
+  ],
+  "related_mods": []
+}

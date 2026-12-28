@@ -1,0 +1,40 @@
+{
+  "id": "vise",
+  "name": "VISE",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "letilav0",
+      "url": "https://github.com/letilav0"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "scripting",
+    "developer tools"
+  ],
+  "description": "A script extender that hosts Luau scripts and native plugins. Developers can reload scripts while working on a mod.",
+  "url": "https://github.com/letilav0/VISE",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++",
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/letilav0/VISE",
+    "https://github.com/letilav0/VISE/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

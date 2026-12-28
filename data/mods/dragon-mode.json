@@ -1,0 +1,38 @@
+{
+  "id": "dragon-mode",
+  "name": "Dragon Mode",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PidgeonLover69",
+      "url": "https://github.com/PidgeonLover69"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "flight",
+    "transformation"
+  ],
+  "description": "Switch to a dragon, take flight and breathe fire. The project distinguishes its code from the separate model file.",
+  "url": "https://github.com/PidgeonLover69/dragon-mode",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/PidgeonLover69/dragon-mode"
+  ],
+  "related_mods": []
+}

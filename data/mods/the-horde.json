@@ -1,0 +1,41 @@
+{
+  "id": "the-horde",
+  "name": "Zombie Leonida · The Horde",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "v3ry",
+      "url": "https://github.com/v3ry"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "fog",
+    "waves"
+  ],
+  "description": "Fog and spatial sound signal waves of increasing intensity. The author reports a simulated host test and a French HUD.",
+  "url": "https://github.com/v3ry/zombie-leonida",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 0.5.2"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/v3ry/zombie-leonida"
+  ],
+  "related_mods": []
+}

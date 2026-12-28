@@ -1,0 +1,42 @@
+{
+  "id": "leonida-undead",
+  "name": "Leonida Undead",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ssyst3mfr",
+      "url": "https://github.com/ssyst3mfr"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "waves",
+    "co-op"
+  ],
+  "description": "Defend a position against successive waves, spend points at the shop and try the mystery box. The author describes solo and direct co-op play.",
+  "url": "https://github.com/ssyst3mfr/leonida-undead",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Solo & co-op",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/ssyst3mfr/leonida-undead"
+  ],
+  "related_mods": [
+    "dead-city",
+    "leonida-infectada"
+  ]
+}

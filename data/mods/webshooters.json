@@ -1,0 +1,40 @@
+{
+  "id": "webshooters",
+  "name": "GTA 6 Webshooters",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dreddsy",
+      "url": "https://github.com/dreddsy"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "swinging",
+    "traversal"
+  ],
+  "description": "Swing between buildings using web lines and anchor points. The project documents how to tune swing movement.",
+  "url": "https://github.com/dreddsy/GTA-6-Webshooters",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/dreddsy/GTA-6-Webshooters"
+  ],
+  "related_mods": [
+    "supergta"
+  ]
+}

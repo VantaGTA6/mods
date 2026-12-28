@@ -1,0 +1,38 @@
+{
+  "id": "leonida-tools",
+  "name": "Leonida Tools",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rdj415",
+      "url": "https://github.com/rdj415"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "vehicles",
+    "controls"
+  ],
+  "description": "A story mode trainer with a dedicated interface for managing the player, vehicles and the surrounding world.",
+  "url": "https://github.com/rdj415/LeonidaTools",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/rdj415/LeonidaTools"
+  ],
+  "related_mods": []
+}

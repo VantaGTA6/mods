@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<meta name="description" content="Browse community mods, tools and frameworks for GTA VI. Compare documented builds, source availability and releases.">
+<title>Vanta Mods · GTA VI catalog</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#browse">Skip to catalog</a>
+<header><div class="wrap bar">
+<a href="./" class="brand"><img src="mark.svg" alt="" width="34" height="34">Vanta Mods</a>
+<span class="game">GTA VI</span>
+<nav><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
+<a href="https://github.com/VantaGTA6/mods">GitHub ↗</a>
+<a class="submit" href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml">+ Submit a mod</a></nav>
+</div></header>
+<main class="wrap" id="browse">
+<noscript>JavaScript is required to browse the catalog. See the project files in <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">the repository</a>.</noscript>
+<section id="tools" aria-label="Catalog controls">
+<div class="toolbar">
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+<input id="q" type="search" aria-label="Search catalog" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label>
+<select id="category" aria-label="Category"></select>
+<button id="toggle" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="17" r="2"/></svg><span>Filters</span></button>
+</div>
+<div id="filters" hidden></div>
+<div id="active" hidden></div>
+</section>
+<div class="panels">
+<section class="panel results" aria-label="Projects">
+<div class="bar listhead"><strong id="count" role="status"></strong>
+<select id="order" aria-label="Sort projects"><option value="name">Name A–Z</option><option value="date">Latest release</option></select></div>
+<div id="list"></div></section>
+<article class="panel" id="detail" tabindex="-1" aria-label="Project details"></article>
+</div>
+</main>
+</body></html>

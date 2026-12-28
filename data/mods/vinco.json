@@ -1,0 +1,39 @@
+{
+  "id": "vinco",
+  "name": "VINCØ",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BattleOnTheRock",
+      "url": "https://github.com/BattleOnTheRock"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "vehicles",
+    "scripting"
+  ],
+  "description": "Combines a story mode menu with a Lua platform. Driving widgets include route guidance and a trip computer.",
+  "url": "https://github.com/BattleOnTheRock/VINCO",
+  "license": "PolyForm Noncommercial 1.0.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VINCØ"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/BattleOnTheRock/VINCO",
+    "https://github.com/BattleOnTheRock/VINCO/releases"
+  ],
+  "related_mods": []
+}

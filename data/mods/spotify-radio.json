@@ -1,0 +1,43 @@
+{
+  "id": "spotify-radio",
+  "name": "GTA VI Spotify Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "c4k3ss",
+      "url": "https://github.com/c4k3ss"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "audio",
+    "vehicles"
+  ],
+  "description": "Puts Spotify playback on the vehicle radio wheel. This entry tracks the stable release, whose license differs from the later release candidate.",
+  "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "Spotify"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/c4k3ss/GTA-VI-Spotify-Radio",
+    "https://github.com/c4k3ss/GTA-VI-Spotify-Radio/releases"
+  ],
+  "related_mods": [
+    "custom-radio"
+  ]
+}

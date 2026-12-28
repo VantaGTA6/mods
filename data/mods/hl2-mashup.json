@@ -1,0 +1,41 @@
+{
+  "id": "hl2-mashup",
+  "name": "Grand Theft Auto VI × Half-Life 2",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "qb9c",
+      "url": "https://github.com/qb9c"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "physics",
+    "movement"
+  ],
+  "description": "A crossover with first-person movement, air strafing and a gravity gun. It requires a separate copy of Half-Life 2.",
+  "url": "https://github.com/qb9c/Grand-Theft-Auto-VI-x-Half-Life-2",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "Half-Life 2"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Demo",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/qb9c/Grand-Theft-Auto-VI-x-Half-Life-2",
+    "https://qb9c.github.io/Grand-Theft-Auto-VI-x-Half-Life-2/"
+  ],
+  "related_mods": []
+}

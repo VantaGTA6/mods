@@ -1,0 +1,39 @@
+{
+  "id": "grand-theft-oxygen",
+  "name": "Grand Theft Oxygen",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gtomod",
+      "url": "https://github.com/gtomod"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "oxygen"
+  ],
+  "description": "Manage breathable air during a zombie outbreak. The project offers several modes, including round-based play.",
+  "url": "https://github.com/gtomod/gtomod",
+  "license": "Custom terms",
+  "source": "Partial",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/gtomod/gtomod",
+    "https://github.com/gtomod/gtomod/blob/main/LICENSE"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "custom-radio",
+  "name": "GTA6 Custom Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kunaiss",
+      "url": "https://github.com/kunaiss"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "audio",
+    "vehicles"
+  ],
+  "description": "Adds a station for a personal music collection, with track selection and playback controls inside the game.",
+  "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
+    "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases"
+  ],
+  "related_mods": [
+    "spotify-radio"
+  ]
+}

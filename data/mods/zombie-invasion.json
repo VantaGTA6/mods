@@ -1,0 +1,41 @@
+{
+  "id": "zombie-invasion",
+  "name": "Zombie Invasion",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "junikka",
+      "url": "https://github.com/junikka"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "police"
+  ],
+  "description": "A small prototype with separate controls for the size of an invasion and the intensity of the police response.",
+  "url": "https://github.com/junikka/zombiegtvi",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 0.3.2"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Prototype",
+  "verification": "Prototype",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/junikka/zombiegtvi",
+    "https://aviary.at/mods/zombie-proto/"
+  ],
+  "related_mods": []
+}

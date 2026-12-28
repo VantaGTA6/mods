@@ -1,0 +1,31 @@
+name: Submit a mod
+description: Suggest a public project or update for editorial review
+title: "[Catalog] "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project and author
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official project URL
+      description: Link the author page or repository. Do not attach binaries or game files.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What does the project do?
+      description: Include release evidence, target build, dependencies, code availability and licensing if known.
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Submission guidelines
+      options:
+        - label: This submission contains no game files, leaks, protection bypasses or multiplayer cheats.
+          required: true

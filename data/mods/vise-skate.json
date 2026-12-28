@@ -1,0 +1,40 @@
+{
+  "id": "vise-skate",
+  "name": "vise-skate",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xdyujx",
+      "url": "https://github.com/xdyujx"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "skateboarding",
+    "movement"
+  ],
+  "description": "Brings skateboarding and rail tricks to Leonida. The setup uses local assets from the player's own copy of Skate 3.",
+  "url": "https://github.com/xdyujx/vise-skate",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "Skate 3"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/xdyujx/vise-skate"
+  ],
+  "related_mods": []
+}

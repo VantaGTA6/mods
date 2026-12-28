@@ -1,0 +1,39 @@
+{
+  "id": "vicehook",
+  "name": "ViceHook",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "0x000NULL",
+      "url": "https://github.com/0x000NULL"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "plugins",
+    "developer tools"
+  ],
+  "description": "Loads native plugins in story mode and supplies a scripting interface for other projects.",
+  "url": "https://github.com/0x000NULL/vicehook",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/0x000NULL/vicehook",
+    "https://github.com/0x000NULL/vicehook/blob/main/CHANGELOG.md"
+  ],
+  "related_mods": []
+}

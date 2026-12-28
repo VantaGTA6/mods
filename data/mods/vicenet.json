@@ -1,0 +1,38 @@
+{
+  "id": "vicenet",
+  "name": "ViceNET",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "trevaun23",
+      "url": "https://github.com/trevaun23"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "NPCs",
+    "dialogue"
+  ],
+  "description": "Talk to characters that remember earlier meetings and can react to what happens nearby. The project uses language models for dialogue.",
+  "url": "https://github.com/trevaun23/ViceNET",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/trevaun23/ViceNET"
+  ],
+  "related_mods": []
+}

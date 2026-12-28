@@ -1,0 +1,38 @@
+{
+  "id": "x3gps",
+  "name": "x3GPS",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Alexr03",
+      "url": "https://github.com/Alexr03"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "navigation",
+    "driving"
+  ],
+  "description": "Adds configurable route guidance and a dedicated navigation menu for driving around Leonida.",
+  "url": "https://github.com/Alexr03/x3GPS",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Standalone"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/Alexr03/x3GPS"
+  ],
+  "related_mods": []
+}

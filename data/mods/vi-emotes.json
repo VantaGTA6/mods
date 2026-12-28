@@ -1,0 +1,41 @@
+{
+  "id": "vi-emotes",
+  "name": "VI Emotes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "skicarver522",
+      "url": "https://github.com/skicarver522"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "dance",
+    "poses"
+  ],
+  "description": "Select dances and poses from a multi-page wheel. A native pose engine applies the animation to the active character.",
+  "url": "https://github.com/skicarver522/VI-Emotes",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/skicarver522/VI-Emotes",
+    "https://github.com/skicarver522/VI-Emotes/releases"
+  ],
+  "related_mods": [
+    "gta6-emotes"
+  ]
+}

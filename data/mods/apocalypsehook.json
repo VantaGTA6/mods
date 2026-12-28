@@ -1,0 +1,38 @@
+{
+  "id": "apocalypsehook",
+  "name": "ApocalypseHook",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "naufalardh",
+      "url": "https://github.com/naufalardh"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "disaster",
+    "fire"
+  ],
+  "description": "Stage an end-of-the-world scenario with spreading street fires and burning trees and buildings in offline story mode.",
+  "url": "https://github.com/naufalardh/apocalypsehook",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/naufalardh/apocalypsehook"
+  ],
+  "related_mods": []
+}

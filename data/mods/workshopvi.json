@@ -1,0 +1,38 @@
+{
+  "id": "workshopvi",
+  "name": "WorkshopVI Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wqwda44",
+      "url": "https://github.com/wqwda44"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "jobs",
+    "streaming"
+  ],
+  "description": "A story mode menu with taxi, paramedic and police jobs alongside optional audience interactions for live streams.",
+  "url": "https://github.com/wqwda44/WorkshopVI-Trainer",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/wqwda44/WorkshopVI-Trainer"
+  ],
+  "related_mods": []
+}

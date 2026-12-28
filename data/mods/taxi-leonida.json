@@ -1,0 +1,38 @@
+{
+  "id": "taxi-leonida",
+  "name": "Taxi Leonida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "v3ry",
+      "url": "https://github.com/v3ry"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "taxi",
+    "jobs"
+  ],
+  "description": "Pick up fares and complete story mode taxi shifts with adjustable mission difficulty.",
+  "url": "https://github.com/v3ry/taxi-leonida",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/v3ry/taxi-leonida"
+  ],
+  "related_mods": []
+}

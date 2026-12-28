@@ -1,0 +1,39 @@
+{
+  "id": "gta6trainer",
+  "name": "GTA VI Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dliedke",
+      "url": "https://github.com/dliedke"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "scripting",
+    "controls"
+  ],
+  "description": "Pairs a single-player control menu with Lua scripting for custom actions on Windows.",
+  "url": "https://github.com/dliedke/gta6trainer",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/dliedke/gta6trainer",
+    "https://github.com/dliedke/gta6trainer/releases"
+  ],
+  "related_mods": []
+}

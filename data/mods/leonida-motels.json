@@ -1,0 +1,39 @@
+{
+  "id": "leonida-motels",
+  "name": "Leonida Motels",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "housing",
+    "interiors"
+  ],
+  "description": "Rent motel rooms, visit the restored Starlet Motel and gain access to rooms previously tied to missions.",
+  "url": "https://github.com/sjackp/leonida-motels",
+  "license": "All rights reserved",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Standalone"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/sjackp/leonida-motels",
+    "https://github.com/sjackp/leonida-motels/blob/main/LICENSE"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vi-mp",
+  "name": "VI:MP",
+  "kind": "Platform",
+  "authors": [
+    {
+      "name": "VI-MP",
+      "url": "https://github.com/VI-MP"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "servers",
+    "co-op"
+  ],
+  "description": "Dedicated servers bring players into a shared world with synchronized vehicles, character actions and Lua resources.",
+  "url": "https://github.com/VI-MP/VI-MP",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Beta",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/VI-MP/VI-MP",
+    "https://github.com/VI-MP/VI-MP/releases/tag/v0.4.0-beta.1"
+  ],
+  "related_mods": []
+}

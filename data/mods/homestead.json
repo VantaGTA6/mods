@@ -1,0 +1,43 @@
+{
+  "id": "homestead",
+  "name": "Homestead",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "seven",
+      "url": "https://git.gtahub.st/seven"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing",
+    "interiors"
+  ],
+  "description": "Buy a home in free roam, arrange furniture and turn a garage into a workshop. The author also documents pets and usable televisions.",
+  "url": "https://git.gtahub.st/seven/homestead",
+  "license": "Custom terms",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Standalone"
+  ],
+  "dependencies": [],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://git.gtahub.st/seven/homestead",
+    "https://git.gtahub.st/seven/homestead/releases",
+    "https://git.gtahub.st/seven/homestead/src/branch/main/LICENSE.md"
+  ],
+  "related_mods": [
+    "vice-living",
+    "leonida-motels"
+  ]
+}

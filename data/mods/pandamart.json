@@ -1,0 +1,41 @@
+{
+  "id": "pandamart",
+  "name": "PandaMart",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Leering",
+      "url": "https://github.com/Leering"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "shopping",
+    "business"
+  ],
+  "description": "A phone storefront for buying properties, vehicles and businesses with story mode funds.",
+  "url": "https://github.com/Leering/PandaMart",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 0.9.8+"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/Leering/PandaMart",
+    "https://aviary.at/mods/"
+  ],
+  "related_mods": []
+}

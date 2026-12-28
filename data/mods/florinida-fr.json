@@ -1,0 +1,41 @@
+{
+  "id": "florinida-fr",
+  "name": "Florinida FR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ItsMK1",
+      "url": "https://github.com/ItsMK1"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol",
+    "dispatch"
+  ],
+  "description": "Run solo patrols with police radio, station settings and records on a mobile data terminal.",
+  "url": "https://github.com/ItsMK1/florinida-fr",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/ItsMK1/florinida-fr",
+    "https://github.com/ItsMK1/florinida-fr/releases"
+  ],
+  "related_mods": [
+    "lpdfr"
+  ]
+}

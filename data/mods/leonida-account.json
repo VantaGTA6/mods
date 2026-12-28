@@ -1,0 +1,42 @@
+{
+  "id": "leonida-account",
+  "name": "Leonida Account",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wnonymoux-rgb",
+      "url": "https://github.com/wnonymoux-rgb"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking",
+    "economy"
+  ],
+  "description": "Manage deposits, withdrawals and wallet balances at bank counters in offline story mode.",
+  "url": "https://github.com/wnonymoux-rgb/leonida-account",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 0.9.8+"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/wnonymoux-rgb/leonida-account"
+  ],
+  "related_mods": [
+    "vice-living"
+  ]
+}

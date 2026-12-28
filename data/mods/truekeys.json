@@ -1,0 +1,39 @@
+{
+  "id": "truekeys",
+  "name": "TrueKeys",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "FiveNine",
+      "url": "https://github.com/FiveNine"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "keyboard",
+    "controls"
+  ],
+  "description": "Maps keyboard and mouse input to game actions and shows matching key prompts on screen.",
+  "url": "https://github.com/FiveNine/truekeys",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/FiveNine/truekeys",
+    "https://aviary.at/mods/"
+  ],
+  "related_mods": []
+}

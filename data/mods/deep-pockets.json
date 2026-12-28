@@ -1,0 +1,39 @@
+{
+  "id": "deep-pockets",
+  "name": "DeepPockets",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tv7",
+      "url": "https://github.com/tv7"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "inventory",
+    "equipment"
+  ],
+  "description": "Inspect clothing, weapons, saved loadouts and collectibles from one inventory screen.",
+  "url": "https://github.com/tv7/DeepPockets",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/tv7/DeepPockets"
+  ],
+  "related_mods": []
+}

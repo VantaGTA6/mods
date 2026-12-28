@@ -1,0 +1,39 @@
+{
+  "id": "xel",
+  "name": "XEL",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "xel-framework",
+      "url": "https://github.com/xel-framework"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "roleplay",
+    "economy"
+  ],
+  "description": "A roleplay framework for server owners. Its modules connect character records, jobs, vehicle ownership and money.",
+  "url": "https://github.com/xel-framework/xel",
+  "license": "LGPL-3.0 + GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/xel-framework/xel",
+    "https://github.com/xel-framework/xel/releases"
+  ],
+  "related_mods": []
+}

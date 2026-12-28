@@ -1,0 +1,43 @@
+{
+  "id": "leonida-outbreak",
+  "name": "Leonida Outbreak",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cmasterzin-art",
+      "url": "https://github.com/cmasterzin-art"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "zombies",
+    "defense"
+  ],
+  "description": "A survival campaign built on Leonida Zombie, with communities to defend and a focus on longer offline sessions.",
+  "url": "https://github.com/cmasterzin-art/Leonida-Outbreak",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 0.9.1",
+    "vise-vfs"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/cmasterzin-art/Leonida-Outbreak"
+  ],
+  "related_mods": [
+    "the-horde"
+  ]
+}

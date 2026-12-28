@@ -1,0 +1,41 @@
+{
+  "id": "kerosene",
+  "name": "Kerosene",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ACDevkit",
+      "url": "https://github.com/ACDevkit"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "vehicles",
+    "customization"
+  ],
+  "description": "A story mode menu for changing vehicle handling, customizing sirens and managing equipment presets.",
+  "url": "https://github.com/ACDevkit/Kerosene",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Release notes",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/ACDevkit/Kerosene",
+    "https://github.com/ACDevkit/Kerosene/releases/tag/v0.15.0-alpha"
+  ],
+  "related_mods": [
+    "vicehook"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "another-life",
+  "name": "Another Life: Leonida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LI-100",
+      "url": "https://github.com/LI-100"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing",
+    "jobs"
+  ],
+  "description": "Build a second life around work, relationships and housing. The free edition keeps its progress in separate save data.",
+  "url": "https://github.com/LI-100/another-life-leonida",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-27",
+  "sources": [
+    "https://github.com/LI-100/another-life-leonida"
+  ],
+  "related_mods": []
+}
