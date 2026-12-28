@@ -9,10 +9,14 @@ async function test(){
   try{
     const page=await browser.newPage()
     // Keep UI checks independent of upstream availability.
+    const mark=require('fs').readFileSync('docs/mark.svg','utf8')
+    // Exercise the 2.2:1 dashboard that used to lose its side controls in the grid.
+    const dashboard=mark.replace('<svg ', '<svg width="220" height="100" ')
     await page.setRequestInterception(true)
     page.on('request',r=>{
       if(r.url().startsWith('https://raw.githubusercontent.com/')){
-        return r.respond({contentType:'image/svg+xml',body:require('fs').readFileSync('docs/mark.svg')})
+        const body=r.url().includes('/glass-car-screen/')?dashboard:mark
+        return r.respond({contentType:'image/svg+xml',body})
       }
       return r.continue()
     })
@@ -38,11 +42,13 @@ async function test(){
       await page.goto(url)
       const size=await page.evaluate(()=>window.catalog.length)
       await check(size)
-      for(const id of ['vanta-explorer','vanta-world-editor','twinport','vi-stance']){
+      for(const id of ['vanta-explorer','vanta-world-editor','twinport','vi-stance','vi-markers','glass-car-screen']){
         const img='#'+id+'-row img'
         await page.$eval(img,node=>node.scrollIntoView({block:'center'}))
         await page.waitForFunction(s=>document.querySelector(s)?.naturalWidth>0,{},img)
+        assert.equal(await page.$eval(img,node=>getComputedStyle(node).objectFit),'contain',id+' must show the full preview')
       }
+      assert.ok(await page.$('.card .noPreview .icon'))
       await page.evaluate(()=>window.scrollTo(0,0))
       await fits()
       await page.waitForFunction(()=>document.querySelector('.card img').naturalWidth>0)
@@ -52,7 +58,6 @@ async function test(){
         img.dispatchEvent(new Event('error'))
         if(slot.querySelector('img')||!slot.querySelector('.icon'))throw Error('Missing fallback')
       })
-      assert.ok(await page.$('.card .noPreview .icon'))
       await click('#grid')
       if(width<=850)await click('#choose')
       await click('[data-category="Zombies & Survival"]')
