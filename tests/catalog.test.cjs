@@ -50,3 +50,17 @@ test('monitor separates link errors, drafts, previews, aliases and new projects'
   assert.equal(data.discovery.length,1)
   assert.equal(JSON.stringify(m),before)
 })
+test('Vanta applications have distinct paths and share one release feed',async()=>{
+  const apps=input.filter(m=>['vanta-explorer','vanta-world-editor'].includes(m.id))
+  assert.equal(apps.length,2)
+  assert.throws(()=>altered(ms=>ms.find(m=>m.id===apps[0].id).url=apps[1].url),/Invalid application/)
+  const feeds=[]
+  const result=await report(apps.map(m=>({...m,history:[]})),async(url,method)=>{
+    if(method==='HEAD')return
+    if(url.includes('search/repositories'))return {items:[{html_url:'https://github.com/VantaGTA6/Vanta'}]}
+    feeds.push(url)
+    return []
+  })
+  assert.deepEqual(feeds,['https://api.github.com/repos/VantaGTA6/Vanta/releases?per_page=15'])
+  assert.deepEqual(result.discovery,[])
+})

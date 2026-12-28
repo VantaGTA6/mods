@@ -19,6 +19,11 @@ function unique(set, key) {
   if (set.has(key)) throw Error('Duplicate '+key)
   set.add(key)
 }
+// Independently packaged applications in a shared repository.
+const applications = new Map([
+  ['vanta-explorer','https://github.com/VantaGTA6/Vanta/tree/main/src/Vanta.Explorer'],
+  ['vanta-world-editor','https://github.com/VantaGTA6/Vanta/tree/main/src/Vanta']
+])
 function catalog(mods, versions, categories) {
   const ids = new Set(), repos = new Set(), titles = new Set(), seenVersions = new Set()
   if (!Array.isArray(categories) || new Set(categories).size !== categories.length ||
@@ -28,7 +33,9 @@ function catalog(mods, versions, categories) {
     if (!validate(m)) throw Error(m.id+' '+ajv.errorsText(validate.errors))
     unique(ids,m.id)
     const u = safeURL(m.url)
-    if (!['github.com','git.gtahub.st','gitlab.com'].includes(u.host) ||
+    if (applications.has(m.id)) {
+      if (m.url!==applications.get(m.id) || m.kind!=='Tool') throw Error('Invalid application '+m.id)
+    } else if (!['github.com','git.gtahub.st','gitlab.com'].includes(u.host) ||
         !/^\/[\w.-]+\/[\w.-]+$/.test(u.pathname) || /\.git$/i.test(u.pathname))
       throw Error('Expected project root '+m.id)
     unique(repos,u.href.toLowerCase())

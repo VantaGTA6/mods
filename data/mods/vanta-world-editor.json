@@ -1,0 +1,45 @@
+{
+  "id": "vanta-world-editor",
+  "name": "Vanta World Editor",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "VantaGTA6",
+      "url": "https://github.com/VantaGTA6"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "maps",
+    "placements",
+    "scene editor"
+  ],
+  "description": "Build a local map project, place objects in a 3D scene and adjust their position, rotation and scale.",
+  "url": "https://github.com/VantaGTA6/Vanta/tree/main/src/Vanta",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "Standalone"
+  ],
+  "dependencies": [
+    ".NET 10 Desktop Runtime (Windows x64)"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-28",
+  "sources": [
+    "https://github.com/VantaGTA6/Vanta/tree/main/src/Vanta",
+    "https://github.com/VantaGTA6/Vanta",
+    "https://github.com/VantaGTA6/Vanta/releases"
+  ],
+  "related_mods": [
+    "vanta-explorer"
+  ]
+}

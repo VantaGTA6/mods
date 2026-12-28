@@ -12,7 +12,9 @@ async function get(url,method='GET'){
 }
 function normalize(tag){return tag.toLowerCase().replace(/^v(?=\d)/,'')}
 async function report(mods,request=get){
-  const known=new Set(mods.map(m=>m.url.toLowerCase()))
+  const root=m=>m.url.split('/tree/')[0]
+  const known=new Set(mods.map(m=>root(m).toLowerCase()))
+  const cache=new Map()
   const result={checked:0,unresolved:[],review:[],discovery:[]}
   const links=new Set(mods.flatMap(m=>[...m.sources,...m.authors.map(a=>a.url)]))
   for(const url of links){
@@ -21,11 +23,12 @@ async function report(mods,request=get){
     catch(e){result.unresolved.push({url,reason:e.message})}
   }
   for(const m of mods){
-    const u=safeURL(m.url)
+    const u=safeURL(root(m))
     if(u.host!=='github.com')continue
     const url=api+'/repos'+u.pathname+'/releases?per_page=15'
     try{
-      const releases=await request(url)
+      if(!cache.has(url))cache.set(url,await request(url))
+      const releases=cache.get(url)
       const seen=new Set(m.history.map(v=>normalize(v.version)))
       const latest=m.history.find(v=>v.date)?.date
       for(const r of releases){
@@ -33,7 +36,7 @@ async function report(mods,request=get){
         const tag=normalize(r.tag_name)
         if(seen.has(tag)||latest&&r.published_at.slice(0,10)<latest)continue
         seen.add(tag)
-        result.review.push({id:m.id,tag:r.tag_name,preview:r.prerelease,date:r.published_at,source:m.url+'/releases'})
+        result.review.push({id:m.id,tag:r.tag_name,preview:r.prerelease,date:r.published_at,source:root(m)+'/releases'})
       }
     }catch(e){result.unresolved.push({url,reason:e.message})}
   }
