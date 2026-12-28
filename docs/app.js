@@ -2,10 +2,9 @@
 const $ = id => document.getElementById(id)
 const all = window.catalog
 const byId = new Map(all.map(m=>[m.id,m]))
-const mobile = matchMedia('(max-width: 820px)')
-const fields = {category:'Category',kind:'Project type',language:'Language',framework:'Framework',
-  license:'License',stage:'Stage',verification:'Evidence',compatible_builds:'Target build',source:'Source code',mode:'Play mode'}
-const state = new URLSearchParams(location.search)
+const fields = {kind:'Project type',mode:'Play mode',framework:'Framework / loader',stage:'Stage',source:'Source code',
+  compatible_builds:'Target build',language:'Language',license:'License',verification:'Evidence'}
+const featured = ['dead-city','homestead','lpdfr','tenet-vi','custom-radio','immersive-camping','vise-skate','supergta','vise']
 const icons = {
   'Zombies & Survival':['#68dbac','M12 2v20M2 12h20 M9 9h6v6H9z M6 6a8.5 8.5 0 1 0 12 0A8.5 8.5 0 0 0 6 6'],
   'Roleplay & Life':['#c29afc','M3 10l9-7 9 7v10H3z M10 20v-7h4v7'],
@@ -34,152 +33,409 @@ function link(text,url,cls=''){
   a.href=url
   return a
 }
+
+const paths={
+  bookmark:'M5 4Q5 3 6 3H18Q19 3 19 4V21L12 16 5 21Z',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+  grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+  list:'M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12',
+  layers:'M2 7l10-5 10 5-10 5z M2 12l10 5 10-5M2 17l10 5 10-5',
+  filter:'M3 6h5m4 0h9M3 17h9m4 0h5 M8 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0 M12 17a2 2 0 1 0 4 0 2 2 0 1 0-4 0',
+  left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',down:'M6 9l6 6 6-6',close:'M6 6l12 12M6 18L18 6',
+  sort:'M3 6h12M3 12h8M3 18h5M18 6v14m-4-4 4 4 4-4'
+}
+function icon(name){
+  const i=el('span','icon')
+  i.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(paths[name]||icons[name]?.[1]||paths.layers)+'"/></svg>'
+  return i
+}
+document.querySelectorAll('[data-icon]').forEach(n=>n.append(icon(n.dataset.icon)))
+const button=(label,cls,click)=>Object.assign(el('button',cls,label),{onclick:click})
 const values=(m,k)=>[m[k]].flat()
 const display=v=>v==='unknown'?'Unknown':v
 const names=m=>m.authors.map(a=>a.name).join(', ')
 const format=d=>d?new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'Unknown'
-for(const [key,label] of Object.entries(fields)){
-  let select=$(key)
-  if(!select){
-    select=el('select')
-    select.id=key
-    const wrap=el('label','',label)
-    wrap.append(select)
-    $('filters').append(wrap)
-  }
-  select.add(new Option(key==='category'?'All categories':'All',''))
-  for(const x of [...new Set(all.flatMap(m=>values(m,key)))].sort())select.add(new Option(display(x),x))
-  select.value=state.get(key)||''
-  if(select.selectedIndex<0)select.selectedIndex=0
-  select.onchange=filter
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ø','o')
+const keywords=new Map(all.map(m=>[m,normalize([m.name,m.id,names(m),m.description,m.tags,m.category,m.framework,m.language,m.kind,m.license].join(' ').replaceAll(',',' '))]))
+const options=Object.fromEntries(['category',...Object.keys(fields)].map(k=>[k,
+  [...new Set(all.flatMap(m=>values(m,k)))].sort((a,b)=>a==='unknown'?1:b==='unknown'?-1:a.localeCompare(b,'en'))]))
+let pins=new Set(),compact=false,saved=false,category='',selection={},draft,items=[],messageTimer
+try{
+  pins=new Set(JSON.parse(localStorage.getItem('vanta.pins')||'[]').filter(id=>byId.has(id)))
+  compact=localStorage.getItem('vanta.layout')==='list'
+}catch{}
+function notify(msg){
+  $('toast').textContent=msg
+  clearTimeout(messageTimer)
+  messageTimer=setTimeout(()=>$('toast').textContent='',2200)
 }
-$('q').value=state.get('q')||''
-$('q').oninput=filter
-$('order').value=state.get('order')==='date'?'date':'name'
-$('order').onchange=filter
-$('toggle').onclick=()=>{
-  $('filters').hidden=!$('filters').hidden
-  $('toggle').setAttribute('aria-expanded',String(!$('filters').hidden))
+function remember(key,value){
+  try{localStorage.setItem('vanta.'+key,value);return true}catch{return false}
 }
-document.addEventListener('keydown',e=>{
-  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.target!==$('q')){
-    e.preventDefault()
-    if(mobile.matches&&location.hash)closeDetail()
-    $('q').focus()
-  }
-  if(e.key==='Escape'&&mobile.matches&&location.hash)closeDetail()
-})
-let items=[],lastId=''
-function filter(){
-  const params=new URLSearchParams()
-  for(const k of ['q',...Object.keys(fields),'order']){
-    if($(k).value && !(k==='order'&&$(k).value==='name'))params.set(k,$(k).value)
-  }
-  history.replaceState(null,'',location.pathname+(params.size?'?'+params:''))
+function bookmark(m){
+  const b=button('','pin',event=>{
+    const remove=pins.has(m.id)
+    if(remove)pins.delete(m.id)
+    else pins.add(m.id)
+    const stored=remember('pins',JSON.stringify([...pins]))
+    const message=remove?'Removed from saved':stored?'Saved on this browser':'Saved for this session'
+    updatePins()
+    if(!$('detail').open){
+      if(saved){
+        const index=items.indexOf(m)
+        render()
+        ;($('list').querySelectorAll('.pin')[Math.min(index,items.length-1)]||$('saved')).focus({preventScroll:true})
+      }
+      notify(message)
+    }else{
+      $('pinNotice').textContent=message
+    }
+  })
+  b.dataset.pin=m.id
+  b.append(icon('bookmark'))
+  return b
+}
+function updatePins(){
+  $('total').textContent=pins.size
+  $('total').hidden=!pins.size
+  document.querySelectorAll('[data-pin]').forEach(b=>{
+    const id=b.dataset.pin
+    b.setAttribute('aria-pressed',pins.has(id))
+    b.title=(pins.has(id)?'Remove from saved · ':'Save · ')+byId.get(id).name
+    b.setAttribute('aria-label',b.title)
+  })
+}
+function filterLabel(k,v){
+  if(k==='kind')return ({Mod:'Mods',Tool:'Tools',Platform:'Multiplayer platforms',Framework:'Developer frameworks'})[v]||v
+  return v==='unknown'?'Not specified':v
+}
+function artwork(m){
+  const wrap=el('div','art')
+  const img=document.createElement('img')
+  img.alt=''
+  img.loading='lazy'
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(art(m).replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" '))
+  wrap.append(img)
+  return wrap
+}
+function card(m){
+  const c=el('article','card')
+  const a=link('','#'+m.id,'open')
+  a.id=m.id+'-row'
+  a.setAttribute('aria-label','View '+m.name+' by '+names(m))
+  a.setAttribute('aria-haspopup','dialog')
+  const content=el('div','copy')
+  const label=el('div','category',m.category)
+  label.style.color=icons[m.category]?.[0]||'var(--accent)'
+  const title=el('h3','',m.name)
+  const meta=el('div','meta')
+  meta.append(el('span','author','by '+names(m)),el('span','framework',m.framework[0]==='unknown'?m.kind:m.framework[0]))
+  content.append(label,title,el('p','',m.description),meta)
+  a.append(artwork(m),content)
+  c.append(a,bookmark(m))
+  return c
+}
+const cards=new Map(all.map(m=>[m,card(m)]))
+function restore(){
+  const p=new URLSearchParams(location.search)
+  saved=p.get('saved')==='1'
+  category=options.category.includes(p.get('category'))?p.get('category'):''
+  $('q').value=p.get('q')||''
+  $('order').value=['date','name'].includes(p.get('order'))?p.get('order'):'featured'
+  selection={}
+  for(const k in fields)selection[k]=options[k].filter(v=>p.getAll(k).includes(v))
+}
+function sync(){
+  const scrollBack=$('results').getBoundingClientRect().top<0
+  const p=new URLSearchParams()
+  if(saved)p.set('saved','1')
+  if(category)p.set('category',category)
+  if($('q').value.trim())p.set('q',$('q').value.trim())
+  for(const [k,vs] of Object.entries(selection))for(const v of vs)p.append(k,v)
+  if($('order').value!=='featured')p.set('order',$('order').value)
+  const u=new URL(location.href)
+  u.hash=''
+  u.search=p.toString()
+  history.replaceState(null,'',u)
   render()
+  if(scrollBack)$('results').scrollIntoView({block:'start'})
 }
 function reset(){
-  for(const k of ['q',...Object.keys(fields)])$(k).value=''
-  filter()
-  $('q').focus()
+  selection={}
+  category=''
+  $('q').value=''
+  sync()
 }
-function closeDetail(){
-  history.replaceState(null,'',location.pathname+location.search)
-  render()
-  $(lastId+'-row')?.focus()
+function switchTab(value){
+  saved=value
+  reset()
+  window.scrollTo(0,0)
 }
-function render(){
-  const keys=Object.keys(fields).filter(k=>$(k).value)
-  const terms=$('q').value.toLowerCase().trim().split(/\s+/)
-  const chosen=byId.get(location.hash.slice(1))
-  items=all.filter(m=>{
-    const search=[m.name,m.id,names(m),m.description,m.tags,m.category,m.framework,m.language].join(' ').toLowerCase()
-    return terms.every(t=>search.includes(t))&&keys.every(k=>values(m,k).includes($(k).value))
+function matches(filters,cat=category,ignore=''){
+  const terms=normalize($('q').value).trim().split(/\s+/)
+  const keys=Object.keys(filters).filter(k=>k!==ignore&&filters[k].length)
+  return all.filter(m=>(!saved||pins.has(m.id))&&(!cat||m.category===cat)&&
+    terms.every(t=>keywords.get(m).includes(t))&&
+    keys.every(k=>filters[k].some(v=>values(m,k).includes(v))))
+}
+function order(a,b){
+  if($('order').value==='featured'){
+    const rank=m=>featured.includes(m.id)?featured.indexOf(m.id):featured.length
+    if(rank(a)!==rank(b))return rank(a)-rank(b)
+  }
+  if($('order').value==='date'){
+    const diff=(b.history[0]?.date||'').localeCompare(a.history[0]?.date||'')
+    if(diff)return diff
+  }
+  return a.name.localeCompare(b.name,'en')
+}
+const nav=el('nav','cats')
+nav.setAttribute('aria-label','Browse categories')
+// Keep the biggest sections within reach, without moving them as filters change.
+const sizes=new Map(options.category.map(c=>[c,all.filter(m=>m.category===c).length]))
+const categoriesBySize=options.category.slice().sort((a,b)=>sizes.get(b)-sizes.get(a))
+const navButtons=['',...categoriesBySize].map(v=>{
+  const b=button('','cat',()=>{
+    category=category===v?'':v
+    if($('categories').open)$('categories').close()
+    sync()
   })
-  items.sort((a,b)=>($('order').value==='date'?(b.history[0]?.date||'').localeCompare(a.history[0]?.date||''):0)||a.name.localeCompare(b.name,'en'))
-  const selected=items.includes(chosen)?chosen:items[0]
-  document.title='Vanta Mods · GTA VI catalog'
-  const expanded=mobile.matches&&chosen===selected&&!!selected
-  document.body.classList.toggle('reading',expanded)
-  $('count').textContent=items.length+' of '+all.length+' projects'
-  $('active').hidden=!keys.length&&!$('q').value
-  $('active').replaceChildren()
-  for(const k of keys){
-    const b=el('button','chip',fields[k]+' · '+display($(k).value)+' ×')
-    b.onclick=()=>{$(k).value='';filter();$(k).focus()}
-    $('active').append(b)
-  }
-  const clear=el('button','plain','Clear all')
-  clear.onclick=reset
-  $('active').append(clear)
-  const list=$('list'),offset=list.scrollTop
-  list.replaceChildren()
-  for(const m of items){
-    const row=link('','#'+m.id,'row')
-    row.id=m.id+'-row'
-    if(m===selected&&!mobile.matches)row.setAttribute('aria-current','true')
-    const [color,path]=icons[m.category]||icons.Gameplay
-    const glyph=el('span','glyph')
-    glyph.style.color=color
-    glyph.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg>'
-    const info=el('span','info')
-    info.append(el('strong','',m.name),el('small','',m.category+' · '+names(m)))
-    row.append(glyph,info,el('span','chev','›'))
-    list.append(row)
-  }
-  list.scrollTop=offset
-  const detail=$('detail')
-  detail.replaceChildren()
-  if(!selected){
-    list.append(el('p','empty','No matches. Try fewer filters.'))
-    detail.append(el('p','empty','No project selected.'))
-    return
-  }
-  lastId=chosen?.id||lastId
-  show(selected)
-  if(mobile.matches&&!expanded)document.title='Vanta Mods · GTA VI catalog'
-  detail.scrollTop=0
-  if(expanded){window.scrollTo(0,0);detail.focus({preventScroll:true})}
+  b.dataset.category=v
+  b.append(icon(v||'grid'),el('span','',v||'All categories'),el('small'))
+  nav.append(b)
+  return {b,v}
+})
+$('sidebar').append(el('h2','sectionLabel','Categories'),nav)
+const narrow=matchMedia('(max-width: 850px)')
+function moveNav(){
+  if(!narrow.matches&&$('categories').open)$('categories').close()
+  $(narrow.matches?'categorySheet':'sidebar').append(nav)
 }
-function show(m){
+narrow.addEventListener('change',moveNav)
+moveNav()
+function render(){
+  items=matches(selection).sort(order)
+  const base=matches(selection,'')
+  for(const {b,v} of navButtons){
+    const n=v?base.filter(m=>m.category===v).length:base.length
+    b.lastChild.textContent=n
+    b.setAttribute('aria-pressed',v===category)
+    b.disabled=!!v&&!n&&v!==category
+  }
+  $('saved').setAttribute('aria-pressed',saved)
+  $('explore').setAttribute('aria-pressed',!saved)
+  $('heading').textContent=category||(saved?'Saved projects':$('q').value.trim()?'Search results':'All projects')
+  $('count').textContent=items.length
+  $('count').setAttribute('aria-label',items.length+' projects')
+  $('sorting').textContent=$('order').selectedOptions[0].text
+  $('grid').setAttribute('aria-pressed',!compact)
+  $('compact').setAttribute('aria-pressed',compact)
+  $('choose').classList.toggle('selected',!!category)
+  const active=$('active')
+  active.replaceChildren()
+  function chip(label,fn){
+    const b=button(label,'chip',()=>{fn();sync();$('results').focus({preventScroll:true})})
+    b.setAttribute('aria-label','Remove '+label)
+    b.append(icon('close'))
+    active.append(b)
+  }
+  if(category)chip(category,()=>category='')
+  for(const [k,vs] of Object.entries(selection))for(const v of vs){
+    chip(k==='kind'?filterLabel(k,v):fields[k]+' · '+filterLabel(k,v),()=>selection[k]=vs.filter(x=>x!==v))
+  }
+  const total=Object.values(selection).flat().length
+  $('badge').hidden=!total
+  $('badge').textContent=total
+  active.hidden=!active.childElementCount&&!$('q').value
+  if(!active.hidden)active.append(button('Clear all','clear',()=>{reset();$('q').focus()}))
+  const list=$('list')
+  list.classList.toggle('compact',compact)
+  list.replaceChildren(...items.map(m=>cards.get(m)))
+  if(!items.length){
+    const onlySaved=saved&&!pins.size
+    const empty=el('div','empty')
+    empty.append(icon(onlySaved?'bookmark':'search'),el('h3','',onlySaved?'No saved projects yet':'No matching projects'),
+      el('p','',onlySaved?'Use the bookmark on a project to save it in this browser.':'Try a shorter search or remove a filter.'),
+      button(onlySaved?'Explore projects':'Clear search and filters','primary',()=>onlySaved?switchTab(false):reset()))
+    list.append(empty)
+  }
+  updatePins()
+}
+// Preview changes without mutating the applied filters until the user accepts.
+options.kind.sort((a,b)=>(a==='Mod'?-1:b==='Mod'?1:0))
+const groups=[]
+for(const [key,title] of Object.entries(fields)){
+  const group=el('details')
+  const summary=el('summary','',title)
+  const picked=el('span')
+  group.dataset.key=key
+  summary.append(picked,icon('down'))
+  group.append(summary)
+  const checks=options[key].map(value=>{
+    const label=el('label')
+    const box=el('input')
+    box.type='checkbox'
+    box.name=key
+    box.value=value
+    const number=el('small')
+    label.append(box,el('span','',filterLabel(key,value)),number)
+    group.append(label)
+    box.onchange=()=>{
+      const current=draft[key]||[]
+      draft[key]=box.checked?[...current,value]:current.filter(x=>x!==value)
+      preview()
+    }
+    return {box,number,value}
+  })
+  $('groups').append(group)
+  groups.push({key,group,picked,checks})
+}
+function preview(){
+  for(const {key,picked,checks} of groups){
+    const other=matches(draft,category,key)
+    picked.textContent=draft[key]?.length||''
+    for(const {box,number,value} of checks){
+      const count=other.filter(m=>values(m,key).includes(value)).length
+      number.textContent=count
+      box.checked=!!draft[key]?.includes(value)
+      box.disabled=!box.checked&&!count
+    }
+  }
+  const n=matches(draft).length
+  $('apply').disabled=n===0&&Object.values(draft).flat().length>0
+  $('apply').textContent=n?'Show '+n+(n===1?' project':' projects'):$('apply').disabled?'No matches':'Apply filters'
+}
+$('toggle').onclick=()=>{
+  draft=structuredClone(selection)
+  for(const {group,key} of groups)group.open=key==='kind'||key==='mode'||!!draft[key]?.length
+  preview()
+  $('filters').showModal()
+  $('groups').scrollTop=0
+}
+$('reset').onclick=()=>{draft={};preview()}
+$('apply').onclick=()=>{selection=draft;$('filters').close();sync()}
+$('choose').onclick=()=>$('categories').showModal()
+$('q').oninput=sync
+$('order').onchange=sync
+$('saved').onclick=()=>switchTab(true)
+$('explore').onclick=()=>switchTab(false)
+for(const id of ['grid','compact'])$(id).onclick=()=>{
+  compact=id==='compact'
+  remember('layout',compact?'list':'grid')
+  render()
+}
+const modal=$('detail')
+let current=null
+function openProject(m){
+  current=m
+  const i=items.indexOf(m)
+  $('prev').disabled=i<=0
+  $('next').disabled=i<0||i===items.length-1
+  $('position').textContent=i<0?'':(i+1)+' / '+items.length
   document.title=m.name+' · Vanta Mods'
-  const d=$('detail'),back=el('button','back','‹ All results')
-  back.onclick=closeDetail
-  const banner=el('div','banner'),credits=el('div','credits','by ')
-  for(const a of m.authors)credits.append(link(a.name,a.url))
-  banner.append(el('span','eyebrow',m.category),el('h1','',m.name),credits)
-  const body=el('div','content'),bar=el('div','bar'),chips=el('div','tags')
-  for(const t of [m.kind,m.stage,...m.framework.filter(f=>f!=='unknown'&&f!==m.name)])chips.append(el('span','tag',t))
-  bar.append(chips,link('View project ↗',m.url,'primary'))
-  body.append(bar,el('p','description',m.description))
+  const root=$('project'),body=el('div','body')
+  const banner=artwork(m)
+  banner.append(bookmark(m))
+  const title=el('h2','',m.name)
+  title.id='title'
+  const byline=el('div','credits','by ')
+  for(const a of m.authors)byline.append(link(a.name,a.url))
+  const pub=link('View project ↗',m.url,'primary')
+  const heading=el('div','projectHeading'),main=el('div')
+  main.append(el('span','category',m.category),title,byline)
+  heading.append(main,pub)
+  const notice=el('span','sr')
+  notice.id='pinNotice'
+  notice.setAttribute('role','status')
+  body.append(heading,notice,el('p','description',m.description))
   const facts=el('dl'),v=m.history[0]
-  const data={'Version':v?'v'+v.version:'Unknown','Release date':format(v?.date),'Target build':m.compatible_builds.map(display).join(', '),'Play mode':display(m.mode),'Language':m.language.map(display).join(', '),'Framework':m.framework.map(display).join(' / '),'Source code':display(m.source),'License':display(m.license),'Dependencies':m.dependencies?.join(', ')||'Unknown','Evidence':m.verification}
+  const data={'Type':m.kind,'Stage':m.stage,'Version':v?'v'+v.version:null,'Release date':v?.date&&format(v.date),
+    'Target build':m.compatible_builds.join(', '),'Play mode':m.mode,'Language':m.language.join(', '),
+    'Framework':m.framework.join(' / '),'Source code':m.source,'License':display(m.license),
+    'Dependencies':m.dependencies?.join(', '),'Evidence':m.verification}
   for(const [key,value] of Object.entries(data)){
+    if(!value||value==='unknown')continue
     const pair=el('div')
     pair.append(el('dt','',key),el('dd','',value))
     facts.append(pair)
   }
-  const note=el('aside')
+  const note=el('aside','note')
   note.append(el('strong','','Sources checked · '+format(m.verified_at)),el('p','','Builds reflect author reports. Vanta has not tested this project in game.'))
-  body.append(facts,note,el('h2','','Sources'))
+  body.append(facts,note,el('h3','','Sources'))
   const sources=el('div','sources')
   for(const url of m.sources){
-    const label=url===m.url?new URL(url).hostname:url.includes('/LICENSE')?'License':url.includes('/releases')?'Release notes':url.endsWith('CHANGELOG.md')?'Changelog':new URL(url).hostname
+    const label=url.includes('/LICENSE')?'License':url.includes('/releases')?'Release notes':url.endsWith('CHANGELOG.md')?'Changelog':new URL(url).hostname
     sources.append(link(label+' ↗',url))
   }
   body.append(sources)
   if(m.related_mods.length){
     const related=el('div','sources')
-    for(const id of m.related_mods){
-      const a=link(byId.get(id).name,'#'+id,'tag')
-      if(!items.includes(byId.get(id)))a.href=location.href.split(/[?#]/)[0]+'#'+id
-      related.append(a)
-    }
-    body.append(el('h2','','Related projects'),related)
+    for(const id of m.related_mods)related.append(link(byId.get(id).name,'#'+id,'related'))
+    body.append(el('h3','','Related projects'),related)
   }
-  d.append(back,banner,body)
+  root.replaceChildren(banner,body)
+  updatePins()
+  if(!modal.open)modal.showModal()
+  else if(!modal.contains(document.activeElement))$('back').focus()
+  root.scrollTop=0
 }
-window.addEventListener('hashchange',()=>{render();if(!mobile.matches)$(lastId+'-row')?.scrollIntoView({block:'nearest'});if(!mobile.matches&&location.hash)$('detail').focus({preventScroll:true})})
-mobile.addEventListener('change',render)
+let opener=null
+function route(){
+  const m=byId.get(location.hash.slice(1))
+  if(m){openProject(m);return}
+  if(modal.open)modal.close()
+  document.title='Vanta Mods · GTA VI catalog'
+  if(current){
+    const old=current
+    current=null
+    if(saved)render()
+    const target=$((opener||old.id)+'-row')||$('results')
+    opener=null
+    target.focus({preventScroll:true})
+    const rect=target.getBoundingClientRect()
+    if(rect.bottom<0||rect.top>innerHeight)target.scrollIntoView({block:'center'})
+  }
+}
+function close(dialog){
+  if(dialog!==modal){dialog.close();return}
+  if(history.state?.fromCatalog)history.back()
+  else{
+    const u=new URL(location.href)
+    u.hash=''
+    history.replaceState(null,'',u)
+    route()
+  }
+}
+function navigate(id){
+  if(!modal.open)opener=id
+  const method=modal.open?'replaceState':'pushState'
+  history[method](modal.open?history.state:{fromCatalog:true},'','#'+id)
+  route()
+}
+document.addEventListener('click',event=>{
+  const a=event.target.closest('a[href^="#"]')
+  if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||!byId.has(a.hash.slice(1)))return
+  event.preventDefault()
+  navigate(a.hash.slice(1))
+})
+for(const d of document.querySelectorAll('dialog')){
+  d.oncancel=e=>{e.preventDefault();close(d)}
+  d.onclick=e=>{if(e.target===d||e.target.closest('[data-close]'))close(d)}
+}
+$('prev').onclick=()=>navigate(items[items.indexOf(current)-1].id)
+$('next').onclick=()=>navigate(items[items.indexOf(current)+1].id)
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return
+  if(modal.open){
+    if(e.key==='ArrowLeft')$('prev').click()
+    if(e.key==='ArrowRight')$('next').click()
+  }else if(e.key==='/'&&!document.querySelector('dialog[open]')&&e.target!==$('q')){
+    e.preventDefault()
+    $('q').focus()
+  }
+})
+window.addEventListener('popstate',()=>{restore();render();route()})
+window.addEventListener('hashchange',()=>{if(location.hash.slice(1)!==current?.id)route()})
+restore()
 render()
-if(!mobile.matches)$(lastId+'-row')?.scrollIntoView({block:'nearest'})
+route()

@@ -2,7 +2,13 @@
 
 An English-language, source-linked catalog of GTA VI community projects. Browse [Vanta Mods](https://vantagta6.github.io/mods/), [Vanta Natives](https://vantagta6.github.io/natives/) or the [Vanta community](https://discord.gg/kn4qXazS9N).
 
-Search by title, author, description or tags. Combine category, project type, framework, language, license, stage, evidence, target build, source availability and play mode. The URL preserves filters and selected project. Press `/` to search and Escape to leave a mobile detail view.
+## Browsing
+
+- Search by title, author or tags. Press `/` to focus search. Choose a category in the sidebar or open **Categories** on small screens. Counts respond to the query and current filters.
+- Open **Filters** to narrow results. Choose any of several options within one group. Different groups must all match. Check the preview count before applying your selection. Use the chips to remove individual constraints.
+- Switch between illustrated cards and a compact list. **Featured** starts with an editorial selection and sorts the rest alphabetically. **Latest release** uses documented release dates.
+- Open a project for its evidence, upstream links and related projects. Use arrow keys to browse and Escape to close. The address bar preserves the active search, filters, sort and project.
+- Bookmarks and the layout preference stay in this browser. The **Saved** tab depends on this device's bookmarks. No sign-in or external tracking is required.
 
 ## Scope
 

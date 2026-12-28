@@ -4,40 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0d1117">
-<meta name="description" content="Browse community mods, tools and frameworks for GTA VI. Compare documented builds, source availability and releases.">
+<meta name="description" content="Explore GTA VI mods, tools and frameworks. Filter by category, find projects for your setup and save your favorites.">
 <title>Vanta Mods · GTA VI catalog</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2">
 <script defer src="data.js"></script>
-<script defer src="app.js"></script>
+<script defer src="art.js"></script>
+<script defer src="app.js?v=2"></script>
 </head>
 <body>
-<a class="skip" href="#browse">Skip to catalog</a>
+<a class="skip" href="#results">Skip to results</a>
 <header><div class="wrap bar">
-<a href="./" class="brand"><img src="mark.svg" alt="" width="34" height="34">Vanta Mods</a>
-<span class="game">GTA VI</span>
-<nav><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
+<a href="./" class="brand"><img src="mark.svg" alt="" width="32" height="32">Vanta Mods</a>
+<nav aria-label="Catalog"><button id="explore" aria-pressed="true">Explore</button>
+<button id="saved" aria-pressed="false"><span data-icon="bookmark"></span>Saved <span id="total" hidden></span></button></nav>
+<div class="links"><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
 <a href="https://github.com/VantaGTA6/mods">GitHub ↗</a>
-<a class="submit" href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml">+ Submit a mod</a></nav>
+<a class="submit" href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml"><span aria-hidden="true">+</span> Submit a mod</a></div>
 </div></header>
-<main class="wrap" id="browse">
-<noscript>JavaScript is required to browse the catalog. See the project files in <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">the repository</a>.</noscript>
-<section id="tools" aria-label="Catalog controls">
-<div class="toolbar">
-<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
-<input id="q" type="search" aria-label="Search catalog" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label>
-<select id="category" aria-label="Category"></select>
-<button id="toggle" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="17" r="2"/></svg><span>Filters</span></button>
-</div>
-<div id="filters" hidden></div>
-<div id="active" hidden></div>
+<main class="wrap">
+<noscript>Enable JavaScript to browse this catalog or <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">open its data on GitHub</a>.</noscript>
+<section id="hero" aria-label="Search">
+<h1>Explore <span>GTA VI</span> mods</h1>
+<label class="search"><span data-icon="search"></span>
+<input id="q" type="search" aria-label="Search projects" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label>
 </section>
-<div class="panels">
-<section class="panel results" aria-label="Projects">
-<div class="bar listhead"><strong id="count" role="status"></strong>
-<select id="order" aria-label="Sort projects"><option value="name">Name A–Z</option><option value="date">Latest release</option></select></div>
-<div id="list"></div></section>
-<article class="panel" id="detail" tabindex="-1" aria-label="Project details"></article>
+<div class="layout">
+<aside id="sidebar"></aside>
+<section id="results" tabindex="-1" aria-labelledby="heading">
+<div class="toolbar">
+<h2 id="heading">All projects</h2><span id="count" role="status" aria-atomic="true"></span>
+<div class="actions">
+<button class="control" id="choose" aria-haspopup="dialog"><span data-icon="layers"></span>Categories</button>
+<button class="control" id="toggle" aria-haspopup="dialog"><span data-icon="filter"></span>Filters<span id="badge" hidden></span></button>
+<label class="control sort"><span data-icon="sort"></span><span id="sorting">Featured</span><span data-icon="down"></span><select id="order" aria-label="Sort projects"><option value="featured">Featured</option><option value="date">Latest release</option><option value="name">Name A–Z</option></select></label>
+<div class="view" role="group" aria-label="Layout"><button aria-label="Grid view" id="grid" data-icon="grid"></button><button aria-label="List view" id="compact" data-icon="list"></button></div>
+</div></div>
+<div id="active" hidden></div>
+<div id="list"></div>
+</section>
 </div>
 </main>
+<footer class="wrap"><span>Independent community catalog · Illustrations are original category art.</span><a href="https://github.com/VantaGTA6/mods">GitHub ↗</a><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a><a href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml">Submit a mod ↗</a></footer>
+<dialog id="categories" aria-labelledby="catTitle">
+<div class="dialogHead"><h2 id="catTitle">Categories</h2><button data-close data-icon="close" aria-label="Close categories"></button></div>
+<div id="categorySheet"></div></dialog>
+<dialog id="filters" aria-labelledby="filterTitle">
+<div class="dialogHead"><h2 id="filterTitle">Filters</h2><button data-close data-icon="close" aria-label="Cancel changes"></button></div>
+<div id="groups"></div>
+<div class="filterFoot"><button id="reset">Reset filters</button><button class="primary" aria-live="polite" id="apply">Show results</button></div>
+</dialog>
+<dialog id="detail" aria-labelledby="title">
+<div class="dialogHead"><button id="back" data-close><span data-icon="left"></span>Back to results</button><div class="step"><button id="prev" data-icon="left" aria-label="Previous project"></button>
+<span id="position"></span><button id="next" data-icon="right" aria-label="Next project"></button></div>
+<button data-close data-icon="close" aria-label="Close project"></button></div>
+<article id="project"></article>
+</dialog>
+<div id="toast" role="status"></div>
 </body></html>
