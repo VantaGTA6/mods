@@ -1,4 +1,4 @@
-Third review — linked project UI previews
+Vanta Mods — linked project UI previews
 MIT License
 
 Tocaí — Copyright (c) 2026 Valenza.dev
@@ -6,6 +6,26 @@ Flamingo — Copyright (c) 2026 BlackPaw21
 GTA6 Checklist — Copyright (c) 2026 GTA 6 Checklist contributors
 VI Speedometer and Atlas Menu — Copyright (c) 2026 Litchy
 Garage Wheel — Copyright (c) 2026 the Garage Wheel contributors
+
+Coil Shocker Shop - Copyright (c) 2026 Solilord
+Crash for Cash - Copyright (c) 2026 JCdaLord
+Golden Hour Director - Copyright (c) 2026 nocturnalworship5-glitch
+Gun Locker - Copyright (c) 2026 shuwarida
+HUD Manager - Copyright (c) 2026 pdkomito
+Leonida Account - Copyright (c) 2026 Leonida Account authors
+Open Carry Weapon Wheel - Copyright (c) 2026 Open Carry contributors
+Orion Mod Master - Copyright (c) 2026 The Orion contributors
+Phone Menu - Copyright (c) 2026 gabeparra
+Radio Volume Control - Copyright (c) 2026 SpurgtFuglen
+Taxi Leonida - Copyright (c) 2026 v3ry
+Tennis Anyone - Copyright (c) 2026 JCdaLord
+Twinport - Copyright (c) 2026 Bird TADIKWA
+VI Ammo Capacity - Copyright (c) 2026 Nereziel
+VI Markers - Copyright (c) 2026 Litchy
+VI Stance - Copyright (c) 2026 embrayage and VI-Stance contributors
+Vice Speedometer - Copyright (c) 2026 seguundo
+ViceDrive - Copyright (c) 2026 nocturnalworship5-glitch
+x3Vice - Copyright (c) 2026 joeplenty / Copyright (c) 2026 x3Vice contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -24,3 +44,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Other linked previews from projects using GPLv3 (see upstream terms)
+zVipeers Emergency Menu - https://github.com/dsvipeer/zVipeers-Emergency-Menu-GTA6
+Glass Car Screen - https://github.com/VantageXV/glass-car-screen
+OwnWave - https://github.com/ShikoMT/OwnWave
+GTA6 Wheel - https://github.com/kipavy/gta6-wheel
+iFruit Store - https://github.com/ScymicX/iFruit-Store
+LarpChess - https://github.com/InstaGib666VIMods/LarpChess

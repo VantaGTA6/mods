@@ -14,7 +14,7 @@ An English-language, source-linked catalog of GTA VI community projects. Browse 
 
 The 28 December 2026 catalog includes 505 projects across 15 categories. It covers 443 mods, 40 tools, 21 frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
 
-The catalog links to 146 upstream previews. The other 359 cards use the minimal category design. Vanta Explorer and Vanta World Editor are separate Windows applications in [one toolkit](https://github.com/VantaGTA6/Vanta). The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
+The catalog links to 171 upstream previews. The other 334 cards use the minimal category design. Vanta Explorer and Vanta World Editor are separate Windows applications in [one toolkit](https://github.com/VantaGTA6/Vanta). The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
 
 We checked that newly listed repositories were public, nonempty and accessible under the expected project identity. A working link does not establish compatibility, download availability or security. The language refers to the primary repository language where reported by GitHub. Version observations without release dates are undated tags. Check the upstream license and third-party notices before reusing code.
 

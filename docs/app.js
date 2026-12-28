@@ -131,6 +131,10 @@ function artwork(m,detail=false){
   img.alt=detail?m.name+' project preview':''
   img.referrerPolicy='no-referrer'
   img.decoding='async'
+  if(!detail)img.onload=()=>{
+    const ratio=img.naturalWidth/img.naturalHeight
+    if(ratio<1.2||ratio>2.3)img.style.objectFit='contain'
+  }
   img.onerror=()=>{img.remove();fallback()}
   wrap.append(img)
   if(detail)img.src=src
