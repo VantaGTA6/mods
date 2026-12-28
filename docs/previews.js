@@ -116,6 +116,8 @@ window.previews = {
   "total-pain": "https://raw.githubusercontent.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/a95a0bd50da1660b0920ac5e0b6cc003e130c95c/media/menu-weapons.png",
   "twelve-o-clock": "https://raw.githubusercontent.com/ywsav/twelve-oclock/0656a24dbc01912881fac85d97239290f548fd54/docs/img/crew-1.jpg",
   "uncrashed-bridge": "https://raw.githubusercontent.com/Lavagnou/vicecity-uncrashed-bridge-mod/667f460bb59f3085d580e95c6f058d764dad3ade/docs/images/menu-flight.png",
+  "vanta-explorer": "https://raw.githubusercontent.com/VantaGTA6/Vanta/5f83363414edc7b8771a5fc90dc72700571a3f23/branding/screenshots/explorer-archive-browser.png",
+  "vanta-world-editor": "https://raw.githubusercontent.com/VantaGTA6/Vanta/5f83363414edc7b8771a5fc90dc72700571a3f23/branding/screenshots/world-editor.png",
   "vault-breach": "https://raw.githubusercontent.com/YeokiNoewChi/vault-sticky-bombs/677fd241b2b7d7bd745b11d826cfdf17eba1d292/docs/plant.jpg",
   "vehicle-forge": "https://raw.githubusercontent.com/zexrox/vehicle-forge/b1e9ac99ed776ff8d0f39dbb6f35a5ddfc552cde/docs/screens/editor.png",
   "vi-cop-blips": "https://raw.githubusercontent.com/IkBrian/VI-CopBlips/af49e46f9ff3b26e00aea04347ec8cdbdc9fab62/docs/modpage/gallery-1-minimap.png",
