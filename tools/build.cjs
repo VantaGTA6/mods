@@ -73,9 +73,20 @@ function output(items) {
 }
 if (require.main===module) {
   const items=loadCatalog(), data=output(items), target=path.join(root,'docs/data.js')
+  const index=path.join(root,'docs/index.html')
+  const html=fs.readFileSync(index,'utf8')
+  const versioned=html.replace(/(src|href)="(data\.js|previews\.js|app\.js|site\.css)(?:\?v=[\w.-]+)?"/g,(_,attr,file)=>{
+    const bytes=file==='data.js'?data:fs.readFileSync(path.join(root,'docs',file))
+    const version=require('node:crypto').createHash('sha256').update(bytes).digest('hex').slice(0,12)
+    return attr+'="'+file+'?v='+version+'"'
+  })
   if(process.argv.includes('--check')){
+    if(html!==versioned) throw Error('Stale asset versions. Run npm run build')
     if(fs.readFileSync(target,'utf8')!==data) throw Error('Stale data. Run npm run build')
-  } else fs.writeFileSync(target,data)
+  } else {
+    fs.writeFileSync(target,data)
+    if(html!==versioned)fs.writeFileSync(index,versioned)
+  }
   for(const key of ['kind','category','verification','license']) console.log(key, Object.fromEntries(
     Object.entries(Object.groupBy(items,m=>m[key])).map(([k,v])=>[k,v.length])))
 }

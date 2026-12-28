@@ -38,6 +38,12 @@ async function test(){
       await page.goto(url)
       const size=await page.evaluate(()=>window.catalog.length)
       await check(size)
+      for(const id of ['vanta-explorer','vanta-world-editor']){
+        const img='#'+id+'-row img'
+        await page.$eval(img,node=>node.scrollIntoView({block:'center'}))
+        await page.waitForFunction(s=>document.querySelector(s)?.naturalWidth>0,{},img)
+      }
+      await page.evaluate(()=>window.scrollTo(0,0))
       await fits()
       await page.waitForFunction(()=>document.querySelector('.card img').naturalWidth>0)
       await page.evaluate(()=>{
