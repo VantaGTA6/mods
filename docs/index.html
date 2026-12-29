@@ -7,13 +7,13 @@
 <meta name="description" content="Explore GTA VI mods, tools and frameworks. Filter by category, find projects for your setup and save your favorites.">
 <title>Vanta Mods · GTA VI catalog</title>
 <link rel="icon" href="vanta.png" type="image/png">
-<link rel="stylesheet" href="site.css?v=646d41ceba7f">
+<link rel="stylesheet" href="site.css?v=140c9d61e831">
 <script defer src="data.js?v=9cbabb80f725"></script>
 <script defer src="previews.js?v=6eeb7805effd"></script>
 <script defer src="multiplayer.js?v=3069877e229f"></script>
 <script defer src="covers.js?v=5ce6fe14b4c8"></script>
-<script defer src="servers.js?v=77a5bafdf5c5"></script>
-<script defer src="app.js?v=2cebc102fd4f"></script>
+<script defer src="servers.js?v=27e5ea91ca3f"></script>
+<script defer src="app.js?v=d407bf8258c2"></script>
 </head>
 <body>
 <a class="skip" href="#results">Skip to results</a>
@@ -22,20 +22,22 @@
 <nav aria-label="Catalog"><button id="explore" aria-pressed="true">Explore</button>
 <button id="saved" aria-pressed="false"><span data-icon="bookmark"></span>Saved <span id="total" hidden></span></button>
 <button id="multiplayer" aria-pressed="false">Multiplayer</button></nav>
-<div class="links"><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
+<button id="locale" aria-label="Português brasileiro">PT</button><div class="links"><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
 <a href="https://github.com/VantaGTA6/mods">GitHub ↗</a>
 <a class="submit" href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml"><span aria-hidden="true">+</span> Submit a mod</a></div>
 </div></header>
 <main class="wrap">
 <noscript>Enable JavaScript to browse this catalog or <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">open its data on GitHub</a>.</noscript>
 <section id="directory" hidden tabindex="-1" aria-label="Multiplayer">
-<div class="mpIntro"><h1>GTA VI <span>Multiplayer</span></h1>
-<p>Find a server or explore multiplayer platforms and co-op projects.</p></div>
+<div class="mpIntro"><div><h1 id="mpTitle">Find your <span>server</span></h1><p id="mpSub">GTA VI multiplayer · Public server browser</p></div><div id="pulse"><strong id="svPlayers"></strong><span id="playing"></span></div></div>
 <div class="svTabs" role="group" aria-label="Multiplayer view">
 <button id="mpServers" aria-pressed="true">Servers</button>
 <button id="mpProjects" aria-pressed="false">Platforms &amp; projects</button>
 </div>
 <section id="serverPanel" aria-label="Public servers">
+<div id="networks" class="chips"></div>
+<div class="find"><span data-icon="search"></span><button id="surprise">⚡ Surprise me</button></div>
+<div id="modes" class="chips"></div>
 <div class="svFilters">
 <input id="svSearch" type="search" aria-label="Search servers" placeholder="Search servers, tags or languages">
 <select id="svPlatform" aria-label="Platform"><option value="">All platforms</option></select>
@@ -43,12 +45,12 @@
 <select id="svMode" aria-label="Game mode"><option value="">All modes</option></select>
 <select id="svSort" aria-label="Server order"><option value="players">Most players</option><option value="slots">Most free slots</option><option value="az">Name A–Z</option></select>
 <label><input type="checkbox" id="svAccess"> Hide restricted</label>
-<button id="svReset">Reset</button>
-</div>
-<div class="svStats"><strong id="svTotal">Servers</strong><span id="svPlayers"></span>
+<button id="starOnly" aria-pressed="false">☆ Favorites</button><button id="svReset">Reset</button>
+<button class="control" id="svView" data-icon="list" aria-label="List view"></button></div>
+<div class="svStats"><strong id="svTotal">Servers</strong>
 <span id="svTime" role="status">Loading server list…</span><button class="control" id="svRefresh">Refresh</button></div>
 <p class="svSource">Source: <a href="https://portwatch-vi.xyz/servers/" target="_blank" rel="noopener noreferrer">PortWatch ↗</a> · Player counts are self-reported. Access requirements may be unlisted.</p>
-<div id="svRows"></div>
+<div id="svRows" class="tiles"><i></i><i></i><i></i></div>
 <p id="svEmpty" hidden>No servers match. Try a different platform or reset the filters.</p>
 <button hidden class="control" id="svMore">Show more</button>
 </section>
@@ -63,7 +65,7 @@
 <section id="hero" aria-label="Search">
 <h1>Explore <span>GTA VI</span> mods</h1>
 <label class="search"><span data-icon="search"></span>
-<input id="q" type="search" aria-label="Search projects" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label>
+<input id="q" type="search" aria-label="Search projects" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label><div class="chips" id="discover"></div>
 </section>
 <div class="layout">
 <aside id="sidebar"></aside>

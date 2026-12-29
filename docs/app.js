@@ -1,9 +1,134 @@
 'use strict'
+let pt=false
+try{pt=localStorage.getItem('vanta-locale')==='pt'}catch{}
+const tr=(en,br)=>pt?br:en
 const $ = id => document.getElementById(id)
+const translations={
+  "Explore": "Explorar",
+  "Saved": "Salvos",
+  "Submit a mod": "Enviar mod",
+  "Submit a mod ↗": "Enviar mod ↗",
+  "Servers": "Servidores",
+  "Platforms & projects": "Plataformas e projetos",
+  "Search servers, tags or languages": "Buscar servidor, tag ou idioma",
+  "Search projects": "Pesquisar projetos",
+  "Search servers": "Pesquisar servidores",
+  "All languages": "Idiomas",
+  "All modes": "Todos os modos",
+  "All platforms": "Todas as plataformas",
+  "Most players": "Mais jogadores",
+  "Most free slots": "Mais vagas",
+  "Name A–Z":"Nome A–Z",
+  "Name A-Z": "Nome A-Z",
+  "Hide restricted": "Ocultar restritos",
+  "☆ Favorites": "☆ Favoritos",
+  "⚡ Surprise me": "⚡ Surpreenda-me",
+  "Reset": "Limpar",
+  "Refresh": "Atualizar",
+  "Loading server list.": "Carregando servidores…",
+  "Source:": "Fonte",
+  "· Player counts are self-reported. Access requirements may be unlisted.": "· Dados fornecidos pelos servidores. Alguns requisitos de acesso podem estar ausentes.",
+  "No servers match. Try a different platform or reset the filters.": "Nenhum servidor encontrado. Tente outra plataforma ou limpe os filtros.",
+  "All statuses": "Todos os estados",
+  "Clear filters": "Limpar filtros",
+  "Search mods, authors, tags...": "Buscar mods, autores ou tags",
+  "All projects": "Todos os projetos",
+  "Categories": "Categorias",
+  "Filters": "Filtros",
+  "Featured": "Destaques",
+  "Latest release": "Último lançamento",
+  "Reset filters": "Limpar filtros",
+  "Show results": "Mostrar resultados",
+  "Back to results": "Voltar aos resultados",
+  "Grid view": "Grade",
+  "List view": "Lista",
+  "Previous project": "Projeto anterior",
+  "Next project": "Próximo projeto",
+  "Close project": "Fechar projeto",
+  "Close categories": "Fechar categorias",
+  "Cancel changes": "Cancelar alterações",
+  "Skip to results": "Pular para resultados",
+  "Independent community catalog · Previews by project authors · Illustrations by Vanta.": "Catálogo independente · Imagens dos autores · Ilustrações da Vanta",
+  "Sort projects": "Ordenar projetos",
+  "Server order": "Ordenar servidores",
+  "Status": "Estado",
+  "All categories": "Todas as categorias",
+  "Gameplay": "Jogabilidade",
+  "Vehicles": "Veículos",
+  "Graphics & Environment": "Gráficos e ambiente",
+  "Animations": "Animações",
+  "Roleplay & Life": "RP e vida cotidiana",
+  "Characters & Clothing": "Personagens e roupas",
+  "Music & Radio": "Música e rádio",
+  "Tools & Utilities": "Ferramentas",
+  "Trainers & Menus": "Trainers e menus",
+  "Zombies & Survival": "Zumbis e sobrevivência",
+  "Police & Emergency": "Polícia e emergência",
+  "Superpowers": "Superpoderes",
+  "SDKs & Libraries": "SDKs e bibliotecas",
+  "Maps & Interiors": "Mapas e interiores",
+  "Saved projects": "Projetos salvos",
+  "Search results": "Resultados",
+  "Clear all": "Limpar tudo",
+  "No saved projects yet": "Nenhum projeto salvo",
+  "No matching projects": "Nenhum projeto encontrado",
+  "Use the bookmark on a project to save it in this browser.": "Use o marcador para salvar um projeto neste navegador.",
+  "Try a shorter search or remove a filter.": "Tente uma busca mais curta ou remova um filtro.",
+  "Explore projects": "Explorar projetos",
+  "Clear search and filters": "Limpar busca e filtros",
+  "Removed from saved": "Removido dos salvos",
+  "Saved on this browser": "Salvo neste navegador",
+  "Saved for this session": "Salvo nesta sessão",
+  "Type": "Tipo",
+  "Project type": "Tipo de projeto",
+  "Play mode": "Modo de jogo",
+  "Stage": "Etapa",
+  "Source code": "Código-fonte",
+  "Target build": "Versão do jogo",
+  "Language": "Idioma",
+  "License": "Licença",
+  "Evidence": "Evidência",
+  "Version": "Versão",
+  "Release date": "Lançamento",
+  "Dependencies": "Dependências",
+  "Sources": "Fontes",
+  "Related projects": "Projetos relacionados",
+  "Builds reflect author reports. Vanta has not tested this project in game.": "Versões informadas pelos autores. A Vanta não testou este projeto no jogo.",
+  "Original preview": "Imagem original",
+  "View project ↗": "Ver projeto ↗",
+  "Project": "Projeto",
+  "All": "Todos",
+  "Active": "Ativo",
+  "Unconfirmed": "Sem confirmação",
+  "Tools": "Ferramentas",
+  "Multiplayer platforms": "Plataformas multiplayer",
+  "Developer frameworks": "Frameworks de desenvolvimento",
+  "Not specified": "Não informado",
+  "Free roam": "Modo livre",
+  "Copy address": "Copiar endereço",
+  "Copied": "Copiado",
+  "No public address": "Sem endereço público",
+  "Server address": "Endereço do servidor",
+  "No projects match these filters.": "Nenhum projeto corresponde aos filtros.",
+  "No matches": "Sem resultados",
+  "Apply filters": "Aplicar filtros"
+}
+const translate=s=>pt&&Object.hasOwn(translations,s)?translations[s]:s
+if(pt){
+  // Translate interface labels only, before loading user-supplied content.
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+  while(walker.nextNode()){
+    const node=walker.currentNode,word=node.data.trim()
+    if(word&&translate(word)!==word)node.data=node.data.replace(word,translate(word))
+  }
+  for(const attr of ['placeholder','aria-label'])for(const e of document.querySelectorAll('['+attr+']'))e.setAttribute(attr,translate(e.getAttribute(attr)))
+}
+if(pt)$('q').placeholder='Buscar mods, autores ou tags'
 const all = window.catalog
 const byId = new Map(all.map(m=>[m.id,m]))
 const fields = {kind:'Project type',mode:'Play mode',framework:'Framework / loader',stage:'Stage',source:'Source code',
   compatible_builds:'Target build',language:'Language',license:'License',verification:'Evidence'}
+for(const k in fields)fields[k]=translate(fields[k])
 const featured = ['immersive-camping','dragon-mode','twelve-o-clock','4-players-co-op','surfnida','coil-fsd','flying-cars-gtavi','outfit-bag','hl2-mashup','dead-city','homestead','lpdfr','tenet-vi','custom-radio','vise-skate','supergta','vise']
 const icons = {
   'Zombies & Survival':['#68dbac','M12 2v20M2 12h20 M9 9h6v6H9z M6 6a8.5 8.5 0 1 0 12 0A8.5 8.5 0 0 0 6 6'],
@@ -54,7 +179,7 @@ const button=(label,cls,click)=>Object.assign(el('button',cls,label),{onclick:cl
 const values=(m,k)=>[m[k]].flat()
 const display=v=>v==='unknown'?'Unknown':v
 const names=m=>m.authors.map(a=>a.name).join(', ')
-const format=d=>d?new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'Unknown'
+const format=d=>d?new Date(d+'T00:00:00Z').toLocaleDateString(tr('en-GB','pt-BR'),{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'Unknown'
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ø','o')
 const keywords=new Map(all.map(m=>[m,normalize([m.name,m.id,names(m),m.description,m.tags,m.category,m.framework,m.language,m.kind,m.license].join(' ').replaceAll(',',' '))]))
 const options=Object.fromEntries(['category',...Object.keys(fields)].map(k=>[k,
@@ -78,7 +203,7 @@ function bookmark(m){
     if(remove)pins.delete(m.id)
     else pins.add(m.id)
     const stored=remember('pins',JSON.stringify([...pins]))
-    const message=remove?'Removed from saved':stored?'Saved on this browser':'Saved for this session'
+    const message=translate(remove?'Removed from saved':stored?'Saved on this browser':'Saved for this session')
     updatePins()
     if(!$('detail').open){
       if(saved){
@@ -101,13 +226,13 @@ function updatePins(){
   document.querySelectorAll('[data-pin]').forEach(b=>{
     const id=b.dataset.pin
     b.setAttribute('aria-pressed',pins.has(id))
-    b.title=(pins.has(id)?'Remove from saved · ':'Save · ')+byId.get(id).name
+    b.title=(pt?(pins.has(id)?'Remover dos salvos · ':'Salvar · '):pins.has(id)?'Remove from saved · ':'Save · ')+byId.get(id).name
     b.setAttribute('aria-label',b.title)
   })
 }
 function filterLabel(k,v){
-  if(k==='kind')return ({Mod:'Mods',Tool:'Tools',Platform:'Multiplayer platforms',Framework:'Developer frameworks'})[v]||v
-  return v==='unknown'?'Not specified':v
+  if(k==='kind')return translate(({Mod:'Mods',Tool:'Tools',Platform:'Multiplayer platforms',Framework:'Developer frameworks'})[v]||v)
+  return v==='unknown'?translate('Not specified'):v
 }
 const previews=window.previews||{}
 const lazyPreview=new IntersectionObserver(entries=>{
@@ -141,7 +266,7 @@ function artwork(m,detail=false){
       picture.dataset.cover=m.id
       lazyPreview.observe(picture)
     }
-    wrap.append(picture,el('span','artLabel','Illustration'))
+    wrap.append(picture,el('span','artLabel',tr('Illustration','Ilustração')))
     return wrap
   }
   const img=document.createElement('img')
@@ -164,11 +289,11 @@ function card(m){
   a.setAttribute('aria-label','View '+m.name+' by '+names(m))
   a.setAttribute('aria-haspopup','dialog')
   const content=el('div','copy')
-  const label=el('div','category',m.category)
+  const label=el('div','category',translate(m.category))
   label.style.color=icons[m.category]?.[0]||'var(--accent)'
   const title=el('h3','',m.name)
   const meta=el('div','meta')
-  meta.append(el('span','author','by '+names(m)),el('span','framework',m.framework[0]==='unknown'?m.kind:m.framework[0]))
+  meta.append(el('span','author',tr('by ','por ')+names(m)),el('span','framework',m.framework[0]==='unknown'?m.kind:m.framework[0]))
   content.append(label,title,el('p','',m.description),meta)
   a.append(artwork(m),content)
   c.append(a,bookmark(m))
@@ -245,11 +370,11 @@ const navButtons=['',...categoriesBySize].map(v=>{
     sync()
   })
   b.dataset.category=v
-  b.append(icon(v||'grid'),el('span','',v||'All categories'),el('small'))
+  b.append(icon(v||'grid'),el('span','',translate(v||'All categories')),el('small'))
   nav.append(b)
   return {b,v}
 })
-$('sidebar').append(el('h2','sectionLabel','Categories'),nav)
+$('sidebar').append(el('h2','sectionLabel',translate('Categories')),nav)
 const narrow=matchMedia('(max-width: 850px)')
 function moveNav(){
   if(!narrow.matches&&$('categories').open)$('categories').close()
@@ -257,32 +382,52 @@ function moveNav(){
 }
 narrow.addEventListener('change',moveNav)
 moveNav()
+$('locale').textContent=tr('PT','EN')
+$('locale').setAttribute('aria-label',tr('Português brasileiro','English'))
+$('locale').onclick=()=>{try{localStorage.setItem('vanta-locale',tr('pt','en'));location.reload()}catch{notify('Storage unavailable')}}
+document.documentElement.lang=tr('en','pt-BR')
 const showServers=setupServers()
+function discovery(){
+  const title=$('hero').querySelector('h1')
+  title.innerHTML=saved?tr('Your <span>library</span>','Sua <span>biblioteca</span>'):tr('Discover <span>GTA VI</span> mods','Descubra mods de <span>GTA VI</span>')
+  const choices=[['featured',tr('Editor’s picks','Destaques')],['date',tr('New releases','Novidades')]]
+  const picks=choices.map(([key,name])=>{
+    const b=button(name,'',()=>{$('order').value=key;reset()})
+    b.setAttribute('aria-pressed',!category&&$('order').value===key)
+    return b
+  })
+  for(const {v,b} of navButtons.slice(1,4)){
+    const c=button(translate(v),'',()=>b.click())
+    c.setAttribute('aria-pressed',category===v)
+    picks.push(c)
+  }
+  $('discover').replaceChildren(...(saved?[button(tr('★ Favorite servers','★ Servidores favoritos'),'',()=>{switchTab('multiplayer');if($('starOnly').ariaPressed!=='true')$('starOnly').click()})]:picks))
+}
 const directory=window.multiplayer
 let mpType='All'
 function renderDirectory(){
   const status=$('mpStatus').value
   const rows=directory.filter(p=>(mpType==='All'||p.type===mpType)&&(!status||p.status===status))
-  for(const b of $('mpTypes').children)b.setAttribute('aria-pressed',b.textContent===mpType)
-  $('mpInfo').textContent=rows.length?rows.length+' of '+directory.length+' projects · Active refers to recent development. See Servers for public listings.':'No projects match these filters.'
+  for(const b of $('mpTypes').children)b.setAttribute('aria-pressed',b.dataset.type===mpType)
+  $('mpInfo').textContent=rows.length?rows.length+tr(' of ',' de ')+directory.length+tr(' projects · Active refers to recent development. See Servers for public listings.',' projetos · Ativo indica desenvolvimento recente. Veja a aba Servidores para jogar.'):translate('No projects match these filters.')
   $('mpClear').hidden=!!rows.length
   $('mpCards').replaceChildren(...rows.map(p=>{
     const card=el('article','mpCard'),top=el('div','mpTop')
-    const badge=el('span','state',p.status)
+    const badge=el('span','state',translate(p.status))
     badge.dataset.state=p.status
     top.append(el('span','category',p.type+' · '+p.format),badge)
     const links=el('div','mpLinks')
-    links.append(link('Project',p.url))
-    if(p.source)links.append(link('Evidence',p.source))
-    links.append(el('small','','Checked '+p.checked))
+    links.append(link(translate('Project'),p.url))
+    if(p.source)links.append(link(translate('Evidence'),p.source))
+    links.append(el('small','',tr('Checked ','Verificado em ')+p.checked))
     card.append(top,el('h3','',p.name),el('p','',p.summary),el('p','mpEvidence',p.evidence),links)
     return card
   }))
 }
 for(const type of ['All',...new Set(directory.map(p=>p.type))]){
-  $('mpTypes').append(button(type,'control',()=>{mpType=type;renderDirectory()}))
+  const chip=button(translate(type),'control',()=>{mpType=type;renderDirectory()});chip.dataset.type=type;$('mpTypes').append(chip)
 }
-for(const status of new Set(directory.map(p=>p.status)))$('mpStatus').add(new Option(status,status))
+for(const status of new Set(directory.map(p=>p.status)))$('mpStatus').add(new Option(translate(status),status))
 $('mpStatus').onchange=renderDirectory
 $('mpClear').onclick=()=>{mpType='All';$('mpStatus').value='';renderDirectory();$('mpTypes').firstChild.focus()}
 $('multiplayer').onclick=()=>switchTab('multiplayer')
@@ -301,6 +446,7 @@ function render(){
     renderDirectory()
     return
   }
+  discovery()
   items=matches(selection).sort(order)
   const base=matches(selection,'')
   for(const {b,v} of navButtons){
@@ -311,7 +457,7 @@ function render(){
   }
   $('saved').setAttribute('aria-pressed',saved)
   $('explore').setAttribute('aria-pressed',!saved)
-  $('heading').textContent=category||(saved?'Saved projects':$('q').value.trim()?'Search results':'All projects')
+  $('heading').textContent=translate(category||(saved?'Saved projects':$('q').value.trim()?'Search results':'All projects'))
   $('count').textContent=items.length
   $('count').setAttribute('aria-label',items.length+' projects')
   $('sorting').textContent=$('order').selectedOptions[0].text
@@ -326,7 +472,7 @@ function render(){
     b.append(icon('close'))
     active.append(b)
   }
-  if(category)chip(category,()=>category='')
+  if(category)chip(translate(category),()=>category='')
   for(const [k,vs] of Object.entries(selection))for(const v of vs){
     chip(k==='kind'?filterLabel(k,v):fields[k]+' · '+filterLabel(k,v),()=>selection[k]=vs.filter(x=>x!==v))
   }
@@ -334,16 +480,16 @@ function render(){
   $('badge').hidden=!total
   $('badge').textContent=total
   active.hidden=!active.childElementCount&&!$('q').value
-  if(!active.hidden)active.append(button('Clear all','clear',()=>{reset();$('q').focus()}))
+  if(!active.hidden)active.append(button(translate('Clear all'),'clear',()=>{reset();$('q').focus()}))
   const list=$('list')
   list.classList.toggle('compact',compact)
   list.replaceChildren(...items.map(m=>cards.get(m)))
   if(!items.length){
     const onlySaved=saved&&!pins.size
     const empty=el('div','empty')
-    empty.append(icon(onlySaved?'bookmark':'search'),el('h3','',onlySaved?'No saved projects yet':'No matching projects'),
-      el('p','',onlySaved?'Use the bookmark on a project to save it in this browser.':'Try a shorter search or remove a filter.'),
-      button(onlySaved?'Explore projects':'Clear search and filters','primary',()=>onlySaved?switchTab(false):reset()))
+    empty.append(icon(onlySaved?'bookmark':'search'),el('h3','',onlySaved?translate('No saved projects yet'):translate('No matching projects')),
+      el('p','',onlySaved?translate('Use the bookmark on a project to save it in this browser.'):translate('Try a shorter search or remove a filter.')),
+      button(onlySaved?translate('Explore projects'):translate('Clear search and filters'),'primary',()=>onlySaved?switchTab(false):reset()))
     list.append(empty)
   }
   updatePins()
@@ -390,7 +536,7 @@ function preview(){
   }
   const n=matches(draft).length
   $('apply').disabled=n===0&&Object.values(draft).flat().length>0
-  $('apply').textContent=n?'Show '+n+(n===1?' project':' projects'):$('apply').disabled?'No matches':'Apply filters'
+  $('apply').textContent=n?tr('Show ','Mostrar ')+n+(n===1?tr(' project',' projeto'):tr(' projects',' projetos')):$('apply').disabled?translate('No matches'):translate('Apply filters')
 }
 $('toggle').onclick=()=>{
   draft=structuredClone(selection)
@@ -425,11 +571,11 @@ function openProject(m){
   banner.append(bookmark(m))
   const title=el('h2','',m.name)
   title.id='title'
-  const byline=el('div','credits','by ')
+  const byline=el('div','credits',tr('by ','por '))
   for(const a of m.authors)byline.append(link(a.name,a.url))
-  const pub=link('View project ↗',m.url,'primary')
+  const pub=link(translate('View project ↗'),m.url,'primary')
   const heading=el('div','projectHeading'),main=el('div')
-  main.append(el('span','category',m.category),title,byline)
+  main.append(el('span','category',translate(m.category)),title,byline)
   heading.append(main,pub)
   const notice=el('span','sr')
   notice.id='pinNotice'
@@ -443,23 +589,23 @@ function openProject(m){
   for(const [key,value] of Object.entries(data)){
     if(!value||value==='unknown')continue
     const pair=el('div')
-    pair.append(el('dt','',key),el('dd','',value))
+    pair.append(el('dt','',translate(key)),el('dd','',value))
     facts.append(pair)
   }
   const note=el('aside','note')
-  note.append(el('strong','','Sources checked · '+format(m.verified_at)),el('p','','Builds reflect author reports. Vanta has not tested this project in game.'))
-  body.append(facts,note,el('h3','','Sources'))
+  note.append(el('strong','',tr('Sources checked · ','Fontes verificadas · ')+format(m.verified_at)),el('p','',translate('Builds reflect author reports. Vanta has not tested this project in game.')))
+  body.append(facts,note,el('h3','',translate('Sources')))
   const sources=el('div','sources')
   for(const url of m.sources){
     const label=url.includes('/LICENSE')?'License':url.includes('/releases')?'Release notes':url.endsWith('CHANGELOG.md')?'Changelog':new URL(url).hostname
     sources.append(link(label+' ↗',url))
   }
-  if(previews[m.id])sources.append(link('Original preview',previews[m.id]))
+  if(previews[m.id])sources.append(link(translate('Original preview'),previews[m.id]))
   body.append(sources)
   if(m.related_mods.length){
     const related=el('div','sources')
     for(const id of m.related_mods)related.append(link(byId.get(id).name,'#'+id,'related'))
-    body.append(el('h3','','Related projects'),related)
+    body.append(el('h3','',translate('Related projects')),related)
   }
   root.replaceChildren(banner,body)
   updatePins()

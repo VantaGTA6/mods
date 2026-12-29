@@ -40,7 +40,14 @@ async function test(){
         .filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>[e.id||e.className,e.scrollWidth,e.clientWidth]))
       assert.deepEqual(overflow,[])
     }
-    const click=s=>page.click(s)
+    const click=async s=>{
+      // Bring controls out from under the sticky navigation before clicking.
+      await page.$eval(s,e=>{
+        if(!e.closest('header,dialog')&&e.getBoundingClientRect().top<document.querySelector('header').offsetHeight)
+          e.scrollIntoView({block:'center'})
+      })
+      await page.click(s)
+    }
     const close=()=>page.waitForFunction(()=>!document.querySelector('dialog[open]'))
     const title=name=>page.waitForFunction(n=>document.querySelector('#detail[open] #title')?.textContent===n,{},name)
     const option=(key,v)=>'input[name="'+key+'"][value="'+v+'"]'
@@ -78,6 +85,17 @@ async function test(){
       assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
       await page.waitForSelector('.svRow')
       assert.equal(await page.$eval('.svInfo h3',n=>n.textContent),'City')
+      await click('.svRow .star')
+      await click('#starOnly')
+      assert.equal(await page.$$eval('.svRow',a=>a.length),1)
+      await click('.svRow .star')
+      await click('#starOnly')
+      await click('#svView')
+      await fits()
+      await click('#svView')
+      await click('#networks button:last-child')
+      assert.equal(await page.$$eval('.svRow',a=>a.length),1)
+      await click('#svReset')
       await click('#svAccess')
       assert.equal(await page.$$eval('.svRow',a=>a.length),1)
       assert.equal(await page.$('.svRow b'),null)

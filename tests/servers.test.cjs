@@ -17,3 +17,13 @@ test('distinguishes empty lists from malformed feeds',()=>{
   assert.throws(()=>cleanFeed({updated:Date.now(),servers:[{}]}))
   assert.deepEqual(cleanFeed({updated:Date.now(),servers:[]}).servers,[])
 })
+
+test('restrict join destinations and keep genuine samples only',()=>{
+  const row={id:'x',p:'americasm',name:'Bay',spark:[null,3,-2,'4',0]}
+  const parse=join=>cleanFeed({updated:Date.now(),servers:[{...row,join}]}).servers[0]
+  const url='https://americasm.tech/join/test'
+  assert.equal(parse(url).join,url)
+  assert.equal(parse(url+'?redirect=other').join,'')
+  assert.equal(parse('https://americasm.tech.example/join/test').join,'')
+  assert.deepEqual(parse('').spark,[null,3,null,null,0])
+})
