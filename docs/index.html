@@ -7,12 +7,13 @@
 <meta name="description" content="Explore GTA VI mods, tools and frameworks. Filter by category, find projects for your setup and save your favorites.">
 <title>Vanta Mods · GTA VI catalog</title>
 <link rel="icon" href="vanta.png" type="image/png">
-<link rel="stylesheet" href="site.css?v=f6ee909e7760">
+<link rel="stylesheet" href="site.css?v=646d41ceba7f">
 <script defer src="data.js?v=9cbabb80f725"></script>
 <script defer src="previews.js?v=6eeb7805effd"></script>
 <script defer src="multiplayer.js?v=3069877e229f"></script>
 <script defer src="covers.js?v=5ce6fe14b4c8"></script>
-<script defer src="app.js?v=0b5a1cf4ff56"></script>
+<script defer src="servers.js?v=77a5bafdf5c5"></script>
+<script defer src="app.js?v=2cebc102fd4f"></script>
 </head>
 <body>
 <a class="skip" href="#results">Skip to results</a>
@@ -27,14 +28,37 @@
 </div></header>
 <main class="wrap">
 <noscript>Enable JavaScript to browse this catalog or <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">open its data on GitHub</a>.</noscript>
-<section id="directory" hidden tabindex="-1" aria-label="Multiplayer projects">
+<section id="directory" hidden tabindex="-1" aria-label="Multiplayer">
 <div class="mpIntro"><h1>GTA VI <span>Multiplayer</span></h1>
-<p>Explore community platforms, roleplay frameworks and co-op projects.</p></div>
+<p>Find a server or explore multiplayer platforms and co-op projects.</p></div>
+<div class="svTabs" role="group" aria-label="Multiplayer view">
+<button id="mpServers" aria-pressed="true">Servers</button>
+<button id="mpProjects" aria-pressed="false">Platforms &amp; projects</button>
+</div>
+<section id="serverPanel" aria-label="Public servers">
+<div class="svFilters">
+<input id="svSearch" type="search" aria-label="Search servers" placeholder="Search servers, tags or languages">
+<select id="svPlatform" aria-label="Platform"><option value="">All platforms</option></select>
+<select id="svLanguage" aria-label="Language"><option value="">All languages</option></select>
+<select id="svMode" aria-label="Game mode"><option value="">All modes</option></select>
+<select id="svSort" aria-label="Server order"><option value="players">Most players</option><option value="slots">Most free slots</option><option value="az">Name A–Z</option></select>
+<label><input type="checkbox" id="svAccess"> Hide restricted</label>
+<button id="svReset">Reset</button>
+</div>
+<div class="svStats"><strong id="svTotal">Servers</strong><span id="svPlayers"></span>
+<span id="svTime" role="status">Loading server list…</span><button class="control" id="svRefresh">Refresh</button></div>
+<p class="svSource">Source: <a href="https://portwatch-vi.xyz/servers/" target="_blank" rel="noopener noreferrer">PortWatch ↗</a> · Player counts are self-reported. Access requirements may be unlisted.</p>
+<div id="svRows"></div>
+<p id="svEmpty" hidden>No servers match. Try a different platform or reset the filters.</p>
+<button hidden class="control" id="svMore">Show more</button>
+</section>
+<section id="projectPanel" hidden aria-label="Community projects">
 <div class="mpBar"><div id="mpTypes" aria-label="Project type" role="group"></div>
 <label>Status <select id="mpStatus"><option value="">All statuses</option></select></label></div>
 <p id="mpInfo" role="status"></p>
 <div id="mpCards"></div>
 <button class="control" hidden id="mpClear">Clear filters</button>
+</section>
 </section>
 <section id="hero" aria-label="Search">
 <h1>Explore <span>GTA VI</span> mods</h1>

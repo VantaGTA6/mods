@@ -12,8 +12,16 @@ async function test(){
     const mark=require('fs').readFileSync('docs/mark.svg','utf8')
     // Exercise the 2.2:1 dashboard that used to lose its side controls in the grid.
     const dashboard=mark.replace('<svg ', '<svg width="220" height="100" ')
+    let unavailable=false
     await page.setRequestInterception(true)
     page.on('request',r=>{
+      if(r.url()==='https://portwatch-vi.xyz/api/servers/live')return r.respond({
+        status:unavailable?503:200,contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'},
+        body:JSON.stringify({updated:Date.now(),servers:[
+          {p:'vimp',id:'one',name:'Beach <b>Club</b>',langs:['pt'],n:5,max:20,tags:['surf'],addr:'example.org:1234'},
+          {p:'fastermp',id:'two',name:'City',access:'password',n:20,max:30}
+        ]})
+      })
       if(r.url().startsWith('https://raw.githubusercontent.com/')){
         const body=r.url().includes('VantaGTA6/Vanta/')?mark.replace('<svg ', '<svg width="90" height="200" '):r.url().includes('/glass-car-screen/')?dashboard:mark
         return r.respond({contentType:'image/svg+xml',body})
@@ -68,6 +76,23 @@ async function test(){
       await page.waitForSelector('#directory:not([hidden])')
       await fits()
       assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+      await page.waitForSelector('.svRow')
+      assert.equal(await page.$eval('.svInfo h3',n=>n.textContent),'City')
+      await click('#svAccess')
+      assert.equal(await page.$$eval('.svRow',a=>a.length),1)
+      assert.equal(await page.$('.svRow b'),null)
+      await page.type('#svSearch','surf')
+      await page.select('#svPlatform','fastermp')
+      assert.ok(await page.$('#svEmpty:not([hidden])'))
+      await click('#svReset')
+      assert.equal(await page.$$eval('.svRow',a=>a.length),2)
+      assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+      unavailable=true
+      await click('#svRefresh')
+      await page.waitForSelector('#svTime.stale')
+      assert.equal(await page.$$eval('.svRow',a=>a.length),2)
+      unavailable=false
+      await click('#mpProjects')
       await click('#mpTypes button:last-child')
       await page.select('#mpStatus','Unconfirmed')
       assert.equal(await page.$$eval('.mpCard',a=>a.length),0)

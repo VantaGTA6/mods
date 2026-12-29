@@ -257,13 +257,14 @@ function moveNav(){
 }
 narrow.addEventListener('change',moveNav)
 moveNav()
+const showServers=setupServers()
 const directory=window.multiplayer
 let mpType='All'
 function renderDirectory(){
   const status=$('mpStatus').value
   const rows=directory.filter(p=>(mpType==='All'||p.type===mpType)&&(!status||p.status===status))
   for(const b of $('mpTypes').children)b.setAttribute('aria-pressed',b.textContent===mpType)
-  $('mpInfo').textContent=rows.length?rows.length+' of '+directory.length+' projects · Active refers to recent development. Server availability is not monitored.':'No projects match these filters.'
+  $('mpInfo').textContent=rows.length?rows.length+' of '+directory.length+' projects · Active refers to recent development. See Servers for public listings.':'No projects match these filters.'
   $('mpClear').hidden=!!rows.length
   $('mpCards').replaceChildren(...rows.map(p=>{
     const card=el('article','mpCard'),top=el('div','mpTop')
@@ -287,6 +288,7 @@ $('mpClear').onclick=()=>{mpType='All';$('mpStatus').value='';renderDirectory();
 $('multiplayer').onclick=()=>switchTab('multiplayer')
 function render(){
   $('directory').hidden=!multiplayer
+  showServers(multiplayer)
   $('hero').hidden=document.querySelector('.layout').hidden=multiplayer
   $('multiplayer').setAttribute('aria-pressed',multiplayer)
   document.querySelector('.skip').href=multiplayer?'#directory':'#results'
