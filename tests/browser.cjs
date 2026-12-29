@@ -19,7 +19,7 @@ async function test(){
         status:unavailable?503:200,contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'},
         body:JSON.stringify({updated:Date.now(),servers:[
           {p:'vimp',id:'one',name:'Beach <b>Club</b>',langs:['pt'],n:5,max:20,tags:['surf'],addr:'example.org:1234'},
-          {p:'fastermp',id:'two',name:'City',access:'password',n:20,max:30}
+          {p:'fastermp',id:'two',name:'City',spark:[10,14],access:'password',n:20,max:30}
         ]})
       })
       if(r.url().startsWith('https://raw.githubusercontent.com/')){
@@ -78,6 +78,17 @@ async function test(){
       await click('#back')
       await close()
       await page.evaluate(()=>window.scrollTo(0,0))
+      if(width===1440){
+        await click('.spotlight .arrow:last-child')
+        await click('.spotlight button:not(.arrow)')
+        await page.waitForSelector('.sheet .primary')
+        await click('.dismiss')
+        await page.keyboard.down('Control')
+        await page.keyboard.press('k')
+        await page.keyboard.up('Control')
+        await page.waitForSelector('.sheet input')
+        await click('.dismiss')
+      }
       await click('#multiplayer')
       await page.reload()
       await page.waitForSelector('#directory:not([hidden])')
@@ -85,6 +96,26 @@ async function test(){
       assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
       await page.waitForSelector('.svRow')
       assert.equal(await page.$eval('.svInfo h3',n=>n.textContent),'City')
+      await click('.svRow .inspect')
+      await page.waitForSelector('.profile')
+      await click('.dismiss')
+      await click('.svRow .pick')
+      await click('.svRow:nth-child(2) .pick')
+      await click('.compare')
+      assert.equal(await page.evaluate(()=>document.querySelectorAll('.profile').length),2)
+      await fits()
+      await click('.dismiss')
+      await click('.clearSelection')
+      await click('.finder')
+      await page.type('.sheet input','Beach')
+      await click('.matches button:last-of-type')
+      await page.waitForSelector('.profile')
+      await click('.dismiss')
+      await page.select('#svSort','trending')
+      assert.equal(await page.$eval('.growth',e=>e.textContent),'+4')
+      await page.select('#svSort','recent')
+      assert.ok(await page.$('.svRow'))
+      await click('#svReset')
       await click('.svRow .star')
       await click('#starOnly')
       assert.equal(await page.$$eval('.svRow',a=>a.length),1)

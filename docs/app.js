@@ -286,7 +286,7 @@ function card(m){
   const c=el('article','card')
   const a=link('','#'+m.id,'open')
   a.id=m.id+'-row'
-  a.setAttribute('aria-label','View '+m.name+' by '+names(m))
+  a.setAttribute('aria-label',tr('View ','Ver ')+m.name+tr(' by ',' por ')+names(m))
   a.setAttribute('aria-haspopup','dialog')
   const content=el('div','copy')
   const label=el('div','category',translate(m.category))
@@ -296,7 +296,11 @@ function card(m){
   meta.append(el('span','author',tr('by ','por ')+names(m)),el('span','framework',m.framework[0]==='unknown'?m.kind:m.framework[0]))
   content.append(label,title,el('p','',m.description),meta)
   a.append(artwork(m),content)
-  c.append(a,bookmark(m))
+  const peek=button('','peek',()=>quick(m))
+  peek.append(icon('search'))
+  peek.title=tr('Quick preview','Prévia rápida')
+  peek.setAttribute('aria-label',peek.title+' · '+m.name)
+  c.append(a,bookmark(m),peek)
   return c
 }
 const cards=new Map(all.map(m=>[m,card(m)]))
@@ -386,8 +390,96 @@ $('locale').textContent=tr('PT','EN')
 $('locale').setAttribute('aria-label',tr('Português brasileiro','English'))
 $('locale').onclick=()=>{try{localStorage.setItem('vanta-locale',tr('pt','en'));location.reload()}catch{notify('Storage unavailable')}}
 document.documentElement.lang=tr('en','pt-BR')
+let searchServers,inspectServer,loadServers
+const sheet=el('dialog','sheet')
+sheet.setAttribute('aria-labelledby','sheetTitle')
+document.body.append(sheet)
+function panel(title){
+  const head=el('div','dialogHead'),label=el('h2','',title)
+  label.id='sheetTitle'
+  const end=button('×','dismiss',()=>sheet.close())
+  end.setAttribute('aria-label',tr('Close','Fechar'))
+  head.append(label,end)
+  const content=el('div','sheetBody')
+  sheet.replaceChildren(head,content)
+  if(!sheet.open)sheet.showModal()
+  end.focus()
+  return content
+}
+function quick(m){
+  const content=panel(tr('Quick preview','Prévia rápida'))
+  const full=button(tr('View details','Ver detalhes'),'primary',()=>{
+    sheet.close()
+    if(multiplayer||!items.includes(m))switchTab(false)
+    location.hash=m.id
+  })
+  content.append(artwork(m,true),el('h2','',m.name),el('small','hint',translate(m.category)+' · '+names(m)),el('p','',m.description),full)
+}
+const finder=button('Ctrl K','finder',palette)
+finder.prepend(icon('search'))
+finder.setAttribute('aria-label',tr('Search everything','Busca global'))
+$('locale').before(finder)
+function palette(){
+  const content=panel(tr('Search Vanta','Buscar na Vanta'))
+  const input=el('input'),results=el('div','matches')
+  input.type='search'
+  input.placeholder=tr('Mods, authors, servers…','Mods, autores, servidores…')
+  input.setAttribute('aria-label',input.placeholder)
+  content.append(input,results)
+  function fill(){
+    const term=normalize(input.value.trim())
+    const mods=all.filter(m=>keywords.get(m).includes(term)).sort((a,b)=>Number(normalize(b.name).includes(term))-Number(normalize(a.name).includes(term))).slice(0,6)
+    const servers=searchServers().filter(s=>normalize([s.name,s.p,...s.tags].join(' ')).includes(term)).slice(0,6)
+    results.replaceChildren()
+    for(const m of mods)results.append(button(m.name+' · '+translate(m.category),'',()=>quick(m)))
+    for(const s of servers)results.append(button(s.name+' · '+s.p,'',()=>inspectServer(s)))
+    if(!servers.length)results.append(el('p','hint',searchServers().length?tr('No matching servers','Nenhum servidor encontrado'):tr('Server list unavailable','Lista de servidores indisponível')))
+  }
+  input.oninput=fill
+  content.onkeydown=e=>{
+    const buttons=[...results.querySelectorAll('button')]
+    if(e.key==='Enter'&&e.target===input){e.preventDefault();buttons[0]?.click()}
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      e.preventDefault()
+      const i=buttons.indexOf(e.target)+(e.key==='ArrowUp'?-1:1)
+      ;(buttons[i]||input).focus()
+    }
+  }
+  input.focus()
+  fill()
+  if(!searchServers().length){
+    results.append(el('small','hint',tr('Checking servers…','Consultando servidores…')))
+    loadServers().then(()=>{if(input.isConnected)fill()})
+  }
+}
+document.addEventListener('keydown',e=>{
+  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'&&!$('detail').open){
+    e.preventDefault()
+    if(!document.querySelector('dialog[open]'))palette()
+  }
+})
+const spotlight=el('div','spotlight')
+const picks=featured.map(id=>byId.get(id)).filter(Boolean)
+let slide=0
+const pickTitle=button('','',()=>quick(picks[slide]))
+function rotate(step){
+  slide=(slide+step+picks.length)%picks.length
+  pickTitle.textContent=picks[slide].name
+  pickTitle.title=picks[slide].description
+}
+for(const step of [-1,1]){
+  const arrow=button(step<0?'‹':'›','arrow',()=>rotate(step))
+  arrow.setAttribute('aria-label',step<0?tr('Previous pick','Destaque anterior'):tr('Next pick','Próximo destaque'))
+  if(step===1)spotlight.append(pickTitle)
+  spotlight.append(arrow)
+}
+pickTitle.setAttribute('aria-live','polite')
+spotlight.prepend(el('small','',tr('EDITOR’S PICK','DESTAQUE')))
+$('hero').append(spotlight)
+rotate(0)
 const showServers=setupServers()
 function discovery(){
+  spotlight.hidden=saved||!!category||!!$('q').value||$('order').value!=='featured'
   const title=$('hero').querySelector('h1')
   title.innerHTML=saved?tr('Your <span>library</span>','Sua <span>biblioteca</span>'):tr('Discover <span>GTA VI</span> mods','Descubra mods de <span>GTA VI</span>')
   const choices=[['featured',tr('Editor’s picks','Destaques')],['date',tr('New releases','Novidades')]]
@@ -660,7 +752,7 @@ for(const d of document.querySelectorAll('dialog')){
 $('prev').onclick=()=>navigate(items[items.indexOf(current)-1].id)
 $('next').onclick=()=>navigate(items[items.indexOf(current)+1].id)
 document.addEventListener('keydown',e=>{
-  if(multiplayer||e.ctrlKey||e.metaKey||e.altKey)return
+  if(sheet.open||multiplayer||e.ctrlKey||e.metaKey||e.altKey)return
   if(modal.open){
     if(e.key==='ArrowLeft')$('prev').click()
     if(e.key==='ArrowRight')$('next').click()
