@@ -1,0 +1,38 @@
+{
+  "id": "cluckin-animations",
+  "name": "Animations",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "emotes"
+  ],
+  "description": "Browse poses, dances and workouts from an in-game list while on foot. Move to stop the animation. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/animations-gta6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/animations-gta6",
+    "https://github.com/CluckinDev/animations-gta6/releases/tag/v1.0.5"
+  ],
+  "related_mods": []
+}

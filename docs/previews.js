@@ -1,5 +1,12 @@
 // Reviewed project README images, pinned to upstream revisions.
 window.previews = {
+  "epilogue-vi": "https://raw.githubusercontent.com/aeternitas97/epilogue-vi/ed63d98168f2894848e2dba54effa91bb130dd58/images/menu.jpg",
+  "neon-weapon-wheel": "https://raw.githubusercontent.com/lima-ux/neon-weapon-wheel/2e4f30eeb8b8a538e08c51672ff54837b7e1c11e/screenshots/neon-weapon-wheel-4-cards.png",
+  "rydeme-partner": "https://raw.githubusercontent.com/diskondire/RydeME-Partner/29f397accc7e71fb9ae27ce8eb3849b87ea51f1e/docs/screenshots/0.4/career-drivers.png",
+  "painel-do-carro": "https://raw.githubusercontent.com/Valenza-dev/painel-do-carro-gta6/b84c9a3c3af98b2a431bef99b8c3305560eb4d63/imagens/3-quatro-paineis.jpg",
+  "vi-presence": "https://raw.githubusercontent.com/IkBrian/VI-Presence/de4357bdc54ad2a7da45a94d589974ef545fa071/docs/menu-look.png",
+  "viceeditor": "https://raw.githubusercontent.com/ttolerantss/ViceEditor/29755f4a92133849b7c7503afe679f0e57ed4702/assets/ui_project.webp",
+  "x3gps": "https://raw.githubusercontent.com/Alexr03/x3GPS/f45f4425a191f496b93df45519e0fe1280a1c140/docs/x3gps-menu.png",
   "4-players-co-op": "https://raw.githubusercontent.com/vyksav/4PlayersCoop/f2dc8233d9e2efc63390e0b6b2df0fefef8bbed6/docs/GTAVI-Coop-Image1.jpg",
   "achievements-enhanced": "https://raw.githubusercontent.com/AliAkczaa/gta-vi-achievements-enhanced/4c698f9812f81387e697f1231569a37da978cde7/docs/assets/previews/about.png",
   "astra-xo": "https://raw.githubusercontent.com/jazzbuzz/astraxo-gta6-save-editor/01a2ed4b5da058c9742484ed80f3dc7085436176/docs/images/editor-categories.jpg",

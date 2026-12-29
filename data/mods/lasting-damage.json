@@ -1,0 +1,40 @@
+{
+  "id": "lasting-damage",
+  "name": "Lasting Damage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "repairs"
+  ],
+  "description": "Keeps damage on your car across reloads, arrests and deaths until you have the vehicle repaired. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/lasting-damage-gta6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/lasting-damage-gta6",
+    "https://github.com/CluckinDev/lasting-damage-gta6/releases/tag/v0.2.10"
+  ],
+  "related_mods": [
+    "infractions"
+  ]
+}

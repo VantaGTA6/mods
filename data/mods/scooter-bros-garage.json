@@ -1,0 +1,40 @@
+{
+  "id": "scooter-bros-garage",
+  "name": "Scooter Bros Garage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pdkomito",
+      "url": "https://github.com/pdkomito"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "Check each car and its trunk contents in the Scooter Bros phone app before choosing a vehicle.",
+  "url": "https://github.com/pdkomito/scooter-bros-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/pdkomito/scooter-bros-gta6",
+    "https://github.com/pdkomito/scooter-bros-gta6/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "garage-lens"
+  ]
+}

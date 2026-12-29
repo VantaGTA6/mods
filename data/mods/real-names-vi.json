@@ -1,0 +1,40 @@
+{
+  "id": "real-names-vi",
+  "name": "GTA VI Real-World Weapon & Vehicle Names",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Standdy19",
+      "url": "https://github.com/Standdy19"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "names"
+  ],
+  "description": "Displays real-world vehicle and firearm counterparts alongside their original in-game names.",
+  "url": "https://github.com/Standdy19/GTA6-RealNames",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Standdy19/GTA6-RealNames",
+    "https://github.com/Standdy19/GTA6-RealNames/releases/tag/v2.0.0"
+  ],
+  "related_mods": [
+    "real-brands-vi"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "cluckin-rivals",
+  "name": "Rivals",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "gangs"
+  ],
+  "description": "Gang members who survive a fight or take you down can return as named rivals with a personal history. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/rivals-gta6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/rivals-gta6",
+    "https://github.com/CluckinDev/rivals-gta6/releases/tag/v0.29.10"
+  ],
+  "related_mods": []
+}

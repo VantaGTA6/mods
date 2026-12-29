@@ -1,0 +1,40 @@
+{
+  "id": "infractions",
+  "name": "Infractions",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Officers can issue tickets for speeding or driving a damaged car. Pay the fine or risk a wanted level. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/infractions-gta6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/infractions-gta6",
+    "https://github.com/CluckinDev/infractions-gta6/releases/tag/v1.0.2"
+  ],
+  "related_mods": [
+    "lasting-damage"
+  ]
+}

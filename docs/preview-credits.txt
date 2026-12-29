@@ -27,6 +27,14 @@ Vice Speedometer - Copyright (c) 2026 seguundo
 ViceDrive - Copyright (c) 2026 nocturnalworship5-glitch
 x3Vice - Copyright (c) 2026 joeplenty / Copyright (c) 2026 x3Vice contributors
 
+x3GPS - Copyright (c) 2026 Alexr03
+ViceEditor - Copyright (c) 2026 crxhvrd
+VI Presence - Copyright (c) 2026 IkBrian
+Painel do Carro - Copyright (c) 2026 Valenza.dev
+RydeME Partner - Copyright (c) 2026 armaku / Copyright (c) 2026 RydeME Partner contributors
+Neon Weapon Wheel - Copyright (c) 2026 Neon Weapon Wheel contributors
+Epilogue VI - Copyright (c) 2026 aeternitas97 / Copyright (c) 2026 Ethan Aldrich
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

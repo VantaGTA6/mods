@@ -2164,5 +2164,83 @@
     "version": "v1.0.2",
     "date": "2026-12-26",
     "evidence": "https://github.com/Nereziel/vi-ammo-capacity"
+  },
+  {
+    "id": "epilogue-vi",
+    "version": "0.4.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/aeternitas97/epilogue-vi/releases/tag/v0.4.2"
+  },
+  {
+    "id": "loose-ends",
+    "version": "0.4.5",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/loose-ends-gta6/releases/tag/v0.4.5"
+  },
+  {
+    "id": "lasting-damage",
+    "version": "0.2.10",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/lasting-damage-gta6/releases/tag/v0.2.10"
+  },
+  {
+    "id": "cluckin-rivals",
+    "version": "0.29.10",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/rivals-gta6/releases/tag/v0.29.10"
+  },
+  {
+    "id": "cluckin-animations",
+    "version": "1.0.5",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/animations-gta6/releases/tag/v1.0.5"
+  },
+  {
+    "id": "cluckin-undercover",
+    "version": "0.3.43",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/undercover-gta6/releases/tag/v0.3.43"
+  },
+  {
+    "id": "lost-weapons",
+    "version": "0.1.15",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/lost-weapons-gta6/releases/tag/v0.1.15"
+  },
+  {
+    "id": "motels-and-hotels",
+    "version": "1.0.15",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/motels-and-hotels-gta6/releases/tag/v1.0.15"
+  },
+  {
+    "id": "infractions",
+    "version": "1.0.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/CluckinDev/infractions-gta6/releases/tag/v1.0.2"
+  },
+  {
+    "id": "scooter-bros-garage",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/pdkomito/scooter-bros-gta6/releases/tag/v1.0.0"
+  },
+  {
+    "id": "dmvi",
+    "version": "1.0.0-beta.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/UnimpressivelyRural/dmvi/releases/tag/v1.0.0-beta.2"
+  },
+  {
+    "id": "real-names-vi",
+    "version": "2.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Standdy19/GTA6-RealNames/releases/tag/v2.0.0"
+  },
+  {
+    "id": "bitvice",
+    "version": "0.5.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/pdkomito/bitvice-gta6/releases/tag/v0.5.2"
   }
 ]

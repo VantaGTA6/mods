@@ -1,0 +1,38 @@
+{
+  "id": "dmvi",
+  "name": "DMVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "UnimpressivelyRural",
+      "url": "https://github.com/UnimpressivelyRural"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "plates"
+  ],
+  "description": "Enter custom plate text at the mod shop and choose whether to keep your current plate style or buy another.",
+  "url": "https://github.com/UnimpressivelyRural/dmvi",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/UnimpressivelyRural/dmvi",
+    "https://github.com/UnimpressivelyRural/dmvi/releases/tag/v1.0.0-beta.2"
+  ],
+  "related_mods": []
+}

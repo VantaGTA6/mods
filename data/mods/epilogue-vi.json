@@ -1,0 +1,38 @@
+{
+  "id": "epilogue-vi",
+  "name": "Epilogue VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "aeternitas97",
+      "url": "https://github.com/aeternitas97"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "story"
+  ],
+  "description": "Choose a safehouse after the finale and continue playing without the final missions reappearing. The author reports limited testing on Linux.",
+  "url": "https://github.com/aeternitas97/epilogue-vi",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/aeternitas97/epilogue-vi",
+    "https://github.com/aeternitas97/epilogue-vi/releases/tag/v0.4.2"
+  ],
+  "related_mods": []
+}
