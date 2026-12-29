@@ -45,3 +45,9 @@ Choose **Settings ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Pages ÃƒÂ¢Ã¢â
 Daily review is configured for 12:17 UTC. It checks source and author links, lists GitHub release candidates and searches two GitHub topics for new repositories. It only produces a JSON artifact. Run `npm run monitor` for a local report in `reports/review.json`. HEAD failures, redirects and release candidates need human review. Check the first scheduled run separately from a manual run.
 
 Read [contribution guidelines](CONTRIBUTING.md) and the [review queue](REVIEW.md). Vanta Mods is an independent community project, unaffiliated with Rockstar Games or Take-Two Interactive.
+
+## Catalog dates and performance
+
+**Added to Vanta** is the first successful Pages publication in America/Sao_Paulo. The original batches were checked against the Actions runs for 8a10c6d (27 Dec), 7222645, e40ee78, 5a57b6f and af738a4 (28 Dec), and b468d32 (29 Dec 2026). **Recently added** uses this date. **Latest release** uses the tracked version's upstream date where available. Neither field uses the last source review date.
+
+Search, filters and keyboard navigation use the full catalog. Cards mount in batches of 36 while scrolling or via Show more projects. The header and favicon use a 96px derivative of the original 512px Vanta icon.

@@ -492,3 +492,7 @@ html{scroll-padding-top:96px}
 .serverTools:has(.compare:not([hidden])){position:sticky;top:68px;z-index:3;background:var(--bg);padding:6px 0}
 @media(min-width:960px){.profiles:has(.profile:nth-child(2)) .profile h3{min-height:4.5em}}
 @media(max-width:740px){.serverTools:has(.compare:not([hidden])){top:88px;justify-content:space-between}.serverTools:has(.compare:not([hidden])) .hint{display:none}}
+
+.added{display:block;color:var(--muted);font-size:11.5px;line-height:1.4;margin-top:6px;grid-column:1/-1}
+.compact .added{margin-top:0}
+#moreProjects:not([hidden]){display:block;margin:22px auto;padding:10px 18px;border:1px solid var(--border);border-radius:10px;background:var(--panel);color:var(--accent)}

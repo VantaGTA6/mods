@@ -36,6 +36,10 @@ const translations={
   "Categories": "Categorias",
   "Filters": "Filtros",
   "Featured": "Destaques",
+  "Recently added": "Recém-adicionados",
+  "Show more projects": "Mostrar mais projetos",
+  "Added to Vanta": "Adicionado ao Vanta",
+  "Version released": "Versão publicada",
   "Latest release": "Último lançamento",
   "Reset filters": "Limpar filtros",
   "Show results": "Mostrar resultados",
@@ -179,7 +183,13 @@ const button=(label,cls,click)=>Object.assign(el('button',cls,label),{onclick:cl
 const values=(m,k)=>[m[k]].flat()
 const display=v=>v==='unknown'?'Unknown':v
 const names=m=>m.authors.map(a=>a.name).join(', ')
-const format=d=>d?new Date(d+'T00:00:00Z').toLocaleDateString(tr('en-GB','pt-BR'),{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'Unknown'
+const calendar=new Intl.DateTimeFormat(tr('en-GB','pt-BR'),{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
+const format=d=>d?calendar.format(new Date(d+'T00:00:00Z')):'Unknown'
+function addedDate(m){
+  const time=el('time','added',translate('Added to Vanta')+' · '+format(m.added))
+  time.dateTime=m.added
+  return time
+}
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ø','o')
 const keywords=new Map(all.map(m=>[m,normalize([m.name,m.id,names(m),m.description,m.tags,m.category,m.framework,m.language,m.kind,m.license].join(' ').replaceAll(',',' '))]))
 const options=Object.fromEntries(['category',...Object.keys(fields)].map(k=>[k,
@@ -209,6 +219,7 @@ function bookmark(m){
       if(saved){
         const index=items.indexOf(m)
         render()
+        if(index>=mounted)appendBatch(index+1)
         ;($('list').querySelectorAll('.pin')[Math.min(index,items.length-1)]||$('saved')).focus({preventScroll:true})
       }
       notify(message)
@@ -223,12 +234,13 @@ function bookmark(m){
 function updatePins(){
   $('total').textContent=pins.size
   $('total').hidden=!pins.size
-  document.querySelectorAll('[data-pin]').forEach(b=>{
+  document.querySelectorAll('[data-pin]').forEach(refreshPin)
+}
+function refreshPin(b){
     const id=b.dataset.pin
     b.setAttribute('aria-pressed',pins.has(id))
     b.title=(pt?(pins.has(id)?'Remover dos salvos · ':'Salvar · '):pins.has(id)?'Remove from saved · ':'Save · ')+byId.get(id).name
     b.setAttribute('aria-label',b.title)
-  })
 }
 function filterLabel(k,v){
   if(k==='kind')return translate(({Mod:'Mods',Tool:'Tools',Platform:'Multiplayer platforms',Framework:'Developer frameworks'})[v]||v)
@@ -294,7 +306,7 @@ function card(m){
   const title=el('h3','',m.name)
   const meta=el('div','meta')
   meta.append(el('span','author',tr('by ','por ')+names(m)),el('span','framework',m.framework[0]==='unknown'?m.kind:m.framework[0]))
-  content.append(label,title,el('p','',m.description),meta)
+  content.append(label,title,el('p','',m.description),meta,addedDate(m))
   a.append(artwork(m),content)
   const peek=button('','peek',()=>quick(m))
   peek.append(icon('search'))
@@ -303,7 +315,30 @@ function card(m){
   c.append(a,bookmark(m),peek)
   return c
 }
-const cards=new Map(all.map(m=>[m,card(m)]))
+// Keep filtering and keyboard navigation on the complete results, mount only nearby cards.
+const cards=new Map()
+const more=$('moreProjects'),batch=36
+let mounted=0
+function appendBatch(end=mounted+batch){
+  const fragment=document.createDocumentFragment()
+  while(mounted<Math.min(end,items.length)){
+    const m=items[mounted++]
+    if(!cards.has(m))cards.set(m,card(m))
+    const row=cards.get(m)
+    refreshPin(row.querySelector('[data-pin]'))
+    fragment.append(row)
+  }
+  $('list').append(fragment)
+  more.hidden=mounted>=items.length
+}
+more.onclick=()=>{
+  const next=items[mounted],focus=document.activeElement===more
+  appendBatch()
+  if(next&&focus)$(next.id+'-row').focus()
+}
+new IntersectionObserver(entries=>{
+  if(!multiplayer&&!more.hidden&&entries.some(e=>e.isIntersecting)&&more.getBoundingClientRect().top<innerHeight+600)appendBatch()
+},{rootMargin:'600px 0px'}).observe(more)
 let multiplayer=false
 function restore(){
   const p=new URLSearchParams(location.search)
@@ -311,7 +346,7 @@ function restore(){
   saved=!multiplayer&&p.get('saved')==='1'
   category=options.category.includes(p.get('category'))?p.get('category'):''
   $('q').value=p.get('q')||''
-  $('order').value=['date','name'].includes(p.get('order'))?p.get('order'):'featured'
+  $('order').value=['added','date','name'].includes(p.get('order'))?p.get('order'):'featured'
   selection={}
   for(const k in fields)selection[k]=options[k].filter(v=>p.getAll(k).includes(v))
 }
@@ -356,6 +391,7 @@ function order(a,b){
     const rank=m=>featured.includes(m.id)?featured.indexOf(m.id):featured.length
     if(rank(a)!==rank(b))return rank(a)-rank(b)
   }
+  if($('order').value==='added'&&a.added!==b.added)return b.added.localeCompare(a.added)
   if($('order').value==='date'){
     const diff=(b.history[0]?.date||'').localeCompare(a.history[0]?.date||'')
     if(diff)return diff
@@ -413,7 +449,7 @@ function quick(m){
     if(multiplayer||!items.includes(m))switchTab(false)
     location.hash=m.id
   })
-  content.append(artwork(m,true),el('h2','',m.name),el('small','hint',translate(m.category)+' · '+names(m)),el('p','',m.description),full)
+  content.append(artwork(m,true),el('h2','',m.name),el('small','hint',translate(m.category)+' · '+names(m)),addedDate(m),el('p','',m.description),full)
 }
 const finder=button('Ctrl K','finder',palette)
 finder.prepend(icon('search'))
@@ -539,8 +575,9 @@ function render(){
     return
   }
   discovery()
-  items=matches(selection).sort(order)
   const base=matches(selection,'')
+  const previous=items
+  items=(category?base.filter(m=>m.category===category):base).sort(order)
   for(const {b,v} of navButtons){
     const n=v?base.filter(m=>m.category===v).length:base.length
     b.lastChild.textContent=n
@@ -575,7 +612,11 @@ function render(){
   if(!active.hidden)active.append(button(translate('Clear all'),'clear',()=>{reset();$('q').focus()}))
   const list=$('list')
   list.classList.toggle('compact',compact)
-  list.replaceChildren(...items.map(m=>cards.get(m)))
+  if(!items.length||items.length!==previous.length||items.some((m,i)=>previous[i]!==m)){
+    list.replaceChildren()
+    mounted=0
+    appendBatch()
+  }
   if(!items.length){
     const onlySaved=saved&&!pins.size
     const empty=el('div','empty')
@@ -618,9 +659,11 @@ for(const [key,title] of Object.entries(fields)){
 function preview(){
   for(const {key,picked,checks} of groups){
     const other=matches(draft,category,key)
+    const counts=new Map()
+    for(const m of other)for(const v of values(m,key))counts.set(v,(counts.get(v)||0)+1)
     picked.textContent=draft[key]?.length||''
     for(const {box,number,value} of checks){
-      const count=other.filter(m=>values(m,key).includes(value)).length
+      const count=counts.get(value)||0
       number.textContent=count
       box.checked=!!draft[key]?.includes(value)
       box.disabled=!box.checked&&!count
@@ -674,7 +717,7 @@ function openProject(m){
   notice.setAttribute('role','status')
   body.append(heading,notice,el('p','description',m.description))
   const facts=el('dl'),v=m.history[0]
-  const data={'Type':m.kind,'Stage':m.stage,'Version':v?'v'+v.version:null,'Release date':v?.date&&format(v.date),
+  const data={'Type':m.kind,'Stage':m.stage,'Added to Vanta':format(m.added),'Version':v?v.version.replace(/^v?/i,'v'):null,'Version released':v?.date&&format(v.date),
     'Target build':m.compatible_builds.join(', '),'Play mode':m.mode,'Language':m.language.join(', '),
     'Framework':m.framework.join(' / '),'Source code':m.source,'License':display(m.license),
     'Dependencies':m.dependencies?.join(', '),'Evidence':m.verification}
@@ -716,6 +759,8 @@ function route(){
     const old=current
     current=null
     if(saved)render()
+    const index=items.indexOf(byId.get(opener||old.id))
+    if(index>=mounted)appendBatch(index+1)
     const target=$((opener||old.id)+'-row')||$('results')
     opener=null
     target.focus({preventScroll:true})

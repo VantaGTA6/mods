@@ -14,3 +14,5 @@ Use **Issues → Submit a mod** or send a reviewed pull request. Include an auth
 Read the scheduled artifact and investigate unresolved links, service throttling and moved projects. Do not delete a record based on one failed request. Compare GitHub release notes with tracked versions, including pre-releases. Group forks, mirrors and demos with the underlying project.
 
 Manually check [GTA HUB](https://git.gtahub.st/), [GitLab](https://gitlab.com/explore/projects), [aVIary](https://aviary.at/mods/), [ViceMods](https://vicemods.net/), community posts on Reddit and YouTube, and [official announcements](https://www.rockstargames.com/newswire). Treat listings and videos as leads. Link back to the creator and summarize the evidence in a PR. No automatic posting to social channels.
+
+Record each new ID in `data/added.json` with its first Vanta publication date (YYYY-MM-DD, America/Sao_Paulo). Verify against the successful Pages deployment, especially around midnight. Preserve this date on future reviews.

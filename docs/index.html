@@ -6,19 +6,19 @@
 <meta name="theme-color" content="#0d1117">
 <meta name="description" content="Explore GTA VI mods, tools and frameworks. Filter by category, find projects for your setup and save your favorites.">
 <title>Vanta Mods · GTA VI catalog</title>
-<link rel="icon" href="vanta.png" type="image/png">
-<link rel="stylesheet" href="site.css?v=ea4d06444ea5">
-<script defer src="data.js?v=d33864734570"></script>
+<link rel="icon" href="vanta-96.png" type="image/png">
+<link rel="stylesheet" href="site.css?v=8e166acf5e42">
+<script defer src="data.js?v=73f94724e09a"></script>
 <script defer src="previews.js?v=207bbec7a62b"></script>
 <script defer src="multiplayer.js?v=3069877e229f"></script>
 <script defer src="covers.js?v=19cc31fc7ac3"></script>
 <script defer src="servers.js?v=a1cdb7df6206"></script>
-<script defer src="app.js?v=5c0b14faa7bf"></script>
+<script defer src="app.js?v=f4e7ec29c26f"></script>
 </head>
 <body>
 <a class="skip" href="#results">Skip to results</a>
 <header><div class="wrap bar">
-<a href="./" class="brand"><img src="vanta.png" style="height:auto" alt="" width="32" height="32">Vanta Mods</a>
+<a href="./" class="brand"><img src="vanta-96.png" style="height:auto" alt="" width="32" height="32">Vanta Mods</a>
 <nav aria-label="Catalog"><button id="explore" aria-pressed="true">Explore</button>
 <button id="saved" aria-pressed="false"><span data-icon="bookmark"></span>Saved <span id="total" hidden></span></button>
 <button id="multiplayer" aria-pressed="false">Multiplayer</button></nav>
@@ -76,11 +76,12 @@
 <div class="actions">
 <button class="control" id="choose" aria-haspopup="dialog"><span data-icon="layers"></span>Categories</button>
 <button class="control" id="toggle" aria-haspopup="dialog"><span data-icon="filter"></span>Filters<span id="badge" hidden></span></button>
-<label class="control sort"><span data-icon="sort"></span><span id="sorting">Featured</span><span data-icon="down"></span><select id="order" aria-label="Sort projects"><option value="featured">Featured</option><option value="date">Latest release</option><option value="name">Name A–Z</option></select></label>
+<label class="control sort"><span data-icon="sort"></span><span id="sorting">Featured</span><span data-icon="down"></span><select id="order" aria-label="Sort projects"><option value="featured">Featured</option><option value="added">Recently added</option><option value="date">Latest release</option><option value="name">Name A–Z</option></select></label>
 <div class="view" role="group" aria-label="Layout"><button aria-label="Grid view" id="grid" data-icon="grid"></button><button aria-label="List view" id="compact" data-icon="list"></button></div>
 </div></div>
 <div id="active" hidden></div>
 <div id="list"></div>
+<button id="moreProjects" hidden>Show more projects</button>
 </section>
 </div>
 </main>

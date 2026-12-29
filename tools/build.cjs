@@ -24,6 +24,8 @@ const applications = new Map([
   ['vanta-explorer','https://github.com/VantaGTA6/Vanta/tree/main/src/Vanta.Explorer'],
   ['vanta-world-editor','https://github.com/VantaGTA6/Vanta/tree/main/src/Vanta']
 ])
+const added=read('added.json')
+const validDate=ajv.compile({type:'string',format:'date'})
 function catalog(mods, versions, categories) {
   const ids = new Set(), repos = new Set(), titles = new Set(), seenVersions = new Set()
   if (!Array.isArray(categories) || new Set(categories).size !== categories.length ||
@@ -53,11 +55,13 @@ function catalog(mods, versions, categories) {
     if (!m?.sources.includes(v.evidence) || (v.date && v.date>m.verified_at)) throw Error('Invalid version evidence '+v.id)
     unique(seenVersions,v.id+'@'+v.version)
   }
+  for(const id of Object.keys(added))if(!ids.has(id))throw Error('Unknown catalog date ID '+id)
   return mods.map(m=>{
+    if(!validDate(added[m.id])||added[m.id]>new Date().toISOString().slice(0,10))throw Error('Invalid catalog date '+m.id)
     if(m.related_mods.some(id=>!ids.has(id)||id===m.id)) throw Error('Invalid relation '+m.id)
     const history=versions.filter(v=>v.id===m.id)
     if(m.verification==='Release notes' && !history[0]?.date) throw Error('Missing release date '+m.id)
-    return {...m,history}
+    return {...m,history,added:added[m.id]}
   }).sort((a,b)=>a.id<b.id?-1:1)
 }
 function loadCatalog() {

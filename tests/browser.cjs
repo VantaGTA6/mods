@@ -34,7 +34,11 @@ async function test(){
     page.setDefaultTimeout(5000)
     await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}])
     const count=()=>page.$$eval('.card',rows=>rows.length)
-    const check=async n=>assert.equal(await count(),n)
+    const check=async n=>{
+      assert.equal(await page.$eval('#count',e=>Number(e.textContent)),n)
+      await page.evaluate(()=>{const b=document.querySelector('#moreProjects');while(!b.hidden){const n=document.querySelectorAll('.card').length;b.dispatchEvent(new MouseEvent('click'));if(document.querySelectorAll('.card').length<=n)throw Error('Batch failed')}})
+      assert.equal(await count(),n)
+    }
     const fits=async()=>{
       const overflow=await page.evaluate(()=>[document.documentElement,...document.querySelectorAll('.layout,.toolbar,.card,.copy,dialog[open],dialog[open] article')]
         .filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>[e.id||e.className,e.scrollWidth,e.clientWidth]))
@@ -56,7 +60,9 @@ async function test(){
       await page.setViewport({width,height:width<500?720:900})
       await page.goto(url)
       const size=await page.evaluate(()=>window.catalog.length)
+      assert.ok(await count()<size)
       await check(size)
+      await page.evaluate(()=>window.scrollTo(0,0))
       assert.equal(await page.$$eval('.card .illustrated',nodes=>nodes.length),await page.evaluate(()=>catalog.filter(m=>!previews[m.id]&&vantaCover.has(m.id)).length))
       if(width===1440){
         await page.evaluate(async()=>{
@@ -224,7 +230,13 @@ async function test(){
       await click('#explore')
       await check(size)
       await click('#grid')
+      await page.select('#order','added')
+      await check(size)
+      const added=await page.$$eval('.card time',rows=>rows.map(t=>t.dateTime))
+      assert.equal(added.length,size)
+      assert.deepEqual(added,[...added].sort().reverse())
       await page.select('#order','date')
+      await check(size)
       const dates=await page.$$eval('.open',rows=>rows.map(r=>window.catalog.find(m=>m.id===r.hash.slice(1)).history[0]?.date||''))
       assert.deepEqual(dates,[...dates].sort().reverse())
       await page.goto(url+'#hl2-mashup')
