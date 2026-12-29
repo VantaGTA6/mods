@@ -15,7 +15,7 @@ async function test(){
     await page.setRequestInterception(true)
     page.on('request',r=>{
       if(r.url().startsWith('https://raw.githubusercontent.com/')){
-        const body=r.url().includes('/glass-car-screen/')?dashboard:mark
+        const body=r.url().includes('VantaGTA6/Vanta/')?mark.replace('<svg ', '<svg width="90" height="200" '):r.url().includes('/glass-car-screen/')?dashboard:mark
         return r.respond({contentType:'image/svg+xml',body})
       }
       return r.continue()
@@ -42,13 +42,46 @@ async function test(){
       await page.goto(url)
       const size=await page.evaluate(()=>window.catalog.length)
       await check(size)
+      assert.equal(await page.$$eval('.card .illustrated',nodes=>nodes.length),await page.evaluate(()=>catalog.filter(m=>!previews[m.id]&&vantaCover.has(m.id)).length))
+      if(width===1440){
+        await page.evaluate(async()=>{
+          const urls=catalog.filter(m=>!previews[m.id]&&vantaCover.has(m.id)).map(m=>vantaCover(m.id))
+          for(let i=0;i<urls.length;i+=12){
+            await Promise.all(urls.slice(i,i+12).map(async src=>{
+              const img=new Image()
+              img.src=src
+              await img.decode()
+              if(img.naturalWidth!==640||img.naturalHeight!==360)throw Error('Invalid illustration')
+            }))
+          }
+        })
+      }
+      await page.$eval('#vanta-zombies-row',e=>e.scrollIntoView({block:'center'}))
+      await page.waitForFunction(()=>document.querySelector('#vanta-zombies-row img').naturalWidth>0)
+      await click('#vanta-zombies-row')
+      await page.waitForSelector('#project .illustrated .artLabel')
+      await click('#back')
+      await close()
+      await page.evaluate(()=>window.scrollTo(0,0))
+      await click('#multiplayer')
+      await page.reload()
+      await page.waitForSelector('#directory:not([hidden])')
+      await fits()
+      assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+      await click('#mpTypes button:last-child')
+      await page.select('#mpStatus','Unconfirmed')
+      assert.equal(await page.$$eval('.mpCard',a=>a.length),0)
+      await click('#mpClear')
+      assert.equal(await page.$$eval('.mpCard',a=>a.length),await page.evaluate(()=>window.multiplayer.length))
+      await click('#explore')
+      await check(size)
       for(const id of ['vanta-explorer','vanta-world-editor','twinport','vi-stance','vi-markers','glass-car-screen']){
         const img='#'+id+'-row img'
         await page.$eval(img,node=>node.scrollIntoView({block:'center'}))
         await page.waitForFunction(s=>document.querySelector(s)?.naturalWidth>0,{},img)
         assert.equal(await page.$eval(img,node=>getComputedStyle(node).objectFit),'contain',id+' must show the full preview')
       }
-      assert.ok(await page.$('.card .noPreview .icon'))
+      assert.ok(await page.$('.card .illustrated .artLabel'))
       await page.evaluate(()=>window.scrollTo(0,0))
       await fits()
       await page.waitForFunction(()=>document.querySelector('.card img').naturalWidth>0)
@@ -106,6 +139,7 @@ async function test(){
       await close()
       assert.equal(await page.evaluate(()=>document.activeElement.id),'dead-city-row')
       await click('#list [data-pin="dead-city"]')
+      await click('#multiplayer')
       await click('#saved')
       await check(1)
       await page.reload()

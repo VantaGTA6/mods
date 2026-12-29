@@ -10,11 +10,15 @@ An English-language, source-linked catalog of GTA VI community projects. Browse 
 - Open a project for its evidence, upstream links and related projects. Use arrow keys to browse and Escape to close. The address bar preserves the active search, filters, sort and project.
 - Bookmarks and the layout preference stay in this browser. The **Saved** tab depends on this device's bookmarks. No sign-in or external tracking is required.
 
+## Multiplayer directory
+
+Open `docs/index.html?tab=multiplayer` through a local server or use the Multiplayer tab. Edit `docs/multiplayer.js` after reviewing the project links. Active means recent development or release activity. Experimental marks early builds. Announced requires a public statement of intent. Unconfirmed means the available material does not establish the current release status. These records are independent of catalog counts.
+
 ## Scope
 
 The 28 December 2026 catalog includes 505 projects across 15 categories. It covers 443 mods, 40 tools, 21 frameworks and one multiplayer platform. Each entry points to a project page. We do not distribute game files or installers.
 
-The catalog links to 171 upstream previews. The other 334 cards use the minimal category design. Vanta Explorer and Vanta World Editor are separate Windows applications in [one toolkit](https://github.com/VantaGTA6/Vanta). The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
+The catalog links to 171 upstream previews. The other 334 cards use labeled SVG illustrations in the Vanta palette. Add an explicit slug and subject in `docs/covers.js` for new artwork. Only visible cards and their immediate neighbors request media. An upstream preview always takes priority over an illustration. Vanta Explorer and Vanta World Editor are separate Windows applications in [one toolkit](https://github.com/VantaGTA6/Vanta). The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
 
 We checked that newly listed repositories were public, nonempty and accessible under the expected project identity. A working link does not establish compatibility, download availability or security. The language refers to the primary repository language where reported by GitHub. Version observations without release dates are undated tags. Check the upstream license and third-party notices before reusing code.
 

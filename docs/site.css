@@ -222,3 +222,33 @@ input[type=checkbox]{width:17px;height:17px;accent-color:#a1c0ff;margin:0}
 #project .noPreview{padding:16px 22px 0}
 .compact .noPreview{justify-content:center;aspect-ratio:auto}
 @media(max-width:550px){.compact .noPreview{width:38px}}
+
+.illustrated .artLabel{position:absolute;left:10px;bottom:9px;background:#100b26de;color:#f2e7ff;padding:3px 8px;border-radius:6px;font-size:10px;letter-spacing:.5px}
+.compact .illustrated .artLabel{left:1px;bottom:1px;padding:1px 3px;font-size:9px;letter-spacing:0}
+.mpIntro{margin:24px 0;padding:36px;border:1px solid #303950;border-radius:17px;background:linear-gradient(90deg,#151e38 15%,#13182d99 75%),url(skyline.svg) right center/cover}
+.mpIntro span{color:#b59aff}
+.mpIntro p{margin-top:10px;color:#ced9ef}
+.mpBar,.mpTop,.mpLinks,#mpTypes{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.mpBar,.mpTop{justify-content:space-between}
+#mpTypes [aria-pressed=true]{background:#233857;color:#b4d6ff;border-color:#5982b9}
+.mpBar select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid #394765;border-radius:9px;padding:9px;margin-left:6px}
+#mpInfo{margin:14px 0;color:var(--muted);font-size:13px}
+#mpCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px}
+.mpCard{border-radius:14px;border:1px solid var(--border);padding:20px;background:var(--panel);display:flex;flex-direction:column}
+.mpCard h3{margin:14px 0 6px;font-size:22px}
+.mpCard p{color:#d0d9eb;margin-bottom:18px}
+.mpCard .mpEvidence{color:var(--muted);font-size:13px;margin-top:auto}
+.mpLinks{border-top:1px solid var(--border);padding-top:12px;gap:12px;font-size:13px}
+.mpLinks small{margin-left:auto;color:var(--muted)}
+.state{font-size:11px;color:#ccd4e5;background:#283245;padding:4px 8px;border-radius:6px}
+.state[data-state=Experimental]{color:#ffcc94;background:#392f2c}
+.state[data-state=Active]{color:#72e1bf;background:#163832}
+.state[data-state=Announced]{color:#cab0ff;background:#30234a}
+@media(max-width:1050px){.links a:not(.submit){display:none}}
+@media(max-width:610px){
+  .bar{flex-wrap:wrap;height:auto;gap:0;padding-top:12px}
+  header nav{height:42px;width:100%;margin:0;justify-content:space-between}
+  .mpIntro{padding:20px;margin:16px 0}
+  .mpCard{padding:15px}
+}
+@media(max-width:610px){.mpIntro{background-image:linear-gradient(90deg,#151e38fa,#151e38b0),url(skyline.svg)}}

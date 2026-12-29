@@ -75,7 +75,7 @@ if (require.main===module) {
   const items=loadCatalog(), data=output(items), target=path.join(root,'docs/data.js')
   const index=path.join(root,'docs/index.html')
   const html=fs.readFileSync(index,'utf8')
-  const versioned=html.replace(/(src|href)="(data\.js|previews\.js|app\.js|site\.css)(?:\?v=[\w.-]+)?"/g,(_,attr,file)=>{
+  const versioned=html.replace(/(src|href)="(data\.js|previews\.js|covers\.js|multiplayer\.js|app\.js|site\.css)(?:\?v=[\w.-]+)?"/g,(_,attr,file)=>{
     const bytes=file==='data.js'?data:fs.readFileSync(path.join(root,'docs',file))
     const version=require('node:crypto').createHash('sha256').update(bytes).digest('hex').slice(0,12)
     return attr+'="'+file+'?v='+version+'"'

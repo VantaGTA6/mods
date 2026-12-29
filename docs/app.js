@@ -114,7 +114,7 @@ const lazyPreview=new IntersectionObserver(entries=>{
   for(const {target,isIntersecting} of entries){
     if(!isIntersecting)continue
     lazyPreview.unobserve(target)
-    target.src=target.dataset.src
+    target.src=target.dataset.cover?window.vantaCover(target.dataset.cover):target.dataset.src
   }
 },{rootMargin:'120px'})
 function artwork(m,detail=false){
@@ -126,7 +126,24 @@ function artwork(m,detail=false){
     badge.style.color=icons[m.category]?.[0]||'var(--accent)'
     wrap.prepend(badge)
   }
-  if(!src){fallback();return wrap}
+  if(!src){
+    if(!window.vantaCover?.has(m.id)){fallback();return wrap}
+    wrap.classList.add('illustrated')
+    const picture=el('img')
+    picture.alt='Illustration for '+m.name
+    picture.onerror=()=>{
+      wrap.classList.remove('illustrated')
+      wrap.replaceChildren(...wrap.querySelectorAll('.pin'))
+      fallback()
+    }
+    if(detail)picture.src=window.vantaCover(m.id)
+    else{
+      picture.dataset.cover=m.id
+      lazyPreview.observe(picture)
+    }
+    wrap.append(picture,el('span','artLabel','Illustration'))
+    return wrap
+  }
   const img=document.createElement('img')
   img.alt=detail?m.name+' project preview':''
   img.referrerPolicy='no-referrer'
@@ -158,9 +175,11 @@ function card(m){
   return c
 }
 const cards=new Map(all.map(m=>[m,card(m)]))
+let multiplayer=false
 function restore(){
   const p=new URLSearchParams(location.search)
-  saved=p.get('saved')==='1'
+  multiplayer=p.get('tab')==='multiplayer'&&!location.hash
+  saved=!multiplayer&&p.get('saved')==='1'
   category=options.category.includes(p.get('category'))?p.get('category'):''
   $('q').value=p.get('q')||''
   $('order').value=['date','name'].includes(p.get('order'))?p.get('order'):'featured'
@@ -168,8 +187,9 @@ function restore(){
   for(const k in fields)selection[k]=options[k].filter(v=>p.getAll(k).includes(v))
 }
 function sync(){
-  const scrollBack=$('results').getBoundingClientRect().top<0
+  const scrollBack=!multiplayer&&$('results').getBoundingClientRect().top<0
   const p=new URLSearchParams()
+  if(multiplayer)p.set('tab','multiplayer')
   if(saved)p.set('saved','1')
   if(category)p.set('category',category)
   if($('q').value.trim())p.set('q',$('q').value.trim())
@@ -189,7 +209,8 @@ function reset(){
   sync()
 }
 function switchTab(value){
-  saved=value
+  multiplayer=value==='multiplayer'
+  saved=value===true
   reset()
   window.scrollTo(0,0)
 }
@@ -236,7 +257,48 @@ function moveNav(){
 }
 narrow.addEventListener('change',moveNav)
 moveNav()
+const directory=window.multiplayer
+let mpType='All'
+function renderDirectory(){
+  const status=$('mpStatus').value
+  const rows=directory.filter(p=>(mpType==='All'||p.type===mpType)&&(!status||p.status===status))
+  for(const b of $('mpTypes').children)b.setAttribute('aria-pressed',b.textContent===mpType)
+  $('mpInfo').textContent=rows.length?rows.length+' of '+directory.length+' projects · Active refers to recent development. Server availability is not monitored.':'No projects match these filters.'
+  $('mpClear').hidden=!!rows.length
+  $('mpCards').replaceChildren(...rows.map(p=>{
+    const card=el('article','mpCard'),top=el('div','mpTop')
+    const badge=el('span','state',p.status)
+    badge.dataset.state=p.status
+    top.append(el('span','category',p.type+' · '+p.format),badge)
+    const links=el('div','mpLinks')
+    links.append(link('Project',p.url))
+    if(p.source)links.append(link('Evidence',p.source))
+    links.append(el('small','','Checked '+p.checked))
+    card.append(top,el('h3','',p.name),el('p','',p.summary),el('p','mpEvidence',p.evidence),links)
+    return card
+  }))
+}
+for(const type of ['All',...new Set(directory.map(p=>p.type))]){
+  $('mpTypes').append(button(type,'control',()=>{mpType=type;renderDirectory()}))
+}
+for(const status of new Set(directory.map(p=>p.status)))$('mpStatus').add(new Option(status,status))
+$('mpStatus').onchange=renderDirectory
+$('mpClear').onclick=()=>{mpType='All';$('mpStatus').value='';renderDirectory();$('mpTypes').firstChild.focus()}
+$('multiplayer').onclick=()=>switchTab('multiplayer')
 function render(){
+  $('directory').hidden=!multiplayer
+  $('hero').hidden=document.querySelector('.layout').hidden=multiplayer
+  $('multiplayer').setAttribute('aria-pressed',multiplayer)
+  document.querySelector('.skip').href=multiplayer?'#directory':'#results'
+  document.title=multiplayer?'Multiplayer · Vanta Mods':'Vanta Mods · GTA VI catalog'
+  if(multiplayer){
+    if(modal.open)modal.close()
+    $('explore').setAttribute('aria-pressed',false)
+    $('saved').setAttribute('aria-pressed',false)
+    updatePins()
+    renderDirectory()
+    return
+  }
   items=matches(selection).sort(order)
   const base=matches(selection,'')
   for(const {b,v} of navButtons){
@@ -405,6 +467,7 @@ function openProject(m){
 }
 let opener=null
 function route(){
+  if(multiplayer)return
   const m=byId.get(location.hash.slice(1))
   if(m){openProject(m);return}
   if(modal.open)modal.close()
@@ -449,7 +512,7 @@ for(const d of document.querySelectorAll('dialog')){
 $('prev').onclick=()=>navigate(items[items.indexOf(current)-1].id)
 $('next').onclick=()=>navigate(items[items.indexOf(current)+1].id)
 document.addEventListener('keydown',e=>{
-  if(e.ctrlKey||e.metaKey||e.altKey)return
+  if(multiplayer||e.ctrlKey||e.metaKey||e.altKey)return
   if(modal.open){
     if(e.key==='ArrowLeft')$('prev').click()
     if(e.key==='ArrowRight')$('next').click()
