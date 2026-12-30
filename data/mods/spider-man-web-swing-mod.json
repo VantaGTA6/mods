@@ -1,0 +1,41 @@
+{
+  "id": "spider-man-web-swing-mod",
+  "name": "Spider-Man Web Swing Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lobitomodz",
+      "url": "https://github.com/lobitomodz"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "swinging"
+  ],
+  "description": "Swing between buildings with a web movement system inspired by Fortnite.",
+  "url": "https://github.com/lobitomodz/spider-man-web-swing-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/lobitomodz/spider-man-web-swing-mod",
+    "https://github.com/lobitomodz/spider-man-web-swing-mod/releases/tag/v1.5"
+  ],
+  "related_mods": [
+    "spidervi"
+  ]
+}

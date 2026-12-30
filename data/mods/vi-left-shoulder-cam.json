@@ -1,0 +1,37 @@
+{
+  "id": "vi-left-shoulder-cam",
+  "name": "VI Left Shoulder Cam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "C-Real-Em",
+      "url": "https://github.com/C-Real-Em"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Switch between left and right shoulder views while playing in third person.",
+  "url": "https://github.com/C-Real-Em/VI-LeftShoulderCam",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/C-Real-Em/VI-LeftShoulderCam"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vicepresence",
+  "name": "VicePresence",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "b0by1178",
+      "url": "https://github.com/b0by1178"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "discord"
+  ],
+  "description": "Configure what your Discord profile shares about your current game using an in-game settings panel.",
+  "url": "https://github.com/b0by1178/VicePresence",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/b0by1178/VicePresence",
+    "https://github.com/b0by1178/VicePresence/releases/tag/v0.9.1"
+  ],
+  "related_mods": []
+}

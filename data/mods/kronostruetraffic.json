@@ -1,0 +1,40 @@
+{
+  "id": "kronostruetraffic",
+  "name": "KronosTrueTraffic",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KronosQC21",
+      "url": "https://github.com/KronosQC21"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Flash your headlights to ask traffic to move aside. Repeated flashes at police can provoke a traffic stop.",
+  "url": "https://github.com/KronosQC21/Kronos-True-Traffic",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KronosQC21/Kronos-True-Traffic"
+  ],
+  "related_mods": [
+    "makeway"
+  ]
+}

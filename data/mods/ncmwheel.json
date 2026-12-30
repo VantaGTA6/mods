@@ -1,0 +1,37 @@
+{
+  "id": "ncmwheel",
+  "name": "NcmWheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "waiwaiwsi",
+      "url": "https://github.com/waiwaiwsi"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Select a dedicated radio station to control the NetEase Cloud Music client running on Windows.",
+  "url": "https://github.com/waiwaiwsi/NcmWheel",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/waiwaiwsi/NcmWheel"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mod-shops",
+  "name": "Mod Shops",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Commandor90",
+      "url": "https://github.com/Commandor90"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "garages"
+  ],
+  "description": "Mark undiscovered car and motorcycle workshops on the map until their regular icons appear.",
+  "url": "https://github.com/Commandor90/gta6-mod-shops",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Commandor90/gta6-mod-shops",
+    "https://github.com/Commandor90/gta6-mod-shops/releases/tag/1.0"
+  ],
+  "related_mods": []
+}

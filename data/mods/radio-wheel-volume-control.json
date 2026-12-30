@@ -1,0 +1,40 @@
+{
+  "id": "radio-wheel-volume-control",
+  "name": "Radio Wheel Volume Control",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nvianin",
+      "url": "https://github.com/nvianin"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "volume"
+  ],
+  "description": "Adjust vehicle or earbud radio volume on the station wheel without changing dialogue or sound effects.",
+  "url": "https://github.com/nvianin/GTA-VI-Radio-Volume",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/nvianin/GTA-VI-Radio-Volume",
+    "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/tag/v1.0.4"
+  ],
+  "related_mods": [
+    "radio-volume-control"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "street-names",
+  "name": "Street Names",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DarthPotato",
+      "url": "https://github.com/DarthPotato"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Display the current street in a corner of the screen as you travel around Leonida.",
+  "url": "https://github.com/DarthPotato/street-names",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DarthPotato/street-names",
+    "https://github.com/DarthPotato/street-names/releases/tag/v0.8.2-pengvin1"
+  ],
+  "related_mods": []
+}

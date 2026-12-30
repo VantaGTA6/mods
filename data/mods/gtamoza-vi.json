@@ -1,0 +1,38 @@
+{
+  "id": "gtamoza-vi",
+  "name": "GTAMOZA-VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Relys",
+      "url": "https://github.com/Relys"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheel"
+  ],
+  "description": "Drive with a MOZA wheel, force feedback and a choice of manual or automatic shifting.",
+  "url": "https://github.com/Relys/GTAMOZA-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Relys/GTAMOZA-VI",
+    "https://github.com/Relys/GTAMOZA-VI/releases/tag/v3.0.4"
+  ],
+  "related_mods": []
+}

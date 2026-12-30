@@ -1,0 +1,38 @@
+{
+  "id": "viceha",
+  "name": "ViceHA",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dekiller82",
+      "url": "https://github.com/dekiller82"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "automation"
+  ],
+  "description": "Send weather, wanted level and player health to Home Assistant via MQTT for room lighting and other automations.",
+  "url": "https://github.com/dekiller82/ViceHA",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/dekiller82/ViceHA",
+    "https://github.com/dekiller82/ViceHA/releases/tag/v0.4.1"
+  ],
+  "related_mods": []
+}

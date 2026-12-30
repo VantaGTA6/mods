@@ -1,0 +1,37 @@
+{
+  "id": "vice-city-hitman-agent-67",
+  "name": "Vice City Hitman (Agent 67)",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KambleFrost",
+      "url": "https://github.com/KambleFrost"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "contracts"
+  ],
+  "description": "Receive contract offers by text and negotiate the fee before accepting a job.",
+  "url": "https://github.com/KambleFrost/Vice-City-Hitman-Agent-67-",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KambleFrost/Vice-City-Hitman-Agent-67-"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-speedometer",
+  "name": "GTA 6 Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "UriFuentes",
+      "url": "https://github.com/UriFuentes"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speed"
+  ],
+  "description": "Read road speed beside the minimap. Optional variants show the local limit and turn the gauge pink when you exceed it.",
+  "url": "https://github.com/UriFuentes/gta6-speedometer",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/UriFuentes/gta6-speedometer",
+    "https://github.com/UriFuentes/gta6-speedometer/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

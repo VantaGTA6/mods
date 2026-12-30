@@ -1,0 +1,40 @@
+{
+  "id": "live-leonida-weather",
+  "name": "Live Leonida Weather",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "vv7r",
+      "url": "https://github.com/vv7r"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Match the sky to a real city using Open-Meteo, with smooth transitions between conditions. Miami is the default.",
+  "url": "https://github.com/vv7r/live-leonida-weather",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/vv7r/live-leonida-weather",
+    "https://github.com/vv7r/live-leonida-weather/releases/tag/v0.1.0"
+  ],
+  "related_mods": [
+    "dynamic-weather-seasons"
+  ]
+}

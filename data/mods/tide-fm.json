@@ -1,0 +1,38 @@
+{
+  "id": "tide-fm",
+  "name": "Tide FM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OokouikoO224",
+      "url": "https://github.com/OokouikoO224"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlists"
+  ],
+  "description": "Bring personal playlists into story mode and select the custom station from the vehicle radio wheel.",
+  "url": "https://github.com/OokouikoO224/TideFM",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Go"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OokouikoO224/TideFM",
+    "https://github.com/OokouikoO224/TideFM/releases/tag/v0.3.3"
+  ],
+  "related_mods": []
+}

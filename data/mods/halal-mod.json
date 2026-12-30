@@ -1,0 +1,38 @@
+{
+  "id": "halal-mod",
+  "name": "Halal Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mohamedamr987",
+      "url": "https://github.com/mohamedamr987"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "filters"
+  ],
+  "description": "Apply optional content filters and modesty settings during offline play without replacing the original assets.",
+  "url": "https://github.com/mohamedamr987/halal-mod-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mohamedamr987/halal-mod-gta6",
+    "https://github.com/mohamedamr987/halal-mod-gta6/releases/tag/v0.7.7"
+  ],
+  "related_mods": []
+}

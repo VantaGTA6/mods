@@ -1,0 +1,38 @@
+{
+  "id": "more-photos",
+  "name": "More Photos",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DarthPotato",
+      "url": "https://github.com/DarthPotato"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "photography"
+  ],
+  "description": "Keep up to 63 photos for each protagonist in the in-game gallery.",
+  "url": "https://github.com/DarthPotato/more-photos",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DarthPotato/more-photos",
+    "https://github.com/DarthPotato/more-photos/releases/tag/v0.4.2"
+  ],
+  "related_mods": []
+}

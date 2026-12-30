@@ -1,0 +1,40 @@
+{
+  "id": "netease-radio-mod",
+  "name": "NetEase Radio Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yixiaowang-laobo",
+      "url": "https://github.com/yixiaowang-laobo"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "lyrics"
+  ],
+  "description": "Replace a radio station with songs from NetEase, QQ Music or Kugou and follow synchronized lyrics.",
+  "url": "https://github.com/yixiaowang-laobo/netease-radio-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/yixiaowang-laobo/netease-radio-mod",
+    "https://github.com/yixiaowang-laobo/netease-radio-mod/releases/tag/v2.5.5"
+  ],
+  "related_mods": [
+    "netease-radio"
+  ]
+}

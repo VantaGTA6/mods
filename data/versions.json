@@ -2584,5 +2584,485 @@
     "version": "0.9.5-beta",
     "date": "2026-12-27",
     "evidence": "https://github.com/maruyamajin/wheel-bridge/releases/tag/0.9.5-beta"
+  },
+  {
+    "id": "gta-6-speedometer",
+    "version": "0.5.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/UriFuentes/gta6-speedometer/releases/tag/v0.5.0"
+  },
+  {
+    "id": "stealth-rebalance",
+    "version": "1.2.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/KevinMilesCode/GTA6-Stealth-Rebalance/releases/tag/v1.2.2"
+  },
+  {
+    "id": "leonida-fashion",
+    "version": "0.9.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/morechaoskev/leonida-fashion/releases/tag/v0.9.0"
+  },
+  {
+    "id": "missables",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1"
+  },
+  {
+    "id": "live-leonida-weather",
+    "version": "0.1.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/vv7r/live-leonida-weather/releases/tag/v0.1.0"
+  },
+  {
+    "id": "peng-boy",
+    "version": "0.15.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/RisPNG/pengboy-vi/releases/tag/v0.15.0"
+  },
+  {
+    "id": "gta-vi-better-vitals",
+    "version": "2.1.6",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/SalimLabz/GTA-VI-Better-Vitals/releases/tag/v2.1.6"
+  },
+  {
+    "id": "refuel-mod-for-gta-vi",
+    "version": "1.8.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/robin00795/gta6-refuel-mod/releases/tag/v1.8.0"
+  },
+  {
+    "id": "auto-drive",
+    "version": "0.1.4",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/hugoalves6/gta6-auto-drive-any-camera/releases/tag/v0.1.4"
+  },
+  {
+    "id": "bodycam",
+    "version": "2.4.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/arefloid/gta6-bodycam/releases/tag/v2.4.2"
+  },
+  {
+    "id": "quickstart",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/corvid-dev/QuickStart/releases/tag/v1.0.0"
+  },
+  {
+    "id": "freedomofmovement",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/corvid-dev/FreedomOfMovement/releases/tag/v1.0.0"
+  },
+  {
+    "id": "halal-mod",
+    "version": "0.7.7",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/mohamedamr987/halal-mod-gta6/releases/tag/v0.7.7"
+  },
+  {
+    "id": "cyber-speedometer",
+    "version": "0.2.5",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/legal7k/CyberSpeedometer/releases/tag/v0.2.5"
+  },
+  {
+    "id": "rydeme-escort",
+    "version": "0.9.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/dydrmr/RydeMeEscort/releases/tag/v0.9.0"
+  },
+  {
+    "id": "drop-pin-saves",
+    "version": "0.2.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Anonymize242/drop-pin-saves/releases/tag/v0.2.1"
+  },
+  {
+    "id": "headhunter-vi",
+    "version": "0.5.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Anonymize242/headhunter-vi/releases/tag/v0.5.2"
+  },
+  {
+    "id": "vicecrew",
+    "version": "0.1.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/pdkomito/vicecrew-gta6/releases/tag/v0.1.0"
+  },
+  {
+    "id": "leaveret-s-qol",
+    "version": "2.8.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/leaveret/leaverets-qol/releases/tag/v2.8.0"
+  },
+  {
+    "id": "vipt",
+    "version": "0.4.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/noasden/VIPT/releases/tag/v0.4.0"
+  },
+  {
+    "id": "netease-cloud-music-phone-app",
+    "version": "1.0.0-tequila",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/HergeBechine/gtavi-netease-phone/releases/tag/v1.0.0-tequila"
+  },
+  {
+    "id": "pengvin-dualcaption",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/zhouxiang12138-dotcom/PengVIn-dualcaption/releases/tag/v1.0.0"
+  },
+  {
+    "id": "gta6-director",
+    "version": "0.2.9",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Marayco/GTA6-Director/releases/tag/v0.2.9"
+  },
+  {
+    "id": "gtanativesub",
+    "version": "0.4.8",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/renyoutianming/GTAVI-NativeSubtitles/releases/tag/v0.4.8"
+  },
+  {
+    "id": "gta6-auto-zh",
+    "version": "1.0.6",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/jerryjackc/gta6-auto-zh/releases/tag/v1.0.6"
+  },
+  {
+    "id": "pickup-bikes",
+    "version": "2.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/ad4mny/PickupBikes/releases/tag/v2.1"
+  },
+  {
+    "id": "gtandroid-link",
+    "version": "1.2.10",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/ChrissNeo/GTAndroid-Link/releases/tag/v1.2.10"
+  },
+  {
+    "id": "carbon-vi",
+    "version": "1.2.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Kertadz/Carbon-VI/releases/tag/v1.2.0"
+  },
+  {
+    "id": "impulse-vi",
+    "version": "1.3.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Kertadz/Impulse-VI/releases/tag/v1.3.0"
+  },
+  {
+    "id": "radio-wheel-volume-control",
+    "version": "1.0.4",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/tag/v1.0.4"
+  },
+  {
+    "id": "superhuman",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/pbweb-studio/superhuman-mod/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vehiclepreview",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/tag/v1.0.1"
+  },
+  {
+    "id": "autostash",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/tag/v1.0.1"
+  },
+  {
+    "id": "makeway",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-MakeWay-Highway-Traffic/releases/tag/v1.0.1"
+  },
+  {
+    "id": "gta-vi-phone-apps",
+    "version": "1.2.0-beta.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/JINGHAN0711/gtavi-phone-apps/releases/tag/v1.2.0-beta.1"
+  },
+  {
+    "id": "street-names",
+    "version": "0.8.2-pengvin1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/DarthPotato/street-names/releases/tag/v0.8.2-pengvin1"
+  },
+  {
+    "id": "vicepresence",
+    "version": "0.9.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/b0by1178/VicePresence/releases/tag/v0.9.1"
+  },
+  {
+    "id": "netease-radio-mod",
+    "version": "2.5.5",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/yixiaowang-laobo/netease-radio-mod/releases/tag/v2.5.5"
+  },
+  {
+    "id": "two-car-garages",
+    "version": "1.1.9",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/DarthPotato/two-car-garages/releases/tag/v1.1.9"
+  },
+  {
+    "id": "fair-profile",
+    "version": "0.5.4",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/DarthPotato/fair-profile/releases/tag/v0.5.4"
+  },
+  {
+    "id": "directads",
+    "version": "2.5.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/WeiWuxianM/DirectADS/releases/tag/v2.5.1"
+  },
+  {
+    "id": "scooter-fam",
+    "version": "0.1.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/ttolerantss/ScooterFam/releases/tag/v0.1.0"
+  },
+  {
+    "id": "no-man-s-sea",
+    "version": "1.1.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Victorcin/NoMansSea/releases/tag/v1.1.0"
+  },
+  {
+    "id": "grapple-throw",
+    "version": "1.4.26",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/grapple-throw-gta6/releases/tag/v1.4.26"
+  },
+  {
+    "id": "dealers",
+    "version": "1.0.6",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/dealers-gta6/releases/tag/v1.0.6"
+  },
+  {
+    "id": "duskdial",
+    "version": "0.2.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/edinhograno/DuskDial/releases/tag/v0.2.1"
+  },
+  {
+    "id": "vice-fixes",
+    "version": "0.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/ttolerantss/ViceFixes/releases/tag/v0.1.0"
+  },
+  {
+    "id": "fart-n-poop",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Premium-Slice/FartNPoop/releases/tag/v1.0.0"
+  },
+  {
+    "id": "mayhem",
+    "version": "1.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Raytown/Mayhem/releases/tag/v1.1.0"
+  },
+  {
+    "id": "car-transport",
+    "version": "2.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/srkoliveira/car-transport/releases/tag/v2.0"
+  },
+  {
+    "id": "gang-territories",
+    "version": "0.6.1",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/ori1202/Gang-Territories/releases/tag/v0.6.1"
+  },
+  {
+    "id": "keypadnumpad",
+    "version": "0.0.2",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/ge1sterfahrer/keypad-numpad/releases/tag/v0.0.2"
+  },
+  {
+    "id": "dualsense-audio",
+    "version": "2.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/adirectx/DualSenseAudio/releases/tag/v2.0.0"
+  },
+  {
+    "id": "javimap",
+    "version": "0.7.3",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/ctform/JaviMap/releases/tag/v0.7.3"
+  },
+  {
+    "id": "gd-garage",
+    "version": "1.9.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/Aluado1000/gd-garage/releases/tag/v1.9.0"
+  },
+  {
+    "id": "codetap",
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/KingofKFCJamal/CodeTap-GTA6/releases/tag/v1.0.0"
+  },
+  {
+    "id": "no-forced-scope",
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/Peron4TheWin/NoForcedScope/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vehicle-missions",
+    "version": "1.74-runner.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/KingofKFCJamal/Vehicle-Missions-GTA6/releases/tag/v1.74-runner.1"
+  },
+  {
+    "id": "carsleep",
+    "version": "0.1.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/eeoonf/ViceCarSleep/releases/tag/v0.1.1"
+  },
+  {
+    "id": "enhanced-triggers",
+    "version": "0.3.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/kGierek/enhanced-triggers/releases/tag/0.3.0"
+  },
+  {
+    "id": "spider-man-web-swing-mod",
+    "version": "1.5",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/lobitomodz/spider-man-web-swing-mod/releases/tag/v1.5"
+  },
+  {
+    "id": "tamed",
+    "version": "0.7.54-beta",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/eyedeuh/TAMED/releases/tag/0.7.54-beta"
+  },
+  {
+    "id": "aurelia-sky-casino",
+    "version": "1.0.1",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/tag/v1.0.1"
+  },
+  {
+    "id": "mod-shops",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Commandor90/gta6-mod-shops/releases/tag/1.0"
+  },
+  {
+    "id": "engine-n-drivetrain-swaps",
+    "version": "1.0.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Tokochev23/engine-n-drivetrain-swaps/releases/tag/v1.0.0"
+  },
+  {
+    "id": "gtamoza-vi",
+    "version": "3.0.4",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Relys/GTAMOZA-VI/releases/tag/v3.0.4"
+  },
+  {
+    "id": "hud-meters",
+    "version": "1.3.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/bwcon/vice-hud-meters/releases/tag/v1.3.0"
+  },
+  {
+    "id": "after-the-finale",
+    "version": "0.3.0-alpha",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/matz-l0l/AfterTheFinale/releases/tag/v0.3.0-alpha"
+  },
+  {
+    "id": "southpaw",
+    "version": "0.2.1",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/eyedeuh/SOUTHPAW/releases/tag/0.2.1"
+  },
+  {
+    "id": "flight-ceilings",
+    "version": "0.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/seebeen/gta-vi-flight-ceilings/releases/tag/v0.1.0"
+  },
+  {
+    "id": "huntpristine",
+    "version": "2.0.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/ztkedou/HuntPristine/releases/tag/v2.0.0"
+  },
+  {
+    "id": "more-photos",
+    "version": "0.4.2",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/DarthPotato/more-photos/releases/tag/v0.4.2"
+  },
+  {
+    "id": "focusloot",
+    "version": "3.1.3",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/khalil-soul/FocusLoot/releases/tag/v3.1.3"
+  },
+  {
+    "id": "vehicle-controls-for-pengvin",
+    "version": "0.6.2",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/mraerozz/pengvin-vehicle-controls/releases/tag/v0.6.2"
+  },
+  {
+    "id": "fpvi",
+    "version": "1.2.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/abelbrata/fpvi/releases/tag/v1.2.1"
+  },
+  {
+    "id": "tornado",
+    "version": "0.2.13",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/s14t3r/Tornado/releases/tag/v0.2.13"
+  },
+  {
+    "id": "viceha",
+    "version": "0.4.1",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/dekiller82/ViceHA/releases/tag/v0.4.1"
+  },
+  {
+    "id": "corpse-carry",
+    "version": "1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Hemmer-Zsy/kerosene-corpse-carry/releases/tag/v1.0"
+  },
+  {
+    "id": "tide-fm",
+    "version": "0.3.3",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/OokouikoO224/TideFM/releases/tag/v0.3.3"
+  },
+  {
+    "id": "timer-and-player-stats",
+    "version": "1.0.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/sifou1234-CLOUD/Timerandplayerstats/releases/tag/v1.0.0"
   }
 ]

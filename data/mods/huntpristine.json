@@ -1,0 +1,38 @@
+{
+  "id": "huntpristine",
+  "name": "HuntPristine",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ztkedou",
+      "url": "https://github.com/ztkedou"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hunting"
+  ],
+  "description": "Preserve pristine animal quality after an injury without changing health or spawning loot.",
+  "url": "https://github.com/ztkedou/HuntPristine",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ztkedou/HuntPristine",
+    "https://github.com/ztkedou/HuntPristine/releases/tag/v2.0.0"
+  ],
+  "related_mods": []
+}

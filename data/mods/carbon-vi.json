@@ -1,0 +1,38 @@
+{
+  "id": "carbon-vi",
+  "name": "Carbon VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kertadz",
+      "url": "https://github.com/Kertadz"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Control Spotify and Yandex Music desktop playback from the in-game phone.",
+  "url": "https://github.com/Kertadz/Carbon-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Kertadz/Carbon-VI",
+    "https://github.com/Kertadz/Carbon-VI/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

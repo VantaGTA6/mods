@@ -1,0 +1,38 @@
+{
+  "id": "missables",
+  "name": "Missables",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KevinMilesCode",
+      "url": "https://github.com/KevinMilesCode"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "collectibles"
+  ],
+  "description": "Choose which unfinished collectible sets to complete, including scans, photographs and posters.",
+  "url": "https://github.com/KevinMilesCode/GTA6-Missables",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KevinMilesCode/GTA6-Missables",
+    "https://github.com/KevinMilesCode/GTA6-Missables/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "frameless-speedometer",
+  "name": "Frameless Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ziggra4-ops",
+      "url": "https://github.com/ziggra4-ops"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "traction"
+  ],
+  "description": "Show driving speed alongside traction control and anti-lock braking indicators in a borderless display.",
+  "url": "https://github.com/ziggra4-ops/gta6-vise-speedometer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ziggra4-ops/gta6-vise-speedometer"
+  ],
+  "related_mods": []
+}

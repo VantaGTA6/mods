@@ -1,0 +1,38 @@
+{
+  "id": "vehicle-missions",
+  "name": "Vehicle Missions",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Take randomized vehicle assignments across five jobs, from paramedic calls to police responses.",
+  "url": "https://github.com/KingofKFCJamal/Vehicle-Missions-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KingofKFCJamal/Vehicle-Missions-GTA6",
+    "https://github.com/KingofKFCJamal/Vehicle-Missions-GTA6/releases/tag/v1.74-runner.1"
+  ],
+  "related_mods": []
+}

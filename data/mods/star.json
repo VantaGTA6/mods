@@ -1,0 +1,37 @@
+{
+  "id": "star",
+  "name": "Star",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "antlmao1337",
+      "url": "https://github.com/antlmao1337"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Adjust hunger, fatigue and stamina or move freely on foot and in vehicles in story mode.",
+  "url": "https://github.com/antlmao1337/Star",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/antlmao1337/Star"
+  ],
+  "related_mods": []
+}

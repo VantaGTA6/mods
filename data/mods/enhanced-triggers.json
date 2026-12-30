@@ -1,0 +1,38 @@
+{
+  "id": "enhanced-triggers",
+  "name": "Enhanced Triggers",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kGierek",
+      "url": "https://github.com/kGierek"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Give different weapon classes distinct trigger resistance on DualSense and DualSense Edge controllers.",
+  "url": "https://github.com/kGierek/enhanced-triggers",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/kGierek/enhanced-triggers",
+    "https://github.com/kGierek/enhanced-triggers/releases/tag/0.3.0"
+  ],
+  "related_mods": []
+}

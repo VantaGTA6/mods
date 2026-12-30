@@ -1,0 +1,38 @@
+{
+  "id": "freedomofmovement",
+  "name": "FreedomOfMovement",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "corvid-dev",
+      "url": "https://github.com/corvid-dev"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "movement"
+  ],
+  "description": "Run or climb where missions would normally slow you to a walk and let companions match your pace.",
+  "url": "https://github.com/corvid-dev/FreedomOfMovement",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/corvid-dev/FreedomOfMovement",
+    "https://github.com/corvid-dev/FreedomOfMovement/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "autostash",
+  "name": "AutoStash",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "banane-dev",
+      "url": "https://github.com/banane-dev"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Combine compatible loot from partially filled stash bags in the same trunk to free up space.",
+  "url": "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot",
+    "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

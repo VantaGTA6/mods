@@ -1,0 +1,38 @@
+{
+  "id": "vice-fixes",
+  "name": "Vice Fixes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ttolerantss",
+      "url": "https://github.com/ttolerantss"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "fixes"
+  ],
+  "description": "Pick individual changes such as indoor sprinting, extra trunk space and refueling with a jerry can.",
+  "url": "https://github.com/ttolerantss/ViceFixes",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ttolerantss/ViceFixes",
+    "https://github.com/ttolerantss/ViceFixes/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

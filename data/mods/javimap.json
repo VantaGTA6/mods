@@ -1,0 +1,38 @@
+{
+  "id": "javimap",
+  "name": "JaviMap",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ctform",
+      "url": "https://github.com/ctform"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "checklist"
+  ],
+  "description": "Track discoveries on an interactive map and checklist inside the game.",
+  "url": "https://github.com/ctform/JaviMap",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ctform/JaviMap",
+    "https://github.com/ctform/JaviMap/releases/tag/v0.7.3"
+  ],
+  "related_mods": []
+}

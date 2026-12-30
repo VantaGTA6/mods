@@ -1,0 +1,38 @@
+{
+  "id": "bodycam",
+  "name": "Bodycam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "arefloid",
+      "url": "https://github.com/arefloid"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "camera"
+  ],
+  "description": "Reframe first-person play as footage from a body-worn camera.",
+  "url": "https://github.com/arefloid/gta6-bodycam",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/arefloid/gta6-bodycam",
+    "https://github.com/arefloid/gta6-bodycam/releases/tag/v2.4.2"
+  ],
+  "related_mods": []
+}

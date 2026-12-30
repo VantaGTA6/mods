@@ -1,0 +1,37 @@
+{
+  "id": "atmbreach",
+  "name": "ATMBreach",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hashsha1",
+      "url": "https://github.com/hashsha1"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "robbery"
+  ],
+  "description": "Add street ATMs as targets for robberies in story mode.",
+  "url": "https://github.com/hashsha1/ATMBreach-GTA-VI-Mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Batchfile"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/hashsha1/ATMBreach-GTA-VI-Mod"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mayhem",
+  "name": "Mayhem",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Raytown",
+      "url": "https://github.com/Raytown"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "arcade"
+  ],
+  "description": "Chain takedowns and chase high scores in temporary arcade sessions, including a six-star pursuit.",
+  "url": "https://github.com/Raytown/Mayhem",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Raytown/Mayhem",
+    "https://github.com/Raytown/Mayhem/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

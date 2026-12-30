@@ -1,0 +1,37 @@
+{
+  "id": "vehicletax",
+  "name": "VehicleTax",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hashsha1",
+      "url": "https://github.com/hashsha1"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "taxes"
+  ],
+  "description": "Track vehicle taxes on the phone. Unpaid bills can prevent Scooter Bros from delivering a vehicle.",
+  "url": "https://github.com/hashsha1/VehicleTax-GTA-VI-Mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Batchfile"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/hashsha1/VehicleTax-GTA-VI-Mod"
+  ],
+  "related_mods": []
+}

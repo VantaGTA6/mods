@@ -1,0 +1,38 @@
+{
+  "id": "vehicle-controls-for-pengvin",
+  "name": "Vehicle Controls for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mraerozz",
+      "url": "https://github.com/mraerozz"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "controls"
+  ],
+  "description": "Show vehicle key bindings on Linux and adjust the overlay to available features and damage.",
+  "url": "https://github.com/mraerozz/pengvin-vehicle-controls",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mraerozz/pengvin-vehicle-controls",
+    "https://github.com/mraerozz/pengvin-vehicle-controls/releases/tag/v0.6.2"
+  ],
+  "related_mods": []
+}

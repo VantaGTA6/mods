@@ -1,0 +1,39 @@
+{
+  "id": "no-man-s-sea",
+  "name": "No Man's Sea",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Victorcin",
+      "url": "https://github.com/Victorcin"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "exploration"
+  ],
+  "description": "Explore beyond the usual ocean boundary in story missions and free roam.",
+  "url": "https://github.com/Victorcin/NoMansSea",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Victorcin/NoMansSea",
+    "https://github.com/Victorcin/NoMansSea/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

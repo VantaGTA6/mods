@@ -1,0 +1,37 @@
+{
+  "id": "larp-hotbox",
+  "name": "larp-hotbox",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Garulf",
+      "url": "https://github.com/Garulf"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "delivery"
+  ],
+  "description": "Accept food delivery jobs through a dedicated app on the in-game phone.",
+  "url": "https://github.com/Garulf/larp-hotbox",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Garulf/larp-hotbox"
+  ],
+  "related_mods": []
+}

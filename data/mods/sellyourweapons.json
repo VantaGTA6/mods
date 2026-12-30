@@ -1,0 +1,37 @@
+{
+  "id": "sellyourweapons",
+  "name": "SellYourWeapons",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sejobeciragic16-creator",
+      "url": "https://github.com/sejobeciragic16-creator"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "trading"
+  ],
+  "description": "Sell unwanted weapons to Yasmani, Tyrone and Dunk in single-player.",
+  "url": "https://github.com/sejobeciragic16-creator/SellYourWeapons_V1.2",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/sejobeciragic16-creator/SellYourWeapons_V1.2"
+  ],
+  "related_mods": []
+}

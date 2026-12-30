@@ -1,0 +1,38 @@
+{
+  "id": "fpvi",
+  "name": "FPVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "abelbrata",
+      "url": "https://github.com/abelbrata"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "drone"
+  ],
+  "description": "Fly a first-person drone with a USB radio controller in a dedicated flight simulator inside the game.",
+  "url": "https://github.com/abelbrata/fpvi",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/abelbrata/fpvi",
+    "https://github.com/abelbrata/fpvi/releases/tag/v1.2.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "drop-pin-saves",
+  "name": "Drop Pin Saves",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Anonymize242",
+      "url": "https://github.com/Anonymize242"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "saves"
+  ],
+  "description": "Create a save wherever you are and return to it through the game's Load menu.",
+  "url": "https://github.com/Anonymize242/drop-pin-saves",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Anonymize242/drop-pin-saves",
+    "https://github.com/Anonymize242/drop-pin-saves/releases/tag/v0.2.1"
+  ],
+  "related_mods": []
+}

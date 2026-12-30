@@ -1,0 +1,38 @@
+{
+  "id": "gtanativesub",
+  "name": "GtaNativeSub",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "renyoutianming",
+      "url": "https://github.com/renyoutianming"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Replace dialogue text with Simplified Chinese inside the native subtitle display.",
+  "url": "https://github.com/renyoutianming/GTAVI-NativeSubtitles",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/renyoutianming/GTAVI-NativeSubtitles",
+    "https://github.com/renyoutianming/GTAVI-NativeSubtitles/releases/tag/v0.4.8"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "leaveret-s-qol",
+  "name": "Leaveret's QoL",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "leaveret",
+      "url": "https://github.com/leaveret"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "settings"
+  ],
+  "description": "Place more than ten persistent map markers and toggle other changes individually in a JSON file.",
+  "url": "https://github.com/leaveret/leaverets-qol",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/leaveret/leaverets-qol",
+    "https://github.com/leaveret/leaverets-qol/releases/tag/v2.8.0"
+  ],
+  "related_mods": []
+}

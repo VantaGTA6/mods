@@ -1,0 +1,38 @@
+{
+  "id": "directads",
+  "name": "DirectADS",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "WeiWuxianM",
+      "url": "https://github.com/WeiWuxianM"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "aiming"
+  ],
+  "description": "Go directly to the weapon sights when aiming in first person.",
+  "url": "https://github.com/WeiWuxianM/DirectADS",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/WeiWuxianM/DirectADS",
+    "https://github.com/WeiWuxianM/DirectADS/releases/tag/v2.5.1"
+  ],
+  "related_mods": []
+}

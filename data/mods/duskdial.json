@@ -1,0 +1,38 @@
+{
+  "id": "duskdial",
+  "name": "DuskDial",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "edinhograno",
+      "url": "https://github.com/edinhograno"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speed"
+  ],
+  "description": "Add a dark glass speedometer to the driving display.",
+  "url": "https://github.com/edinhograno/DuskDial",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/edinhograno/DuskDial",
+    "https://github.com/edinhograno/DuskDial/releases/tag/v0.2.1"
+  ],
+  "related_mods": []
+}

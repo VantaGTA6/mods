@@ -41,6 +41,25 @@ Adaptive FPS Guardian - Copyright (c) 2026 nocturnalworship5-glitch
 Drift HUD - Copyright (c) 2026 Yuskay0
 DriveView - Copyright (c) 2026 DriveView contributors
 
+Glideline - Copyright (c) 2026 DCLN
+Groove Anywhere - Copyright (c) 2026 realdegrees
+Helmet Key - Copyright (c) 2026 penicius-code
+Mod Settings - Copyright (c) 2026 Chadwick2332
+No Honor - Copyright (c) 2026 noburu (github.com/noburuboer)
+No Relationship - Copyright (c) 2026 noburu (github.com/noburuboer)
+Real Brands VI - Copyright (c) 2026 ZBGC
+RealDeath - Copyright (c) 2026 Daimy
+SafeExit - Copyright (c) 2026 hamzahadu
+Traffic Plow - Copyright (c) 2026 3150214587
+Vice Lights - Copyright (c) 2026 Keyboard RGB for GTA VI contributors / Copyright (c) 2026 Stefan Knaak
+ViceFM Live - Copyright (c) 2026 Living Vice Mods Contributors
+Volume Tiers - Copyright (c) 2026 realdegrees
+WLED Lights - Copyright (c) 2026 Suat-Gta
+Auto Drive - Copyright (c) 2026 hugoalves6
+ViceCrew - Copyright (c) 2026 pdkomito
+Vice Fixes - Copyright (c) 2026 ViceFixes contributors
+Corpse Carry - Copyright (c) 2026 Hemmer-Zsy and Corpse Carry contributors
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -74,3 +93,17 @@ GTA 6 Manual Transmission - https://github.com/Ethan-Haque/gta6-manual-transmiss
 Modmee Director - https://github.com/Modmee/modmee-director
 Wheel Bridge - https://github.com/maruyamajin/wheel-bridge
 PengVIn Solitaire - https://github.com/EzequielGhR/pengvin-solitaire
+Aftermath VI - https://github.com/Ayushx309/aftermath-vi
+HearClear - https://github.com/mpegavi/HearClear
+Heist Hotline - https://github.com/ShuShuzinhuu/heist-hotline
+Leonida Dispatch - https://github.com/Fritix8477/leonida-dispatch
+MKTrainerVI - https://github.com/mikakod/MKTrainerVI
+openRAGE - https://github.com/Two-Play/openRAGE
+VIbrant - https://github.com/properrrr/VIbrant
+Vice Coast Living - https://github.com/is2baad/Vice-Coast-Living
+Vice Restoration - https://github.com/HailLucifer666/Vice-Restoration
+GTA VI Better Vitals - https://github.com/SalimLabz/GTA-VI-Better-Vitals
+GtaNativeSub - https://github.com/renyoutianming/GTAVI-NativeSubtitles
+HUD Meters - https://github.com/bwcon/vice-hud-meters
+FPVI - https://github.com/abelbrata/fpvi
+Tide FM - https://github.com/OokouikoO224/TideFM

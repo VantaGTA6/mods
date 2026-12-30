@@ -1,0 +1,38 @@
+{
+  "id": "gta6-director",
+  "name": "GTA6 Director",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Marayco",
+      "url": "https://github.com/Marayco"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "filmmaking"
+  ],
+  "description": "Stage actors and vehicles, fly a free camera and place camera keyframes on a timeline.",
+  "url": "https://github.com/Marayco/GTA6-Director",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Marayco/GTA6-Director",
+    "https://github.com/Marayco/GTA6-Director/releases/tag/v0.2.9"
+  ],
+  "related_mods": []
+}

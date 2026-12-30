@@ -1,0 +1,38 @@
+{
+  "id": "southpaw",
+  "name": "SOUTHPAW",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "eyedeuh",
+      "url": "https://github.com/eyedeuh"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "combat"
+  ],
+  "description": "Add Lucia's kicks, knees and takedowns to Jason's existing punches.",
+  "url": "https://github.com/eyedeuh/SOUTHPAW",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/eyedeuh/SOUTHPAW",
+    "https://github.com/eyedeuh/SOUTHPAW/releases/tag/0.2.1"
+  ],
+  "related_mods": []
+}

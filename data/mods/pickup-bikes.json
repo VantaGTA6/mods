@@ -1,0 +1,38 @@
+{
+  "id": "pickup-bikes",
+  "name": "Pickup Bikes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ad4mny",
+      "url": "https://github.com/ad4mny"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "transport"
+  ],
+  "description": "Load bikes into pickup beds or secure them to compatible roof racks.",
+  "url": "https://github.com/ad4mny/PickupBikes",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ad4mny/PickupBikes",
+    "https://github.com/ad4mny/PickupBikes/releases/tag/v2.1"
+  ],
+  "related_mods": []
+}

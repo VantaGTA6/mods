@@ -1,0 +1,37 @@
+{
+  "id": "police-monitor",
+  "name": "Police Monitor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TipstR",
+      "url": "https://github.com/TipstR"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Follow police pursuits involving civilians and go on duty in single-player.",
+  "url": "https://github.com/TipstR/gta6-police-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/TipstR/gta6-police-mod"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta6-auto-zh",
+  "name": "GTA6 Auto-ZH",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jerryjackc",
+      "url": "https://github.com/jerryjackc"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "localization"
+  ],
+  "description": "Load community translation packs to display supported mod interfaces in Simplified Chinese.",
+  "url": "https://github.com/jerryjackc/gta6-auto-zh",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/jerryjackc/gta6-auto-zh",
+    "https://github.com/jerryjackc/gta6-auto-zh/releases/tag/v1.0.6"
+  ],
+  "related_mods": []
+}

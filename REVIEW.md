@@ -48,3 +48,12 @@ Six new interface previews link to README images at the licensed revisions. Rema
 Reviewed 82 additional GitHub projects against existing names, authors, repository identities and documented features. The release list includes 57 dated observations. A separate sound pack for Toucan's Brass is excluded from its version history. Relationship Editor and No Relationship are separate projects by the same author.
 
 Thirteen revision-pinned media links cover seven previous entries and six additions. They include author illustrations and interface previews. The remaining 76 new cards use labeled illustrations. Review covered project pages and documentation only. Runtime compatibility remains untested.
+
+## 30 December 2026 · 700-project review
+
+Reviewed 100 additional mod repositories and their author documentation. Recorded 80 dated release observations separately from the catalog addition date. This review did not test the mods in game.
+
+- KeypadNumpad supports both doors and safes. CodeTap submits a four-digit safe combination on the last keypress. Both remain linked for comparison.
+- MakeWay uses the horn on highways. KronosTrueTraffic uses headlights and adds police responses.
+- Held back overlapping rental and bank vault projects for further provenance checks. The separate Contractor port is not counted.
+- Linked 23 existing entries and 9 new entries to author interfaces or project graphics at fixed revisions. Kept illustrations where the rights to separate art, third-party imagery or screenshots were unclear. The Contractor's code license excludes its branding.

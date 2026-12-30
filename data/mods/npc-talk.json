@@ -1,0 +1,37 @@
+{
+  "id": "npc-talk",
+  "name": "NPC Talk",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "WindStudios",
+      "url": "https://github.com/WindStudios"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dialogue"
+  ],
+  "description": "Speak into a microphone and hear the character in front of you answer aloud.",
+  "url": "https://github.com/WindStudios/NPCTalk-for-GTA-VI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/WindStudios/NPCTalk-for-GTA-VI"
+  ],
+  "related_mods": []
+}

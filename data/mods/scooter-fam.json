@@ -1,0 +1,38 @@
+{
+  "id": "scooter-fam",
+  "name": "Scooter Fam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ttolerantss",
+      "url": "https://github.com/ttolerantss"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Ride a scooter to a client's parked car and deliver it to the requested drop-off point for a fee.",
+  "url": "https://github.com/ttolerantss/ScooterFam",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ttolerantss/ScooterFam",
+    "https://github.com/ttolerantss/ScooterFam/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

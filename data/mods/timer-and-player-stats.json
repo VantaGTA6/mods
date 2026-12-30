@@ -1,0 +1,38 @@
+{
+  "id": "timer-and-player-stats",
+  "name": "Timer and Player Stats",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sifou1234-CLOUD",
+      "url": "https://github.com/sifou1234-CLOUD"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "playtime"
+  ],
+  "description": "Break down playtime by activity and protagonist, track daily streaks and schedule break reminders.",
+  "url": "https://github.com/sifou1234-CLOUD/Timerandplayerstats",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/sifou1234-CLOUD/Timerandplayerstats",
+    "https://github.com/sifou1234-CLOUD/Timerandplayerstats/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

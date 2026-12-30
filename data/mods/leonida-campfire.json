@@ -1,0 +1,37 @@
+{
+  "id": "leonida-campfire",
+  "name": "Leonida Campfire",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Wolgou",
+      "url": "https://github.com/Wolgou"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "camping"
+  ],
+  "description": "Set up a campfire during a single-player trip through Leonida.",
+  "url": "https://github.com/Wolgou/Leonida-Fire-Camp",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Wolgou/Leonida-Fire-Camp"
+  ],
+  "related_mods": []
+}

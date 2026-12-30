@@ -1,0 +1,38 @@
+{
+  "id": "quickstart",
+  "name": "QuickStart",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "corvid-dev",
+      "url": "https://github.com/corvid-dev"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "startup"
+  ],
+  "description": "Shorten the wait before play by skipping startup delays, camera fly-ins and opening animations.",
+  "url": "https://github.com/corvid-dev/QuickStart",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/corvid-dev/QuickStart",
+    "https://github.com/corvid-dev/QuickStart/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

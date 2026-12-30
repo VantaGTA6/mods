@@ -1,0 +1,38 @@
+{
+  "id": "two-car-garages",
+  "name": "Two-Car Garages",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DarthPotato",
+      "url": "https://github.com/DarthPotato"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "parking"
+  ],
+  "description": "Store a second vehicle in garages normally sold with a single parking space.",
+  "url": "https://github.com/DarthPotato/two-car-garages",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DarthPotato/two-car-garages",
+    "https://github.com/DarthPotato/two-car-garages/releases/tag/v1.1.9"
+  ],
+  "related_mods": []
+}

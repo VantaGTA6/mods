@@ -1,0 +1,38 @@
+{
+  "id": "vicecrew",
+  "name": "ViceCrew",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pdkomito",
+      "url": "https://github.com/pdkomito"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "gangs"
+  ],
+  "description": "Recruit people on the street and take over a hideout for your own story mode gang.",
+  "url": "https://github.com/pdkomito/vicecrew-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/pdkomito/vicecrew-gta6",
+    "https://github.com/pdkomito/vicecrew-gta6/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

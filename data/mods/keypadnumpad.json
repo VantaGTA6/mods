@@ -1,0 +1,40 @@
+{
+  "id": "keypadnumpad",
+  "name": "KeypadNumpad",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ge1sterfahrer",
+      "url": "https://github.com/ge1sterfahrer"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "keypad"
+  ],
+  "description": "Enter codes on in-world keypads using the number pad.",
+  "url": "https://github.com/ge1sterfahrer/keypad-numpad",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ge1sterfahrer/keypad-numpad",
+    "https://github.com/ge1sterfahrer/keypad-numpad/releases/tag/v0.0.2"
+  ],
+  "related_mods": [
+    "codetap"
+  ]
+}

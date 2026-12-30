@@ -1,0 +1,38 @@
+{
+  "id": "gd-garage",
+  "name": "GD Garage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Aluado1000",
+      "url": "https://github.com/Aluado1000"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "Swap stored cars without losing tuning, edit plates and call vehicles from a photo menu.",
+  "url": "https://github.com/Aluado1000/gd-garage",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Aluado1000/gd-garage",
+    "https://github.com/Aluado1000/gd-garage/releases/tag/v1.9.0"
+  ],
+  "related_mods": []
+}

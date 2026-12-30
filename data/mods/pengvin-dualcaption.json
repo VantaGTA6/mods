@@ -1,0 +1,38 @@
+{
+  "id": "pengvin-dualcaption",
+  "name": "PengVIn DualCaption",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zhouxiang12138-dotcom",
+      "url": "https://github.com/zhouxiang12138-dotcom"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Display English dialogue beneath Simplified Chinese subtitles on Linux.",
+  "url": "https://github.com/zhouxiang12138-dotcom/PengVIn-dualcaption",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/zhouxiang12138-dotcom/PengVIn-dualcaption",
+    "https://github.com/zhouxiang12138-dotcom/PengVIn-dualcaption/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

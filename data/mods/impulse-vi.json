@@ -1,0 +1,38 @@
+{
+  "id": "impulse-vi",
+  "name": "Impulse VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kertadz",
+      "url": "https://github.com/Kertadz"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "vibration"
+  ],
+  "description": "Tune vibration and impulse trigger feedback for Xbox and GameSir controllers on Windows.",
+  "url": "https://github.com/Kertadz/Impulse-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Kertadz/Impulse-VI",
+    "https://github.com/Kertadz/Impulse-VI/releases/tag/v1.3.0"
+  ],
+  "related_mods": []
+}

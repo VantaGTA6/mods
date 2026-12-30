@@ -1,0 +1,40 @@
+{
+  "id": "fair-profile",
+  "name": "Fair Profile",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DarthPotato",
+      "url": "https://github.com/DarthPotato"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "profile"
+  ],
+  "description": "Change how story mode actions count toward the player's Criminal Profile.",
+  "url": "https://github.com/DarthPotato/fair-profile",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DarthPotato/fair-profile",
+    "https://github.com/DarthPotato/fair-profile/releases/tag/v0.5.4"
+  ],
+  "related_mods": [
+    "keep-it-professional"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "netease-cloud-music-phone-app",
+  "name": "NetEase Cloud Music Phone App",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HergeBechine",
+      "url": "https://github.com/HergeBechine"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Browse NetEase Cloud Music on the in-game phone and continue listening in the car.",
+  "url": "https://github.com/HergeBechine/gtavi-netease-phone",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/HergeBechine/gtavi-netease-phone",
+    "https://github.com/HergeBechine/gtavi-netease-phone/releases/tag/v1.0.0-tequila"
+  ],
+  "related_mods": []
+}

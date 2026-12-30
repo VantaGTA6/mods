@@ -1,0 +1,38 @@
+{
+  "id": "tamed",
+  "name": "TAMED",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "eyedeuh",
+      "url": "https://github.com/eyedeuh"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "pets"
+  ],
+  "description": "Adopt strays, choose coat variations and give pets commands through a new tab on the weapon wheel.",
+  "url": "https://github.com/eyedeuh/TAMED",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/eyedeuh/TAMED",
+    "https://github.com/eyedeuh/TAMED/releases/tag/0.7.54-beta"
+  ],
+  "related_mods": []
+}

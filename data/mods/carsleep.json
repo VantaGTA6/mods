@@ -1,0 +1,38 @@
+{
+  "id": "carsleep",
+  "name": "CarSleep",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "eeoonf",
+      "url": "https://github.com/eeoonf"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "rest"
+  ],
+  "description": "Approach a rear door to sleep in an unlocked four-door vehicle with an empty driver's seat.",
+  "url": "https://github.com/eeoonf/ViceCarSleep",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/eeoonf/ViceCarSleep",
+    "https://github.com/eeoonf/ViceCarSleep/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

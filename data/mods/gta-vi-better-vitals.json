@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-better-vitals",
+  "name": "GTA VI Better Vitals",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SalimLabz",
+      "url": "https://github.com/SalimLabz"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hud"
+  ],
+  "description": "Track the player's vitals in a compact head-up display inspired by GTA V.",
+  "url": "https://github.com/SalimLabz/GTA-VI-Better-Vitals",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SalimLabz/GTA-VI-Better-Vitals",
+    "https://github.com/SalimLabz/GTA-VI-Better-Vitals/releases/tag/v2.1.6"
+  ],
+  "related_mods": []
+}

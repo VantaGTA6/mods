@@ -1,0 +1,37 @@
+{
+  "id": "drive-by-any-weapon",
+  "name": "Drive-By Any Weapon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Use a wider selection of guns with the game's existing drive-by controls.",
+  "url": "https://github.com/viper-mods/mod-driveby-any-weapon",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/viper-mods/mod-driveby-any-weapon"
+  ],
+  "related_mods": []
+}

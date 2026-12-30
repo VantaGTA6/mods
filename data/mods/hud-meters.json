@@ -1,0 +1,41 @@
+{
+  "id": "hud-meters",
+  "name": "HUD Meters",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bwcon",
+      "url": "https://github.com/bwcon"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hud"
+  ],
+  "description": "Monitor and adjust relationship and Criminal Profile values from a single display.",
+  "url": "https://github.com/bwcon/vice-hud-meters",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/bwcon/vice-hud-meters",
+    "https://github.com/bwcon/vice-hud-meters/releases/tag/v1.3.0"
+  ],
+  "related_mods": [
+    "relationship-editor",
+    "honor-editor"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-phone-apps",
+  "name": "GTA VI Phone Apps",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JINGHAN0711",
+      "url": "https://github.com/JINGHAN0711"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "apps"
+  ],
+  "description": "Expand the in-game phone with NetEase Cloud Music, Bilibili and a Vice City poker club.",
+  "url": "https://github.com/JINGHAN0711/gtavi-phone-apps",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/JINGHAN0711/gtavi-phone-apps",
+    "https://github.com/JINGHAN0711/gtavi-phone-apps/releases/tag/v1.2.0-beta.1"
+  ],
+  "related_mods": []
+}

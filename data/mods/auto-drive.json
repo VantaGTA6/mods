@@ -1,0 +1,38 @@
+{
+  "id": "auto-drive",
+  "name": "Auto Drive",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hugoalves6",
+      "url": "https://github.com/hugoalves6"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Send a car to a waypoint using the game's own GPS routes and choose from four driving speeds.",
+  "url": "https://github.com/hugoalves6/gta6-auto-drive-any-camera",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/hugoalves6/gta6-auto-drive-any-camera",
+    "https://github.com/hugoalves6/gta6-auto-drive-any-camera/releases/tag/v0.1.4"
+  ],
+  "related_mods": []
+}

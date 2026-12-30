@@ -1,0 +1,38 @@
+{
+  "id": "focusloot",
+  "name": "FocusLoot",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "khalil-soul",
+      "url": "https://github.com/khalil-soul"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "loot"
+  ],
+  "description": "Make obscured loot outlines easier to see while using the game's focus mode.",
+  "url": "https://github.com/khalil-soul/FocusLoot",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/khalil-soul/FocusLoot",
+    "https://github.com/khalil-soul/FocusLoot/releases/tag/v3.1.3"
+  ],
+  "related_mods": []
+}

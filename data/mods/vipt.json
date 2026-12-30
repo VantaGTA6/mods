@@ -1,0 +1,38 @@
+{
+  "id": "vipt",
+  "name": "VIPT",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "noasden",
+      "url": "https://github.com/noasden"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Replace the lighting pipeline with path-traced global illumination and support for ray reconstruction.",
+  "url": "https://github.com/noasden/VIPT",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "HLSL"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/noasden/VIPT",
+    "https://github.com/noasden/VIPT/releases/tag/v0.4.0"
+  ],
+  "related_mods": []
+}

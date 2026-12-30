@@ -1,0 +1,38 @@
+{
+  "id": "after-the-finale",
+  "name": "After the Finale",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "matz-l0l",
+      "url": "https://github.com/matz-l0l"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "story"
+  ],
+  "description": "Stay in free roam by hiding the final mission marker and disabling its trigger until you opt back in.",
+  "url": "https://github.com/matz-l0l/AfterTheFinale",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/matz-l0l/AfterTheFinale",
+    "https://github.com/matz-l0l/AfterTheFinale/releases/tag/v0.3.0-alpha"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dealers",
+  "name": "Dealers",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "trading"
+  ],
+  "description": "Buy different goods from members of each gang through the street interaction menu. The Windows build was developed against a modified version of VISE.",
+  "url": "https://github.com/CluckinDev/dealers-gta6",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/CluckinDev/dealers-gta6",
+    "https://github.com/CluckinDev/dealers-gta6/releases/tag/v1.0.6"
+  ],
+  "related_mods": [
+    "grapple-throw"
+  ]
+}

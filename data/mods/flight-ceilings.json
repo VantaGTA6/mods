@@ -1,0 +1,38 @@
+{
+  "id": "flight-ceilings",
+  "name": "Flight Ceilings",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "seebeen",
+      "url": "https://github.com/seebeen"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "aviation"
+  ],
+  "description": "Set different altitude limits for individual aircraft and ease off the climb rate near each ceiling.",
+  "url": "https://github.com/seebeen/gta-vi-flight-ceilings",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/seebeen/gta-vi-flight-ceilings",
+    "https://github.com/seebeen/gta-vi-flight-ceilings/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

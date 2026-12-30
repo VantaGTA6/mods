@@ -1,0 +1,38 @@
+{
+  "id": "cyber-speedometer",
+  "name": "Cyber Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "legal7k",
+      "url": "https://github.com/legal7k"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speed"
+  ],
+  "description": "Add a minimalist vehicle instrument panel to the story mode HUD on Windows.",
+  "url": "https://github.com/legal7k/CyberSpeedometer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/legal7k/CyberSpeedometer",
+    "https://github.com/legal7k/CyberSpeedometer/releases/tag/v0.2.5"
+  ],
+  "related_mods": []
+}

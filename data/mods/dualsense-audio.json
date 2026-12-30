@@ -1,0 +1,38 @@
+{
+  "id": "dualsense-audio",
+  "name": "DualSense Audio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "adirectx",
+      "url": "https://github.com/adirectx"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Route phone sounds and police dispatch audio to the DualSense controller speaker.",
+  "url": "https://github.com/adirectx/DualSenseAudio",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/adirectx/DualSenseAudio",
+    "https://github.com/adirectx/DualSenseAudio/releases/tag/v2.0.0"
+  ],
+  "related_mods": []
+}

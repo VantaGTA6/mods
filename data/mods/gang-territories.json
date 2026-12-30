@@ -1,0 +1,38 @@
+{
+  "id": "gang-territories",
+  "name": "Gang Territories",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ori1202",
+      "url": "https://github.com/ori1202"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "territory"
+  ],
+  "description": "Recruit allies and fight to hold territory around Key Lento in this story mode beta.",
+  "url": "https://github.com/ori1202/Gang-Territories",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ori1202/Gang-Territories",
+    "https://github.com/ori1202/Gang-Territories/releases/tag/v0.6.1"
+  ],
+  "related_mods": []
+}

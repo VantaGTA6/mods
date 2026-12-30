@@ -1,0 +1,38 @@
+{
+  "id": "corpse-carry",
+  "name": "Corpse Carry",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Hemmer-Zsy",
+      "url": "https://github.com/Hemmer-Zsy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "interaction"
+  ],
+  "description": "Restore the carry prompt on bodies where the usual action disappears, using the existing animations.",
+  "url": "https://github.com/Hemmer-Zsy/kerosene-corpse-carry",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Hemmer-Zsy/kerosene-corpse-carry",
+    "https://github.com/Hemmer-Zsy/kerosene-corpse-carry/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "tornado",
+  "name": "Tornado",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "s14t3r",
+      "url": "https://github.com/s14t3r"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Place a tornado or have it follow you and choose whether it lifts cars, pedestrians and loose objects.",
+  "url": "https://github.com/s14t3r/Tornado",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/s14t3r/Tornado",
+    "https://github.com/s14t3r/Tornado/releases/tag/v0.2.13"
+  ],
+  "related_mods": []
+}

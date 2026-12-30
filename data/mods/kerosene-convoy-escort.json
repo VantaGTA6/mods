@@ -1,0 +1,37 @@
+{
+  "id": "kerosene-convoy-escort",
+  "name": "Kerosene Convoy & Escort",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "distrlct1",
+      "url": "https://github.com/distrlct1"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "convoy"
+  ],
+  "description": "Arrange a convoy, hire a personal driver and have bodyguards follow you between stops in story mode.",
+  "url": "https://github.com/distrlct1/kerosene-convoy",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/distrlct1/kerosene-convoy"
+  ],
+  "related_mods": []
+}

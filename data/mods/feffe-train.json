@@ -1,0 +1,37 @@
+{
+  "id": "feffe-train",
+  "name": "FEFFE Train",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "feffedeveloper",
+      "url": "https://github.com/feffedeveloper"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "railway"
+  ],
+  "description": "Drive trains and trams or board as a passenger. A free camera lets you look around during the ride.",
+  "url": "https://github.com/feffedeveloper/feffetrain",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/feffedeveloper/feffetrain"
+  ],
+  "related_mods": []
+}

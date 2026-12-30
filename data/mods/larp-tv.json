@@ -1,0 +1,37 @@
+{
+  "id": "larp-tv",
+  "name": "larp-tv",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Garulf",
+      "url": "https://github.com/Garulf"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "television"
+  ],
+  "description": "Cast YouTube from the in-game phone to a television or watch films from your Plex library.",
+  "url": "https://github.com/Garulf/larp-tv",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Garulf/larp-tv"
+  ],
+  "related_mods": []
+}

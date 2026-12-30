@@ -1,0 +1,38 @@
+{
+  "id": "superhuman",
+  "name": "Superhuman",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pbweb-studio",
+      "url": "https://github.com/pbweb-studio"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "powers"
+  ],
+  "description": "Combine flight, telekinesis, laser vision and super speed with momentum-based turns in the air.",
+  "url": "https://github.com/pbweb-studio/superhuman-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/pbweb-studio/superhuman-mod",
+    "https://github.com/pbweb-studio/superhuman-mod/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

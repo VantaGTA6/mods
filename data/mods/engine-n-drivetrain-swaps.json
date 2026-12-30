@@ -1,0 +1,38 @@
+{
+  "id": "engine-n-drivetrain-swaps",
+  "name": "Engine n' Drivetrain Swaps",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Tokochev23",
+      "url": "https://github.com/Tokochev23"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Change engines and drivetrains through two new workshop categories.",
+  "url": "https://github.com/Tokochev23/engine-n-drivetrain-swaps",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Tokochev23/engine-n-drivetrain-swaps",
+    "https://github.com/Tokochev23/engine-n-drivetrain-swaps/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

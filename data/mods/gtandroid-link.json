@@ -1,0 +1,38 @@
+{
+  "id": "gtandroid-link",
+  "name": "GTAndroid Link",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ChrissNeo",
+      "url": "https://github.com/ChrissNeo"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "notifications"
+  ],
+  "description": "Forward Android notifications to the in-game phone as text-style alerts.",
+  "url": "https://github.com/ChrissNeo/GTAndroid-Link",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ChrissNeo/GTAndroid-Link",
+    "https://github.com/ChrissNeo/GTAndroid-Link/releases/tag/v1.2.10"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "rydeme-escort",
+  "name": "RydeMe Escort",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dydrmr",
+      "url": "https://github.com/dydrmr"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Go online as a RydeMe driver in your own story mode car and pick up passengers.",
+  "url": "https://github.com/dydrmr/RydeMeEscort",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/dydrmr/RydeMeEscort",
+    "https://github.com/dydrmr/RydeMeEscort/releases/tag/v0.9.0"
+  ],
+  "related_mods": []
+}

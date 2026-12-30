@@ -1,0 +1,39 @@
+{
+  "id": "fart-n-poop",
+  "name": "Fart N Poop",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Premium-Slice",
+      "url": "https://github.com/Premium-Slice"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "humor"
+  ],
+  "description": "A bathroom humor mod that turns meals and crouching into a new way to prank pedestrians.",
+  "url": "https://github.com/Premium-Slice/FartNPoop",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Premium-Slice/FartNPoop",
+    "https://github.com/Premium-Slice/FartNPoop/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

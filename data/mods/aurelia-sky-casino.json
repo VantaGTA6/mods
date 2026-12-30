@@ -1,0 +1,38 @@
+{
+  "id": "aurelia-sky-casino",
+  "name": "Aurelia Sky Casino",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TheRealDonJohn69",
+      "url": "https://github.com/TheRealDonJohn69"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "casino"
+  ],
+  "description": "Visit a casino built across two airships above Vice City in story mode.",
+  "url": "https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino",
+    "https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

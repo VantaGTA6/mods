@@ -1,0 +1,37 @@
+{
+  "id": "flitz",
+  "name": "Flitz",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Spuckyy",
+      "url": "https://github.com/Spuckyy"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Take passenger requests and work as a ride-hailing driver through a dedicated story mode service.",
+  "url": "https://github.com/Spuckyy/flitz",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Spuckyy/flitz"
+  ],
+  "related_mods": []
+}

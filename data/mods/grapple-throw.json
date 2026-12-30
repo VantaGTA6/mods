@@ -1,0 +1,41 @@
+{
+  "id": "grapple-throw",
+  "name": "Grapple Throw",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Tap to make a grabbed opponent stumble or hold the shove control for a full throw. The Windows build was developed against a modified version of VISE.",
+  "url": "https://github.com/CluckinDev/grapple-throw-gta6",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/CluckinDev/grapple-throw-gta6",
+    "https://github.com/CluckinDev/grapple-throw-gta6/releases/tag/v1.4.26"
+  ],
+  "related_mods": [
+    "dealers"
+  ]
+}

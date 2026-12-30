@@ -1,0 +1,38 @@
+{
+  "id": "refuel-mod-for-gta-vi",
+  "name": "Refuel Mod for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "robin00795",
+      "url": "https://github.com/robin00795"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "fuel"
+  ],
+  "description": "Take a nozzle from a pump, stretch the hose to the car and open its fuel flap to fill the tank.",
+  "url": "https://github.com/robin00795/gta6-refuel-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/robin00795/gta6-refuel-mod",
+    "https://github.com/robin00795/gta6-refuel-mod/releases/tag/v1.8.0"
+  ],
+  "related_mods": []
+}

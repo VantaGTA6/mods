@@ -1,0 +1,38 @@
+{
+  "id": "vehiclepreview",
+  "name": "VehiclePreview",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "banane-dev",
+      "url": "https://github.com/banane-dev"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "See a photo of each saved vehicle and its setup beside the stats in Scooter Bros.",
+  "url": "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles",
+    "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

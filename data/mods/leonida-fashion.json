@@ -1,0 +1,38 @@
+{
+  "id": "leonida-fashion",
+  "name": "Leonida Fashion",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "morechaoskev",
+      "url": "https://github.com/morechaoskev"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Browse clothing by brand, try hairstyles and tattoos, and save complete outfits. Previously called Wardrobe Fashion.",
+  "url": "https://github.com/morechaoskev/leonida-fashion",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/morechaoskev/leonida-fashion",
+    "https://github.com/morechaoskev/leonida-fashion/releases/tag/v0.9.0"
+  ],
+  "related_mods": []
+}

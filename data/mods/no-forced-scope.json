@@ -1,0 +1,38 @@
+{
+  "id": "no-forced-scope",
+  "name": "No Forced Scope",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peron4TheWin",
+      "url": "https://github.com/Peron4TheWin"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "aiming"
+  ],
+  "description": "Aim scoped rifles without being forced into the magnified view.",
+  "url": "https://github.com/Peron4TheWin/NoForcedScope",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Peron4TheWin/NoForcedScope",
+    "https://github.com/Peron4TheWin/NoForcedScope/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "stealth-rebalance",
+  "name": "Stealth Rebalance",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KevinMilesCode",
+      "url": "https://github.com/KevinMilesCode"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "stealth"
+  ],
+  "description": "Reworks how guards notice the player in story mode, accounting for cover and sound on Linux.",
+  "url": "https://github.com/KevinMilesCode/GTA6-Stealth-Rebalance",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KevinMilesCode/GTA6-Stealth-Rebalance",
+    "https://github.com/KevinMilesCode/GTA6-Stealth-Rebalance/releases/tag/v1.2.2"
+  ],
+  "related_mods": []
+}
