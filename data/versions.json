@@ -2242,5 +2242,347 @@
     "version": "0.5.2",
     "date": "2026-12-29",
     "evidence": "https://github.com/pdkomito/bitvice-gta6/releases/tag/v0.5.2"
+  },
+  {
+    "id": "el-silbon",
+    "version": "0.12.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/97Castor/el-silbon/releases/tag/v0.12.0"
+  },
+  {
+    "id": "keys-to-the-keys",
+    "version": "0.9.6",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/fb6cujo/keys-to-the-keys/releases/tag/v0.9.6"
+  },
+  {
+    "id": "nogoum-fm-100-6",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/TechnoAfandi/NogoumFM-GTA-VI/releases/tag/v1.0.0"
+  },
+  {
+    "id": "weapon-compare",
+    "version": "0.7.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/JGtm/WeaponCompare/releases/tag/v0.7.2"
+  },
+  {
+    "id": "nosee-graffiti",
+    "version": "0.23.1-beta",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/NoseeMods/nosee-graffiti/releases/tag/v0.23.1-beta"
+  },
+  {
+    "id": "car-slots",
+    "version": "1.0.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Megavigore33/CarSlots/releases/tag/v1.0.2"
+  },
+  {
+    "id": "keep-body-armor-visible",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Yuskay0/Keep-Body-Armor-Visible-GTA-VI/releases/tag/v1.0.0"
+  },
+  {
+    "id": "afk-screen",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/davehornik/afk-screen/releases/tag/v1.0.0"
+  },
+  {
+    "id": "hearclear",
+    "version": "3.4.42",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/mpegavi/HearClear/releases/tag/v3.4.42"
+  },
+  {
+    "id": "drift-hud",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Yuskay0/Drift-HUD-GTA-VI/releases/tag/v1.0.0"
+  },
+  {
+    "id": "trainingplus",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/releases/tag/v1.0.1"
+  },
+  {
+    "id": "vicewheelie",
+    "version": "1.5.2",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Claus-GS/ViceWheelie/releases/tag/v1.5.2"
+  },
+  {
+    "id": "vicefpv",
+    "version": "0.15.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Claus-GS/ViceFPV/releases/tag/v0.15.0"
+  },
+  {
+    "id": "viceshift",
+    "version": "1.4.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Claus-GS/ViceShift/releases/tag/v1.4.0"
+  },
+  {
+    "id": "vice-coast-living",
+    "version": "0.1.3",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/is2baad/Vice-Coast-Living/releases/tag/v0.1.3"
+  },
+  {
+    "id": "flying-broom",
+    "version": "0.3",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Suat-Gta/flying-broom/releases/tag/v0.3"
+  },
+  {
+    "id": "cia-services",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Donutake/cia-services/releases/tag/v1.0.0"
+  },
+  {
+    "id": "car-names",
+    "version": "1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/dsvipeer/Car-Names-GTA6/releases/tag/v1.0"
+  },
+  {
+    "id": "engine-sounds",
+    "version": "1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/dsvipeer/Engine-Sounds-GTA6/releases/tag/v1.0"
+  },
+  {
+    "id": "mask-toggle",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/cixxwastaken/viper-mask-toggle/releases/tag/1.0.0"
+  },
+  {
+    "id": "wled-lights",
+    "version": "1.4",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Suat-Gta/wled-lights/releases/tag/v1.4"
+  },
+  {
+    "id": "better-preview",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/clock-worked/better-preview/releases/tag/v1.0.1"
+  },
+  {
+    "id": "card-shop",
+    "version": "0.7.2",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/card-shop-gta6/releases/tag/v0.7.2"
+  },
+  {
+    "id": "cluckin-911",
+    "version": "1.5.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/911-gta6/releases/tag/v1.5.1"
+  },
+  {
+    "id": "pickpocket",
+    "version": "1.1.3",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/pickpocket-gta6/releases/tag/v1.1.3"
+  },
+  {
+    "id": "hunger",
+    "version": "2.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/hunger-gta6/releases/tag/v2.1.0"
+  },
+  {
+    "id": "busted",
+    "version": "0.3.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/busted-gta6/releases/tag/v0.3.0"
+  },
+  {
+    "id": "minimap-in-vehicles-only",
+    "version": "0.3.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CluckinDev/minimap-in-vehicles-gta6/releases/tag/v0.3.0"
+  },
+  {
+    "id": "borealis",
+    "version": "1.2.0-alpha.6",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/aFasfq/Borealis/releases/tag/v1.2.0-alpha.6"
+  },
+  {
+    "id": "slung-weapon",
+    "version": "1.4",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/kukrihaha/slung-weapon/releases/tag/v1.4"
+  },
+  {
+    "id": "gta-vi-plate-fix",
+    "version": "0.2.0-rc.1",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/c4k3ss/GTA-VI-Plate-Fix/releases/tag/v0.2.0-rc.1"
+  },
+  {
+    "id": "fire-rate-fix",
+    "version": "1.0.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/kGierek/fire-rate-fix/releases/tag/1.0.0"
+  },
+  {
+    "id": "gta-6-manual-transmission",
+    "version": "0.1.3",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Ethan-Haque/gta6-manual-transmission/releases/tag/v0.1.3"
+  },
+  {
+    "id": "heist-hotline",
+    "version": "0.4.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/ShuShuzinhuu/heist-hotline/releases/tag/v0.4.1"
+  },
+  {
+    "id": "extended-radios",
+    "version": "0.20.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/albert79711/extended-radios-mod/releases/tag/v0.20.1"
+  },
+  {
+    "id": "vice-lights",
+    "version": "0.9.35",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/corgan2222/vice-lights/releases/tag/v0.9.35"
+  },
+  {
+    "id": "wr-gps-color",
+    "version": "1.1.3",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/Waarraa/WR-GPS-Color/releases/tag/v1.1.3"
+  },
+  {
+    "id": "modmee-director",
+    "version": "0.1.2",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Modmee/modmee-director/releases/tag/v0.1.2"
+  },
+  {
+    "id": "relationship-editor",
+    "version": "1.0.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/noburuboer/gta6-relationship-editor/releases/tag/v1.0.1"
+  },
+  {
+    "id": "holonav",
+    "version": "1.2.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/SiEv1nZ/holonav/releases/tag/v1.2.0"
+  },
+  {
+    "id": "realdeath",
+    "version": "0.5.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/itzdaimy/RealDeath/releases/tag/v0.5.0"
+  },
+  {
+    "id": "daypack",
+    "version": "0.1.9",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Maxello1/gtavi-daypack/releases/tag/v0.1.9"
+  },
+  {
+    "id": "driver-focus",
+    "version": "1.4.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/CHampppppppp/gta6-driver-focus/releases/tag/v1.4.0"
+  },
+  {
+    "id": "shared-gun-parts",
+    "version": "0.3.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/McWildy/shared-gun-parts/releases/tag/v0.3.0"
+  },
+  {
+    "id": "outfit-guard",
+    "version": "0.1.3",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/McWildy/outfit-guard/releases/tag/v0.1.3"
+  },
+  {
+    "id": "pengvin-solitaire",
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/EzequielGhR/pengvin-solitaire/releases/tag/v1.0.0"
+  },
+  {
+    "id": "quiet-radar",
+    "version": "0.2.2-2",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/SilentProvider244/quiet-radar/releases/tag/v0.2.2-2"
+  },
+  {
+    "id": "menu-mouse",
+    "version": "0.6.15",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/mraerozz/pengvin-menu-mouse/releases/tag/v0.6.15"
+  },
+  {
+    "id": "tradein",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/tag/v1.0.1"
+  },
+  {
+    "id": "routeguide",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-RouteGuide-GPS-Waypoints/releases/tag/v1.0.1"
+  },
+  {
+    "id": "saddlegear",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0.1"
+  },
+  {
+    "id": "more-outfits",
+    "version": "0.4.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/DarthPotato/more-outfits/releases/tag/v0.4.1"
+  },
+  {
+    "id": "bumper-stickers",
+    "version": "0.2.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/DarthPotato/bumper-stickers/releases/tag/v0.2.0"
+  },
+  {
+    "id": "driveview",
+    "version": "3.0.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/netscaper-74/DriveView/releases/tag/v3.0.1"
+  },
+  {
+    "id": "keepmyhud",
+    "version": "1.2.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/neocromicon/KeepMyHUD/releases/tag/v1.2.0"
+  },
+  {
+    "id": "dynamic-weather-seasons",
+    "version": "0.9.5",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/kGierek/dynamic-weather-seasons/releases/tag/0.9.5"
+  },
+  {
+    "id": "wheel-bridge",
+    "version": "0.9.5-beta",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/maruyamajin/wheel-bridge/releases/tag/0.9.5-beta"
   }
 ]

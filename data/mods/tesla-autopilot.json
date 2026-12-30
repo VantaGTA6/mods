@@ -1,0 +1,37 @@
+{
+  "id": "tesla-autopilot",
+  "name": "Tesla Autopilot",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Coolsbiii",
+      "url": "https://github.com/Coolsbiii"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Let a car follow a waypoint, brake for traffic and display surrounding vehicles and lanes.",
+  "url": "https://github.com/Coolsbiii/tesla-autopilot",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Coolsbiii/tesla-autopilot"
+  ],
+  "related_mods": []
+}

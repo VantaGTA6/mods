@@ -1,0 +1,37 @@
+{
+  "id": "muscle-car-wheelie",
+  "name": "Muscle Car Wheelie",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ziggra4-ops",
+      "url": "https://github.com/ziggra4-ops"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "stunts"
+  ],
+  "description": "Launch a muscle car onto its rear wheels or hold a burnout before taking off.",
+  "url": "https://github.com/ziggra4-ops/gta6-vise-wheelie",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/ziggra4-ops/gta6-vise-wheelie"
+  ],
+  "related_mods": []
+}

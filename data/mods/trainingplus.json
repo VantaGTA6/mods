@@ -1,0 +1,38 @@
+{
+  "id": "trainingplus",
+  "name": "TrainingPlus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "banane-dev",
+      "url": "https://github.com/banane-dev"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "fitness"
+  ],
+  "description": "Develop physical skills through workouts in story mode.",
+  "url": "https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills",
+    "https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

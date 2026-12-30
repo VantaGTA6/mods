@@ -1,0 +1,38 @@
+{
+  "id": "pengvin-solitaire",
+  "name": "PengVIn Solitaire",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "EzequielGhR",
+      "url": "https://github.com/EzequielGhR"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "minigame"
+  ],
+  "description": "Play draw-one Klondike on the phone with undo, statistics and saved games.",
+  "url": "https://github.com/EzequielGhR/pengvin-solitaire",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/EzequielGhR/pengvin-solitaire",
+    "https://github.com/EzequielGhR/pengvin-solitaire/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

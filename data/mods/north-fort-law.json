@@ -1,0 +1,39 @@
+{
+  "id": "north-fort-law",
+  "name": "North Fort Law",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sn00kY89",
+      "url": "https://github.com/Sn00kY89"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "police"
+  ],
+  "description": "Raid gang hideouts alongside police units. The phone interface requires Phone Kit.",
+  "url": "https://github.com/Sn00kY89/north-fort-law",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Sn00kY89/north-fort-law"
+  ],
+  "related_mods": [
+    "phone-kit"
+  ]
+}

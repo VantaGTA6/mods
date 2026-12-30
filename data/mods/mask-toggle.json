@@ -1,0 +1,38 @@
+{
+  "id": "mask-toggle",
+  "name": "Mask Toggle",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cixxwastaken",
+      "url": "https://github.com/cixxwastaken"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "masks"
+  ],
+  "description": "Hold a directional button to put on or remove a mask or bandana.",
+  "url": "https://github.com/cixxwastaken/viper-mask-toggle",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/cixxwastaken/viper-mask-toggle",
+    "https://github.com/cixxwastaken/viper-mask-toggle/releases/tag/1.0.0"
+  ],
+  "related_mods": []
+}

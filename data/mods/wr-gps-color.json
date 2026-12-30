@@ -1,0 +1,38 @@
+{
+  "id": "wr-gps-color",
+  "name": "WR GPS Color",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Waarraa",
+      "url": "https://github.com/Waarraa"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Pick a custom color for the route displayed by the GPS.",
+  "url": "https://github.com/Waarraa/WR-GPS-Color",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Waarraa/WR-GPS-Color",
+    "https://github.com/Waarraa/WR-GPS-Color/releases/tag/v1.1.3"
+  ],
+  "related_mods": []
+}

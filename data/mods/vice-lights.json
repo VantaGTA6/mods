@@ -1,0 +1,39 @@
+{
+  "id": "vice-lights",
+  "name": "Vice Lights",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "corgan2222",
+      "url": "https://github.com/corgan2222"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Bring police lights and other game effects into the room through connected lighting hardware.",
+  "url": "https://github.com/corgan2222/vice-lights",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/corgan2222/vice-lights",
+    "https://github.com/corgan2222/vice-lights/releases/tag/v0.9.35"
+  ],
+  "related_mods": []
+}

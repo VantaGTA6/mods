@@ -1,0 +1,38 @@
+{
+  "id": "more-outfits",
+  "name": "More Outfits",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DarthPotato",
+      "url": "https://github.com/DarthPotato"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Store up to 64 outfits per character and give each one a custom name.",
+  "url": "https://github.com/DarthPotato/more-outfits",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/DarthPotato/more-outfits",
+    "https://github.com/DarthPotato/more-outfits/releases/tag/v0.4.1"
+  ],
+  "related_mods": []
+}

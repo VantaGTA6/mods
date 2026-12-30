@@ -1,0 +1,37 @@
+{
+  "id": "realistic-rain-on-glass",
+  "name": "Realistic Rain on Glass",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MitXMad",
+      "url": "https://github.com/MitXMad"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Raindrops slide across glass with vehicle speed and move aside when the wipers pass. Requires the classic renderer.",
+  "url": "https://github.com/MitXMad/realistic-rain-on-glass",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/MitXMad/realistic-rain-on-glass"
+  ],
+  "related_mods": []
+}

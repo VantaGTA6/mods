@@ -1,0 +1,38 @@
+{
+  "id": "pickpocket",
+  "name": "Pickpocket",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "theft"
+  ],
+  "description": "Approach pedestrians from behind to take their cash. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/pickpocket-gta6",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/pickpocket-gta6",
+    "https://github.com/CluckinDev/pickpocket-gta6/releases/tag/v1.1.3"
+  ],
+  "related_mods": []
+}

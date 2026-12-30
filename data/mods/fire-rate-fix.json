@@ -1,0 +1,40 @@
+{
+  "id": "fire-rate-fix",
+  "name": "Fire Rate Fix",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kGierek",
+      "url": "https://github.com/kGierek"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Reduce the effect of frame rate on the firing speed of automatic weapons.",
+  "url": "https://github.com/kGierek/fire-rate-fix",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/kGierek/fire-rate-fix",
+    "https://github.com/kGierek/fire-rate-fix/releases/tag/1.0.0"
+  ],
+  "related_mods": []
+}

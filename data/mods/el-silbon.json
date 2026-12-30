@@ -1,0 +1,38 @@
+{
+  "id": "el-silbon",
+  "name": "El Silbón",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "97Castor",
+      "url": "https://github.com/97Castor"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "ghost"
+  ],
+  "description": "A whistling spirit from Venezuelan folklore stalks the player after dark.",
+  "url": "https://github.com/97Castor/el-silbon",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/97Castor/el-silbon",
+    "https://github.com/97Castor/el-silbon/releases/tag/v0.12.0"
+  ],
+  "related_mods": []
+}

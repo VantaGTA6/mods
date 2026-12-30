@@ -1,0 +1,41 @@
+{
+  "id": "keys-to-the-keys",
+  "name": "Keys to the Keys",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fb6cujo",
+      "url": "https://github.com/fb6cujo"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "safehouse"
+  ],
+  "description": "Restores Jason's Key Lento home after the story, complete with furnishings. Choose one of the two supported loaders.",
+  "url": "https://github.com/fb6cujo/keys-to-the-keys",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/fb6cujo/keys-to-the-keys",
+    "https://github.com/fb6cujo/keys-to-the-keys/releases/tag/v0.9.6"
+  ],
+  "related_mods": [
+    "home-sweet-home"
+  ]
+}

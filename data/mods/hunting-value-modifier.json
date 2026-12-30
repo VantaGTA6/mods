@@ -1,0 +1,37 @@
+{
+  "id": "hunting-value-modifier",
+  "name": "Hunting Value Modifier",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gw1337x",
+      "url": "https://github.com/gw1337x"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hunting"
+  ],
+  "description": "Adjust the payout multiplier for hunting through PengVIn.",
+  "url": "https://github.com/gw1337x/pengvin-hunting-value-modifier",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/gw1337x/pengvin-hunting-value-modifier"
+  ],
+  "related_mods": []
+}

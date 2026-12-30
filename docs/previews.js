@@ -1,5 +1,18 @@
 // Reviewed project README images, pinned to upstream revisions.
 window.previews = {
+  "vi-mp": "https://raw.githubusercontent.com/VI-MP/VI-MP/20f8e410826e1e9a85990f3d9f6d190247a7b68b/design/screenshots/launcher.png",
+  "gta6-vr": "https://raw.githubusercontent.com/vilaherba-design/gta6-vr/776b8a937fe2678d842436b0c22378c7972ce2ac/docs/launcher.png",
+  "mandy-s-character-studio": "https://raw.githubusercontent.com/ALter-114514/MandysCharacterStudio/d9c25010f44590da68c189a2d8e676d3969d0fc1/assets/media/05-model-switch-panel.jpg",
+  "vicecam": "https://raw.githubusercontent.com/PEVsufferer/ViceCam/b7ba484635aebf7b5a3dbc72d1a43cb05f85e8e4/docs/screenshots/freecam.png",
+  "sandbox-mode": "https://raw.githubusercontent.com/Mickstad/sandbox-mode/35e9823387f391bc29b8e2066523328f546d4051/docs/setup-en.png",
+  "phone-kit": "https://raw.githubusercontent.com/dazacode/phone-kit/68df9af4c6cd1683506b50d72fdfa47049b6f77d/docs/images/wallet.jpg",
+  "adaptive-fps-guardian": "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian/f618be38971701215441ef8a8d7ac117925ba687/assets/gallery/01_stutter_vs_smooth.jpg",
+  "drift-hud": "https://raw.githubusercontent.com/Yuskay0/Drift-HUD-GTA-VI/63eff6427dd1ad994c8d2b25732e2b35708016b3/assets/hud_showcase.png",
+  "gta-6-manual-transmission": "https://raw.githubusercontent.com/Ethan-Haque/gta6-manual-transmission/51b46e63ad74069e9a72aec8a1af33fee55a7f87/docs/images/gauge.png",
+  "modmee-director": "https://raw.githubusercontent.com/Modmee/modmee-director/ac35cd6fd05141239bad8b7032e358a97962de72/docs/editor.jpg",
+  "driveview": "https://raw.githubusercontent.com/netscaper-74/DriveView/d60cfa88d09c5c75ebb7743da830f7fe20a8fd34/docs/main-en.png",
+  "wheel-bridge": "https://raw.githubusercontent.com/maruyamajin/wheel-bridge/5269a192715db9aea7dfa8db58ee93a0f6406a9c/docs/menu-in-game.jpg",
+  "pengvin-solitaire": "https://raw.githubusercontent.com/EzequielGhR/pengvin-solitaire/0704cb092931d6c594fe7d441d08cef5b7bd38d0/images/ps_home.png",
   "epilogue-vi": "https://raw.githubusercontent.com/aeternitas97/epilogue-vi/ed63d98168f2894848e2dba54effa91bb130dd58/images/menu.jpg",
   "neon-weapon-wheel": "https://raw.githubusercontent.com/lima-ux/neon-weapon-wheel/2e4f30eeb8b8a538e08c51672ff54837b7e1c11e/screenshots/neon-weapon-wheel-4-cards.png",
   "rydeme-partner": "https://raw.githubusercontent.com/diskondire/RydeME-Partner/29f397accc7e71fb9ae27ce8eb3849b87ea51f1e/docs/screenshots/0.4/career-drivers.png",

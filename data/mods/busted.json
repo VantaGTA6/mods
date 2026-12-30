@@ -1,0 +1,38 @@
+{
+  "id": "busted",
+  "name": "Busted",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "penalties"
+  ],
+  "description": "Hospital bills and arrest fees scale with wanted stars and whether the player surrendered. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/busted-gta6",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/busted-gta6",
+    "https://github.com/CluckinDev/busted-gta6/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "leonida-dispatch",
+  "name": "Leonida Dispatch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Fritix8477",
+      "url": "https://github.com/Fritix8477"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Work police dispatch calls and transport detainees with a multilingual interface.",
+  "url": "https://github.com/Fritix8477/leonida-dispatch",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Fritix8477/leonida-dispatch"
+  ],
+  "related_mods": []
+}

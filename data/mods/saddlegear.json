@@ -1,0 +1,38 @@
+{
+  "id": "saddlegear",
+  "name": "SaddleGear",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "banane-dev",
+      "url": "https://github.com/banane-dev"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Choose motorcycle stash capacity and manage outfits from the bike.",
+  "url": "https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash",
+    "https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

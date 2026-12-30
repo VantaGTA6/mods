@@ -1,0 +1,38 @@
+{
+  "id": "engine-sounds",
+  "name": "Engine Sounds",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dsvipeer",
+      "url": "https://github.com/dsvipeer"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "audio"
+  ],
+  "description": "Assign a vehicle the engine sound of another model from the game.",
+  "url": "https://github.com/dsvipeer/Engine-Sounds-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/dsvipeer/Engine-Sounds-GTA6",
+    "https://github.com/dsvipeer/Engine-Sounds-GTA6/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

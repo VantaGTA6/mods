@@ -1,0 +1,38 @@
+{
+  "id": "slung-weapon",
+  "name": "Slung Weapon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kukrihaha",
+      "url": "https://github.com/kukrihaha"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Hide the red weapon indicator when a long gun is slung and both hands are free.",
+  "url": "https://github.com/kukrihaha/slung-weapon",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/kukrihaha/slung-weapon",
+    "https://github.com/kukrihaha/slung-weapon/releases/tag/v1.4"
+  ],
+  "related_mods": []
+}

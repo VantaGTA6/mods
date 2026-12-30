@@ -1,0 +1,38 @@
+{
+  "id": "heist-hotline",
+  "name": "Heist Hotline",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ShuShuzinhuu",
+      "url": "https://github.com/ShuShuzinhuu"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "heists"
+  ],
+  "description": "Call Yasmani to arrange an armored truck robbery.",
+  "url": "https://github.com/ShuShuzinhuu/heist-hotline",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/ShuShuzinhuu/heist-hotline",
+    "https://github.com/ShuShuzinhuu/heist-hotline/releases/tag/v0.4.1"
+  ],
+  "related_mods": []
+}

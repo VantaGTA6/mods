@@ -1,0 +1,37 @@
+{
+  "id": "vice-streets",
+  "name": "Vice Streets",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "vicedevelopment",
+      "url": "https://github.com/vicedevelopment"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "territory"
+  ],
+  "description": "Mark territory and work shifts to build a reputation on the streets in this early single-player project.",
+  "url": "https://github.com/vicedevelopment/vicestreets",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/vicedevelopment/vicestreets"
+  ],
+  "related_mods": []
+}

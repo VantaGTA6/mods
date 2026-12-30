@@ -1,0 +1,38 @@
+{
+  "id": "viceshift",
+  "name": "ViceShift",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Claus-GS",
+      "url": "https://github.com/Claus-GS"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "transmission"
+  ],
+  "description": "Shift gears manually and switch between a drift camera and an in-car view.",
+  "url": "https://github.com/Claus-GS/ViceShift",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Claus-GS/ViceShift",
+    "https://github.com/Claus-GS/ViceShift/releases/tag/v1.4.0"
+  ],
+  "related_mods": []
+}

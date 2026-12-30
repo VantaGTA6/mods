@@ -1,0 +1,39 @@
+{
+  "id": "flying-broom",
+  "name": "Flying Broom",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Suat-Gta",
+      "url": "https://github.com/Suat-Gta"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "flight"
+  ],
+  "description": "Fly a broom over Vice City and steer by looking in the direction you want to go.",
+  "url": "https://github.com/Suat-Gta/flying-broom",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Suat-Gta/flying-broom",
+    "https://github.com/Suat-Gta/flying-broom/releases/tag/v0.3"
+  ],
+  "related_mods": []
+}

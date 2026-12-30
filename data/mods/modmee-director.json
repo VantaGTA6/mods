@@ -1,0 +1,38 @@
+{
+  "id": "modmee-director",
+  "name": "Modmee Director",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Modmee",
+      "url": "https://github.com/Modmee"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "filmmaking"
+  ],
+  "description": "Record a story mode scene and change its camera and lighting in an editor.",
+  "url": "https://github.com/Modmee/modmee-director",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Modmee/modmee-director",
+    "https://github.com/Modmee/modmee-director/releases/tag/v0.1.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "cluckin-911",
+  "name": "911",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "dispatch"
+  ],
+  "description": "Call police, an ambulance or the fire department from the in-game phone. The author used a modified VISE build.",
+  "url": "https://github.com/CluckinDev/911-gta6",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/911-gta6",
+    "https://github.com/CluckinDev/911-gta6/releases/tag/v1.5.1"
+  ],
+  "related_mods": []
+}

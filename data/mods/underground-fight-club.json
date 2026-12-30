@@ -1,0 +1,37 @@
+{
+  "id": "underground-fight-club",
+  "name": "Underground Fight Club",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "boxing"
+  ],
+  "description": "Revisit the underground fight club from the story as a free-roam activity.",
+  "url": "https://github.com/viper-mods/mod-fight-club",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/viper-mods/mod-fight-club"
+  ],
+  "related_mods": []
+}

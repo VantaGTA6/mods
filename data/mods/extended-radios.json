@@ -1,0 +1,40 @@
+{
+  "id": "extended-radios",
+  "name": "Extended Radios",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "albert79711",
+      "url": "https://github.com/albert79711"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Play local music through the game's radio stations and club sound systems.",
+  "url": "https://github.com/albert79711/extended-radios-mod",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/albert79711/extended-radios-mod",
+    "https://github.com/albert79711/extended-radios-mod/releases/tag/v0.20.1"
+  ],
+  "related_mods": [
+    "extended-radio"
+  ]
+}

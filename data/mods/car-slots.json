@@ -1,0 +1,38 @@
+{
+  "id": "car-slots",
+  "name": "Car Slots",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Megavigore33",
+      "url": "https://github.com/Megavigore33"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "Save up to 100 additional vehicles and request them from either protagonist's phone.",
+  "url": "https://github.com/Megavigore33/CarSlots",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Megavigore33/CarSlots",
+    "https://github.com/Megavigore33/CarSlots/releases/tag/v1.0.2"
+  ],
+  "related_mods": []
+}

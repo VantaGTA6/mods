@@ -1,0 +1,38 @@
+{
+  "id": "car-names",
+  "name": "Car Names",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dsvipeer",
+      "url": "https://github.com/dsvipeer"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "customization"
+  ],
+  "description": "Choose your own display name for individual vehicles.",
+  "url": "https://github.com/dsvipeer/Car-Names-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/dsvipeer/Car-Names-GTA6",
+    "https://github.com/dsvipeer/Car-Names-GTA6/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

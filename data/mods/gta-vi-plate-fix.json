@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-plate-fix",
+  "name": "GTA VI Plate Fix",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "c4k3ss",
+      "url": "https://github.com/c4k3ss"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "plates"
+  ],
+  "description": "Fix the repeated BOB RU license plate on player vehicles.",
+  "url": "https://github.com/c4k3ss/GTA-VI-Plate-Fix",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/c4k3ss/GTA-VI-Plate-Fix",
+    "https://github.com/c4k3ss/GTA-VI-Plate-Fix/releases/tag/v0.2.0-rc.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "daypack",
+  "name": "Daypack",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Maxello1",
+      "url": "https://github.com/Maxello1"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Give each protagonist an eight-slot backpack for supplies and owned weapons on foot.",
+  "url": "https://github.com/Maxello1/gtavi-daypack",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Maxello1/gtavi-daypack",
+    "https://github.com/Maxello1/gtavi-daypack/releases/tag/v0.1.9"
+  ],
+  "related_mods": []
+}

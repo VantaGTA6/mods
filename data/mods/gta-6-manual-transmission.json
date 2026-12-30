@@ -1,0 +1,40 @@
+{
+  "id": "gta-6-manual-transmission",
+  "name": "GTA 6 Manual Transmission",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ethan-Haque",
+      "url": "https://github.com/Ethan-Haque"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "transmission"
+  ],
+  "description": "Control shifts and clutch timing, including the risk of stalling on launch. Includes Linux and Windows builds.",
+  "url": "https://github.com/Ethan-Haque/gta6-manual-transmission",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Ethan-Haque/gta6-manual-transmission",
+    "https://github.com/Ethan-Haque/gta6-manual-transmission/releases/tag/v0.1.3"
+  ],
+  "related_mods": [
+    "manual-transmission-for-viper"
+  ]
+}

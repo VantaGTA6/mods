@@ -1,0 +1,37 @@
+{
+  "id": "phone-maps",
+  "name": "Phone Maps",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mavis140",
+      "url": "https://github.com/mavis140"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Open the game's two-dimensional map from an app on the character's phone.",
+  "url": "https://github.com/mavis140/phone-maps",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/mavis140/phone-maps"
+  ],
+  "related_mods": []
+}

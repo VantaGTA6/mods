@@ -1,0 +1,38 @@
+{
+  "id": "menu-mouse",
+  "name": "Menu Mouse",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mraerozz",
+      "url": "https://github.com/mraerozz"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Navigate menus with a point-and-click cursor on Linux.",
+  "url": "https://github.com/mraerozz/pengvin-menu-mouse",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/mraerozz/pengvin-menu-mouse",
+    "https://github.com/mraerozz/pengvin-menu-mouse/releases/tag/v0.6.15"
+  ],
+  "related_mods": []
+}

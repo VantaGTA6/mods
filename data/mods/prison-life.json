@@ -1,0 +1,37 @@
+{
+  "id": "prison-life",
+  "name": "Prison Life",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "prison"
+  ],
+  "description": "Serve a sentence at Leonida State Prison and follow a daily routine tied to the game clock.",
+  "url": "https://github.com/viper-mods/mod-prison-life",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/viper-mods/mod-prison-life"
+  ],
+  "related_mods": []
+}

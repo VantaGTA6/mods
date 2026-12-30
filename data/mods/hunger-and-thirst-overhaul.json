@@ -1,0 +1,38 @@
+{
+  "id": "hunger-and-thirst-overhaul",
+  "name": "Hunger and Thirst Overhaul",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "srkoliveira",
+      "url": "https://github.com/srkoliveira"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "survival"
+  ],
+  "description": "Manage food and water needs and the health penalties of going hungry.",
+  "url": "https://github.com/srkoliveira/hunger-and-thirst-overhaul",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/srkoliveira/hunger-and-thirst-overhaul"
+  ],
+  "related_mods": []
+}

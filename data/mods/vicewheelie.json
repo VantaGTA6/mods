@@ -1,0 +1,38 @@
+{
+  "id": "vicewheelie",
+  "name": "ViceWheelie",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Claus-GS",
+      "url": "https://github.com/Claus-GS"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheelie"
+  ],
+  "description": "Balance a wheelie by hand on motorcycles, quads and bicycles.",
+  "url": "https://github.com/Claus-GS/ViceWheelie",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Claus-GS/ViceWheelie",
+    "https://github.com/Claus-GS/ViceWheelie/releases/tag/v1.5.2"
+  ],
+  "related_mods": []
+}

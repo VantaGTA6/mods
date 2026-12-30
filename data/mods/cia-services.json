@@ -1,0 +1,40 @@
+{
+  "id": "cia-services",
+  "name": "CIA Services",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Donutake",
+      "url": "https://github.com/Donutake"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "rentals"
+  ],
+  "description": "Rent tanks, jets and helicopters from a Phone Kit app.",
+  "url": "https://github.com/Donutake/cia-services",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Donutake/cia-services",
+    "https://github.com/Donutake/cia-services/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "phone-kit"
+  ]
+}

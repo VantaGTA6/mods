@@ -1,0 +1,38 @@
+{
+  "id": "afk-screen",
+  "name": "AFK Screen",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "davehornik",
+      "url": "https://github.com/davehornik"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "idle"
+  ],
+  "description": "Display a neon statistics screen when the player leaves the controls idle.",
+  "url": "https://github.com/davehornik/afk-screen",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/davehornik/afk-screen",
+    "https://github.com/davehornik/afk-screen/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

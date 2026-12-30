@@ -1,0 +1,38 @@
+{
+  "id": "weapon-compare",
+  "name": "Weapon Compare",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JGtm",
+      "url": "https://github.com/JGtm"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Compare a gun in a shop or on the weapon wheel against the one you carry using the game's weapon card.",
+  "url": "https://github.com/JGtm/WeaponCompare",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/JGtm/WeaponCompare",
+    "https://github.com/JGtm/WeaponCompare/releases/tag/v0.7.2"
+  ],
+  "related_mods": []
+}

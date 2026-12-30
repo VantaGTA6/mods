@@ -1,0 +1,38 @@
+{
+  "id": "better-preview",
+  "name": "Better Preview",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "clock-worked",
+      "url": "https://github.com/clock-worked"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Preview outfits and accessories on a mannequin before selecting them from the trunk wheel.",
+  "url": "https://github.com/clock-worked/better-preview",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/clock-worked/better-preview",
+    "https://github.com/clock-worked/better-preview/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

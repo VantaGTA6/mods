@@ -1,0 +1,37 @@
+{
+  "id": "paired-anim-player",
+  "name": "Paired Anim Player",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "animation"
+  ],
+  "description": "Align two characters and preview paired animations together.",
+  "url": "https://github.com/viper-mods/mod-paired-anim-player",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/viper-mods/mod-paired-anim-player"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "nosee-graffiti",
+  "name": "Nosee Graffiti",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NoseeMods",
+      "url": "https://github.com/NoseeMods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "graffiti"
+  ],
+  "description": "Spray designs onto walls, pavement, vehicles and characters.",
+  "url": "https://github.com/NoseeMods/nosee-graffiti",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/NoseeMods/nosee-graffiti",
+    "https://github.com/NoseeMods/nosee-graffiti/releases/tag/v0.23.1-beta"
+  ],
+  "related_mods": []
+}

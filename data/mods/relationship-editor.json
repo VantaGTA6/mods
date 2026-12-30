@@ -1,0 +1,41 @@
+{
+  "id": "relationship-editor",
+  "name": "Relationship Editor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "noburuboer",
+      "url": "https://github.com/noburuboer"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "relationship"
+  ],
+  "description": "Set the relationship between Jason and Lucia directly.",
+  "url": "https://github.com/noburuboer/gta6-relationship-editor",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/noburuboer/gta6-relationship-editor",
+    "https://github.com/noburuboer/gta6-relationship-editor/releases/tag/v1.0.1"
+  ],
+  "related_mods": [
+    "no-relationship",
+    "stable-relationship"
+  ]
+}

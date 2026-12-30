@@ -42,3 +42,9 @@ Six new interface previews link to README images at the licensed revisions. Rema
 - The aVIary listing for Zombie Invasion and the junikka repository describe one project. The two emote wheels and the two rewind projects have separate authors and repositories.
 - Treat license changes as version-specific. Spotify Radio tracks stable 0.3.5. VINCÃ˜ tracks 1.0.0. Revisit both labels when updating.
 - Keep general-purpose process tools, distribution mirrors and multiplayer cheats out of the collection.
+
+## 29 December 2026 · 600-project review
+
+Reviewed 82 additional GitHub projects against existing names, authors, repository identities and documented features. The release list includes 57 dated observations. A separate sound pack for Toucan's Brass is excluded from its version history. Relationship Editor and No Relationship are separate projects by the same author.
+
+Thirteen revision-pinned media links cover seven previous entries and six additions. They include author illustrations and interface previews. The remaining 76 new cards use labeled illustrations. Review covered project pages and documentation only. Runtime compatibility remains untested.

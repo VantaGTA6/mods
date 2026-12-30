@@ -1,0 +1,38 @@
+{
+  "id": "dynamic-weather-seasons",
+  "name": "Dynamic Weather & Seasons",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kGierek",
+      "url": "https://github.com/kGierek"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Introduce changing seasons and dynamic weather to free roam.",
+  "url": "https://github.com/kGierek/dynamic-weather-seasons",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/kGierek/dynamic-weather-seasons",
+    "https://github.com/kGierek/dynamic-weather-seasons/releases/tag/0.9.5"
+  ],
+  "related_mods": []
+}

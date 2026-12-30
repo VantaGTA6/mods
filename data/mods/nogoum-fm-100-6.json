@@ -1,0 +1,38 @@
+{
+  "id": "nogoum-fm-100-6",
+  "name": "Nogoum FM 100.6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TechnoAfandi",
+      "url": "https://github.com/TechnoAfandi"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Tune the car radio to Cairo's Nogoum FM live broadcast.",
+  "url": "https://github.com/TechnoAfandi/NogoumFM-GTA-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/TechnoAfandi/NogoumFM-GTA-VI",
+    "https://github.com/TechnoAfandi/NogoumFM-GTA-VI/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

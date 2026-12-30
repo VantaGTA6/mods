@@ -1,0 +1,38 @@
+{
+  "id": "holonav",
+  "name": "HoloNav",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SiEv1nZ",
+      "url": "https://github.com/SiEv1nZ"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Project navigation cues onto the road ahead while driving.",
+  "url": "https://github.com/SiEv1nZ/holonav",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/SiEv1nZ/holonav",
+    "https://github.com/SiEv1nZ/holonav/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

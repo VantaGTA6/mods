@@ -1,0 +1,37 @@
+{
+  "id": "zoom-sensitivity",
+  "name": "Zoom Sensitivity",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dim-ghub",
+      "url": "https://github.com/dim-ghub"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Lower mouse sensitivity automatically as a weapon scope zooms in.",
+  "url": "https://github.com/dim-ghub/pengvin-zoom-sens",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/dim-ghub/pengvin-zoom-sens"
+  ],
+  "related_mods": []
+}

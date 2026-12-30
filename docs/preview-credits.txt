@@ -35,6 +35,12 @@ RydeME Partner - Copyright (c) 2026 armaku / Copyright (c) 2026 RydeME Partner c
 Neon Weapon Wheel - Copyright (c) 2026 Neon Weapon Wheel contributors
 Epilogue VI - Copyright (c) 2026 aeternitas97 / Copyright (c) 2026 Ethan Aldrich
 
+Sandbox Mode - Copyright (c) 2026 Mickstad
+Phone Kit - Copyright (c) 2026 dazacode
+Adaptive FPS Guardian - Copyright (c) 2026 nocturnalworship5-glitch
+Drift HUD - Copyright (c) 2026 Yuskay0
+DriveView - Copyright (c) 2026 DriveView contributors
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -60,3 +66,11 @@ OwnWave - https://github.com/ShikoMT/OwnWave
 GTA6 Wheel - https://github.com/kipavy/gta6-wheel
 iFruit Store - https://github.com/ScymicX/iFruit-Store
 LarpChess - https://github.com/InstaGib666VIMods/LarpChess
+VI:MP - https://github.com/VI-MP/VI-MP
+GTA6 VR - https://github.com/vilaherba-design/gta6-vr
+Mandy's Character Studio - https://github.com/ALter-114514/MandysCharacterStudio
+ViceCam - https://github.com/PEVsufferer/ViceCam
+GTA 6 Manual Transmission - https://github.com/Ethan-Haque/gta6-manual-transmission
+Modmee Director - https://github.com/Modmee/modmee-director
+Wheel Bridge - https://github.com/maruyamajin/wheel-bridge
+PengVIn Solitaire - https://github.com/EzequielGhR/pengvin-solitaire

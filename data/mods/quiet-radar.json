@@ -1,0 +1,38 @@
+{
+  "id": "quiet-radar",
+  "name": "Quiet Radar",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SilentProvider244",
+      "url": "https://github.com/SilentProvider244"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "radar"
+  ],
+  "description": "Keep distant banks and side jobs from crowding the radar edge until the player approaches.",
+  "url": "https://github.com/SilentProvider244/quiet-radar",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/SilentProvider244/quiet-radar",
+    "https://github.com/SilentProvider244/quiet-radar/releases/tag/v0.2.2-2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "wheel-bridge",
+  "name": "Wheel Bridge",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "maruyamajin",
+      "url": "https://github.com/maruyamajin"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheel"
+  ],
+  "description": "Drive with a steering wheel, pedals and a manual shifter, with configurable driving displays.",
+  "url": "https://github.com/maruyamajin/wheel-bridge",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/maruyamajin/wheel-bridge",
+    "https://github.com/maruyamajin/wheel-bridge/releases/tag/0.9.5-beta"
+  ],
+  "related_mods": []
+}

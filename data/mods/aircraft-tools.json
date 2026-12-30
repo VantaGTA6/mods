@@ -1,0 +1,37 @@
+{
+  "id": "aircraft-tools",
+  "name": "Aircraft Tools",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "aviation"
+  ],
+  "description": "Adjust the flight ceiling and other aircraft settings from a single menu.",
+  "url": "https://github.com/viper-mods/mod-remove-flight-ceiling",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/viper-mods/mod-remove-flight-ceiling"
+  ],
+  "related_mods": []
+}

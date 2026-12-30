@@ -1,0 +1,38 @@
+{
+  "id": "minimap-in-vehicles-only",
+  "name": "Minimap in Vehicles Only",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CluckinDev",
+      "url": "https://github.com/CluckinDev"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "radar"
+  ],
+  "description": "Hide the minimap while walking and restore the player's normal radar setting in vehicles.",
+  "url": "https://github.com/CluckinDev/minimap-in-vehicles-gta6",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/CluckinDev/minimap-in-vehicles-gta6",
+    "https://github.com/CluckinDev/minimap-in-vehicles-gta6/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

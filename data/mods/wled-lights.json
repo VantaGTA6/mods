@@ -1,0 +1,39 @@
+{
+  "id": "wled-lights",
+  "name": "WLED Lights",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Suat-Gta",
+      "url": "https://github.com/Suat-Gta"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Sync a WLED light strip with weather, sky colors and events such as explosions.",
+  "url": "https://github.com/Suat-Gta/wled-lights",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/Suat-Gta/wled-lights",
+    "https://github.com/Suat-Gta/wled-lights/releases/tag/v1.4"
+  ],
+  "related_mods": []
+}

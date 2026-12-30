@@ -1,0 +1,38 @@
+{
+  "id": "borealis",
+  "name": "Borealis",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "aFasfq",
+      "url": "https://github.com/aFasfq"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Adjust native sky lighting, airglow and other atmospheric effects.",
+  "url": "https://github.com/aFasfq/Borealis",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/aFasfq/Borealis",
+    "https://github.com/aFasfq/Borealis/releases/tag/v1.2.0-alpha.6"
+  ],
+  "related_mods": []
+}

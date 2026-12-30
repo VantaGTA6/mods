@@ -1,0 +1,38 @@
+{
+  "id": "hearclear",
+  "name": "HearClear",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mpegavi",
+      "url": "https://github.com/mpegavi"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Generate live captions locally for radio, street conversations and police dispatches.",
+  "url": "https://github.com/mpegavi/HearClear",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-29",
+  "sources": [
+    "https://github.com/mpegavi/HearClear",
+    "https://github.com/mpegavi/HearClear/releases/tag/v3.4.42"
+  ],
+  "related_mods": []
+}
