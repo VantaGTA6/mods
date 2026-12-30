@@ -1,0 +1,38 @@
+{
+  "id": "doomscroll",
+  "name": "Doomscroll",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Oerum",
+      "url": "https://github.com/Oerum"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "time"
+  ],
+  "description": "Choose how many hours to skip using a dial on the in-game phone.",
+  "url": "https://github.com/Oerum/doomscroll",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Oerum/doomscroll",
+    "https://github.com/Oerum/doomscroll/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

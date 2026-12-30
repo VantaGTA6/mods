@@ -1,0 +1,37 @@
+{
+  "id": "piercer-rich-presence",
+  "name": "Piercer Rich Presence",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PIERCER13",
+      "url": "https://github.com/PIERCER13"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "discord"
+  ],
+  "description": "Show current gameplay information on Discord through an in-game presence plugin.",
+  "url": "https://github.com/PIERCER13/piercer_richpresence_gtavi",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/PIERCER13/piercer_richpresence_gtavi"
+  ],
+  "related_mods": []
+}

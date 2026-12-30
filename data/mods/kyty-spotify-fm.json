@@ -1,0 +1,38 @@
+{
+  "id": "kyty-spotify-fm",
+  "name": "kyty-spotify-fm",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "drkm9743",
+      "url": "https://github.com/drkm9743"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Listen to Spotify through the game radio on the author's Linux KytyPS5-Native setup.",
+  "url": "https://github.com/drkm9743/kyty-spotify-fm",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/drkm9743/kyty-spotify-fm",
+    "https://github.com/drkm9743/kyty-spotify-fm/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

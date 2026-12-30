@@ -1,0 +1,37 @@
+{
+  "id": "vicefrequency",
+  "name": "ViceFrequency",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "CedricChanning",
+      "url": "https://github.com/CedricChanning"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Use an iPhone or iPad as a second screen for translated dialogue and radio captions.",
+  "url": "https://github.com/CedricChanning/ViceFrequency",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/CedricChanning/ViceFrequency"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "agay47",
+  "name": "AGAY47",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "anon0x7e",
+      "url": "https://github.com/anon0x7e"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "An experimental story mode rifle modification that adds explosive effects to shots.",
+  "url": "https://github.com/anon0x7e/AGAY47",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/anon0x7e/AGAY47",
+    "https://github.com/anon0x7e/AGAY47/releases/tag/v0.9.3"
+  ],
+  "related_mods": []
+}

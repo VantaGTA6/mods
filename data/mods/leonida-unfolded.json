@@ -1,0 +1,37 @@
+{
+  "id": "leonida-unfolded",
+  "name": "Leonida Unfolded",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "firtoz",
+      "url": "https://github.com/firtoz"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "exploration"
+  ],
+  "description": "Explore a 3D view of Leonida in a browser using assets from your own installation.",
+  "url": "https://github.com/firtoz/leonida-unfolded",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/firtoz/leonida-unfolded"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "tsunamihook",
+  "name": "TsunamiHook",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "naufalardh",
+      "url": "https://github.com/naufalardh"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Raise the ocean level across the city and create a moving tsunami in offline story mode.",
+  "url": "https://github.com/naufalardh/tsunamihook",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/naufalardh/tsunamihook",
+    "https://github.com/naufalardh/tsunamihook/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

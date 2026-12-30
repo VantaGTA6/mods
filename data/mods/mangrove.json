@@ -1,0 +1,38 @@
+{
+  "id": "mangrove",
+  "name": "ManGrove",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "BlackPaw21",
+      "url": "https://github.com/BlackPaw21"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Organize a desktop collection of story mods and find their project pages from a compact manager.",
+  "url": "https://github.com/BlackPaw21/ManGrove-Release",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/BlackPaw21/ManGrove-Release",
+    "https://github.com/BlackPaw21/ManGrove-Release/releases/tag/v0.1.7"
+  ],
+  "related_mods": []
+}

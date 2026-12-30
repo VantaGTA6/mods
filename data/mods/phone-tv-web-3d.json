@@ -1,0 +1,37 @@
+{
+  "id": "phone-tv-web-3d",
+  "name": "Phone & TV Web 3D",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yisusmango",
+      "url": "https://github.com/yisusmango"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Watch web video on the protagonists' in-world phone and television screens.",
+  "url": "https://github.com/yisusmango/gta6-phone-web",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/yisusmango/gta6-phone-web"
+  ],
+  "related_mods": []
+}

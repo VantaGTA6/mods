@@ -1,0 +1,40 @@
+{
+  "id": "astra-xo-modkit",
+  "name": "Astra XO Modkit",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "jazzbuzz",
+      "url": "https://github.com/jazzbuzz"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "customization"
+  ],
+  "description": "Preview vehicle paint, lighting, wheels and parts on a live 3D model before using the configuration in single-player.",
+  "url": "https://github.com/jazzbuzz/astraxo-modkit",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/jazzbuzz/astraxo-modkit",
+    "https://github.com/jazzbuzz/astraxo-modkit/releases/tag/v0.99.7"
+  ],
+  "related_mods": [
+    "astra-xo"
+  ]
+}

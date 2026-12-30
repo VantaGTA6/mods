@@ -1,0 +1,38 @@
+{
+  "id": "streetlaw",
+  "name": "StreetLaw",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pixl27",
+      "url": "https://github.com/pixl27"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "police"
+  ],
+  "description": "Give officers a response to street assaults between pedestrians in this experimental ReCity mod.",
+  "url": "https://github.com/pixl27/StreetLaw",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/pixl27/StreetLaw",
+    "https://github.com/pixl27/StreetLaw/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

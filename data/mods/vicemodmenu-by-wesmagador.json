@@ -1,0 +1,37 @@
+{
+  "id": "vicemodmenu-by-wesmagador",
+  "name": "ViceModMenu by wesmagador",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "wesmagador",
+      "url": "https://github.com/wesmagador"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Toggle supported mods while playing and queue changes to components that require a restart.",
+  "url": "https://github.com/wesmagador/gta6-mod-menu",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/wesmagador/gta6-mod-menu"
+  ],
+  "related_mods": []
+}

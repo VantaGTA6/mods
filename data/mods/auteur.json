@@ -1,0 +1,37 @@
+{
+  "id": "auteur",
+  "name": "Auteur",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "LitaeHQ",
+      "url": "https://github.com/LitaeHQ"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "cinematics"
+  ],
+  "description": "Connect an MCP client to the game to direct scenes and check the resulting camera view.",
+  "url": "https://github.com/LitaeHQ/auteur",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/LitaeHQ/auteur"
+  ],
+  "related_mods": []
+}

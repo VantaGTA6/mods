@@ -1,0 +1,37 @@
+{
+  "id": "custom-outfit-names",
+  "name": "Custom Outfit Names",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Observe-1",
+      "url": "https://github.com/Observe-1"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Type a custom name for each saved look instead of remembering numbered wardrobe slots.",
+  "url": "https://github.com/Observe-1/gta6-custom-outfit-names",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Observe-1/gta6-custom-outfit-names"
+  ],
+  "related_mods": []
+}

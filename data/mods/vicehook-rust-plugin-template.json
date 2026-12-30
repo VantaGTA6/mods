@@ -1,0 +1,40 @@
+{
+  "id": "vicehook-rust-plugin-template",
+  "name": "ViceHook Rust Plugin Template",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "0x000NULL",
+      "url": "https://github.com/0x000NULL"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "development"
+  ],
+  "description": "Build a Rust ASI plugin using a starter project with ViceHook bindings.",
+  "url": "https://github.com/0x000NULL/vicehook-rust-template",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/0x000NULL/vicehook-rust-template"
+  ],
+  "related_mods": [
+    "vicehook",
+    "vicehook-c-plugin-template"
+  ]
+}

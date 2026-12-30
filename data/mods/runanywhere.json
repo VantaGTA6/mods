@@ -1,0 +1,40 @@
+{
+  "id": "runanywhere",
+  "name": "RunAnywhere",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SkyJinXX",
+      "url": "https://github.com/SkyJinXX"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "movement"
+  ],
+  "description": "Run inside apartments and on stairs or during missions that normally restrict movement to walking.",
+  "url": "https://github.com/SkyJinXX/RunAnywhere",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SkyJinXX/RunAnywhere",
+    "https://github.com/SkyJinXX/RunAnywhere/releases/tag/v1.0.1"
+  ],
+  "related_mods": [
+    "freedomofmovement"
+  ]
+}

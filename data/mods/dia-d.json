@@ -1,0 +1,38 @@
+{
+  "id": "dia-d",
+  "name": "Dia D",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Buzzacar0",
+      "url": "https://github.com/Buzzacar0"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "scenario"
+  ],
+  "description": "Stage a beach landing at Ocean Beach with allied soldiers and landing craft. Requires Buzzacaro Menu.",
+  "url": "https://github.com/Buzzacar0/dia-d",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Buzzacar0/dia-d",
+    "https://github.com/Buzzacar0/dia-d/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

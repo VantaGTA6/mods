@@ -1,0 +1,38 @@
+{
+  "id": "livingvice",
+  "name": "LivingVice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LivingPrism",
+      "url": "https://github.com/LivingPrism"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "immersion"
+  ],
+  "description": "Add street interactions and world simulation to free roam with safeguards for story missions and cutscenes.",
+  "url": "https://github.com/LivingPrism/LivingVice",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/LivingPrism/LivingVice",
+    "https://github.com/LivingPrism/LivingVice/releases/tag/v8.0.0"
+  ],
+  "related_mods": []
+}

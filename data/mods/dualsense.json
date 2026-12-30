@@ -1,0 +1,37 @@
+{
+  "id": "dualsense",
+  "name": "DualSense+",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rinoversal",
+      "url": "https://github.com/Rinoversal"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Test DualSense feedback and light bar behavior through an early VISE controller plugin.",
+  "url": "https://github.com/Rinoversal/DualSensePlus",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Rinoversal/DualSensePlus"
+  ],
+  "related_mods": []
+}

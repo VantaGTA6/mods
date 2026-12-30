@@ -1,0 +1,37 @@
+{
+  "id": "gta-vi-live-radio",
+  "name": "GTA VI Live Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "drkm9743",
+      "url": "https://github.com/drkm9743"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Tune to an internet stream through the game mixer and pause playback when leaving the vehicle or changing stations.",
+  "url": "https://github.com/drkm9743/gta6-live-radio",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/drkm9743/gta6-live-radio"
+  ],
+  "related_mods": []
+}

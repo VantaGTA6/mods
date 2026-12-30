@@ -1,0 +1,41 @@
+{
+  "id": "vice-phone",
+  "name": "Vice Phone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ethanfel",
+      "url": "https://github.com/ethanfel"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "companion"
+  ],
+  "description": "Control the in-game phone from Android, take photos and check vehicle speed and waypoint direction.",
+  "url": "https://github.com/ethanfel/Vice-Phone",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Java"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ethanfel/Vice-Phone",
+    "https://github.com/ethanfel/Vice-Phone/releases/tag/v0.4.6-dev.8"
+  ],
+  "related_mods": [
+    "gtandroid-link"
+  ]
+}

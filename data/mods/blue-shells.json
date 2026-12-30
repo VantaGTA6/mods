@@ -1,0 +1,38 @@
+{
+  "id": "blue-shells",
+  "name": "Blue Shells",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "whysosergious",
+      "url": "https://github.com/whysosergious"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Tune the catch-up assistance that speeds up trailing AI racers and slows down the leaders.",
+  "url": "https://github.com/whysosergious/blue-shells",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/whysosergious/blue-shells",
+    "https://github.com/whysosergious/blue-shells/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

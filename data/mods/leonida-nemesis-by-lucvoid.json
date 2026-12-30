@@ -1,0 +1,41 @@
+{
+  "id": "leonida-nemesis-by-lucvoid",
+  "name": "Leonida Nemesis by LucVoid",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GAL1L3OO",
+      "url": "https://github.com/GAL1L3OO"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "rivals"
+  ],
+  "description": "Turn encounters with ordinary NPCs into recurring rivalries. Survivors remember past defeats and adapt their tactics.",
+  "url": "https://github.com/GAL1L3OO/gta6-nemesis-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/GAL1L3OO/gta6-nemesis-mod",
+    "https://github.com/GAL1L3OO/gta6-nemesis-mod/releases/tag/v1.1.1"
+  ],
+  "related_mods": [
+    "leonida-nemesis",
+    "vise-nemesis"
+  ]
+}

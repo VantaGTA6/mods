@@ -1,0 +1,38 @@
+{
+  "id": "magneto",
+  "name": "Magneto",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "s14t3r",
+      "url": "https://github.com/s14t3r"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "powers"
+  ],
+  "description": "Lift, throw and crush vehicles or gather several nearby cars in a single move.",
+  "url": "https://github.com/s14t3r/Magneto",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/s14t3r/Magneto",
+    "https://github.com/s14t3r/Magneto/releases/tag/v0.2.15"
+  ],
+  "related_mods": []
+}

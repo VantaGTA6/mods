@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-custom-radio-by-theo1761",
+  "name": "GTA VI Custom Radio by THEO1761",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "THEO1761",
+      "url": "https://github.com/THEO1761"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Build local stations in a Rust plugin and display artist, song and station details on the native HUD.",
+  "url": "https://github.com/THEO1761/gta6-custom-radio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/THEO1761/gta6-custom-radio",
+    "https://github.com/THEO1761/gta6-custom-radio/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

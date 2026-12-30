@@ -1,0 +1,40 @@
+{
+  "id": "leonida-rebalance",
+  "name": "Leonida Rebalance",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "C1yHAX",
+      "url": "https://github.com/C1yHAX"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Build up a vehicle collection, rent hangars and manage property and finances through the phone.",
+  "url": "https://github.com/C1yHAX/Leonida-Rebalance",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/C1yHAX/Leonida-Rebalance",
+    "https://github.com/C1yHAX/Leonida-Rebalance/releases/tag/v0.3.0"
+  ],
+  "related_mods": [
+    "vice-coast-living"
+  ]
+}

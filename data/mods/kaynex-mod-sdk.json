@@ -1,0 +1,40 @@
+{
+  "id": "kaynex-mod-sdk",
+  "name": "KAYNEX MOD SDK",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "HuanyeK",
+      "url": "https://github.com/HuanyeK"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "scenes"
+  ],
+  "description": "Read Studio exports and check model dimensions, collisions and optional map coordinates before loading a scene.",
+  "url": "https://github.com/HuanyeK/KAYNEX-MOD-SDK",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/HuanyeK/KAYNEX-MOD-SDK"
+  ],
+  "related_mods": [
+    "kaynex-mod-loader",
+    "kaynex-mod-studio"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kastcity",
+  "name": "KastCity",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Raiyzen-code",
+      "url": "https://github.com/Raiyzen-code"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Access a modular set of story mode trainer controls through a Turkish-language interface.",
+  "url": "https://github.com/Raiyzen-code/KastCity",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Raiyzen-code/KastCity",
+    "https://github.com/Raiyzen-code/KastCity/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

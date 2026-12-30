@@ -1,0 +1,38 @@
+{
+  "id": "vice-trainer-by-notoriusp",
+  "name": "Vice Trainer by NotoriusP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NotoriusP",
+      "url": "https://github.com/NotoriusP"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Control offline gameplay from a Persian and English Windows dashboard connected through VISE DevBridge.",
+  "url": "https://github.com/NotoriusP/ViceTrainer",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/NotoriusP/ViceTrainer",
+    "https://github.com/NotoriusP/ViceTrainer/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

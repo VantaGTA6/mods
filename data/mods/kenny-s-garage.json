@@ -1,0 +1,37 @@
+{
+  "id": "kenny-s-garage",
+  "name": "Kenny's Garage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kdnatividad",
+      "url": "https://github.com/kdnatividad"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "vehicles"
+  ],
+  "description": "Expand the vehicle roster with a collection of add-on models, including an adventure motorcycle with interchangeable parts.",
+  "url": "https://github.com/kdnatividad/gta6-mods",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/kdnatividad/gta6-mods"
+  ],
+  "related_mods": []
+}

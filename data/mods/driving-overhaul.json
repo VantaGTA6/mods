@@ -1,0 +1,38 @@
+{
+  "id": "driving-overhaul",
+  "name": "Driving Overhaul",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "atef1995",
+      "url": "https://github.com/atef1995"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "transmission"
+  ],
+  "description": "Keep automatic gears engaged longer at partial throttle and tune traction and stability assistance.",
+  "url": "https://github.com/atef1995/gta6-driving-overhaul",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/atef1995/gta6-driving-overhaul",
+    "https://github.com/atef1995/gta6-driving-overhaul/releases/tag/v0.6.1"
+  ],
+  "related_mods": []
+}

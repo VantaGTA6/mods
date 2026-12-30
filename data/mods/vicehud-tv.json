@@ -1,0 +1,38 @@
+{
+  "id": "vicehud-tv",
+  "name": "ViceHUD-TV",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "vyouweiyou",
+      "url": "https://github.com/vyouweiyou"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "accessibility"
+  ],
+  "description": "Display supplementary Chinese subtitles and HUD information through an Android TV setup for PS5.",
+  "url": "https://github.com/vyouweiyou/ViceHUD-TV",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Java"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/vyouweiyou/ViceHUD-TV",
+    "https://github.com/vyouweiyou/ViceHUD-TV/releases/tag/v0.8.0"
+  ],
+  "related_mods": []
+}

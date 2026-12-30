@@ -1,0 +1,38 @@
+{
+  "id": "leonida-test-lab",
+  "name": "Leonida Test Lab",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "SuperPlasmaPanda",
+      "url": "https://github.com/SuperPlasmaPanda"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "benchmarking"
+  ],
+  "description": "Run repeatable benchmarks and compare performance across game configurations on Windows and Linux.",
+  "url": "https://github.com/SuperPlasmaPanda/Leonida-Test-Lab",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SuperPlasmaPanda/Leonida-Test-Lab",
+    "https://github.com/SuperPlasmaPanda/Leonida-Test-Lab/releases/tag/v4.0.1"
+  ],
+  "related_mods": []
+}

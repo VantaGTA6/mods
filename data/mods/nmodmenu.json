@@ -1,0 +1,38 @@
+{
+  "id": "nmodmenu",
+  "name": "nModMenu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "33noah3",
+      "url": "https://github.com/33noah3"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Customize a character, assemble a garage and stage scenes from one offline menu.",
+  "url": "https://github.com/33noah3/nModMenu",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/33noah3/nModMenu",
+    "https://github.com/33noah3/nModMenu/releases/tag/v1.3.3"
+  ],
+  "related_mods": []
+}

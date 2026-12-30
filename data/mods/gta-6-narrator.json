@@ -1,0 +1,37 @@
+{
+  "id": "gta-6-narrator",
+  "name": "GTA 6 Narrator",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MrDarkMoon",
+      "url": "https://github.com/MrDarkMoon"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "accessibility"
+  ],
+  "description": "Extend screen narration to phone messages so the selected conversation can be read aloud.",
+  "url": "https://github.com/MrDarkMoon/gta6-narrator",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/MrDarkMoon/gta6-narrator"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "octane",
+  "name": "Octane",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "isolyrc",
+      "url": "https://github.com/isolyrc"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Open a story mode trainer with keyboard or controller shortcuts. The author reports limited runner testing for version two.",
+  "url": "https://github.com/isolyrc/Octane",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/isolyrc/Octane",
+    "https://github.com/isolyrc/Octane/releases/tag/v2.2.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kerosene-command-bar",
+  "name": "Kerosene Command Bar",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sxhype",
+      "url": "https://github.com/sxhype"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "commands"
+  ],
+  "description": "Navigate a side panel of trainer commands with the arrow keys and keep your position in the list.",
+  "url": "https://github.com/sxhype/Kerosene-Cmd-Bar-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/sxhype/Kerosene-Cmd-Bar-GTA6"
+  ],
+  "related_mods": []
+}

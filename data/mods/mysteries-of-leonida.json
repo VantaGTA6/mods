@@ -1,0 +1,37 @@
+{
+  "id": "mysteries-of-leonida",
+  "name": "Mysteries of Leonida",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "BeCyberNL",
+      "url": "https://github.com/BeCyberNL"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "exploration"
+  ],
+  "description": "Document clues, sightings and theories about hidden details in Leonida in a shared notebook.",
+  "url": "https://github.com/BeCyberNL/MysteriesOfLeonida",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Shell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/BeCyberNL/MysteriesOfLeonida"
+  ],
+  "related_mods": []
+}

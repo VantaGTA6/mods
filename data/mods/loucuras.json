@@ -1,0 +1,38 @@
+{
+  "id": "loucuras",
+  "name": "Loucuras",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Buzzacar0",
+      "url": "https://github.com/Buzzacar0"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "chaos"
+  ],
+  "description": "Switch among five effects in Buzzacaro Menu, including a UFO, an abduction beam and a meteor shower.",
+  "url": "https://github.com/Buzzacar0/loucuras",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Buzzacar0/loucuras",
+    "https://github.com/Buzzacar0/loucuras/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

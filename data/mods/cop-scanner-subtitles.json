@@ -1,0 +1,41 @@
+{
+  "id": "cop-scanner-subtitles",
+  "name": "Cop Scanner Subtitles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Mbappinho",
+      "url": "https://github.com/Mbappinho"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Read live captions for the police scanner app after it becomes available on the story phone.",
+  "url": "https://github.com/Mbappinho/gta6-cop-scanner-subtitles",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Mbappinho/gta6-cop-scanner-subtitles",
+    "https://github.com/Mbappinho/gta6-cop-scanner-subtitles/releases/tag/v1.0.1"
+  ],
+  "related_mods": [
+    "police-radio-subtitles"
+  ]
+}

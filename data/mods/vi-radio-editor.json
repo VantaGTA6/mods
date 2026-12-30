@@ -1,0 +1,38 @@
+{
+  "id": "vi-radio-editor",
+  "name": "VI Radio Editor",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "adirectx",
+      "url": "https://github.com/adirectx"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "music"
+  ],
+  "description": "Build custom stations from local MP3 files and play them using the in-game radio controls.",
+  "url": "https://github.com/adirectx/vi-radio-editor",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/adirectx/vi-radio-editor",
+    "https://github.com/adirectx/vi-radio-editor/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "vice-city-gang-conflict",
+  "name": "Vice City Gang Conflict",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pxrplexus",
+      "url": "https://github.com/pxrplexus"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "factions"
+  ],
+  "description": "Stage battles between existing factions by choosing squad positions, members and weapons in an experimental sandbox.",
+  "url": "https://github.com/pxrplexus/Gang-Conflicts-A-Gang-War-GTAVI-Gang-Mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/pxrplexus/Gang-Conflicts-A-Gang-War-GTAVI-Gang-Mod"
+  ],
+  "related_mods": []
+}

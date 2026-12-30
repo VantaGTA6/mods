@@ -1,0 +1,38 @@
+{
+  "id": "vitamins",
+  "name": "VItamins",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NaveeleaL",
+      "url": "https://github.com/NaveeleaL"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "collection"
+  ],
+  "description": "Pick individual story mode tweaks for rival behavior, stash bags and trunk access. Loader support varies by script.",
+  "url": "https://github.com/NaveeleaL/VItamins",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/NaveeleaL/VItamins"
+  ],
+  "related_mods": []
+}

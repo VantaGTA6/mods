@@ -1,0 +1,38 @@
+{
+  "id": "vicedynamics",
+  "name": "ViceDynamics",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Everest3111",
+      "url": "https://github.com/Everest3111"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "animation"
+  ],
+  "description": "Add dynamic motion and experimental facial expressions to characters from VicePeds Continued.",
+  "url": "https://github.com/Everest3111/ViceDynamics",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Everest3111/ViceDynamics",
+    "https://github.com/Everest3111/ViceDynamics/releases/tag/v0.15.0-rc8"
+  ],
+  "related_mods": []
+}

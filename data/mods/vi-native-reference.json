@@ -1,0 +1,37 @@
+{
+  "id": "vi-native-reference",
+  "name": "VI Native Reference",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "EMUMUI",
+      "url": "https://github.com/EMUMUI"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "documentation"
+  ],
+  "description": "Search an offline bilingual native reference by function name, hash or Chinese and English keywords.",
+  "url": "https://github.com/EMUMUI/VI-Native-Reference",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/EMUMUI/VI-Native-Reference"
+  ],
+  "related_mods": []
+}

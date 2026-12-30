@@ -1,0 +1,38 @@
+{
+  "id": "gta6trainer-by-zhui-zi",
+  "name": "GTA6Trainer by zhui-zi",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zhui-zi",
+      "url": "https://github.com/zhui-zi"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "A standalone trainer for offline play on the Xbox Series build running through XSEmuLauncher.",
+  "url": "https://github.com/zhui-zi/GTA6Trainer",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/zhui-zi/GTA6Trainer",
+    "https://github.com/zhui-zi/GTA6Trainer/releases/tag/v1.6.1"
+  ],
+  "related_mods": []
+}

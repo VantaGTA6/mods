@@ -1,0 +1,38 @@
+{
+  "id": "fox-radio",
+  "name": "Fox Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "foxking316",
+      "url": "https://github.com/foxking316"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlists"
+  ],
+  "description": "Load your own music into a custom station that includes an original station ident.",
+  "url": "https://github.com/foxking316/FoxRadio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/foxking316/FoxRadio",
+    "https://github.com/foxking316/FoxRadio/releases/tag/v1.1.0-public"
+  ],
+  "related_mods": []
+}

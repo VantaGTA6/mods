@@ -1,0 +1,38 @@
+{
+  "id": "challenge-coach",
+  "name": "Challenge Coach",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Maxello1",
+      "url": "https://github.com/Maxello1"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "challenges"
+  ],
+  "description": "Track progress against challenge targets and carry the previous best time into the next attempt.",
+  "url": "https://github.com/Maxello1/kerosene-challenge-coach",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Maxello1/kerosene-challenge-coach",
+    "https://github.com/Maxello1/kerosene-challenge-coach/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

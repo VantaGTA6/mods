@@ -1,0 +1,38 @@
+{
+  "id": "headlightflash",
+  "name": "HeadlightFlash",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sifou1234-CLOUD",
+      "url": "https://github.com/sifou1234-CLOUD"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "lights"
+  ],
+  "description": "Flash the high beams while driving with low beams on using a dedicated keyboard or controller input.",
+  "url": "https://github.com/sifou1234-CLOUD/headlightFlsh",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/sifou1234-CLOUD/headlightFlsh",
+    "https://github.com/sifou1234-CLOUD/headlightFlsh/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

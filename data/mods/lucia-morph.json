@@ -1,0 +1,38 @@
+{
+  "id": "lucia-morph",
+  "name": "Lucia Morph",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ssyst3mfr",
+      "url": "https://github.com/ssyst3mfr"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Preview outfits and body variations on a mannequin while keeping Lucia's face.",
+  "url": "https://github.com/ssyst3mfr/lucia-morph",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ssyst3mfr/lucia-morph",
+    "https://github.com/ssyst3mfr/lucia-morph/releases/tag/v0.9.1"
+  ],
+  "related_mods": []
+}

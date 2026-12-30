@@ -1,0 +1,40 @@
+{
+  "id": "vicehook-c-plugin-template",
+  "name": "ViceHook C++ Plugin Template",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "0x000NULL",
+      "url": "https://github.com/0x000NULL"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "development"
+  ],
+  "description": "Start a native C++ ASI plugin with a minimal ViceHook project and build setup.",
+  "url": "https://github.com/0x000NULL/vicehook-plugin-template",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/0x000NULL/vicehook-plugin-template"
+  ],
+  "related_mods": [
+    "vicehook",
+    "vicehook-rust-plugin-template"
+  ]
+}

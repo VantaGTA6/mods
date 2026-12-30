@@ -1,0 +1,37 @@
+{
+  "id": "icylogic-s-viper-mods",
+  "name": "icylogic's VIper Mods",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "icylogic",
+      "url": "https://github.com/icylogic"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "collection"
+  ],
+  "description": "A set of VIper scripts including a car sleep option with a configurable wake-up time.",
+  "url": "https://github.com/icylogic/gta6-mods",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/icylogic/gta6-mods"
+  ],
+  "related_mods": []
+}

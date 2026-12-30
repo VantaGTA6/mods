@@ -1,0 +1,38 @@
+{
+  "id": "rampages-gta6",
+  "name": "Rampages GTA6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "challenges"
+  ],
+  "description": "Find skull markers to start weapon challenges at 25 locations and earn rewards for first clears.",
+  "url": "https://github.com/KingofKFCJamal/Rampages-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KingofKFCJamal/Rampages-GTA6",
+    "https://github.com/KingofKFCJamal/Rampages-GTA6/releases/tag/1.3.1-runner.1"
+  ],
+  "related_mods": []
+}

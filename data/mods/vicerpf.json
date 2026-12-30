@@ -1,0 +1,40 @@
+{
+  "id": "vicerpf",
+  "name": "vicerpf",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "0x000NULL",
+      "url": "https://github.com/0x000NULL"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "archives"
+  ],
+  "description": "Inspect RPF9 archives, preview models in 3D and export geometry to glTF. The separate vicerpf Modloader handles loading modifications.",
+  "url": "https://github.com/0x000NULL/vicerpf",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/0x000NULL/vicerpf",
+    "https://github.com/0x000NULL/vicerpf/releases/tag/v0.17.1"
+  ],
+  "related_mods": [
+    "vicerpf-modloader"
+  ]
+}

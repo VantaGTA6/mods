@@ -1,0 +1,38 @@
+{
+  "id": "gps-hud",
+  "name": "GPS HUD",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "garuspl",
+      "url": "https://github.com/garuspl"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Project the GPS route onto the road and adjust the display from the VISE menu.",
+  "url": "https://github.com/garuspl/gta6-gps-hud",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/garuspl/gta6-gps-hud",
+    "https://github.com/garuspl/gta6-gps-hud/releases/tag/v1.6.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-mod-manager",
+  "name": "GTA 6 Mod Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "wildhalfling22",
+      "url": "https://github.com/wildhalfling22"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Discover, install and update mods from a desktop application for Windows and Linux.",
+  "url": "https://github.com/wildhalfling22/gta6-mod-manager",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/wildhalfling22/gta6-mod-manager",
+    "https://github.com/wildhalfling22/gta6-mod-manager/releases/tag/v0.40.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vicebox",
+  "name": "ViceBox",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "spermobak-dev",
+      "url": "https://github.com/spermobak-dev"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "television"
+  ],
+  "description": "Display a PC game on the television inside the protagonist's home.",
+  "url": "https://github.com/spermobak-dev/ViceBox",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/spermobak-dev/ViceBox",
+    "https://github.com/spermobak-dev/ViceBox/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

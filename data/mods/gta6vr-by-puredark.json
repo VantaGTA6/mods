@@ -1,0 +1,38 @@
+{
+  "id": "gta6vr-by-puredark",
+  "name": "GTA6VR by PureDark",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PureDark",
+      "url": "https://github.com/PureDark"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "virtual-reality"
+  ],
+  "description": "Play single-player through an OpenXR headset with stereoscopic rendering and alternate frame warping.",
+  "url": "https://github.com/PureDark/PD-GTA6VR",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/PureDark/PD-GTA6VR",
+    "https://github.com/PureDark/PD-GTA6VR/releases/tag/v0.1.64"
+  ],
+  "related_mods": []
+}

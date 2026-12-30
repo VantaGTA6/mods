@@ -57,3 +57,12 @@ Reviewed 100 additional mod repositories and their author documentation. Recorde
 - MakeWay uses the horn on highways. KronosTrueTraffic uses headlights and adds police responses.
 - Held back overlapping rental and bank vault projects for further provenance checks. The separate Contractor port is not counted.
 - Linked 23 existing entries and 9 new entries to author interfaces or project graphics at fixed revisions. Kept illustrations where the rights to separate art, third-party imagery or screenshots were unclear. The Contractor's code license excludes its branding.
+
+## 30 December 2026 · 800-project review
+
+The 100 additions have distinct public GitHub repository IDs and author documentation. Checked URLs, repository identities, similar names and related projects. The 70 dated release observations include previews. No in-game tests were performed.
+
+- Astra XO Modkit edits PC vehicles. Astra XO from the same publisher is a PS5 save editor. The vicerpf archive viewer is separate from vicerpf Modloader.
+- KAYNEX provides three distinct projects for editing, inspecting exports and loading scenes. The entries cross-link these components. Collections such as VItamins count once.
+- Held back overlapping GTA6MapBlips listings, another Companion Pets listing, a translated map editor, a port of Open All Interiors and a Kerosene fork. The separate Buzzacaro add-ons identify their menu dependency.
+- Replaced 15 illustrations on earlier cards and added 13 upstream previews for new projects. These include project graphics, diagrams and UI captures, not necessarily gameplay. Links point to pinned revisions, with credits in docs/preview-credits.txt.

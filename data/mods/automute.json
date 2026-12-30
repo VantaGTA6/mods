@@ -1,0 +1,37 @@
+{
+  "id": "automute",
+  "name": "AutoMute",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yaaawg",
+      "url": "https://github.com/yaaawg"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "audio"
+  ],
+  "description": "Silence the game when another window takes focus and bring back the sound when you return.",
+  "url": "https://github.com/yaaawg/GTA6-AutoMute",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/yaaawg/GTA6-AutoMute"
+  ],
+  "related_mods": []
+}

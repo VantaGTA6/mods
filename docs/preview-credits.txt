@@ -60,6 +60,28 @@ ViceCrew - Copyright (c) 2026 pdkomito
 Vice Fixes - Copyright (c) 2026 ViceFixes contributors
 Corpse Carry - Copyright (c) 2026 Hemmer-Zsy and Corpse Carry contributors
 
+aVIary - Copyright (c) 2026 CrumbleCode
+Damage Received Modifier - Copyright (c) 2026 Senescento
+DuskDial - Copyright (c) 2026 edinhograno
+Impulse VI - Copyright (c) 2026 Kertadz
+Keep Headphones - Copyright (c) 2026 realdegrees
+Kerosene - Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+WhyRadio - Copyright (c) 2026 WhyRadio contributors
+DMVI - Copyright (c) 2026 UnimpressivelyRural
+El Silbón - Copyright (c) 2026 the makers of the El Silbón mod
+Fart N Poop - Copyright (c) 2026 Premium-Slice
+Luz and LuzHook - Copyright (c) 2026 acuteflower (LuzHook, Luz, LuzMenu) / Copyright (c) 2026 Ethan Aldrich (ViceHook, which LuzHook is based on)
+Scooter Fam - Copyright (c) 2026 Scooter Fam contributors
+AutoMute - Copyright (c) 2026 yaaawg
+Enhanced Save Manager - Copyright (c) 2026 Observe-1 / GTA 6 Enhanced Save Manager Contributors
+Octane - Copyright (c) 2026 isolyrc
+VItamins - Copyright (c) 2026 NaveeleaL
+GTA 6 Mod Manager - Copyright (c) 2026 wildhalfling22
+Kerosene Installer - Copyright (c) 2026 ACDevkit, mokkamokacaffe and the Kerosene Installer contributors (https://github.com/ACDevkit/Kerosene-Installer, https://kerosene.gg)
+Skyline Menu - Copyright (c) 2026 IamN4m3l3ss
+Vice Trainer by NotoriusP - Copyright (c) 2026 NotoriusP
+Pulse Dash - Copyright (c) 2026 mirrox1337
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -107,3 +129,10 @@ GtaNativeSub - https://github.com/renyoutianming/GTAVI-NativeSubtitles
 HUD Meters - https://github.com/bwcon/vice-hud-meters
 FPVI - https://github.com/abelbrata/fpvi
 Tide FM - https://github.com/OokouikoO224/TideFM
+Rotating Quicksave - https://github.com/JiggsNephron/rotating-quicksave
+Slopcast - https://github.com/isidrosantiago/slopcast
+Nosee Ink - https://github.com/NoseeMods/nosee-ink
+Leonida Test Lab - https://github.com/SuperPlasmaPanda/Leonida-Test-Lab
+VITrainer by MERCYisHERE - https://github.com/MERCYisHERE/VITrainer
+Lucia Morph - https://github.com/ssyst3mfr/lucia-morph
+ViceVinyl - https://github.com/ttolerantss/ViceVinyl

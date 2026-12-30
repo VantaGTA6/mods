@@ -1,0 +1,39 @@
+{
+  "id": "pulse-dash",
+  "name": "Pulse Dash",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mirrox1337",
+      "url": "https://github.com/mirrox1337"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speed"
+  ],
+  "description": "Draw a slim speedometer at the bottom of the screen with one Lua script for Windows and Linux.",
+  "url": "https://github.com/mirrox1337/pulse-dash",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mirrox1337/pulse-dash",
+    "https://github.com/mirrox1337/pulse-dash/releases/tag/v2.3.0"
+  ],
+  "related_mods": []
+}

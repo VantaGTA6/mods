@@ -1,0 +1,38 @@
+{
+  "id": "camstar-editor",
+  "name": "CAMStar Editor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "asaptobes",
+      "url": "https://github.com/asaptobes"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "cinematics"
+  ],
+  "description": "Frame shots with an independent cinematic camera and editing controls in offline story mode.",
+  "url": "https://github.com/asaptobes/CAMStar-Editor",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/asaptobes/CAMStar-Editor",
+    "https://github.com/asaptobes/CAMStar-Editor/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

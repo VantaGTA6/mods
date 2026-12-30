@@ -1,0 +1,38 @@
+{
+  "id": "tempo",
+  "name": "Tempo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "time"
+  ],
+  "description": "Trigger slow motion from the quick select wheel with a heartbeat and a pulsing screen effect.",
+  "url": "https://github.com/KingofKFCJamal/Tempo-GTA6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KingofKFCJamal/Tempo-GTA6",
+    "https://github.com/KingofKFCJamal/Tempo-GTA6/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

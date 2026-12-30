@@ -1,0 +1,38 @@
+{
+  "id": "retainedui-minimap-speedometer",
+  "name": "RetainedUI Minimap Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nvianin",
+      "url": "https://github.com/nvianin"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speed"
+  ],
+  "description": "Display a digital speed reading on the minimap through the game's own RetainedUI system.",
+  "url": "https://github.com/nvianin/GTA-VI-Minimap-Speedometer",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/nvianin/GTA-VI-Minimap-Speedometer",
+    "https://github.com/nvianin/GTA-VI-Minimap-Speedometer/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

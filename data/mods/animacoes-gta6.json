@@ -1,0 +1,40 @@
+{
+  "id": "animacoes-gta6",
+  "name": "Animações GTA6",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Buzzacar0",
+      "url": "https://github.com/Buzzacar0"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "animation"
+  ],
+  "description": "Convert Mixamo FBX clips into the VI-Emotes animation format for use with in-game characters.",
+  "url": "https://github.com/Buzzacar0/animacoes-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Buzzacar0/animacoes-gta6",
+    "https://github.com/Buzzacar0/animacoes-gta6/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "vi-emotes"
+  ]
+}

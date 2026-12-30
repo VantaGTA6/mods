@@ -1,0 +1,38 @@
+{
+  "id": "drive-wheel-support",
+  "name": "Drive Wheel Support",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Teej622",
+      "url": "https://github.com/Teej622"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheel"
+  ],
+  "description": "Try steering wheels, pedals and force feedback in a community hardware test build.",
+  "url": "https://github.com/Teej622/Drive-Wheel-Support",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Teej622/Drive-Wheel-Support",
+    "https://github.com/Teej622/Drive-Wheel-Support/releases/tag/v0.1.0-alpha.1"
+  ],
+  "related_mods": []
+}

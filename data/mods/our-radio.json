@@ -1,0 +1,38 @@
+{
+  "id": "our-radio",
+  "name": "Our Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Salutatorian",
+      "url": "https://github.com/Salutatorian"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Shuffle local tracks or route desktop playback through the car speakers, with sound fading as you walk away.",
+  "url": "https://github.com/Salutatorian/our-radio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Salutatorian/our-radio",
+    "https://github.com/Salutatorian/our-radio/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

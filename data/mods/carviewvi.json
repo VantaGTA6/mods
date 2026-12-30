@@ -1,0 +1,38 @@
+{
+  "id": "carviewvi",
+  "name": "carviewVI",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Sodikovv52",
+      "url": "https://github.com/Sodikovv52"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "development"
+  ],
+  "description": "Rotate a built vehicle model in a standalone viewer and check it for problems before loading it in game.",
+  "url": "https://github.com/Sodikovv52/carviewVI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Sodikovv52/carviewVI",
+    "https://github.com/Sodikovv52/carviewVI/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

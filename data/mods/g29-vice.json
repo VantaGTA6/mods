@@ -1,0 +1,38 @@
+{
+  "id": "g29-vice",
+  "name": "G29 Vice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "shiido-dev",
+      "url": "https://github.com/shiido-dev"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "wheel"
+  ],
+  "description": "Drive with a Logitech G29 and inspect pedal input, steering corrections, shifter position and simulated RPM.",
+  "url": "https://github.com/shiido-dev/g29-vice",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/shiido-dev/g29-vice",
+    "https://github.com/shiido-dev/g29-vice/releases/tag/v0.1.0-beta"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "enhanced-save-manager",
+  "name": "Enhanced Save Manager",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Observe-1",
+      "url": "https://github.com/Observe-1"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "saves"
+  ],
+  "description": "Manage additional story saves in game with automatic saves and integrity checks.",
+  "url": "https://github.com/Observe-1/gta6-auto-n-save-manager",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Observe-1/gta6-auto-n-save-manager",
+    "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/tag/v4.3.0"
+  ],
+  "related_mods": []
+}

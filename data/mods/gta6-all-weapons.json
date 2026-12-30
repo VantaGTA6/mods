@@ -1,0 +1,39 @@
+{
+  "id": "gta6-all-weapons",
+  "name": "GTA6 All Weapons",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "claymoremods",
+      "url": "https://github.com/claymoremods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Expand weapon wheel capacity to carry the full selection of firearms and melee weapons in story mode.",
+  "url": "https://github.com/claymoremods/gta6-all-weapons",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/claymoremods/gta6-all-weapons",
+    "https://github.com/claymoremods/gta6-all-weapons/releases/tag/v0.1"
+  ],
+  "related_mods": []
+}

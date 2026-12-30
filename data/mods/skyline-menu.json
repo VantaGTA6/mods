@@ -1,0 +1,38 @@
+{
+  "id": "skyline-menu",
+  "name": "Skyline Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "IamN4m3l3ss",
+      "url": "https://github.com/IamN4m3l3ss"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Customize a PengVIn trainer with themes and Lua speedometers in this early Linux release.",
+  "url": "https://github.com/IamN4m3l3ss/Skyline-Menu",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/IamN4m3l3ss/Skyline-Menu",
+    "https://github.com/IamN4m3l3ss/Skyline-Menu/releases/tag/v0.5.1"
+  ],
+  "related_mods": []
+}

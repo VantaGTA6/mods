@@ -1,0 +1,38 @@
+{
+  "id": "gta6rpc",
+  "name": "GTA6RPC",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "erezeth",
+      "url": "https://github.com/erezeth"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord"
+  ],
+  "description": "Run a Windows companion that reports the current character, vehicle and location to Discord.",
+  "url": "https://github.com/erezeth/GTA6RPC",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/erezeth/GTA6RPC",
+    "https://github.com/erezeth/GTA6RPC/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

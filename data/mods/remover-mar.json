@@ -1,0 +1,38 @@
+{
+  "id": "remover-mar",
+  "name": "Remover Mar",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Buzzacar0",
+      "url": "https://github.com/Buzzacar0"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "ocean"
+  ],
+  "description": "Drain the ocean, flood the streets or trigger a tsunami from Buzzacaro Menu.",
+  "url": "https://github.com/Buzzacar0/remover-mar",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Buzzacar0/remover-mar",
+    "https://github.com/Buzzacar0/remover-mar/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

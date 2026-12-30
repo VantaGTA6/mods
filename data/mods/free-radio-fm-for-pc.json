@@ -1,0 +1,38 @@
+{
+  "id": "free-radio-fm-for-pc",
+  "name": "Free Radio FM for PC",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "corgan2222",
+      "url": "https://github.com/corgan2222"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Combine MP3 files, SoundCloud, web streams and home media servers in a station managed in game or from a browser.",
+  "url": "https://github.com/corgan2222/pc-free-radio-fm",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/corgan2222/pc-free-radio-fm",
+    "https://github.com/corgan2222/pc-free-radio-fm/releases/tag/v0.87"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "save-garage",
+  "name": "Save Garage",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "NotHGM",
+      "url": "https://github.com/NotHGM"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Edit story saves and inspect character and garage data in an open-source save editor.",
+  "url": "https://github.com/NotHGM/save-garage",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/NotHGM/save-garage",
+    "https://github.com/NotHGM/save-garage/releases/tag/v1.70.0"
+  ],
+  "related_mods": []
+}

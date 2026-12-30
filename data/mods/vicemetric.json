@@ -1,0 +1,38 @@
+{
+  "id": "vicemetric",
+  "name": "ViceMetric",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZdradaKali",
+      "url": "https://github.com/ZdradaKali"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "units"
+  ],
+  "description": "Convert digital dashboards in cars and motorcycles from mph to km/h without changing vehicle physics.",
+  "url": "https://github.com/ZdradaKali/ViceMetric",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ZdradaKali/ViceMetric",
+    "https://github.com/ZdradaKali/ViceMetric/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

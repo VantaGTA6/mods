@@ -1,0 +1,40 @@
+{
+  "id": "kaynex-mod-loader",
+  "name": "KAYNEX MOD Loader",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "HuanyeK",
+      "url": "https://github.com/HuanyeK"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "scenes"
+  ],
+  "description": "Load custom scenes exported by KAYNEX MOD Studio into the game.",
+  "url": "https://github.com/HuanyeK/KAYNEX-MOD-Loader",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/HuanyeK/KAYNEX-MOD-Loader"
+  ],
+  "related_mods": [
+    "kaynex-mod-studio",
+    "kaynex-mod-sdk"
+  ]
+}

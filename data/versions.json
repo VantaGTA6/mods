@@ -3064,5 +3064,425 @@
     "version": "1.0.0",
     "date": "2026-12-21",
     "evidence": "https://github.com/sifou1234-CLOUD/Timerandplayerstats/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vicerpf",
+    "version": "0.17.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.17.1"
+  },
+  {
+    "id": "mod-store",
+    "version": "1.2.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/black-crow-dev/ModStore6/releases/tag/v1.2.1"
+  },
+  {
+    "id": "leonida-test-lab",
+    "version": "4.0.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/SuperPlasmaPanda/Leonida-Test-Lab/releases/tag/v4.0.1"
+  },
+  {
+    "id": "vitrainer-by-mercyishere",
+    "version": "1.0.4",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/MERCYisHERE/VITrainer/releases/tag/v1.0.4"
+  },
+  {
+    "id": "driving-overhaul",
+    "version": "0.6.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/atef1995/gta6-driving-overhaul/releases/tag/v0.6.1"
+  },
+  {
+    "id": "astra-xo-modkit",
+    "version": "0.99.7",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/jazzbuzz/astraxo-modkit/releases/tag/v0.99.7"
+  },
+  {
+    "id": "vicedynamics",
+    "version": "0.15.0-rc8",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Everest3111/ViceDynamics/releases/tag/v0.15.0-rc8"
+  },
+  {
+    "id": "save-garage",
+    "version": "1.70.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/NotHGM/save-garage/releases/tag/v1.70.0"
+  },
+  {
+    "id": "enhanced-save-manager",
+    "version": "4.3.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/tag/v4.3.0"
+  },
+  {
+    "id": "clearer-criminal-profile",
+    "version": "0.5.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/Observe-1/gta6-clear-criminal-status/releases/tag/v0.5.0"
+  },
+  {
+    "id": "vi-radio-editor",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/adirectx/vi-radio-editor/releases/tag/v1.0.0"
+  },
+  {
+    "id": "gta6-all-weapons",
+    "version": "0.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/claymoremods/gta6-all-weapons/releases/tag/v0.1"
+  },
+  {
+    "id": "octane",
+    "version": "2.2.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/isolyrc/Octane/releases/tag/v2.2.0"
+  },
+  {
+    "id": "kyty-spotify-fm",
+    "version": "1.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/drkm9743/kyty-spotify-fm/releases/tag/v1.1"
+  },
+  {
+    "id": "tempo",
+    "version": "1.0.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/KingofKFCJamal/Tempo-GTA6/releases/tag/v1.0.1"
+  },
+  {
+    "id": "roll-club",
+    "version": "67",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/KingofKFCJamal/Roll-Club-GTA6/releases/tag/v67"
+  },
+  {
+    "id": "gta6vr-by-puredark",
+    "version": "0.1.64",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/PureDark/PD-GTA6VR/releases/tag/v0.1.64"
+  },
+  {
+    "id": "nmodmenu",
+    "version": "1.3.3",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/33noah3/nModMenu/releases/tag/v1.3.3"
+  },
+  {
+    "id": "gps-hud",
+    "version": "1.6.0",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/garuspl/gta6-gps-hud/releases/tag/v1.6.0"
+  },
+  {
+    "id": "gta6trainer-by-zhui-zi",
+    "version": "1.6.1",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/zhui-zi/GTA6Trainer/releases/tag/v1.6.1"
+  },
+  {
+    "id": "sixm-launcher",
+    "version": "0.2.48",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/PlaySixM/launcher/releases/tag/v0.2.48"
+  },
+  {
+    "id": "rampages-gta6",
+    "version": "1.3.1-runner.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/KingofKFCJamal/Rampages-GTA6/releases/tag/1.3.1-runner.1"
+  },
+  {
+    "id": "meth-distribution",
+    "version": "1.0.1-runner.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/KingofKFCJamal/MethDistribution-GTA6/releases/tag/v1.0.1-runner.1"
+  },
+  {
+    "id": "modesty",
+    "version": "0.23.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/KingofKFCJamal/Modesty-GTA6/releases/tag/v0.23.1"
+  },
+  {
+    "id": "lucia-morph",
+    "version": "0.9.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/ssyst3mfr/lucia-morph/releases/tag/v0.9.1"
+  },
+  {
+    "id": "vicebox",
+    "version": "1.2.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/spermobak-dev/ViceBox/releases/tag/v1.2.0"
+  },
+  {
+    "id": "mangrove",
+    "version": "0.1.7",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/BlackPaw21/ManGrove-Release/releases/tag/v0.1.7"
+  },
+  {
+    "id": "vicehud-tv",
+    "version": "0.8.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/vyouweiyou/ViceHUD-TV/releases/tag/v0.8.0"
+  },
+  {
+    "id": "gta-6-mod-manager",
+    "version": "0.40.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/wildhalfling22/gta6-mod-manager/releases/tag/v0.40.0"
+  },
+  {
+    "id": "agay47",
+    "version": "0.9.3",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/anon0x7e/AGAY47/releases/tag/v0.9.3"
+  },
+  {
+    "id": "gta6lens",
+    "version": "0.2.1",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/DVS-code/GTA6Lens/releases/tag/v0.2.1"
+  },
+  {
+    "id": "kerosene-installer",
+    "version": "1.5.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/ACDevkit/Kerosene-Installer/releases/tag/v1.5.0"
+  },
+  {
+    "id": "gta-6-custom-radio-by-4denz",
+    "version": "0.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/4denz/gta6-custom-radio/releases/tag/v0.1.0"
+  },
+  {
+    "id": "skyline-menu",
+    "version": "0.5.1",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/IamN4m3l3ss/Skyline-Menu/releases/tag/v0.5.1"
+  },
+  {
+    "id": "carviewvi",
+    "version": "1.0.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Sodikovv52/carviewVI/releases/tag/v1.0.0"
+  },
+  {
+    "id": "gta-6-vice-trainer",
+    "version": "0.18.3",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Efeumut0/gta6-vice-trainer/releases/tag/v0.18.3"
+  },
+  {
+    "id": "professional-lock",
+    "version": "1.0.1",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Ghosty224/Professional-Lock/releases/tag/v1.0.1"
+  },
+  {
+    "id": "leonida-nemesis-by-lucvoid",
+    "version": "1.1.1",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/GAL1L3OO/gta6-nemesis-mod/releases/tag/v1.1.1"
+  },
+  {
+    "id": "gta6rpc",
+    "version": "0.2.0",
+    "date": "2026-12-12",
+    "evidence": "https://github.com/erezeth/GTA6RPC/releases/tag/v0.2.0"
+  },
+  {
+    "id": "gta6-save-manager",
+    "version": "0.4.2",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/rrmmxxuu/gta6-save-manager/releases/tag/v0.4.2"
+  },
+  {
+    "id": "free-radio-fm-for-pc",
+    "version": "0.87",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/corgan2222/pc-free-radio-fm/releases/tag/v0.87"
+  },
+  {
+    "id": "blue-shells",
+    "version": "1.0.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/whysosergious/blue-shells/releases/tag/v1.0.0"
+  },
+  {
+    "id": "cop-scanner-subtitles",
+    "version": "1.0.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/Mbappinho/gta6-cop-scanner-subtitles/releases/tag/v1.0.1"
+  },
+  {
+    "id": "kastcity",
+    "version": "1.0.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/Raiyzen-code/KastCity/releases/tag/v1.0.0"
+  },
+  {
+    "id": "fox-radio",
+    "version": "1.1.0-public",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/foxking316/FoxRadio/releases/tag/v1.1.0-public"
+  },
+  {
+    "id": "retainedui-minimap-speedometer",
+    "version": "1.0.3",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/nvianin/GTA-VI-Minimap-Speedometer/releases/tag/v1.0.3"
+  },
+  {
+    "id": "vice-trainer-by-notoriusp",
+    "version": "1.0.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/NotoriusP/ViceTrainer/releases/tag/v1.0.0"
+  },
+  {
+    "id": "magneto",
+    "version": "0.2.15",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/s14t3r/Magneto/releases/tag/v0.2.15"
+  },
+  {
+    "id": "g29-vice",
+    "version": "0.1.0-beta",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/shiido-dev/g29-vice/releases/tag/v0.1.0-beta"
+  },
+  {
+    "id": "pulse-dash",
+    "version": "2.3.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/mirrox1337/pulse-dash/releases/tag/v2.3.0"
+  },
+  {
+    "id": "our-radio",
+    "version": "0.3.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Salutatorian/our-radio/releases/tag/v0.3.0"
+  },
+  {
+    "id": "challenge-coach",
+    "version": "0.3.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Maxello1/kerosene-challenge-coach/releases/tag/v0.3.0"
+  },
+  {
+    "id": "headlightflash",
+    "version": "1.0.1",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/sifou1234-CLOUD/headlightFlsh/releases/tag/v1.0.1"
+  },
+  {
+    "id": "streetlaw",
+    "version": "0.1.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/pixl27/StreetLaw/releases/tag/v0.1.0"
+  },
+  {
+    "id": "animacoes-gta6",
+    "version": "1.0.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/Buzzacar0/animacoes-gta6/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vice-phone",
+    "version": "0.4.6-dev.8",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/ethanfel/Vice-Phone/releases/tag/v0.4.6-dev.8"
+  },
+  {
+    "id": "livingvice",
+    "version": "8.0.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/LivingPrism/LivingVice/releases/tag/v8.0.0"
+  },
+  {
+    "id": "lugares-secretos",
+    "version": "1.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/Buzzacar0/lugares-secretos/releases/tag/v1.0"
+  },
+  {
+    "id": "remover-mar",
+    "version": "1.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/Buzzacar0/remover-mar/releases/tag/v1.0"
+  },
+  {
+    "id": "loucuras",
+    "version": "1.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/Buzzacar0/loucuras/releases/tag/v1.0"
+  },
+  {
+    "id": "dia-d",
+    "version": "1.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/Buzzacar0/dia-d/releases/tag/v1.0"
+  },
+  {
+    "id": "camstar-editor",
+    "version": "0.1.1",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/asaptobes/CAMStar-Editor/releases/tag/v0.1.1"
+  },
+  {
+    "id": "runanywhere",
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/SkyJinXX/RunAnywhere/releases/tag/v1.0.1"
+  },
+  {
+    "id": "drive-wheel-support",
+    "version": "0.1.0-alpha.1",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/Teej622/Drive-Wheel-Support/releases/tag/v0.1.0-alpha.1"
+  },
+  {
+    "id": "leonida-rebalance",
+    "version": "0.3.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/C1yHAX/Leonida-Rebalance/releases/tag/v0.3.0"
+  },
+  {
+    "id": "tsunamihook",
+    "version": "1.0.3",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/naufalardh/tsunamihook/releases/tag/v1.0.3"
+  },
+  {
+    "id": "doomscroll",
+    "version": "0.1.0",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/Oerum/doomscroll/releases/tag/v0.1.0"
+  },
+  {
+    "id": "vicemetric",
+    "version": "0.2.0",
+    "date": "2026-12-11",
+    "evidence": "https://github.com/ZdradaKali/ViceMetric/releases/tag/v0.2.0"
+  },
+  {
+    "id": "gta-vi-custom-radio-by-theo1761",
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/THEO1761/gta6-custom-radio/releases/tag/v0.1.0"
+  },
+  {
+    "id": "gta6-sodaradio",
+    "version": "1.0.0",
+    "date": "2026-12-11",
+    "evidence": "https://github.com/a980430675-ai/GTA6-SodaRadio/releases/tag/1.0.0"
   }
 ]

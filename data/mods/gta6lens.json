@@ -1,0 +1,38 @@
+{
+  "id": "gta6lens",
+  "name": "GTA6Lens",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DVS-code",
+      "url": "https://github.com/DVS-code"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "filming"
+  ],
+  "description": "Use a phone as a handheld viewfinder and camera controller while saving recordings on the PC.",
+  "url": "https://github.com/DVS-code/GTA6Lens",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DVS-code/GTA6Lens",
+    "https://github.com/DVS-code/GTA6Lens/releases/tag/v0.2.1"
+  ],
+  "related_mods": []
+}

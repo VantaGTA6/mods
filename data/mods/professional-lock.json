@@ -1,0 +1,38 @@
+{
+  "id": "professional-lock",
+  "name": "Professional Lock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ghosty224",
+      "url": "https://github.com/Ghosty224"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "profile"
+  ],
+  "description": "Keep both protagonists at the Professional level of the Criminal Profile during story mode.",
+  "url": "https://github.com/Ghosty224/Professional-Lock",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Ghosty224/Professional-Lock",
+    "https://github.com/Ghosty224/Professional-Lock/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

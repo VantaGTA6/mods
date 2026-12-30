@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-custom-radio-by-4denz",
+  "name": "GTA 6 Custom Radio by 4denz",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "4denz",
+      "url": "https://github.com/4denz"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "music"
+  ],
+  "description": "Run a lightweight external Python radio player alongside the Windows game.",
+  "url": "https://github.com/4denz/gta6-custom-radio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/4denz/gta6-custom-radio",
+    "https://github.com/4denz/gta6-custom-radio/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

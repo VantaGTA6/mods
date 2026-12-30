@@ -1,0 +1,37 @@
+{
+  "id": "in-game-tv-for-viper",
+  "name": "In-Game TV for VIper",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "television"
+  ],
+  "description": "Show a desktop window, local media or a web stream on Jason's television.",
+  "url": "https://github.com/viper-mods/mod-in-game-tv",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/viper-mods/mod-in-game-tv"
+  ],
+  "related_mods": []
+}

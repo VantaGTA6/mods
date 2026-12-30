@@ -1,0 +1,38 @@
+{
+  "id": "gta6-sodaradio",
+  "name": "GTA6 SodaRadio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "a980430675-ai",
+      "url": "https://github.com/a980430675-ai"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Fade desktop music in and out as you enter or leave a vehicle, using Windows media controls.",
+  "url": "https://github.com/a980430675-ai/GTA6-SodaRadio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/a980430675-ai/GTA6-SodaRadio",
+    "https://github.com/a980430675-ai/GTA6-SodaRadio/releases/tag/1.0.0"
+  ],
+  "related_mods": []
+}

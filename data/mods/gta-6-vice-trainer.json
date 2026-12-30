@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-vice-trainer",
+  "name": "GTA 6 Vice Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Efeumut0",
+      "url": "https://github.com/Efeumut0"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Control a multilingual trainer using configurable keyboard shortcuts or the mouse.",
+  "url": "https://github.com/Efeumut0/gta6-vice-trainer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Efeumut0/gta6-vice-trainer",
+    "https://github.com/Efeumut0/gta6-vice-trainer/releases/tag/v0.18.3"
+  ],
+  "related_mods": []
+}

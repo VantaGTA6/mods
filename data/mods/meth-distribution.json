@@ -1,0 +1,38 @@
+{
+  "id": "meth-distribution",
+  "name": "Meth Distribution",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Run a fictional street business from a Journey RV with regional pricing and rival factions.",
+  "url": "https://github.com/KingofKFCJamal/MethDistribution-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KingofKFCJamal/MethDistribution-GTA6",
+    "https://github.com/KingofKFCJamal/MethDistribution-GTA6/releases/tag/v1.0.1-runner.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kaynex-mod-studio",
+  "name": "KAYNEX MOD Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "HuanyeK",
+      "url": "https://github.com/HuanyeK"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "scenes"
+  ],
+  "description": "Import OBJ geometry and preview scene layouts in a desktop editor. Native export requires separately authorized templates.",
+  "url": "https://github.com/HuanyeK/KAYNEX-MOD-Studio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/HuanyeK/KAYNEX-MOD-Studio"
+  ],
+  "related_mods": [
+    "kaynex-mod-loader",
+    "kaynex-mod-sdk"
+  ]
+}

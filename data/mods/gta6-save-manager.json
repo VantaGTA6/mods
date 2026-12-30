@@ -1,0 +1,38 @@
+{
+  "id": "gta6-save-manager",
+  "name": "GTA6 Save Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "rrmmxxuu",
+      "url": "https://github.com/rrmmxxuu"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Choose a main save or a separate story branch and back up progress before launching the game.",
+  "url": "https://github.com/rrmmxxuu/gta6-save-manager",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/rrmmxxuu/gta6-save-manager",
+    "https://github.com/rrmmxxuu/gta6-save-manager/releases/tag/v0.4.2"
+  ],
+  "related_mods": []
+}

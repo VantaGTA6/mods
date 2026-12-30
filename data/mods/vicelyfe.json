@@ -1,0 +1,37 @@
+{
+  "id": "vicelyfe",
+  "name": "ViceLyfe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PunkstaRR",
+      "url": "https://github.com/PunkstaRR"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Start ambulance, taxi and towing jobs with the horn. This continuation of ViceJobs adds air ambulance assignments.",
+  "url": "https://github.com/PunkstaRR/ViceJobs",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/PunkstaRR/ViceJobs"
+  ],
+  "related_mods": []
+}

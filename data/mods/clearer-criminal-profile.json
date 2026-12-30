@@ -1,0 +1,38 @@
+{
+  "id": "clearer-criminal-profile",
+  "name": "Clearer Criminal Profile",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Observe-1",
+      "url": "https://github.com/Observe-1"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "profile"
+  ],
+  "description": "Distinguish the Professional and Hardened states with revised icons and a fading explanation of profile changes.",
+  "url": "https://github.com/Observe-1/gta6-clear-criminal-status",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Observe-1/gta6-clear-criminal-status",
+    "https://github.com/Observe-1/gta6-clear-criminal-status/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

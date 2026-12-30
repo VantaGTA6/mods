@@ -1,0 +1,39 @@
+{
+  "id": "vise-studio",
+  "name": "VISE Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "letilav0",
+      "url": "https://github.com/letilav0"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "development"
+  ],
+  "description": "Index local archives and texture pools in a desktop workbench and switch between VISE installations.",
+  "url": "https://github.com/letilav0/VISE-Studio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/letilav0/VISE-Studio"
+  ],
+  "related_mods": [
+    "vise"
+  ]
+}

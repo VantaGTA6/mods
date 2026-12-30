@@ -1,0 +1,40 @@
+{
+  "id": "kerosene-installer",
+  "name": "Kerosene Installer",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "ACDevkit",
+      "url": "https://github.com/ACDevkit"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "installation"
+  ],
+  "description": "Set up the Kerosene story mode menu with a dedicated Windows installer.",
+  "url": "https://github.com/ACDevkit/Kerosene-Installer",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ACDevkit/Kerosene-Installer",
+    "https://github.com/ACDevkit/Kerosene-Installer/releases/tag/v1.5.0"
+  ],
+  "related_mods": [
+    "kerosene"
+  ]
+}

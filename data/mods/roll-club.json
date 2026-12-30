@@ -1,0 +1,38 @@
+{
+  "id": "roll-club",
+  "name": "Roll Club",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KingofKFCJamal",
+      "url": "https://github.com/KingofKFCJamal"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "customization"
+  ],
+  "description": "Ride the wheelchair outside the lakehouse, change its paint and wheels or take off with twin rockets.",
+  "url": "https://github.com/KingofKFCJamal/Roll-Club-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/KingofKFCJamal/Roll-Club-GTA6",
+    "https://github.com/KingofKFCJamal/Roll-Club-GTA6/releases/tag/v67"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mod-store",
+  "name": "Mod Store",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "black-crow-dev",
+      "url": "https://github.com/black-crow-dev"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Browse and manage mods from a store integrated into the pause menu.",
+  "url": "https://github.com/black-crow-dev/ModStore6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/black-crow-dev/ModStore6",
+    "https://github.com/black-crow-dev/ModStore6/releases/tag/v1.2.1"
+  ],
+  "related_mods": []
+}

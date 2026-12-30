@@ -1,0 +1,38 @@
+{
+  "id": "gta6-street-race",
+  "name": "GTA6 Street Race",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "claymoremods",
+      "url": "https://github.com/claymoremods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Create shareable routes in plain text, run solo time trials or host a race lobby.",
+  "url": "https://github.com/claymoremods/gta6-street-race",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/claymoremods/gta6-street-race"
+  ],
+  "related_mods": []
+}

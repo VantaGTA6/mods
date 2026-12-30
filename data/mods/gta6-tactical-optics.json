@@ -1,0 +1,38 @@
+{
+  "id": "gta6-tactical-optics",
+  "name": "GTA6 Tactical Optics",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "claymoremods",
+      "url": "https://github.com/claymoremods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "optics"
+  ],
+  "description": "Toggle night vision or thermal overlays and measure the distance to nearby contacts.",
+  "url": "https://github.com/claymoremods/gta6-tactical-optics",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/claymoremods/gta6-tactical-optics"
+  ],
+  "related_mods": []
+}
