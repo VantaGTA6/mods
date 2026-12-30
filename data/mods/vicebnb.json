@@ -1,0 +1,39 @@
+{
+  "id": "vicebnb",
+  "name": "ViceBnB",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "braindancelive",
+      "url": "https://github.com/braindancelive"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "hosting"
+  ],
+  "description": "Host guests through a phone app at residences purchased with Leonida Local.",
+  "url": "https://github.com/braindancelive/vicebnb",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/braindancelive/vicebnb"
+  ],
+  "related_mods": [
+    "leonida-local"
+  ]
+}

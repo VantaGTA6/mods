@@ -1,0 +1,37 @@
+{
+  "id": "vicegarage",
+  "name": "ViceGarage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "vicegarage",
+      "url": "https://github.com/vicegarage"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "parking"
+  ],
+  "description": "Adds four purchasable parking lots to the existing garage system.",
+  "url": "https://github.com/vicegarage/vicegarage",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/vicegarage/vicegarage"
+  ],
+  "related_mods": []
+}

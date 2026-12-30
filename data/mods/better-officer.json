@@ -1,0 +1,38 @@
+{
+  "id": "better-officer",
+  "name": "Better Officer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hugoalves6",
+      "url": "https://github.com/hugoalves6"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Changes how patrols respond to driving behavior, including stops for running red lights.",
+  "url": "https://github.com/hugoalves6/BetterOfficer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/hugoalves6/BetterOfficer",
+    "https://github.com/hugoalves6/BetterOfficer/releases/tag/v0.0.4-beta"
+  ],
+  "related_mods": []
+}

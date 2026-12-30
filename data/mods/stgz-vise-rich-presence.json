@@ -1,0 +1,38 @@
+{
+  "id": "stgz-vise-rich-presence",
+  "name": "STGZ VISE Rich Presence",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "DevMart07",
+      "url": "https://github.com/DevMart07"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord"
+  ],
+  "description": "Publishes a concise Discord activity line with the current character and action.",
+  "url": "https://github.com/DevMart07/STGZ-VISE-Rich-Presence",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DevMart07/STGZ-VISE-Rich-Presence",
+    "https://github.com/DevMart07/STGZ-VISE-Rich-Presence/releases/tag/v0.4.1"
+  ],
+  "related_mods": []
+}

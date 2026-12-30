@@ -1,0 +1,38 @@
+{
+  "id": "passive-dogs",
+  "name": "Passive Dogs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "whracing",
+      "url": "https://github.com/whracing"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "animals"
+  ],
+  "description": "Prevents dogs from biting and protects them from lethal damage in story mode.",
+  "url": "https://github.com/whracing/passive-dogs",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/whracing/passive-dogs",
+    "https://github.com/whracing/passive-dogs/releases/tag/v0.1.2"
+  ],
+  "related_mods": []
+}

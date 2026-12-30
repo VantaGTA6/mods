@@ -1,0 +1,38 @@
+{
+  "id": "nyxara",
+  "name": "Nyxara",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Aciseus",
+      "url": "https://github.com/Aciseus"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Install mods and manage their loading order through a PC toolkit.",
+  "url": "https://github.com/Aciseus/Nyxara",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Aciseus/Nyxara",
+    "https://github.com/Aciseus/Nyxara/releases/tag/v1.0.2"
+  ],
+  "related_mods": []
+}

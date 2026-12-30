@@ -1,0 +1,38 @@
+{
+  "id": "vicord",
+  "name": "Vicord",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RazanKai",
+      "url": "https://github.com/RazanKai"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "communication"
+  ],
+  "description": "Brings Discord to the in-game phone through a native PengVIn app.",
+  "url": "https://github.com/RazanKai/vicord",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/RazanKai/vicord",
+    "https://github.com/RazanKai/vicord/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

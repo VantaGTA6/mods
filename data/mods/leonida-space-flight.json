@@ -1,0 +1,38 @@
+{
+  "id": "leonida-space-flight",
+  "name": "Leonida Space Flight",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OGShotz",
+      "url": "https://github.com/OGShotz"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "flight"
+  ],
+  "description": "Pilot a spacecraft out of the city, float outside the ship and land on a space station.",
+  "url": "https://github.com/OGShotz/leonida-space-flight",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OGShotz/leonida-space-flight",
+    "https://github.com/OGShotz/leonida-space-flight/releases/tag/v0.9.60"
+  ],
+  "related_mods": []
+}

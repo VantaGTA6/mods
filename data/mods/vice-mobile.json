@@ -1,0 +1,38 @@
+{
+  "id": "vice-mobile",
+  "name": "Vice Mobile",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ziggra4-ops",
+      "url": "https://github.com/ziggra4-ops"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "phones"
+  ],
+  "description": "Adds a smartphone store and a custom interface for switching between devices.",
+  "url": "https://github.com/ziggra4-ops/gta6-vise-vice-mobile",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/ziggra4-ops/gta6-vise-vice-mobile",
+    "https://github.com/ziggra4-ops/gta6-vise-vice-mobile/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

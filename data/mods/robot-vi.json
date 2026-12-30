@@ -1,0 +1,39 @@
+{
+  "id": "robot-vi",
+  "name": "Robot VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "romsito000",
+      "url": "https://github.com/romsito000"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "robot"
+  ],
+  "description": "Switch into a flying armored robot with a targeting display and altitude readout.",
+  "url": "https://github.com/romsito000/Robot-VI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/romsito000/Robot-VI",
+    "https://github.com/romsito000/Robot-VI/releases/tag/v1.4"
+  ],
+  "related_mods": []
+}

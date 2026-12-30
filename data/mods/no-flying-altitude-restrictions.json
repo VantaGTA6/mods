@@ -1,0 +1,38 @@
+{
+  "id": "no-flying-altitude-restrictions",
+  "name": "No Flying Altitude Restrictions",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "inerthel-agi",
+      "url": "https://github.com/inerthel-agi"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "aviation"
+  ],
+  "description": "Raises the story mode flight ceiling for high-altitude exploration.",
+  "url": "https://github.com/inerthel-agi/no-flying-altitude-restrictions",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/inerthel-agi/no-flying-altitude-restrictions",
+    "https://github.com/inerthel-agi/no-flying-altitude-restrictions/releases/tag/v1.0.6"
+  ],
+  "related_mods": []
+}

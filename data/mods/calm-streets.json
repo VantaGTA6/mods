@@ -1,0 +1,38 @@
+{
+  "id": "calm-streets",
+  "name": "Calm Streets",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mayxum",
+      "url": "https://github.com/mayxum"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "pedestrians"
+  ],
+  "description": "Tones down routine traffic and street confrontations while retaining reactions to provocation.",
+  "url": "https://github.com/mayxum/calm-street",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mayxum/calm-street",
+    "https://github.com/mayxum/calm-street/releases/tag/v0.2.4"
+  ],
+  "related_mods": []
+}

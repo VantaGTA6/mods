@@ -1,0 +1,38 @@
+{
+  "id": "better-crims",
+  "name": "Better Crims",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OHHIM",
+      "url": "https://github.com/OHHIM"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "companion"
+  ],
+  "description": "Adjusts partner movement and adds two commands for coordinating with a companion.",
+  "url": "https://github.com/OHHIM/Better-Crims",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OHHIM/Better-Crims",
+    "https://github.com/OHHIM/Better-Crims/releases/tag/v1.12.60"
+  ],
+  "related_mods": []
+}

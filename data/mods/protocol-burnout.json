@@ -1,0 +1,38 @@
+{
+  "id": "protocol-burnout",
+  "name": "Protocol Burnout",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fbxx0",
+      "url": "https://github.com/fbxx0"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "peripherals"
+  ],
+  "description": "Combines steering wheel input and force feedback with camera and mirror adjustments.",
+  "url": "https://github.com/fbxx0/Protocol-Burnout",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/fbxx0/Protocol-Burnout",
+    "https://github.com/fbxx0/Protocol-Burnout/releases/tag/0.8.2"
+  ],
+  "related_mods": []
+}

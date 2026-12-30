@@ -1,0 +1,38 @@
+{
+  "id": "nitro-button",
+  "name": "Nitro Button",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joune61",
+      "url": "https://github.com/Joune61"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "controls"
+  ],
+  "description": "Separates nitro activation from the horn with a dedicated control.",
+  "url": "https://github.com/Joune61/Nitro-Button",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Joune61/Nitro-Button",
+    "https://github.com/Joune61/Nitro-Button/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

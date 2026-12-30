@@ -1,0 +1,38 @@
+{
+  "id": "burst-weapons",
+  "name": "Burst Weapons",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "THELASTWIBUPLAY",
+      "url": "https://github.com/THELASTWIBUPLAY"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Adds selectable firing modes including automatic fire to burst weapons.",
+  "url": "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto",
+    "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto/releases/tag/1.1.1"
+  ],
+  "related_mods": []
+}

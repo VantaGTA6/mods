@@ -1,0 +1,37 @@
+{
+  "id": "bus-lines",
+  "name": "Bus Lines",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Matiux14",
+      "url": "https://github.com/Matiux14"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "transit"
+  ],
+  "description": "Work a bus route by following GPS directions and stopping at designated passenger stops.",
+  "url": "https://github.com/Matiux14/BusLines",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Matiux14/BusLines"
+  ],
+  "related_mods": []
+}

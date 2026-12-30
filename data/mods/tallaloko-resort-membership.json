@@ -1,0 +1,37 @@
+{
+  "id": "tallaloko-resort-membership",
+  "name": "Tallaloko Resort Membership",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OfficerDoofyGTA",
+      "url": "https://github.com/OfficerDoofyGTA"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "membership"
+  ],
+  "description": "Buy a lifetime membership to enter Tallaloko Lakeside Resort as a guest.",
+  "url": "https://github.com/OfficerDoofyGTA/Tallaloko-Resort-Membership",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OfficerDoofyGTA/Tallaloko-Resort-Membership"
+  ],
+  "related_mods": []
+}

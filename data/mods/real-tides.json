@@ -1,0 +1,38 @@
+{
+  "id": "real-tides",
+  "name": "Real Tides",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MrToucann",
+      "url": "https://github.com/MrToucann"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "tides"
+  ],
+  "description": "Simulates variations in coastal water levels, including king tides and trapped pools.",
+  "url": "https://github.com/MrToucann/Real-Tides",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/MrToucann/Real-Tides",
+    "https://github.com/MrToucann/Real-Tides/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

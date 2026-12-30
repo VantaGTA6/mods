@@ -1,0 +1,40 @@
+{
+  "id": "vicecityhelmets",
+  "name": "ViceCityHelmets",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DatSavageCactus",
+      "url": "https://github.com/DatSavageCactus"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "headwear"
+  ],
+  "description": "Keeps helmets equipped and offers separate selections for Jason and Lucia.",
+  "url": "https://github.com/DatSavageCactus/ViceCityHelmets",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DatSavageCactus/ViceCityHelmets",
+    "https://github.com/DatSavageCactus/ViceCityHelmets/releases/tag/v1.0.1"
+  ],
+  "related_mods": [
+    "vicecityshop"
+  ]
+}

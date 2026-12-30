@@ -1,0 +1,39 @@
+{
+  "id": "club-vyb-free-roam",
+  "name": "Club VYB Free Roam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "olafix52",
+      "url": "https://github.com/olafix52"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "nightclub"
+  ],
+  "description": "Reopens the club from Headliners outside the mission with a crowd and stage lighting.",
+  "url": "https://github.com/olafix52/club-vyb-free-roam",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "PengVIn",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/olafix52/club-vyb-free-roam",
+    "https://github.com/olafix52/club-vyb-free-roam/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "driftify",
+  "name": "Driftify",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sloppenheimerr",
+      "url": "https://github.com/Sloppenheimerr"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "drifting"
+  ],
+  "description": "Adds handling and drift upgrades that can be tuned separately for each car.",
+  "url": "https://github.com/Sloppenheimerr/Driftify",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Sloppenheimerr/Driftify",
+    "https://github.com/Sloppenheimerr/Driftify/releases/tag/v0.2"
+  ],
+  "related_mods": []
+}

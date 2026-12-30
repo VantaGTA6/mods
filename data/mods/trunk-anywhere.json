@@ -1,0 +1,39 @@
+{
+  "id": "trunk-anywhere",
+  "name": "Trunk Anywhere",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "p0nx77",
+      "url": "https://github.com/p0nx77"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "loadout"
+  ],
+  "description": "Access the loadout wheel of a registered car away from its trunk.",
+  "url": "https://github.com/p0nx77/trunk-anywhere",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/p0nx77/trunk-anywhere"
+  ],
+  "related_mods": [
+    "trunk-plus"
+  ]
+}

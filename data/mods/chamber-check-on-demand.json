@@ -1,0 +1,39 @@
+{
+  "id": "chamber-check-on-demand",
+  "name": "Chamber Check on Demand",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kGierek",
+      "url": "https://github.com/kGierek"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "inspection"
+  ],
+  "description": "Play the weapon's chamber inspection animation and sound on demand.",
+  "url": "https://github.com/kGierek/chamber-check-on-demand",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/kGierek/chamber-check-on-demand",
+    "https://github.com/kGierek/chamber-check-on-demand/releases/tag/1.0.2"
+  ],
+  "related_mods": []
+}

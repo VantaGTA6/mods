@@ -1,0 +1,38 @@
+{
+  "id": "villain-fpv",
+  "name": "Villain-FPV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Villain-GH",
+      "url": "https://github.com/Villain-GH"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "cockpit"
+  ],
+  "description": "Pairs a first-person driving camera with gated shifting and five speedometer layouts.",
+  "url": "https://github.com/Villain-GH/Villain-FPV",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Villain-GH/Villain-FPV",
+    "https://github.com/Villain-GH/Villain-FPV/releases/tag/v1.5.3-beta.1"
+  ],
+  "related_mods": []
+}

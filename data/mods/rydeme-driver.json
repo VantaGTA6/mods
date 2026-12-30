@@ -1,0 +1,38 @@
+{
+  "id": "rydeme-driver",
+  "name": "Rydeme Driver",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kekelxd",
+      "url": "https://github.com/kekelxd"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "rideshare"
+  ],
+  "description": "Take rideshare jobs through a separate driver app alongside the existing passenger app.",
+  "url": "https://github.com/kekelxd/rydeme-driver",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/kekelxd/rydeme-driver",
+    "https://github.com/kekelxd/rydeme-driver/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vicecitygopros",
+  "name": "ViceCityGoPros",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DatSavageCactus",
+      "url": "https://github.com/DatSavageCactus"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "accessories"
+  ],
+  "description": "Mount an action camera on a helmet or a car in offline story mode.",
+  "url": "https://github.com/DatSavageCactus/ViceCityGoPros",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DatSavageCactus/ViceCityGoPros",
+    "https://github.com/DatSavageCactus/ViceCityGoPros/releases/tag/v1.0.2"
+  ],
+  "related_mods": [
+    "vicecityshop"
+  ]
+}

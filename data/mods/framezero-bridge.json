@@ -1,0 +1,37 @@
+{
+  "id": "framezero-bridge",
+  "name": "Framezero Bridge",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "PIERCER13",
+      "url": "https://github.com/PIERCER13"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "multiplayer"
+  ],
+  "description": "Provides a shared server resource API with adapters for multiple multiplayer frameworks.",
+  "url": "https://github.com/PIERCER13/framezero_bridge_six",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/PIERCER13/framezero_bridge_six"
+  ],
+  "related_mods": []
+}

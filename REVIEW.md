@@ -4,7 +4,6 @@ These candidates are excluded from the published count. A directory listing or v
 
 | Candidate | Next check |
 | --- | --- |
-| FieldKit RPG System | Reconcile the FieldKit and Feild Kit spellings, identify the author and original distribution. |
 | DeadVice | Verify current ownership and availability of the ItsSunJay project. |
 | Vice Appetite | Confirm publisher identity and link to the author's VISE project. |
 | Dragon Ball Z Kakaroto | Verify the GitLab project directly and confirm the scope of the source license. |
@@ -66,3 +65,14 @@ The 100 additions have distinct public GitHub repository IDs and author document
 - KAYNEX provides three distinct projects for editing, inspecting exports and loading scenes. The entries cross-link these components. Collections such as VItamins count once.
 - Held back overlapping GTA6MapBlips listings, another Companion Pets listing, a translated map editor, a port of Open All Interiors and a Kerosene fork. The separate Buzzacaro add-ons identify their menu dependency.
 - Replaced 15 illustrations on earlier cards and added 13 upstream previews for new projects. These include project graphics, diagrams and UI captures, not necessarily gameplay. Links point to pinned revisions, with credits in docs/preview-credits.txt.
+
+## 30 December 2026 · 900-project review
+
+Checked 100 author repositories against the existing catalog by repository ID, URL, name and purpose. Recorded 68 dated release observations. No in-game tests were performed.
+
+- [FieldKit](https://github.com/Choppywee/Field-Kit-RPG-) is listed from the author repository as experimental. The similarly spelled directory listing is not a separate entry.
+- No Rubberbanding includes adjustable catch-up strength. Honest Races is a separate implementation. VIceMenu for VIceStation is distinct from the Kerosene-based Vice Menu.
+- ViceCityShop requires ViceCityHelmets. ViceBnB uses residences from Leonida Local. ManCap's installer version is not recorded as a gameplay release.
+- Excluded the unimplemented Leonida Apocalypse proposal, direct ports and standalone extracts of features already listed under ViceUnleashed.
+- Added 16 revision-pinned images for existing cards and 9 for additions. Project graphics and interface previews are not proof of gameplay. See docs/preview-credits.txt.
+- Previous listings InteractME and Zombie Leonida · The Horde returned HTTP 404 during the previous check. Retained for follow-up, outside the 100 additions.

@@ -1,0 +1,38 @@
+{
+  "id": "driveable-trains",
+  "name": "Driveable Trains",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Aciseus",
+      "url": "https://github.com/Aciseus"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "trains"
+  ],
+  "description": "Take control of freight trains, passenger trains and the metro in story mode.",
+  "url": "https://github.com/Aciseus/Driveable-Trains",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Aciseus/Driveable-Trains"
+  ],
+  "related_mods": []
+}

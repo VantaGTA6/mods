@@ -1,0 +1,37 @@
+{
+  "id": "vi-color-studio",
+  "name": "VI Color Studio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Zxnora",
+      "url": "https://github.com/Zxnora"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "grading"
+  ],
+  "description": "Adjust color grading in real time through simple or advanced controls.",
+  "url": "https://github.com/Zxnora/VI-Color-Studio",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Zxnora/VI-Color-Studio"
+  ],
+  "related_mods": []
+}

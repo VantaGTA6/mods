@@ -1,0 +1,38 @@
+{
+  "id": "gta-richp",
+  "name": "GTA RichP",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "MrNoway12",
+      "url": "https://github.com/MrNoway12"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord"
+  ],
+  "description": "A standalone Windows companion that detects the running game for Discord Rich Presence.",
+  "url": "https://github.com/MrNoway12/GTA-RichP",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/MrNoway12/GTA-RichP",
+    "https://github.com/MrNoway12/GTA-RichP/releases/tag/v0.5.6"
+  ],
+  "related_mods": []
+}

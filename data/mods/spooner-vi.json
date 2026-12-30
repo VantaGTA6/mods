@@ -1,0 +1,38 @@
+{
+  "id": "spooner-vi",
+  "name": "Spooner VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gh024112-wq",
+      "url": "https://github.com/gh024112-wq"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "scenes"
+  ],
+  "description": "Combines an object placement editor and a trainer. The author documents simulated tests only.",
+  "url": "https://github.com/gh024112-wq/Spooner-VI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/gh024112-wq/Spooner-VI"
+  ],
+  "related_mods": []
+}

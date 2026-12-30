@@ -1,0 +1,37 @@
+{
+  "id": "mancap",
+  "name": "ManCap",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "its-crow",
+      "url": "https://github.com/its-crow"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "interactions"
+  ],
+  "description": "Adds controller shortcuts for character interactions such as grabbing and releasing an arm.",
+  "url": "https://github.com/its-crow/ManCap",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/its-crow/ManCap"
+  ],
+  "related_mods": []
+}

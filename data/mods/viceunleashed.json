@@ -1,0 +1,38 @@
+{
+  "id": "viceunleashed",
+  "name": "ViceUnleashed",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Claus-GS",
+      "url": "https://github.com/Claus-GS"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "rally"
+  ],
+  "description": "Adds manual gears, motorcycle kickstarts and rally stages with pace notes.",
+  "url": "https://github.com/Claus-GS/ViceUnleashed",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Claus-GS/ViceUnleashed",
+    "https://github.com/Claus-GS/ViceUnleashed/releases/tag/v1.6.0"
+  ],
+  "related_mods": []
+}

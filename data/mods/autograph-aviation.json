@@ -1,0 +1,38 @@
+{
+  "id": "autograph-aviation",
+  "name": "Autograph Aviation",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xaviercurry208-create",
+      "url": "https://github.com/xaviercurry208-create"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "aviation"
+  ],
+  "description": "Rent or purchase a private jet for use in free roam.",
+  "url": "https://github.com/xaviercurry208-create/Autograph-Aviation",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/xaviercurry208-create/Autograph-Aviation",
+    "https://github.com/xaviercurry208-create/Autograph-Aviation/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

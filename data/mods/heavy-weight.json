@@ -1,0 +1,40 @@
+{
+  "id": "heavy-weight",
+  "name": "Heavy Weight",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sweetbellly",
+      "url": "https://github.com/sweetbellly"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "customization"
+  ],
+  "description": "Expands the range of body adjustments available through Kerosene.",
+  "url": "https://github.com/sweetbellly/heavy-weight-kerosene",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/sweetbellly/heavy-weight-kerosene",
+    "https://github.com/sweetbellly/heavy-weight-kerosene/releases/tag/1.3.4"
+  ],
+  "related_mods": [
+    "kerosene"
+  ]
+}

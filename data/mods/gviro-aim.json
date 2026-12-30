@@ -1,0 +1,38 @@
+{
+  "id": "gviro-aim",
+  "name": "gVIro Aim",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SixEyedVixen",
+      "url": "https://github.com/SixEyedVixen"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Maps controller motion to gyro aiming and tilt-based steering.",
+  "url": "https://github.com/SixEyedVixen/gVIro-Aim",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SixEyedVixen/gVIro-Aim",
+    "https://github.com/SixEyedVixen/gVIro-Aim/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

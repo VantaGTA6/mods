@@ -1,0 +1,37 @@
+{
+  "id": "zombvies",
+  "name": "ZombVIes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Im2Slothy",
+      "url": "https://github.com/Im2Slothy"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "infected"
+  ],
+  "description": "Turns the current street into a sunset survival encounter with burning cars and infected attackers.",
+  "url": "https://github.com/Im2Slothy/ZombVIes",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Im2Slothy/ZombVIes"
+  ],
+  "related_mods": []
+}

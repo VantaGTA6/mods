@@ -1,0 +1,38 @@
+{
+  "id": "toucan-rain",
+  "name": "Toucan Rain",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MrToucann",
+      "url": "https://github.com/MrToucann"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Reworks rain effects for Leonida on Linux through a native PengVIn plugin.",
+  "url": "https://github.com/MrToucann/toucan-rain",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/MrToucann/toucan-rain",
+    "https://github.com/MrToucann/toucan-rain/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

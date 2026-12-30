@@ -1,0 +1,38 @@
+{
+  "id": "blackscreen-wasted",
+  "name": "Blackscreen Wasted",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FriquetLuca",
+      "url": "https://github.com/FriquetLuca"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "death"
+  ],
+  "description": "Replaces the death presentation with a silent black screen.",
+  "url": "https://github.com/FriquetLuca/Blackscreen-Wasted---PengVIn",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/FriquetLuca/Blackscreen-Wasted---PengVIn",
+    "https://github.com/FriquetLuca/Blackscreen-Wasted---PengVIn/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

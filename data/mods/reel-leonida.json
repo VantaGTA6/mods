@@ -1,0 +1,37 @@
+{
+  "id": "reel-leonida",
+  "name": "Reel Leonida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OSRS-Yought",
+      "url": "https://github.com/OSRS-Yought"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "fishing"
+  ],
+  "description": "Adds fishing forecasts and a market where prices respond to what the player sells.",
+  "url": "https://github.com/OSRS-Yought/Reel-Leonida",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OSRS-Yought/Reel-Leonida"
+  ],
+  "related_mods": []
+}

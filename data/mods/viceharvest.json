@@ -1,0 +1,38 @@
+{
+  "id": "viceharvest",
+  "name": "ViceHarvest",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mpegavi",
+      "url": "https://github.com/mpegavi"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "hunting"
+  ],
+  "description": "Mark hunting grounds, dress game in the field and cook the meat at camp.",
+  "url": "https://github.com/mpegavi/ViceHarvest",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mpegavi/ViceHarvest",
+    "https://github.com/mpegavi/ViceHarvest/releases/tag/v0.1.2"
+  ],
+  "related_mods": []
+}

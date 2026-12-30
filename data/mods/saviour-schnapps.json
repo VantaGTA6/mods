@@ -1,0 +1,38 @@
+{
+  "id": "saviour-schnapps",
+  "name": "Saviour Schnapps",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "6xingyv",
+      "url": "https://github.com/6xingyv"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "saves"
+  ],
+  "description": "Organizes story, manual and automatic saves with visual previews and protected favorites.",
+  "url": "https://github.com/6xingyv/saviour_schnapps",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/6xingyv/saviour_schnapps",
+    "https://github.com/6xingyv/saviour_schnapps/releases/tag/v0.1.2"
+  ],
+  "related_mods": []
+}

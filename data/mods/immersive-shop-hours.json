@@ -1,0 +1,38 @@
+{
+  "id": "immersive-shop-hours",
+  "name": "Immersive Shop Hours",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MasterRoshiHehe",
+      "url": "https://github.com/MasterRoshiHehe"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "shops"
+  ],
+  "description": "Enforces nighttime closing hours by locking shop doors after business hours.",
+  "url": "https://github.com/MasterRoshiHehe/Immersive-Shop-Hours",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/MasterRoshiHehe/Immersive-Shop-Hours",
+    "https://github.com/MasterRoshiHehe/Immersive-Shop-Hours/releases/tag/v0.4.2"
+  ],
+  "related_mods": []
+}

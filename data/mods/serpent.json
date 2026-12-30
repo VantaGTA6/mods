@@ -1,0 +1,38 @@
+{
+  "id": "serpent",
+  "name": "Serpent",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "grosskeks",
+      "url": "https://github.com/grosskeks"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "arcade"
+  ],
+  "description": "Play a classic snake game on the in-game phone.",
+  "url": "https://github.com/grosskeks/Snake",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/grosskeks/Snake",
+    "https://github.com/grosskeks/Snake/releases/tag/1.0.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "firma",
+  "name": "FIRMA",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FIRMA-Mods",
+      "url": "https://github.com/FIRMA-Mods"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "territories"
+  ],
+  "description": "Manage crew members, property stock and rival territory disputes through a single-player management interface.",
+  "url": "https://github.com/FIRMA-Mods/FIRMA-Drug-Dealer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/FIRMA-Mods/FIRMA-Drug-Dealer"
+  ],
+  "related_mods": []
+}

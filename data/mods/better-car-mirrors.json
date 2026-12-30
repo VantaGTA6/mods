@@ -1,0 +1,40 @@
+{
+  "id": "better-car-mirrors",
+  "name": "Better Car Mirrors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fbxx0",
+      "url": "https://github.com/fbxx0"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "mirrors"
+  ],
+  "description": "Adjust the existing vehicle mirrors manually with a controller-friendly interface.",
+  "url": "https://github.com/fbxx0/BetterCarMirrors",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/fbxx0/BetterCarMirrors",
+    "https://github.com/fbxx0/BetterCarMirrors/releases/tag/0.2"
+  ],
+  "related_mods": [
+    "protocol-burnout"
+  ]
+}

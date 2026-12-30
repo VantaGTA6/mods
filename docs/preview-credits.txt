@@ -82,6 +82,24 @@ Skyline Menu - Copyright (c) 2026 IamN4m3l3ss
 Vice Trainer by NotoriusP - Copyright (c) 2026 NotoriusP
 Pulse Dash - Copyright (c) 2026 mirrox1337
 
+CIA Services - Copyright (c) 2026 Donutake and the CIA Services contributors
+Honor Editor - Copyright (c) 2026 noburu (github.com/noburuboer)
+No Man's Sea - Copyright (c) 2026 Victorcin
+Professional Lock - Copyright (c) 2026 Ghosty224
+Relationship Editor - Copyright (c) 2026 noburu (github.com/noburuboer)
+ViceHA - Copyright (c) 2026 ViceHA contributors
+vicerpf - Copyright (c) 2026 Ethan Aldrich
+Moonpool Mod Manager - Copyright (c) 2026 SuperEpicFuntime
+No Rubberbanding - Copyright (c) 2026 Hotline
+GPS Tools - Copyright (c) 2026 Broekmans
+No Flying Altitude Restrictions - Copyright (c) 2026 No Flying Altitude Restrictions contributors
+Outfit Body Manager - Copyright (c) 2026 relevant3131 (Flock)
+CarryAll - Copyright (c) 2026 mrbolton93
+Spooner VI - Copyright (c) 2026 SPOONER-VI contributors
+BluntMenu - Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+ManGrove - Copyright (c) 2026 The Mangrove authors
+Our Radio - Copyright (c) 2026 Salutatorian (Our Radio)
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -136,3 +154,11 @@ Leonida Test Lab - https://github.com/SuperPlasmaPanda/Leonida-Test-Lab
 VITrainer by MERCYisHERE - https://github.com/MERCYisHERE/VITrainer
 Lucia Morph - https://github.com/ssyst3mfr/lucia-morph
 ViceVinyl - https://github.com/ttolerantss/ViceVinyl
+DualSense Audio - https://github.com/adirectx/DualSenseAudio
+Save Garage - https://github.com/NotHGM/save-garage
+Vice Phone - https://github.com/ethanfel/Vice-Phone
+TrueKeys - https://github.com/FiveNine/truekeys
+GD Garage - https://github.com/Aluado1000/gd-garage
+Villain-FPV - https://github.com/Villain-GH/Villain-FPV
+Volume Plus - https://github.com/nemojinn/volume-plus
+iFruit Companion - https://github.com/iggut/gta6-ifruit-companion

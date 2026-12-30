@@ -1,0 +1,38 @@
+{
+  "id": "vicecut",
+  "name": "ViceCut",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "TeyDew",
+      "url": "https://github.com/TeyDew"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "editing"
+  ],
+  "description": "Edit film sequences from inside the game with a ViceHook-based editor.",
+  "url": "https://github.com/TeyDew/ViceCut",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/TeyDew/ViceCut",
+    "https://github.com/TeyDew/ViceCut/releases/tag/v0.5.3-beta"
+  ],
+  "related_mods": []
+}

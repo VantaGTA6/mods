@@ -1,0 +1,37 @@
+{
+  "id": "deadsh-digital-speedometer",
+  "name": "DEADSH Digital Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "deadshoot77",
+      "url": "https://github.com/deadshoot77"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dashboard"
+  ],
+  "description": "Displays vehicle speed through a digital dashboard for offline story mode.",
+  "url": "https://github.com/deadshoot77/DEADSH-Speedometer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/deadshoot77/DEADSH-Speedometer"
+  ],
+  "related_mods": []
+}

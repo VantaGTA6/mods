@@ -1,0 +1,38 @@
+{
+  "id": "nocat-menu",
+  "name": "nocat.menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VisaHolder",
+      "url": "https://github.com/VisaHolder"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Provides an open-source story mode menu for ViceHook on build 1.0.2.1.",
+  "url": "https://github.com/VisaHolder/nocat.menu",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/VisaHolder/nocat.menu",
+    "https://github.com/VisaHolder/nocat.menu/releases/tag/v0.5"
+  ],
+  "related_mods": []
+}

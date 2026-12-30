@@ -1,0 +1,37 @@
+{
+  "id": "mobile-mechanic",
+  "name": "Mobile Mechanic",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OfficerDoofyGTA",
+      "url": "https://github.com/OfficerDoofyGTA"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "services"
+  ],
+  "description": "Call a mechanic who drives to your vehicle to repair or wash it.",
+  "url": "https://github.com/OfficerDoofyGTA/Mobile-Mechanic",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OfficerDoofyGTA/Mobile-Mechanic"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "hair-studio",
+  "name": "Hair Studio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Heliumrich",
+      "url": "https://github.com/Heliumrich"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hairstyles"
+  ],
+  "description": "Adjust Lucia's hairstyles with sliders in an in-game editor.",
+  "url": "https://github.com/Heliumrich/hair-studio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Heliumrich/hair-studio"
+  ],
+  "related_mods": []
+}

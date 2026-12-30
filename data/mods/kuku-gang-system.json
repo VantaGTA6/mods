@@ -1,0 +1,37 @@
+{
+  "id": "kuku-gang-system",
+  "name": "Kuku Gang System",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kuchukmobeet",
+      "url": "https://github.com/kuchukmobeet"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "factions"
+  ],
+  "description": "An experimental faction simulator with paired activities and persistent decisions in its Harbor example.",
+  "url": "https://github.com/kuchukmobeet/Kuku-Gang-System",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/kuchukmobeet/Kuku-Gang-System"
+  ],
+  "related_mods": []
+}

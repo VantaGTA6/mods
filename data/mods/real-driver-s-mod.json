@@ -1,0 +1,38 @@
+{
+  "id": "real-driver-s-mod",
+  "name": "Real Driver's Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "driftlover123",
+      "url": "https://github.com/driftlover123"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "handling"
+  ],
+  "description": "Adjusts tire and steering behavior while retaining the original vehicle handling profiles.",
+  "url": "https://github.com/driftlover123/real-drivers-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/driftlover123/real-drivers-mod",
+    "https://github.com/driftlover123/real-drivers-mod/releases/tag/v0.30.1"
+  ],
+  "related_mods": []
+}

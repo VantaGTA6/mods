@@ -1,0 +1,38 @@
+{
+  "id": "double-trouble",
+  "name": "Double Trouble",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "1Matzh",
+      "url": "https://github.com/1Matzh"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "sidearms"
+  ],
+  "description": "Equip a pair of supported sidearms for dual wielding in story mode.",
+  "url": "https://github.com/1Matzh/double-trouble",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/1Matzh/double-trouble",
+    "https://github.com/1Matzh/double-trouble/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

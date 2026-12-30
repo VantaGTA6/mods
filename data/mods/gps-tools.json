@@ -1,0 +1,38 @@
+{
+  "id": "gps-tools",
+  "name": "GPS Tools",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Broekmans",
+      "url": "https://github.com/Broekmans"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "routes"
+  ],
+  "description": "Plan multi-stop drives and hand the route to an automatic driver.",
+  "url": "https://github.com/Broekmans/GPS-Tools",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Broekmans/GPS-Tools",
+    "https://github.com/Broekmans/GPS-Tools/releases/tag/v1.7.1"
+  ],
+  "related_mods": []
+}

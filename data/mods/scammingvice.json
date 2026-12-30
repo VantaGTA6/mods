@@ -1,0 +1,38 @@
+{
+  "id": "scammingvice",
+  "name": "ScammingVice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "imjaelato",
+      "url": "https://github.com/imjaelato"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Run a fictional financial crime operation in story mode, balancing equipment costs and police attention.",
+  "url": "https://github.com/imjaelato/ScammingVice",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/imjaelato/ScammingVice",
+    "https://github.com/imjaelato/ScammingVice/releases/tag/v2.3.20"
+  ],
+  "related_mods": []
+}

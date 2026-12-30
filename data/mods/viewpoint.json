@@ -1,0 +1,38 @@
+{
+  "id": "viewpoint",
+  "name": "VIewpoint",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zWorksVI",
+      "url": "https://github.com/zWorksVI"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "perspective"
+  ],
+  "description": "Adds an offline first-person camera through ViceHook.",
+  "url": "https://github.com/zWorksVI/VIewpoint",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/zWorksVI/VIewpoint",
+    "https://github.com/zWorksVI/VIewpoint/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

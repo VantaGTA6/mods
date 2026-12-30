@@ -1,0 +1,40 @@
+{
+  "id": "vice-vehicle-armor",
+  "name": "Vice Vehicle Armor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tsikunov-artemy",
+      "url": "https://github.com/tsikunov-artemy"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "upgrades"
+  ],
+  "description": "Buy reinforced windows and bulletproof tires at a workshop, with upgrades tracked per vehicle.",
+  "url": "https://github.com/tsikunov-artemy/vice-vehicle-armor",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/tsikunov-artemy/vice-vehicle-armor",
+    "https://github.com/tsikunov-artemy/vice-vehicle-armor/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "reinforced-vehicle-parts"
+  ]
+}

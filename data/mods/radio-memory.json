@@ -1,0 +1,39 @@
+{
+  "id": "radio-memory",
+  "name": "Radio Memory",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SilentProvider244",
+      "url": "https://github.com/SilentProvider244"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "preferences"
+  ],
+  "description": "Carries the radio's on or off state between vehicles without changing the selected station.",
+  "url": "https://github.com/SilentProvider244/radio-memory",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SilentProvider244/radio-memory",
+    "https://github.com/SilentProvider244/radio-memory/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

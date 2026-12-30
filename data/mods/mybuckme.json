@@ -1,0 +1,37 @@
+{
+  "id": "mybuckme",
+  "name": "MyBuckMe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "skis897g-spec",
+      "url": "https://github.com/skis897g-spec"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Raises the BuckMe balance limit and includes an experimental pocket cash adjustment.",
+  "url": "https://github.com/skis897g-spec/MyBuckMe",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/skis897g-spec/MyBuckMe"
+  ],
+  "related_mods": []
+}

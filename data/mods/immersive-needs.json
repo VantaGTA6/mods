@@ -1,0 +1,38 @@
+{
+  "id": "immersive-needs",
+  "name": "Immersive Needs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MasterRoshiHehe",
+      "url": "https://github.com/MasterRoshiHehe"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "survival"
+  ],
+  "description": "Adds hunger and thirst to story mode with visible signs of neglect.",
+  "url": "https://github.com/MasterRoshiHehe/Immersive-Needs",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/MasterRoshiHehe/Immersive-Needs",
+    "https://github.com/MasterRoshiHehe/Immersive-Needs/releases/tag/v0.1.9"
+  ],
+  "related_mods": []
+}

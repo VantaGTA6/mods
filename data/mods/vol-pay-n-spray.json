@@ -1,0 +1,38 @@
+{
+  "id": "vol-pay-n-spray",
+  "name": "Vol Pay'n'Spray",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xDaniau",
+      "url": "https://github.com/xDaniau"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "access"
+  ],
+  "description": "Extends vehicle entry and key cloning animations to restricted cars at garages and rental locations.",
+  "url": "https://github.com/xDaniau/Vol-Pay-n-Spray",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/xDaniau/Vol-Pay-n-Spray",
+    "https://github.com/xDaniau/Vol-Pay-n-Spray/releases/tag/v27"
+  ],
+  "related_mods": []
+}

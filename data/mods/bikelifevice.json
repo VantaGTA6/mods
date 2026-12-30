@@ -1,0 +1,37 @@
+{
+  "id": "bikelifevice",
+  "name": "BikeLifeVice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DatSavageCactus",
+      "url": "https://github.com/DatSavageCactus"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "stunts"
+  ],
+  "description": "Balance low-speed wheelies manually and perform hands-off motorcycle tricks.",
+  "url": "https://github.com/DatSavageCactus/BikeLifeVice",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/DatSavageCactus/BikeLifeVice"
+  ],
+  "related_mods": []
+}

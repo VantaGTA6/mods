@@ -1,0 +1,40 @@
+{
+  "id": "off-grid",
+  "name": "Off Grid",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "eyedeuh",
+      "url": "https://github.com/eyedeuh"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "camping"
+  ],
+  "description": "Buy camping equipment, transport it in a vehicle and set up camp through contextual prompts.",
+  "url": "https://github.com/eyedeuh/OFF-GRID",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/eyedeuh/OFF-GRID",
+    "https://github.com/eyedeuh/OFF-GRID/releases/tag/0.32.5-beta"
+  ],
+  "related_mods": [
+    "immersive-camping"
+  ]
+}

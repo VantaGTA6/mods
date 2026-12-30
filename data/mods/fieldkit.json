@@ -1,0 +1,37 @@
+{
+  "id": "fieldkit",
+  "name": "FieldKit",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Choppywee",
+      "url": "https://github.com/Choppywee"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "progression"
+  ],
+  "description": "Combines persistent character progression, settlement management and survival systems. The author lists live validation as pending.",
+  "url": "https://github.com/Choppywee/Field-Kit-RPG-",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Choppywee/Field-Kit-RPG-"
+  ],
+  "related_mods": []
+}

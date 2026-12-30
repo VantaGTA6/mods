@@ -1,0 +1,37 @@
+{
+  "id": "covenant-radio",
+  "name": "Covenant Radio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "mladikipe",
+      "url": "https://github.com/mladikipe"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "stations"
+  ],
+  "description": "Manage a custom station and desktop listening controls alongside the Glass radio interface.",
+  "url": "https://github.com/mladikipe/Covenant-GTA6Radio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mladikipe/Covenant-GTA6Radio"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "custom-horn",
+  "name": "Custom Horn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "audio"
+  ],
+  "description": "A Kerosene add-on for customizing vehicle horn sounds.",
+  "url": "https://github.com/FunniMonki/CustomHorn",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/FunniMonki/CustomHorn",
+    "https://github.com/FunniMonki/CustomHorn/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "kerosene"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "leonida-mod-loader-for-macos",
+  "name": "Leonida Mod Loader for macOS",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "maxzlikescode",
+      "url": "https://github.com/maxzlikescode"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "A macOS desktop utility for configuring and managing Windows mods.",
+  "url": "https://github.com/maxzlikescode/Leonida-Mods-Manager-macOS",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/maxzlikescode/Leonida-Mods-Manager-macOS",
+    "https://github.com/maxzlikescode/Leonida-Mods-Manager-macOS/releases/tag/v3.0.1"
+  ],
+  "related_mods": [
+    "leonida-mod-manager"
+  ]
+}

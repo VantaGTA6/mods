@@ -1,0 +1,37 @@
+{
+  "id": "analog-driving",
+  "name": "Analog Driving",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JonAzzk",
+      "url": "https://github.com/JonAzzk"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "keyboard"
+  ],
+  "description": "Smooths keyboard steering and adds a speed limiter and driving display.",
+  "url": "https://github.com/JonAzzk/gta6-analog-driving",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/JonAzzk/gta6-analog-driving"
+  ],
+  "related_mods": []
+}

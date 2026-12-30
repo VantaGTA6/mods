@@ -3484,5 +3484,413 @@
     "version": "1.0.0",
     "date": "2026-12-11",
     "evidence": "https://github.com/a980430675-ai/GTA6-SodaRadio/releases/tag/1.0.0"
+  },
+  {
+    "id": "no-rubberbanding",
+    "version": "1.0.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/H0TL1N3-hub/no-rubberbanding/releases/tag/v1.0.2"
+  },
+  {
+    "id": "better-officer",
+    "version": "0.0.4-beta",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/hugoalves6/BetterOfficer/releases/tag/v0.0.4-beta"
+  },
+  {
+    "id": "villain-fpv",
+    "version": "1.5.3-beta.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Villain-GH/Villain-FPV/releases/tag/v1.5.3-beta.1"
+  },
+  {
+    "id": "viceharvest",
+    "version": "0.1.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mpegavi/ViceHarvest/releases/tag/v0.1.2"
+  },
+  {
+    "id": "driftify",
+    "version": "0.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Sloppenheimerr/Driftify/releases/tag/v0.2"
+  },
+  {
+    "id": "sticky-situation",
+    "version": "0.6.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/BlackPaw21/Sticky-Situation/releases/tag/v0.6.0"
+  },
+  {
+    "id": "scammingvice",
+    "version": "2.3.20",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/imjaelato/ScammingVice/releases/tag/v2.3.20"
+  },
+  {
+    "id": "leonida-space-flight",
+    "version": "0.9.60",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/OGShotz/leonida-space-flight/releases/tag/v0.9.60"
+  },
+  {
+    "id": "obsidian",
+    "version": "1.1.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/PiToOTer/Obsidian/releases/tag/v1.1.0"
+  },
+  {
+    "id": "tower-vi",
+    "version": "1.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/romsito000/Tower-VI/releases/tag/v1.2"
+  },
+  {
+    "id": "robot-vi",
+    "version": "1.4",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/romsito000/Robot-VI/releases/tag/v1.4"
+  },
+  {
+    "id": "club-vyb-free-roam",
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/olafix52/club-vyb-free-roam/releases/tag/v1.0.0"
+  },
+  {
+    "id": "saviour-schnapps",
+    "version": "0.1.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/6xingyv/saviour_schnapps/releases/tag/v0.1.2"
+  },
+  {
+    "id": "leonida-mod-loader-for-macos",
+    "version": "3.0.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/maxzlikescode/Leonida-Mods-Manager-macOS/releases/tag/v3.0.1"
+  },
+  {
+    "id": "heavy-weight",
+    "version": "1.3.4",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/tag/1.3.4"
+  },
+  {
+    "id": "gps-tools",
+    "version": "1.7.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Broekmans/GPS-Tools/releases/tag/v1.7.1"
+  },
+  {
+    "id": "gta-richp",
+    "version": "0.5.6",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/MrNoway12/GTA-RichP/releases/tag/v0.5.6"
+  },
+  {
+    "id": "infinite-cigarette",
+    "version": "1.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/discoink-git/gtavi-infinite-cigarette/releases/tag/v1.0"
+  },
+  {
+    "id": "vicemenu-for-vicestation",
+    "version": "0.1.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Nicknrss/VIceMenu/releases/tag/v0.1.0"
+  },
+  {
+    "id": "no-flying-altitude-restrictions",
+    "version": "1.0.6",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/inerthel-agi/no-flying-altitude-restrictions/releases/tag/v1.0.6"
+  },
+  {
+    "id": "vice-mobile",
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/ziggra4-ops/gta6-vise-vice-mobile/releases/tag/v1.0.0"
+  },
+  {
+    "id": "outfit-body-manager",
+    "version": "1.4.3",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/relevant3131/outfit-body-manager/releases/tag/v1.4.3"
+  },
+  {
+    "id": "stgz-vise-rich-presence",
+    "version": "0.4.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/DevMart07/STGZ-VISE-Rich-Presence/releases/tag/v0.4.1"
+  },
+  {
+    "id": "immersive-needs",
+    "version": "0.1.9",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/MasterRoshiHehe/Immersive-Needs/releases/tag/v0.1.9"
+  },
+  {
+    "id": "protocol-burnout",
+    "version": "0.8.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/fbxx0/Protocol-Burnout/releases/tag/0.8.2"
+  },
+  {
+    "id": "vol-pay-n-spray",
+    "version": "27",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/xDaniau/Vol-Pay-n-Spray/releases/tag/v27"
+  },
+  {
+    "id": "spawn-inside",
+    "version": "0.1.4",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/ywsav/SpawnInside/releases/tag/v0.1.4"
+  },
+  {
+    "id": "vicord",
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/RazanKai/vicord/releases/tag/v0.3.0"
+  },
+  {
+    "id": "double-trouble",
+    "version": "0.1.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/1Matzh/double-trouble/releases/tag/v0.1.0"
+  },
+  {
+    "id": "paws-found",
+    "version": "0.10.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/CapraCoding/PawsAndFound/releases/tag/v0.10.2"
+  },
+  {
+    "id": "burst-weapons",
+    "version": "1.1.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto/releases/tag/1.1.1"
+  },
+  {
+    "id": "carryall",
+    "version": "0.5.3",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mrbolton93/CarryAll/releases/tag/v0.5.3"
+  },
+  {
+    "id": "off-grid",
+    "version": "0.32.5-beta",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/eyedeuh/OFF-GRID/releases/tag/0.32.5-beta"
+  },
+  {
+    "id": "toucan-rain",
+    "version": "1.0.3",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/MrToucann/toucan-rain/releases/tag/v1.0.3"
+  },
+  {
+    "id": "shades-up",
+    "version": "0.1.0-beta.5",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/bunniejin-joker/shades-up/releases/tag/v0.1.0-beta.5"
+  },
+  {
+    "id": "blackscreen-wasted",
+    "version": "0.1.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/FriquetLuca/Blackscreen-Wasted---PengVIn/releases/tag/v0.1.0"
+  },
+  {
+    "id": "viceunleashed",
+    "version": "1.6.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Claus-GS/ViceUnleashed/releases/tag/v1.6.0"
+  },
+  {
+    "id": "better-crims",
+    "version": "1.12.60",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/OHHIM/Better-Crims/releases/tag/v1.12.60"
+  },
+  {
+    "id": "vanity",
+    "version": "0.6.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/properrrr/VanIty/releases/tag/v0.6.1"
+  },
+  {
+    "id": "nocat-menu",
+    "version": "0.5",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/VisaHolder/nocat.menu/releases/tag/v0.5"
+  },
+  {
+    "id": "calm-streets",
+    "version": "0.2.4",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mayxum/calm-street/releases/tag/v0.2.4"
+  },
+  {
+    "id": "passive-dogs",
+    "version": "0.1.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/whracing/passive-dogs/releases/tag/v0.1.2"
+  },
+  {
+    "id": "vicecut",
+    "version": "0.5.3-beta",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/TeyDew/ViceCut/releases/tag/v0.5.3-beta"
+  },
+  {
+    "id": "gviro-aim",
+    "version": "0.5.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/SixEyedVixen/gVIro-Aim/releases/tag/v0.5.0"
+  },
+  {
+    "id": "nyxara",
+    "version": "1.0.2",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Aciseus/Nyxara/releases/tag/v1.0.2"
+  },
+  {
+    "id": "lock-on-range",
+    "version": "1.3.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/big-dutchy/lockon-range/releases/tag/1.3.1"
+  },
+  {
+    "id": "viewpoint",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/zWorksVI/VIewpoint/releases/tag/v1.0.0"
+  },
+  {
+    "id": "speed-lock",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Joune61/Speed-Lock/releases/tag/v1.0.0"
+  },
+  {
+    "id": "nitro-button",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Joune61/Nitro-Button/releases/tag/v1.0.0"
+  },
+  {
+    "id": "pops-bangs",
+    "version": "1.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/nxnvvme/pops-and-bangs/releases/tag/v1.0"
+  },
+  {
+    "id": "vice-vehicle-armor",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/tsikunov-artemy/vice-vehicle-armor/releases/tag/v1.0.0"
+  },
+  {
+    "id": "bluntmenu",
+    "version": "2.6.9",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/B1untman420/BluntMenu/releases/tag/v2.6.9"
+  },
+  {
+    "id": "chamber-check-on-demand",
+    "version": "1.0.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/kGierek/chamber-check-on-demand/releases/tag/1.0.2"
+  },
+  {
+    "id": "immersive-shop-hours",
+    "version": "0.4.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/MasterRoshiHehe/Immersive-Shop-Hours/releases/tag/v0.4.2"
+  },
+  {
+    "id": "real-driver-s-mod",
+    "version": "0.30.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/driftlover123/real-drivers-mod/releases/tag/v0.30.1"
+  },
+  {
+    "id": "triggerfeel",
+    "version": "0.8",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Asher1202/TriggerFeel/releases/tag/v0.8"
+  },
+  {
+    "id": "vicecitygopros",
+    "version": "1.0.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/DatSavageCactus/ViceCityGoPros/releases/tag/v1.0.2"
+  },
+  {
+    "id": "vicecityshop",
+    "version": "1.0.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/DatSavageCactus/ViceCityShop/releases/tag/v1.0.2"
+  },
+  {
+    "id": "vicecityhelmets",
+    "version": "1.0.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/DatSavageCactus/ViceCityHelmets/releases/tag/v1.0.1"
+  },
+  {
+    "id": "serpent",
+    "version": "1.0.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/grosskeks/Snake/releases/tag/1.0.1"
+  },
+  {
+    "id": "better-car-mirrors",
+    "version": "0.2",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/fbxx0/BetterCarMirrors/releases/tag/0.2"
+  },
+  {
+    "id": "real-tides",
+    "version": "0.2.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/MrToucann/Real-Tides/releases/tag/v0.2.0"
+  },
+  {
+    "id": "no-witnesses",
+    "version": "0.3.5",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/SilentProvider244/no-witnesses/releases/tag/v0.3.5"
+  },
+  {
+    "id": "rydeme-driver",
+    "version": "1.2.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/kekelxd/rydeme-driver/releases/tag/v1.2.0"
+  },
+  {
+    "id": "volume-plus",
+    "version": "1.0.2",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/nemojinn/volume-plus/releases/tag/v1.0.2"
+  },
+  {
+    "id": "autograph-aviation",
+    "version": "1.1",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/xaviercurry208-create/Autograph-Aviation/releases/tag/v1.1"
+  },
+  {
+    "id": "radio-memory",
+    "version": "0.1.1",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/SilentProvider244/radio-memory/releases/tag/v0.1.1"
+  },
+  {
+    "id": "custom-horn",
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/FunniMonki/CustomHorn/releases/tag/v1.0.0"
   }
 ]

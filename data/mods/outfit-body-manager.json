@@ -1,0 +1,38 @@
+{
+  "id": "outfit-body-manager",
+  "name": "Outfit Body Manager",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "relevant3131",
+      "url": "https://github.com/relevant3131"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Customize Jason and Lucia in game and exchange appearance codes with a Windows companion app.",
+  "url": "https://github.com/relevant3131/outfit-body-manager",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/relevant3131/outfit-body-manager",
+    "https://github.com/relevant3131/outfit-body-manager/releases/tag/v1.4.3"
+  ],
+  "related_mods": []
+}

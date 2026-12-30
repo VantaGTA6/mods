@@ -1,0 +1,37 @@
+{
+  "id": "leonida-under-fire",
+  "name": "Leonida Under Fire",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "devilflippy",
+      "url": "https://github.com/devilflippy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Reworks combat for a more demanding first-person experience.",
+  "url": "https://github.com/devilflippy/Leonida-Under-Fire",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/devilflippy/Leonida-Under-Fire"
+  ],
+  "related_mods": []
+}

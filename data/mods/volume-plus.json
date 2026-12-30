@@ -1,0 +1,38 @@
+{
+  "id": "volume-plus",
+  "name": "Volume Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nemojinn",
+      "url": "https://github.com/nemojinn"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "audio"
+  ],
+  "description": "Set separate volume levels for podcasts, talk shows and music through the radio wheel.",
+  "url": "https://github.com/nemojinn/volume-plus",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/nemojinn/volume-plus",
+    "https://github.com/nemojinn/volume-plus/releases/tag/v1.0.2"
+  ],
+  "related_mods": []
+}

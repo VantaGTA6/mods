@@ -1,0 +1,39 @@
+{
+  "id": "trunk-plus",
+  "name": "Trunk Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OfficerDoofyGTA",
+      "url": "https://github.com/OfficerDoofyGTA"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Stock a vehicle trunk with ammunition packs and spare body armor.",
+  "url": "https://github.com/OfficerDoofyGTA/Trunk-Plus",
+  "license": "Custom terms",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/OfficerDoofyGTA/Trunk-Plus"
+  ],
+  "related_mods": [
+    "trunk-anywhere"
+  ]
+}

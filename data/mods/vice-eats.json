@@ -1,0 +1,37 @@
+{
+  "id": "vice-eats",
+  "name": "Vice Eats",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "r34mod",
+      "url": "https://github.com/r34mod"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "delivery"
+  ],
+  "description": "Work as a courier delivering food and drinks across Leonida.",
+  "url": "https://github.com/r34mod/Food-Delivery",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/r34mod/Food-Delivery"
+  ],
+  "related_mods": []
+}

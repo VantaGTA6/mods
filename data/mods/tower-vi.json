@@ -1,0 +1,39 @@
+{
+  "id": "tower-vi",
+  "name": "Tower VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "romsito000",
+      "url": "https://github.com/romsito000"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "tower"
+  ],
+  "description": "Places a walkable 172-meter tower in the city with localized on-screen prompts.",
+  "url": "https://github.com/romsito000/Tower-VI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/romsito000/Tower-VI",
+    "https://github.com/romsito000/Tower-VI/releases/tag/v1.2"
+  ],
+  "related_mods": []
+}

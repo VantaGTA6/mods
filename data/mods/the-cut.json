@@ -1,0 +1,37 @@
+{
+  "id": "the-cut",
+  "name": "The Cut",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RudiVuuren",
+      "url": "https://github.com/RudiVuuren"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "crime"
+  ],
+  "description": "Adds recurring payments to a corrupt officer who demands a share of robbery proceeds.",
+  "url": "https://github.com/RudiVuuren/The-Cut",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/RudiVuuren/The-Cut"
+  ],
+  "related_mods": []
+}

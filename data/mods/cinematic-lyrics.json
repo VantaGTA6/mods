@@ -1,0 +1,37 @@
+{
+  "id": "cinematic-lyrics",
+  "name": "Cinematic Lyrics",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SuperYang12",
+      "url": "https://github.com/SuperYang12"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "captions"
+  ],
+  "description": "Turns synchronized captions into animated typography for story mode.",
+  "url": "https://github.com/SuperYang12/cinematic-lyrics-release",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SuperYang12/cinematic-lyrics-release"
+  ],
+  "related_mods": []
+}

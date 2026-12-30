@@ -1,0 +1,38 @@
+{
+  "id": "vanity",
+  "name": "VanIty",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "properrrr",
+      "url": "https://github.com/properrrr"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "plates"
+  ],
+  "description": "Edit license plate text and choose a state from an in-game editor.",
+  "url": "https://github.com/properrrr/VanIty",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/properrrr/VanIty",
+    "https://github.com/properrrr/VanIty/releases/tag/v0.6.1"
+  ],
+  "related_mods": []
+}

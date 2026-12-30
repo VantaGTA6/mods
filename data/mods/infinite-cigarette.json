@@ -1,0 +1,38 @@
+{
+  "id": "infinite-cigarette",
+  "name": "Infinite Cigarette",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "discoink-git",
+      "url": "https://github.com/discoink-git"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "smoking"
+  ],
+  "description": "Extends the smoking animation and adds a hands-free option for carrying a cigarette.",
+  "url": "https://github.com/discoink-git/gtavi-infinite-cigarette",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/discoink-git/gtavi-infinite-cigarette",
+    "https://github.com/discoink-git/gtavi-infinite-cigarette/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

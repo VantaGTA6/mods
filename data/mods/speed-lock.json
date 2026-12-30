@@ -1,0 +1,38 @@
+{
+  "id": "speed-lock",
+  "name": "Speed Lock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joune61",
+      "url": "https://github.com/Joune61"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "cruise"
+  ],
+  "description": "Capture the current driving speed with a dedicated shortcut.",
+  "url": "https://github.com/Joune61/Speed-Lock",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Joune61/Speed-Lock",
+    "https://github.com/Joune61/Speed-Lock/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "gta-vi-rts",
+  "name": "GTA VI RTS",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "diskondire",
+      "url": "https://github.com/diskondire"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "strategy"
+  ],
+  "description": "An experimental battlefield editor for deploying infantry and issuing squad orders from above.",
+  "url": "https://github.com/diskondire/GTA-VI-RTS",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/diskondire/GTA-VI-RTS"
+  ],
+  "related_mods": []
+}

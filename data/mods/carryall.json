@@ -1,0 +1,38 @@
+{
+  "id": "carryall",
+  "name": "CarryAll",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mrbolton93",
+      "url": "https://github.com/mrbolton93"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Stash a long gun in a duffel bag and retrieve it with its ammunition and attachments.",
+  "url": "https://github.com/mrbolton93/CarryAll",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/mrbolton93/CarryAll",
+    "https://github.com/mrbolton93/CarryAll/releases/tag/v0.5.3"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vicemenu-for-vicestation",
+  "name": "VIceMenu for VIceStation",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Nicknrss",
+      "url": "https://github.com/Nicknrss"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "An experimental shared menu for VIceStation with a simulated ViceHook test environment.",
+  "url": "https://github.com/Nicknrss/VIceMenu",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Nicknrss/VIceMenu",
+    "https://github.com/Nicknrss/VIceMenu/releases/tag/v0.1.0"
+  ],
+  "related_mods": [
+    "vice-menu"
+  ]
+}

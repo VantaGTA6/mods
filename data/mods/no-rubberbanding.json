@@ -1,0 +1,40 @@
+{
+  "id": "no-rubberbanding",
+  "name": "No Rubberbanding",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "H0TL1N3-hub",
+      "url": "https://github.com/H0TL1N3-hub"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Removes the extra catch-up power given to trailing opponents during races.",
+  "url": "https://github.com/H0TL1N3-hub/no-rubberbanding",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/H0TL1N3-hub/no-rubberbanding",
+    "https://github.com/H0TL1N3-hub/no-rubberbanding/releases/tag/v1.0.2"
+  ],
+  "related_mods": [
+    "honest-races"
+  ]
+}

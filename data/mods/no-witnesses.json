@@ -1,0 +1,38 @@
+{
+  "id": "no-witnesses",
+  "name": "No Witnesses",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SilentProvider244",
+      "url": "https://github.com/SilentProvider244"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "witnesses"
+  ],
+  "description": "Changes wanted-level handling for quiet takedowns that nobody witnesses.",
+  "url": "https://github.com/SilentProvider244/no-witnesses",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/SilentProvider244/no-witnesses",
+    "https://github.com/SilentProvider244/no-witnesses/releases/tag/v0.3.5"
+  ],
+  "related_mods": []
+}

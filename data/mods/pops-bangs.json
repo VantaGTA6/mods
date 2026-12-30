@@ -1,0 +1,38 @@
+{
+  "id": "pops-bangs",
+  "name": "Pops & Bangs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nxnvvme",
+      "url": "https://github.com/nxnvvme"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "exhaust"
+  ],
+  "description": "Adds exhaust pops and visible flames to vehicles.",
+  "url": "https://github.com/nxnvvme/pops-and-bangs",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/nxnvvme/pops-and-bangs",
+    "https://github.com/nxnvvme/pops-and-bangs/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

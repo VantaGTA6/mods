@@ -1,0 +1,38 @@
+{
+  "id": "triggerfeel",
+  "name": "TriggerFeel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Asher1202",
+      "url": "https://github.com/Asher1202"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "haptics"
+  ],
+  "description": "Varies controller rumble by vehicle class to convey different engine characteristics.",
+  "url": "https://github.com/Asher1202/TriggerFeel",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-30",
+  "sources": [
+    "https://github.com/Asher1202/TriggerFeel",
+    "https://github.com/Asher1202/TriggerFeel/releases/tag/v0.8"
+  ],
+  "related_mods": []
+}
