@@ -84,8 +84,41 @@ async function test(){
       await click('#back')
       await close()
       await page.evaluate(()=>window.scrollTo(0,0))
+      const pick=async id=>{
+        await page.waitForFunction(id=>{
+          const img=document.querySelector('.pickBackdrop:not([hidden]) img.ready')
+          return img?.naturalWidth>0 && img.parentNode.dataset.id===id &&
+            img.src===(previews[id]||vantaCover(id)) &&
+            document.querySelector('.spotlight button:not(.arrow)').firstChild.textContent===catalog.find(m=>m.id===id).name
+        },{},id)
+      }
+      await pick('vanta-explorer')
+      await click('.spotlight .arrow:last-child')
+      await pick('vanta-world-editor')
+      await fits()
+      // Cycle rapidly without waiting for intermediate images, including a full wrap.
+      const cycleTo=id=>page.evaluate(id=>{
+        const next=document.querySelector('.spotlight .arrow:last-child')
+        const art=document.querySelector('.pickBackdrop')
+        const start=art.dataset.id
+        for(let i=0;i<catalog.length;i++){
+          next.click()
+          if(art.dataset.id===id)return
+          if(art.dataset.id===start)break
+        }
+        throw Error('Missing pick: '+id)
+      },id)
+      await cycleTo('dead-city')
+      await pick('dead-city')
+      if(!await page.evaluate(()=>previews['dead-city']))await page.waitForSelector('.spotlight .artLabel')
+      await fits()
+      await cycleTo('vanta-explorer')
+      await pick('vanta-explorer')
+      await page.$eval('.pickBackdrop img',img=>img.dispatchEvent(new Event('error')))
+      assert.equal(await page.$('.pickBackdrop img'),null)
+      await click('.spotlight .arrow:last-child')
+      await pick('vanta-world-editor')
       if(width===1440){
-        await click('.spotlight .arrow:last-child')
         await click('.spotlight button:not(.arrow)')
         await page.waitForSelector('.sheet .primary')
         await click('.dismiss')

@@ -435,7 +435,21 @@ html{scroll-padding-top:96px}
 .peek,.pick,.arrow,.dismiss{border:1px solid #ffffff2b;background:#121121bf;border-radius:10px;color:#fff;flex:none}
 .peek{position:absolute;top:12px;right:51px;width:33px;height:33px}
 .compact .peek{display:none}
-#hero{position:relative}
+#hero{position:relative;isolation:isolate;background-color:#19132c}
+.pickBackdrop{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;border-radius:inherit;background:#19132c;opacity:0}
+.pickBackdrop img{display:block;width:65%;height:100%;margin-left:auto;object-fit:cover}
+.pickBackdrop:has(.ready){opacity:1;transition:opacity .28s ease}
+.pickBackdrop:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#19132c 35%,#211639ed 42%,#28194933 68%,#170e2822),linear-gradient(0deg,#160e2ea6,transparent 52%)}
+.spotlight .artLabel{display:block;font-size:10px;color:#fcb1ce;letter-spacing:.06em;font-weight:500}
+@media(max-width:1160px){
+  .pickBackdrop img{width:85%}
+  .pickBackdrop:after{background:linear-gradient(90deg,#19132c 15%,#211639c9 52%,#180e3033),linear-gradient(0deg,#160e2ea6,transparent)}
+}
+@media(max-width:650px){
+  .pickBackdrop img{width:100%}
+  .pickBackdrop:after{background:linear-gradient(115deg,#19132cf5,#24183899 67%,#180d2d66)}
+}
+@media(prefers-reduced-motion:reduce){.pickBackdrop:has(.ready){transition:none}}
 .spotlight,.serverTools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .spotlight{background:#0d0b20db;border:1px solid #ffffff30;backdrop-filter:blur(14px);position:absolute;right:3%;bottom:30px;border-radius:15px;padding:11px 15px;max-width:34%}
 .spotlight small{color:#fcb1ce;letter-spacing:.12em;font-size:10px;font-weight:750}

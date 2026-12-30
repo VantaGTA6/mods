@@ -133,7 +133,7 @@ const byId = new Map(all.map(m=>[m.id,m]))
 const fields = {kind:'Project type',mode:'Play mode',framework:'Framework / loader',stage:'Stage',source:'Source code',
   compatible_builds:'Target build',language:'Language',license:'License',verification:'Evidence'}
 for(const k in fields)fields[k]=translate(fields[k])
-const featured = ['immersive-camping','dragon-mode','twelve-o-clock','4-players-co-op','surfnida','coil-fsd','flying-cars-gtavi','outfit-bag','hl2-mashup','dead-city','homestead','lpdfr','tenet-vi','custom-radio','vise-skate','supergta','vise']
+const featured = ['vanta-explorer','vanta-world-editor','immersive-camping','dragon-mode','twelve-o-clock','4-players-co-op','surfnida','coil-fsd','flying-cars-gtavi','outfit-bag','hl2-mashup','dead-city','homestead','lpdfr','tenet-vi','custom-radio','vise-skate','supergta','vise']
 const icons = {
   'Zombies & Survival':['#68dbac','M12 2v20M2 12h20 M9 9h6v6H9z M6 6a8.5 8.5 0 1 0 12 0A8.5 8.5 0 0 0 6 6'],
   'Roleplay & Life':['#c29afc','M3 10l9-7 9 7v10H3z M10 20v-7h4v7'],
@@ -496,12 +496,38 @@ document.addEventListener('keydown',e=>{
 })
 const spotlight=el('div','spotlight')
 const picks=featured.map(id=>byId.get(id)).filter(Boolean)
+const backdrop=el('div','pickBackdrop')
+backdrop.setAttribute('aria-hidden','true')
+$('hero').prepend(backdrop)
 let slide=0
+function showPickArt(){
+  const {id}=picks[slide]
+  backdrop.hidden=spotlight.hidden
+  if(backdrop.hidden || backdrop.dataset.id===id)return
+  backdrop.dataset.id=id
+  backdrop.replaceChildren()
+  const original=previews[id]
+  const src=original || (window.vantaCover?.has(id) && window.vantaCover(id))
+  if(!src)return
+  const img=new Image()
+  img.alt=''
+  img.referrerPolicy='no-referrer'
+  img.decoding='async'
+  img.onload=()=>{
+    if(img.parentNode!==backdrop)return
+    img.classList.add('ready')
+    if(!original)pickTitle.append(el('span','artLabel',tr('Illustration','Ilustração')))
+  }
+  img.onerror=()=>img.remove()
+  backdrop.append(img)
+  img.src=src
+}
 const pickTitle=button('','',()=>quick(picks[slide]))
 function rotate(step){
   slide=(slide+step+picks.length)%picks.length
   pickTitle.textContent=picks[slide].name
   pickTitle.title=picks[slide].description
+  if(step)showPickArt()
 }
 for(const step of [-1,1]){
   const arrow=button(step<0?'‹':'›','arrow',()=>rotate(step))
@@ -516,6 +542,7 @@ rotate(0)
 const showServers=setupServers()
 function discovery(){
   spotlight.hidden=saved||!!category||!!$('q').value||$('order').value!=='featured'
+  showPickArt()
   const title=$('hero').querySelector('h1')
   title.innerHTML=saved?tr('Your <span>library</span>','Sua <span>biblioteca</span>'):tr('Discover <span>GTA VI</span> mods','Descubra mods de <span>GTA VI</span>')
   const choices=[['featured',tr('Editor’s picks','Destaques')],['date',tr('New releases','Novidades')]]
