@@ -12,7 +12,7 @@ An English-language, source-linked catalog of GTA VI community projects. Browse 
 
 ## Multiplayer directory
 
-The Servers view reads the [public PortWatch feed](https://portwatch-vi.xyz/api/servers/live) while the tab is visible. The timestamp comes from the source. Counts are self-reported. Hide restricted excludes explicitly gated servers. The browser never executes join instructions. A deployment snapshot is used when the live request fails. Run `node tools/servers.cjs` to refresh it locally. Open Platforms & projects for the curated directory.
+The Servers view reads the [public PortWatch feed](https://portwatch-vi.xyz/api/servers/live) while the tab is visible. The timestamp comes from the source. Counts are self-reported. Hide restricted excludes explicitly gated servers. Server logos come from each record's icon field. Only PortWatch icon paths, raw GitHub and i.imgur.com raster image URLs are allowed. Images load on demand without a referrer. Missing or failed icons leave the server initials visible. The browser never executes join instructions. A deployment snapshot is used when the live request fails. Run `node tools/servers.cjs` to refresh it locally. Open Platforms & projects for the curated directory.
 
 Open `docs/index.html?tab=multiplayer` through a local server or use the Multiplayer tab. Edit `docs/multiplayer.js` after reviewing the project links. Active means recent development or release activity. Experimental marks early builds. Announced requires a public statement of intent. Unconfirmed means the available material does not establish the current release status. These records are independent of catalog counts.
 

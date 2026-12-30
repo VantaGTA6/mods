@@ -15,11 +15,14 @@ async function test(){
     let unavailable=false
     await page.setRequestInterception(true)
     page.on('request',r=>{
+      if(r.url().startsWith('https://portwatch-vi.xyz/api/servers/icons/')){
+        return r.respond({contentType:'image/svg+xml',body:mark})
+      }
       if(r.url()==='https://portwatch-vi.xyz/api/servers/live')return r.respond({
         status:unavailable?503:200,contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'},
         body:JSON.stringify({updated:Date.now(),servers:[
           {p:'vimp',id:'one',name:'Beach <b>Club</b>',langs:['pt'],n:5,max:20,tags:['surf'],addr:'example.org:1234'},
-          {p:'fastermp',id:'two',name:'City',spark:[10,14],access:'password',n:20,max:30}
+          {p:'fastermp',id:'two',name:'City',icon:'/api/servers/icons/'+'a'.repeat(64)+'.png',spark:[10,14],access:'password',n:20,max:30}
         ]})
       })
       if(r.url().startsWith('https://raw.githubusercontent.com/')){
@@ -135,8 +138,14 @@ async function test(){
       assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
       await page.waitForSelector('.svRow')
       assert.equal(await page.$eval('.svInfo h3',n=>n.textContent),'City')
+      await page.waitForSelector('.svRow .monogram img.loaded')
+      assert.equal(await page.$eval('.svRow .monogram img',i=>i.src),'https://portwatch-vi.xyz/api/servers/icons/'+'a'.repeat(64)+'.png')
+      assert.equal(await page.$('.svRow:nth-child(2) .monogram img'),null)
+      await page.$eval('.svRow .monogram img',i=>i.dispatchEvent(new Event('error')))
+      assert.equal(await page.$eval('.svRow .monogram',e=>e.textContent),'C')
+      assert.equal(await page.$('.svRow .monogram img'),null)
       await click('.svRow .inspect')
-      await page.waitForSelector('.profile')
+      await page.waitForSelector('.profile .monogram img.loaded')
       await click('.dismiss')
       await click('.svRow .pick')
       await click('.svRow:nth-child(2) .pick')

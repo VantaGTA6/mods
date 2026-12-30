@@ -1,6 +1,14 @@
 'use strict'
-// Keep the feed read-only. Never use server-supplied HTML, commands, icons or arbitrary links.
+// Keep the feed read-only. Never use server-supplied HTML, commands or arbitrary links.
 const serverFeed='https://portwatch-vi.xyz/api/servers/live'
+// Preserve validated paths so the deployment snapshot can be cleaned again.
+function serverIcon(path){
+  if(typeof path!=='string'||path.length>420)return ''
+  if(/^\/api\/servers\/icons\/[a-f0-9]{64}\.png$/.test(path))return path
+  if(/^https:\/\/i\.imgur\.com\/[a-zA-Z0-9]{5,12}\.(?:png|jpe?g|webp)$/i.test(path))return path
+  if(/^https:\/\/raw\.githubusercontent\.com\/[\w-]+\/[\w.-]+\/[\w.-]+\/(?:[\w.-]+\/)*[\w.-]+\.(?:png|jpe?g|webp)$/i.test(path)&&!path.includes('/../')&&!path.includes('/./'))return path
+  return ''
+}
 function cleanFeed(data){
   if(!Array.isArray(data?.servers)||!Number.isSafeInteger(data.updated)||data.updated<=0||data.updated>Date.now()+300000)throw Error('Invalid server feed')
   const str=(s,max=120)=>typeof s==='string'?s.replace(/[\u0000-\u001f\u202a-\u202e\u2066-\u2069]/g,' ').trim().slice(0,max):''
@@ -12,7 +20,7 @@ function cleanFeed(data){
     if(!id||!name||!p||seen.has(p+'/'+id))continue
     seen.add(p+'/'+id)
     const addr=str(m.addr,260)
-    servers.push({id,p,name,n:count(m.n),max:count(m.max),mode:str(m.mode,32),tags:list(m.tags),
+    servers.push({id,p,name,icon:serverIcon(m.icon),n:count(m.n),max:count(m.max),mode:str(m.mode,32),tags:list(m.tags),
       langs:list(m.langs),access:str(m.access,24),
       desc:str(m.desc,320),
       spark:Array.isArray(m.spark)?m.spark.slice(-48).map(n=>Number.isFinite(n)&&n>=0?n:null):[],
@@ -170,8 +178,22 @@ function setupServers(){
     const mark=el('span','monogram',(s.name.replace(/^\[[^\]]+\]/,'').match(/[\p{L}\p{N}]+/gu)||[]).slice(0,2).map(w=>Array.from(w)[0]).join('').toUpperCase()||'VI')
     mark.setAttribute('aria-hidden','true')
     mark.style.setProperty('--tone',hash%360)
-    art.append(mark)
-    return art
+    if(s.icon){
+      const img=new Image()
+      img.alt=''
+      img.width=img.height=48
+      img.loading='lazy'
+      img.decoding='async'
+      img.referrerPolicy='no-referrer'
+      img.onload=()=>img.classList.add('loaded')
+      img.onerror=()=>img.remove()
+      mark.append(img)
+      img.src=new URL(s.icon,serverFeed).href
+    }
+    // Keep the logo outside the mirrored, hue-shifted landscape.
+    const banner=el('div','svArt')
+    banner.append(art,mark)
+    return banner
   }
   function openFromSearch(s){
     switchTab('multiplayer')
