@@ -1,0 +1,38 @@
+{
+  "id": "sell-guns",
+  "name": "Sell Guns",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LennyInfinity1",
+      "url": "https://github.com/LennyInfinity1"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "trading"
+  ],
+  "description": "Sell weapons to a gun store clerk. Inspect a rotating model and compare stats before taking payment through BuckMe.",
+  "url": "https://github.com/LennyInfinity1/sell-guns",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/LennyInfinity1/sell-guns",
+    "https://github.com/LennyInfinity1/sell-guns/releases/tag/v1.18.3"
+  ],
+  "related_mods": []
+}

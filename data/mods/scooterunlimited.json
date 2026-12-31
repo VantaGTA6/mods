@@ -1,0 +1,37 @@
+{
+  "id": "scooterunlimited",
+  "name": "ScooterUnlimited",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Hylieno",
+      "url": "https://github.com/Hylieno"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "credits"
+  ],
+  "description": "Automatically replenish Scooter Bros service credits from a vehicle's service page in offline story mode.",
+  "url": "https://github.com/Hylieno/ScooterUnlimited",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Hylieno/ScooterUnlimited"
+  ],
+  "related_mods": []
+}

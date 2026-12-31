@@ -1,0 +1,38 @@
+{
+  "id": "firerate",
+  "name": "FireRate",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kazmodding",
+      "url": "https://github.com/kazmodding"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Set the firing rate of individual automatic weapons in rounds per minute through a Kerosene menu page.",
+  "url": "https://github.com/kazmodding/FireRate",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/kazmodding/FireRate"
+  ],
+  "related_mods": []
+}

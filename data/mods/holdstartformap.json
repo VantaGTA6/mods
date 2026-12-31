@@ -1,0 +1,38 @@
+{
+  "id": "holdstartformap",
+  "name": "HoldStartForMap",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "excinus",
+      "url": "https://github.com/excinus"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Hold Start or Options on a controller to go directly to the map. A short tap still opens the pause menu.",
+  "url": "https://github.com/excinus/HoldStartForMap",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/excinus/HoldStartForMap",
+    "https://github.com/excinus/HoldStartForMap/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

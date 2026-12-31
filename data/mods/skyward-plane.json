@@ -1,0 +1,37 @@
+{
+  "id": "skyward-plane",
+  "name": "Skyward Plane",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Tuxxego",
+      "url": "https://github.com/Tuxxego"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "altitude"
+  ],
+  "description": "Assist fixed-wing climbs above a configurable altitude by correcting vertical speed when the nose points up.",
+  "url": "https://github.com/Tuxxego/SkywardPlane",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Tuxxego/SkywardPlane"
+  ],
+  "related_mods": []
+}

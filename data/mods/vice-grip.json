@@ -1,0 +1,40 @@
+{
+  "id": "vice-grip",
+  "name": "Vice Grip",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Succulentmoistman",
+      "url": "https://github.com/Succulentmoistman"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "climbing"
+  ],
+  "description": "Grab a ledge, wall or moving vehicle with either hand. Ragdoll physics determine how the character hangs on.",
+  "url": "https://github.com/Succulentmoistman/Vice-Grip",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Succulentmoistman/Vice-Grip",
+    "https://github.com/Succulentmoistman/Vice-Grip/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "parkour-for-gta-vi"
+  ]
+}

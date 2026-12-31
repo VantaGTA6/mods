@@ -1,0 +1,38 @@
+{
+  "id": "snowfall",
+  "name": "Snowfall",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PidgeonLover69",
+      "url": "https://github.com/PidgeonLover69"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "snow"
+  ],
+  "description": "Watch snow accumulate on streets, roofs and plants under an overcast sky, then melt when the effect is turned off.",
+  "url": "https://github.com/PidgeonLover69/snowfall-mod",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/PidgeonLover69/snowfall-mod",
+    "https://github.com/PidgeonLover69/snowfall-mod/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

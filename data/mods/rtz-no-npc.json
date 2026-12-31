@@ -1,0 +1,38 @@
+{
+  "id": "rtz-no-npc",
+  "name": "RTZ No NPC",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "apotyonpython",
+      "url": "https://github.com/apotyonpython"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "population"
+  ],
+  "description": "Switch between normal population, traffic without pedestrians and empty streets. The author warns that vehicles left outside can disappear.",
+  "url": "https://github.com/apotyonpython/RTZ_NoNPC",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/apotyonpython/RTZ_NoNPC",
+    "https://github.com/apotyonpython/RTZ_NoNPC/releases/tag/v0.1.5"
+  ],
+  "related_mods": []
+}

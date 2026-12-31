@@ -1,0 +1,38 @@
+{
+  "id": "vise-rest-to-prone",
+  "name": "VISE Rest to Prone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bigdaddy-2142",
+      "url": "https://github.com/bigdaddy-2142"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "movement"
+  ],
+  "description": "Hold the crouch button on a controller to toggle prone. A short tap still crouches normally.",
+  "url": "https://github.com/bigdaddy-2142/VISE-Rest-To-Prone",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/bigdaddy-2142/VISE-Rest-To-Prone",
+    "https://github.com/bigdaddy-2142/VISE-Rest-To-Prone/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

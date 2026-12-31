@@ -1,0 +1,38 @@
+{
+  "id": "signal-21",
+  "name": "Signal 21",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Llamapixels",
+      "url": "https://github.com/Llamapixels"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Start a shift at a police station, collect a patrol car and respond to dispatch calls, stops and pursuits.",
+  "url": "https://github.com/Llamapixels/Signal-21",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Llamapixels/Signal-21",
+    "https://github.com/Llamapixels/Signal-21/releases/tag/v0.5.1"
+  ],
+  "related_mods": []
+}

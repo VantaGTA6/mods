@@ -1,0 +1,38 @@
+{
+  "id": "unlock-doors",
+  "name": "Unlock Doors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JamesCicada",
+      "url": "https://github.com/JamesCicada"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "doors"
+  ],
+  "description": "Interact with locked doors using a contextual prompt that appears when the player approaches.",
+  "url": "https://github.com/JamesCicada/unlock-doors",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/JamesCicada/unlock-doors",
+    "https://github.com/JamesCicada/unlock-doors/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fpv-drone-for-gta-vi",
+  "name": "FPV Drone for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zleehahn",
+      "url": "https://github.com/zleehahn"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "fpv"
+  ],
+  "description": "Fly a drone through the city from its onboard camera. The test build includes thermal, night vision and analog filters with signal breakup over distance.",
+  "url": "https://github.com/zleehahn/gta6FPVdrone",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/zleehahn/gta6FPVdrone"
+  ],
+  "related_mods": []
+}

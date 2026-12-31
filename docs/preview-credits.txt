@@ -100,6 +100,26 @@ BluntMenu - Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://g
 ManGrove - Copyright (c) 2026 The Mangrove authors
 Our Radio - Copyright (c) 2026 Salutatorian (Our Radio)
 
+Weapon Compare - Copyright (c) 2026 JGtm
+GTAndroid Link - Copyright (c) 2026 ChrissNeo
+Radio Swap VI - Copyright (c) 2026 droox
+BitVice - Copyright (c) 2026 pdkomito
+Mod Store - Copyright (c) 2026 black-crow-dev
+The One - Copyright (c) 2026 Rafa-Arkano
+Maze Center - Copyright (c) 2026 maze179
+FlyLikeV - Copyright (c) 2026 FlyLikeV Contributors
+VItch - Copyright (c) 2026 yashaswahuh
+Leonida MCM - Copyright (c) 2026 Leonida MCM Contributors
+Agii's Browser Menu - Copyright (c) 2026 Agnar
+Poolfessional - Copyright (c) 2026 Hotline
+Calm Sea - Copyright (c) 2026 the Calm Sea author
+Virtual Garages - Copyright (c) 2026 81hp_
+EN VIVO - Copyright (c) 2026 ecupe
+Home Makeup - Copyright (c) 2026
+Leonida Law - Copyright (c) 2026 skinytea & Neon
+VicePulse - Copyright (c) 2026 Ghosty224
+Ober Eats - Copyright (c) 2026 BryanCisf (https://github.com/BryanCisf30) / Portions Copyright (c) 2026 Patasnijak (Fish Basket) / Portions Copyright (c) 2026 armaku (Ober Driver) / Portions Copyright (c) 2026 letilav0 (VISE)
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -162,3 +182,8 @@ GD Garage - https://github.com/Aluado1000/gd-garage
 Villain-FPV - https://github.com/Villain-GH/Villain-FPV
 Volume Plus - https://github.com/nemojinn/volume-plus
 iFruit Companion - https://github.com/iggut/gta6-ifruit-companion
+VIceMenu for VIceStation - https://github.com/Nicknrss/VIceMenu
+Free Radio FM for PC - https://github.com/corgan2222/pc-free-radio-fm
+Teknivice - https://github.com/mrfrenchbox/teknivice
+Phone Dialer VI - https://github.com/Anonymize242/phone-dialer-vi
+Autoport - https://github.com/AlphaJack/autoport

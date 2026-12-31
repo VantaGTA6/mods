@@ -1,0 +1,40 @@
+{
+  "id": "outfit-swap-vi",
+  "name": "Outfit Swap VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Anonymize242",
+      "url": "https://github.com/Anonymize242"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "disguises"
+  ],
+  "description": "Take an unconscious character's outfit and switch clothes away from home.",
+  "url": "https://github.com/Anonymize242/outfit-swap-vi",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Anonymize242/outfit-swap-vi",
+    "https://github.com/Anonymize242/outfit-swap-vi/releases/tag/v0.6.5"
+  ],
+  "related_mods": [
+    "viper"
+  ]
+}

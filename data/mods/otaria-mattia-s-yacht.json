@@ -1,0 +1,40 @@
+{
+  "id": "otaria-mattia-s-yacht",
+  "name": "Otaria – Mattia's Yacht",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "yacht"
+  ],
+  "description": "Keep Mattia's yacht in Vice City as a home with accessible rooms, a bed and a wardrobe.",
+  "url": "https://github.com/sjackp/otaria-mattias-yacht",
+  "license": "Custom terms",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sjackp/otaria-mattias-yacht",
+    "https://github.com/sjackp/otaria-mattias-yacht/releases/tag/v0.1.1"
+  ],
+  "related_mods": [
+    "raul-s-houseboat"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vicepulse",
+  "name": "VicePulse",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ghosty224",
+      "url": "https://github.com/Ghosty224"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "stations"
+  ],
+  "description": "Create custom stations that play personal music through the in-game radio.",
+  "url": "https://github.com/Ghosty224/VicePulse-Your-own-radio",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Ghosty224/VicePulse-Your-own-radio",
+    "https://github.com/Ghosty224/VicePulse-Your-own-radio/releases/tag/v2.2.0"
+  ],
+  "related_mods": []
+}

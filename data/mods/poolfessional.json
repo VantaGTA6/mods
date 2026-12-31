@@ -1,0 +1,38 @@
+{
+  "id": "poolfessional",
+  "name": "Poolfessional",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "H0TL1N3-hub",
+      "url": "https://github.com/H0TL1N3-hub"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "pool"
+  ],
+  "description": "Choose the stake for a pool match, keep the scoreboard visible and get a clearer view of the shot.",
+  "url": "https://github.com/H0TL1N3-hub/poolfessional",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/H0TL1N3-hub/poolfessional",
+    "https://github.com/H0TL1N3-hub/poolfessional/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

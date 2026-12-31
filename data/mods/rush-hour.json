@@ -1,0 +1,37 @@
+{
+  "id": "rush-hour",
+  "name": "Rush Hour",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AMARAN-THINE",
+      "url": "https://github.com/AMARAN-THINE"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Dodge driverless muscle cars and tow trucks that charge down nearby roads and return for another pass. This early version targets Linux.",
+  "url": "https://github.com/AMARAN-THINE/rush-hour-gta6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/AMARAN-THINE/rush-hour-gta6"
+  ],
+  "related_mods": []
+}

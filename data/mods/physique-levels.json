@@ -1,0 +1,39 @@
+{
+  "id": "physique-levels",
+  "name": "Physique Levels",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jnsdias",
+      "url": "https://github.com/jnsdias"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "fitness"
+  ],
+  "description": "Give each strength training level a distinct body shape for both protagonists. Separate editions support VISE and Kerosene.",
+  "url": "https://github.com/jnsdias/physique-levels",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/jnsdias/physique-levels",
+    "https://github.com/jnsdias/physique-levels/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

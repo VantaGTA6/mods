@@ -1,0 +1,38 @@
+{
+  "id": "pro-driving",
+  "name": "Pro Driving",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "discoink-git",
+      "url": "https://github.com/discoink-git"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "driving"
+  ],
+  "description": "Use relaxed one-handed steering animations in first and third person, with the driver's arm resting on the door.",
+  "url": "https://github.com/discoink-git/gtavi-pro-driving",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/discoink-git/gtavi-pro-driving",
+    "https://github.com/discoink-git/gtavi-pro-driving/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

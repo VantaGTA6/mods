@@ -1,0 +1,37 @@
+{
+  "id": "vice-trucker-rp",
+  "name": "Vice Trucker RP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lambirou",
+      "url": "https://github.com/lambirou"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "freight"
+  ],
+  "description": "A single-player trucking prototype built with ViceJS. The author documents transport tasks and the current development setup.",
+  "url": "https://github.com/lambirou/vice-trucker-rp",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/lambirou/vice-trucker-rp"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "realistic-damage-by-81hp",
+  "name": "Realistic Damage by 81hp",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "81hp",
+      "url": "https://github.com/81hp"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Adjust the damage of bullets fired by the player. The default multiplier triples outgoing damage.",
+  "url": "https://github.com/81hp/realistic-damage",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/81hp/realistic-damage",
+    "https://github.com/81hp/realistic-damage/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

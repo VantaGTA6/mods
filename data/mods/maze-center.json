@@ -1,0 +1,41 @@
+{
+  "id": "maze-center",
+  "name": "Maze Center",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "rfg533",
+      "url": "https://github.com/rfg533"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "installer"
+  ],
+  "description": "Manage installation, updates and repairs for the Maze family of vehicle mods from one utility.",
+  "url": "https://github.com/rfg533/MazeCenter",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/rfg533/MazeCenter",
+    "https://github.com/rfg533/MazeCenter/releases/tag/v1.1.0"
+  ],
+  "related_mods": [
+    "maze-dyno",
+    "maze-speedworks"
+  ]
+}

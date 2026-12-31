@@ -1,0 +1,37 @@
+{
+  "id": "leonuber",
+  "name": "LeonUber",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Jonathan29200",
+      "url": "https://github.com/Jonathan29200"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "rideshare"
+  ],
+  "description": "Work as a ride-hailing driver using the character's phone to take passengers in a personal car.",
+  "url": "https://github.com/Jonathan29200/LeonUber",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Jonathan29200/LeonUber"
+  ],
+  "related_mods": []
+}

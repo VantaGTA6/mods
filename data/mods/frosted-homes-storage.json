@@ -1,0 +1,38 @@
+{
+  "id": "frosted-homes-storage",
+  "name": "Frosted Homes Storage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Frosty9999",
+      "url": "https://github.com/Frosty9999"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "properties"
+  ],
+  "description": "Buy homes and hangars, pay in installments and manage garages and properties from a phone app.",
+  "url": "https://github.com/Frosty9999/Frosted-Homes-Storage",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Frosty9999/Frosted-Homes-Storage",
+    "https://github.com/Frosty9999/Frosted-Homes-Storage/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

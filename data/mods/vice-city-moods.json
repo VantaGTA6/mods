@@ -1,0 +1,38 @@
+{
+  "id": "vice-city-moods",
+  "name": "Vice City Moods",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "justr4mzi",
+      "url": "https://github.com/justr4mzi"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Keep purple mission lighting across the city or switch to a neon palette. The effect changes world lighting without tinting the menus.",
+  "url": "https://github.com/justr4mzi/gta-vi-vice-city-moods",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/justr4mzi/gta-vi-vice-city-moods",
+    "https://github.com/justr4mzi/gta-vi-vice-city-moods/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

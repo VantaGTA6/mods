@@ -1,0 +1,39 @@
+{
+  "id": "nv2-sounds",
+  "name": "NV2 Sounds",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Nv2Studio",
+      "url": "https://github.com/Nv2Studio"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "audio"
+  ],
+  "description": "Build a custom car audio system in a workshop. Position individual subwoofers and LED lights in the vehicle.",
+  "url": "https://github.com/Nv2Studio/Nv2-Sounds",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Nv2Studio/Nv2-Sounds",
+    "https://github.com/Nv2Studio/Nv2-Sounds/releases/tag/v1.2.4-vise-beta"
+  ],
+  "related_mods": []
+}

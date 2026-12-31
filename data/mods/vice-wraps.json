@@ -1,0 +1,37 @@
+{
+  "id": "vice-wraps",
+  "name": "Vice Wraps",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "arcanne",
+      "url": "https://github.com/arcanne"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "decals"
+  ],
+  "description": "Apply custom decals and change the window tint on story mode vehicles.",
+  "url": "https://github.com/arcanne/Vice-Wraps",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/arcanne/Vice-Wraps"
+  ],
+  "related_mods": []
+}

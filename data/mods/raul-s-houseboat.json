@@ -1,0 +1,40 @@
+{
+  "id": "raul-s-houseboat",
+  "name": "Raul's Houseboat",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "houseboat"
+  ],
+  "description": "Restore the houseboat at its Chapter 3 dock and use the rooms, bed and wardrobe after the story moves on.",
+  "url": "https://github.com/sjackp/rauls-houseboat",
+  "license": "Custom terms",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sjackp/rauls-houseboat",
+    "https://github.com/sjackp/rauls-houseboat/releases/tag/v0.1.1"
+  ],
+  "related_mods": [
+    "otaria-mattia-s-yacht"
+  ]
+}

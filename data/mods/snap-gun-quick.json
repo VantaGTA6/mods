@@ -1,0 +1,37 @@
+{
+  "id": "snap-gun-quick",
+  "name": "Snap Gun Quick",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "YeokiNoewChi",
+      "url": "https://github.com/YeokiNoewChi"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "lockpicking"
+  ],
+  "description": "Use a few presses of one button to complete the snap gun minigame while retaining its original rings and animation.",
+  "url": "https://github.com/YeokiNoewChi/snapgun-quick",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/YeokiNoewChi/snapgun-quick"
+  ],
+  "related_mods": []
+}

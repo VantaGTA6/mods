@@ -1,0 +1,38 @@
+{
+  "id": "vice-codex",
+  "name": "VIce Codex",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Nicknrss",
+      "url": "https://github.com/Nicknrss"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "progress"
+  ],
+  "description": "Read a story save to identify activities still needed for full completion and find where to do them.",
+  "url": "https://github.com/Nicknrss/vice-codex",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Nicknrss/vice-codex",
+    "https://github.com/Nicknrss/vice-codex/releases/tag/v1.0.0-beta.2"
+  ],
+  "related_mods": []
+}

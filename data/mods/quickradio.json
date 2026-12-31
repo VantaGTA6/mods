@@ -1,0 +1,38 @@
+{
+  "id": "quickradio",
+  "name": "QuickRadio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "legal7k",
+      "url": "https://github.com/legal7k"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "shortcuts"
+  ],
+  "description": "Switch radio stations without opening the selector. A temporary HUD identifies the station, track and artist when available.",
+  "url": "https://github.com/legal7k/QuickRadio",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/legal7k/QuickRadio",
+    "https://github.com/legal7k/QuickRadio/releases/tag/v0.9.9"
+  ],
+  "related_mods": []
+}

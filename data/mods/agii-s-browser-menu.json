@@ -1,0 +1,38 @@
+{
+  "id": "agii-s-browser-menu",
+  "name": "Agii's Browser Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Agnaren",
+      "url": "https://github.com/Agnaren"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "remote"
+  ],
+  "description": "Use a local browser on a phone, tablet or computer to adjust the player, vehicle and world while playing.",
+  "url": "https://github.com/Agnaren/agiis-browser-menu",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Agnaren/agiis-browser-menu",
+    "https://github.com/Agnaren/agiis-browser-menu/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

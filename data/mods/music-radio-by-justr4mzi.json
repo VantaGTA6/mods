@@ -1,0 +1,38 @@
+{
+  "id": "music-radio-by-justr4mzi",
+  "name": "Music Radio by justr4mzi",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "justr4mzi",
+      "url": "https://github.com/justr4mzi"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlist"
+  ],
+  "description": "Browse personal playlists from a new car radio station, search tracks and queue songs from the radio menu. It uses a desktop streaming app.",
+  "url": "https://github.com/justr4mzi/gta-vi-music-radio",
+  "license": "AGPL-3.0-only",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/justr4mzi/gta-vi-music-radio",
+    "https://github.com/justr4mzi/gta-vi-music-radio/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

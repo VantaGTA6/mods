@@ -1,0 +1,38 @@
+{
+  "id": "ober-eats",
+  "name": "Ober Eats",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BryanCisf30",
+      "url": "https://github.com/BryanCisf30"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "courier"
+  ],
+  "description": "Accept food orders from shops through a phone app, pack the delivery in a thermal backpack and meet customers.",
+  "url": "https://github.com/BryanCisf30/OberEats",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BryanCisf30/OberEats",
+    "https://github.com/BryanCisf30/OberEats/releases/tag/v0.51.0-beta.2"
+  ],
+  "related_mods": []
+}

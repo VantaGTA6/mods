@@ -1,0 +1,37 @@
+{
+  "id": "random-weather-for-pengvin",
+  "name": "Random Weather for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mirrox1337",
+      "url": "https://github.com/mirrox1337"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Roll a new weather pattern every few in-game hours using a native PengVIn plugin. The author reports unit tests only.",
+  "url": "https://github.com/mirrox1337/random-weather",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/mirrox1337/random-weather"
+  ],
+  "related_mods": []
+}

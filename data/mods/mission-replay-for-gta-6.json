@@ -1,0 +1,38 @@
+{
+  "id": "mission-replay-for-gta-6",
+  "name": "Mission Replay for GTA 6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cheese123113",
+      "url": "https://github.com/cheese123113"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Restore a replay action to the Story Recap screen. The repository documents separate Windows and Linux targets.",
+  "url": "https://github.com/cheese123113/gta6-replay-mod",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/cheese123113/gta6-replay-mod",
+    "https://github.com/cheese123113/gta6-replay-mod/releases/tag/v18.2.0-windows"
+  ],
+  "related_mods": []
+}

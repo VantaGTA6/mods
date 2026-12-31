@@ -1,0 +1,38 @@
+{
+  "id": "modkeyshub",
+  "name": "ModKeysHub",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Talliser",
+      "url": "https://github.com/Talliser"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "shortcuts"
+  ],
+  "description": "Inspect shortcuts for multiple mods, including Kerosene and the VISE menu, in a central control panel.",
+  "url": "https://github.com/Talliser/ModKeysHub",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Talliser/ModKeysHub",
+    "https://github.com/Talliser/ModKeysHub/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

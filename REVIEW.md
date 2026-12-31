@@ -76,3 +76,19 @@ Checked 100 author repositories against the existing catalog by repository ID, U
 - Excluded the unimplemented Leonida Apocalypse proposal, direct ports and standalone extracts of features already listed under ViceUnleashed.
 - Added 16 revision-pinned images for existing cards and 9 for additions. Project graphics and interface previews are not proof of gameplay. See docs/preview-credits.txt.
 - Previous listings InteractME and Zombie Leonida · The Horde returned HTTP 404 during the previous check. Retained for follow-up, outside the 100 additions.
+
+## 31 December 2026 · 1,000-project review
+
+Added 100 public author repositories after checking their identities, documentation and scope against earlier entries. Recorded 79 dated release observations. No in-game verification. Catalog dates refer to editorial inclusion, not upstream publication.
+
+- Dead Signal documents a local outbreak simulation. Spread and surge controls are experimental. RTZ No NPC manages population and is a separate project.
+- Maze Center manages installation, Maze Speedworks handles vehicle tuning and Maze Dyno measures performance. Excluded the individual parts packs from this selection.
+- Realistic Magazine Drops and Manual Chambering are separate plugins by TrueViceMods. LPDFR Body Camera and LPDFR Paycheck extend different parts of LPDFR.
+- Excluded the PengVIn speedometer port and VCPDFR fork. Held back Leonida Sense for comparison with VI-CopBlips. The four sjackp properties have independent repositories and separate locations.
+- Linked 8 previously illustrated entries and 16 additions to pinned upstream graphics or interfaces. These previews are not evidence of gameplay. See docs/preview-credits.txt. Retained illustrations where imagery or rights were unclear.
+
+### Evidence and follow-up
+
+All 100 new project URLs and 79 release links returned HTTP 200 with the expected repository ID. Five requests required a retry. The 24 new image links decoded in Chrome on the local production build. Eight replace earlier illustrations and 16 accompany new projects. The catalog now has 300 linked previews and 700 illustrations. These are catalog totals, not an availability check of the 276 previous images.
+
+The 624 previously illustrated cards were reviewed for media. The project pages and GitHub API both returned 404 for Better Officer, Police Monitor, InteractME, Scooter Bros Garage and Zombie Leonida · The Horde. The public responses do not distinguish removal from restricted access. Retain the records pending confirmation. Revolut-GTA6 redirects to Vaultline-GTA6 and should not be counted a second time.

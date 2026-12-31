@@ -1,0 +1,38 @@
+{
+  "id": "drone-surplace",
+  "name": "Drone Surplace",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "silivyienkoserguei-commits",
+      "url": "https://github.com/silivyienkoserguei-commits"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "drones"
+  ],
+  "description": "Deploy up to four hovering drones to guard the player, patrol in formation or respond to a waypoint.",
+  "url": "https://github.com/silivyienkoserguei-commits/drone-surplace-mod",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/silivyienkoserguei-commits/drone-surplace-mod",
+    "https://github.com/silivyienkoserguei-commits/drone-surplace-mod/releases/tag/v1.11.3"
+  ],
+  "related_mods": []
+}

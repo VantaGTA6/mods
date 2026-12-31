@@ -1,0 +1,38 @@
+{
+  "id": "ghostkeys",
+  "name": "GhostKeys",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "triksterismm",
+      "url": "https://github.com/triksterismm"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "locks"
+  ],
+  "description": "Unlock vehicles without keys, remove trackers and keep track of multiple cars during a session.",
+  "url": "https://github.com/triksterismm/GhostKeys",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/triksterismm/GhostKeys",
+    "https://github.com/triksterismm/GhostKeys/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

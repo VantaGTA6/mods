@@ -1,0 +1,38 @@
+{
+  "id": "default-2d-map",
+  "name": "Default 2D Map",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DJDarkMatter",
+      "url": "https://github.com/DJDarkMatter"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Start the pause map in two dimensions while keeping the option to switch views.",
+  "url": "https://github.com/DJDarkMatter/gta6-mod-default-2d-map",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/DJDarkMatter/gta6-mod-default-2d-map"
+  ],
+  "related_mods": []
+}

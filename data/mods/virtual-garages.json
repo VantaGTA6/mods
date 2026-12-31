@@ -1,0 +1,42 @@
+{
+  "id": "virtual-garages",
+  "name": "Virtual Garages",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "81hp",
+      "url": "https://github.com/81hp"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Buy six virtual garages through a phone app for up to 20 additional parking spaces. Register cars without visiting a physical garage. Requires phone-kit.",
+  "url": "https://github.com/81hp/virtual-garages",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "phone-kit"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/81hp/virtual-garages",
+    "https://github.com/81hp/virtual-garages/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "phone-kit"
+  ]
+}

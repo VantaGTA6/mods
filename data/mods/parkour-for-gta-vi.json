@@ -1,0 +1,37 @@
+{
+  "id": "parkour-for-gta-vi",
+  "name": "Parkour for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "seenoo010",
+      "url": "https://github.com/seenoo010"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "parkour"
+  ],
+  "description": "Climb balconies and air conditioning units, kick off walls and roll after a long jump as Jason or Lucia.",
+  "url": "https://github.com/seenoo010/gta6-parkour",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/seenoo010/gta6-parkour"
+  ],
+  "related_mods": []
+}

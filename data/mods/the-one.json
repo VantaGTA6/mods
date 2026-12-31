@@ -1,0 +1,38 @@
+{
+  "id": "the-one",
+  "name": "The One",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Rafa-Arkano",
+      "url": "https://github.com/Rafa-Arkano"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "keybindings"
+  ],
+  "description": "Browse detected mod actions and edit supported keyboard and controller shortcuts from a single interface. The RC3 in-game option replaces a ViceHook DLL with an unsigned experimental build.",
+  "url": "https://github.com/Rafa-Arkano/The-One-GTA6",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Rafa-Arkano/The-One-GTA6",
+    "https://github.com/Rafa-Arkano/The-One-GTA6/releases/tag/v1.0.0-rc.3"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gun-fu",
+  "name": "Gun Fu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gunfumastered",
+      "url": "https://github.com/gunfumastered"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "takedowns"
+  ],
+  "description": "Trigger close-range pistol takedowns with one input. Choose a standalone plugin or the Kerosene menu edition.",
+  "url": "https://github.com/gunfumastered/gun-fu",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/gunfumastered/gun-fu",
+    "https://github.com/gunfumastered/gun-fu/releases/tag/v1.0.5"
+  ],
+  "related_mods": []
+}

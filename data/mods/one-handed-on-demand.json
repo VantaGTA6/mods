@@ -1,0 +1,39 @@
+{
+  "id": "one-handed-on-demand",
+  "name": "One Handed On Demand",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Aciseus",
+      "url": "https://github.com/Aciseus"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Toggle one-handed and two-handed weapon poses while carrying, aiming and firing with existing animations.",
+  "url": "https://github.com/Aciseus/One-Handed-on-Demand",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Aciseus/One-Handed-on-Demand",
+    "https://github.com/Aciseus/One-Handed-on-Demand/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

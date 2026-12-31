@@ -1,0 +1,38 @@
+{
+  "id": "mod-profiler",
+  "name": "Mod Profiler",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Robbier2713",
+      "url": "https://github.com/Robbier2713"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "performance"
+  ],
+  "description": "Inspect how much frame time individual mods consume from a separate application that leaves the game files untouched.",
+  "url": "https://github.com/Robbier2713/mod-profiler",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Robbier2713/mod-profiler",
+    "https://github.com/Robbier2713/mod-profiler/releases/tag/v0.2.3"
+  ],
+  "related_mods": []
+}

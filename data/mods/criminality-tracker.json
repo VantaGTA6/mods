@@ -1,0 +1,37 @@
+{
+  "id": "criminality-tracker",
+  "name": "Criminality Tracker",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gw1337x",
+      "url": "https://github.com/gw1337x"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "reputation"
+  ],
+  "description": "See numerical changes to the Criminal Profile alongside the current score and tier on a Linux HUD.",
+  "url": "https://github.com/gw1337x/pengvin-criminality-tracker",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/gw1337x/pengvin-criminality-tracker"
+  ],
+  "related_mods": []
+}

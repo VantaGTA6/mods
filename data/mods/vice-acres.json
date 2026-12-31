@@ -1,0 +1,38 @@
+{
+  "id": "vice-acres",
+  "name": "Vice Acres",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pdkomito",
+      "url": "https://github.com/pdkomito"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "farming"
+  ],
+  "description": "Buy a farm, grow crops and sell the harvest. Raise livestock, hire workers and move from hand tools to a tractor.",
+  "url": "https://github.com/pdkomito/vice-acres",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/pdkomito/vice-acres",
+    "https://github.com/pdkomito/vice-acres/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bret-no-cooldown",
+  "name": "Bret No Cooldown",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jecknaguib-pixel",
+      "url": "https://github.com/jecknaguib-pixel"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hunting"
+  ],
+  "description": "Remove the wait between large animal pickups while retaining Bret's photo, collection and payment sequence.",
+  "url": "https://github.com/jecknaguib-pixel/vi_bret_hunt_no_cooldown",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/jecknaguib-pixel/vi_bret_hunt_no_cooldown",
+    "https://github.com/jecknaguib-pixel/vi_bret_hunt_no_cooldown/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

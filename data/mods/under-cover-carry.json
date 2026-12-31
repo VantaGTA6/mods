@@ -1,0 +1,38 @@
+{
+  "id": "under-cover-carry",
+  "name": "Under Cover Carry",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "devilflippy",
+      "url": "https://github.com/devilflippy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "concealment"
+  ],
+  "description": "Hide an owned long gun from the weapon wheel and retrieve it through the same interface.",
+  "url": "https://github.com/devilflippy/Under-Cover-Carry",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/devilflippy/Under-Cover-Carry",
+    "https://github.com/devilflippy/Under-Cover-Carry/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

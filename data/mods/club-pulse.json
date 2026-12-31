@@ -1,0 +1,38 @@
+{
+  "id": "club-pulse",
+  "name": "Club Pulse",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NxtGenOutlaw",
+      "url": "https://github.com/NxtGenOutlaw"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "haptics"
+  ],
+  "description": "Feel the beat of the music through controller vibration while visiting a club in story mode.",
+  "url": "https://github.com/NxtGenOutlaw/Club-Pulse",
+  "license": "Custom terms",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NxtGenOutlaw/Club-Pulse",
+    "https://github.com/NxtGenOutlaw/Club-Pulse/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

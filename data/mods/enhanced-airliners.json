@@ -1,0 +1,39 @@
+{
+  "id": "enhanced-airliners",
+  "name": "Enhanced Airliners",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ChuangHoward902",
+      "url": "https://github.com/ChuangHoward902"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "aviation"
+  ],
+  "description": "Change how passenger aircraft crash in story mode. The author documents both ViceHook and VISE setups.",
+  "url": "https://github.com/ChuangHoward902/gta6-enhanced-airliners",
+  "license": "PolyForm Noncommercial 1.0.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ChuangHoward902/gta6-enhanced-airliners",
+    "https://github.com/ChuangHoward902/gta6-enhanced-airliners/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

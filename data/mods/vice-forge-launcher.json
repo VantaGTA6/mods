@@ -1,0 +1,38 @@
+{
+  "id": "vice-forge-launcher",
+  "name": "Vice Forge Launcher",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "TerZenn",
+      "url": "https://github.com/TerZenn"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Organize mods, runners and save files from a single Windows launcher.",
+  "url": "https://github.com/TerZenn/ViceForge",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TerZenn/ViceForge",
+    "https://github.com/TerZenn/ViceForge/releases/tag/v1.0.5"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-stash-breakdown",
+  "name": "GTA 6 Stash Breakdown",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "UriFuentes",
+      "url": "https://github.com/UriFuentes"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Show separate values for jewelry, marked bills and narcotics below the total value of a stash bag.",
+  "url": "https://github.com/UriFuentes/gta6-stash-breakdown",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/UriFuentes/gta6-stash-breakdown",
+    "https://github.com/UriFuentes/gta6-stash-breakdown/releases/tag/v0.1.8"
+  ],
+  "related_mods": []
+}

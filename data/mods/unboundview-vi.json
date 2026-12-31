@@ -1,0 +1,38 @@
+{
+  "id": "unboundview-vi",
+  "name": "UnboundView VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lambda411069",
+      "url": "https://github.com/lambda411069"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "freecam"
+  ],
+  "description": "Detach the camera while leaving the player in place. The free view also works from inside vehicles.",
+  "url": "https://github.com/lambda411069/unboundview-vi",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/lambda411069/unboundview-vi",
+    "https://github.com/lambda411069/unboundview-vi/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

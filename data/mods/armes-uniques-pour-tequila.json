@@ -1,0 +1,38 @@
+{
+  "id": "armes-uniques-pour-tequila",
+  "name": "Armes uniques pour Tequila",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "stephenc62950",
+      "url": "https://github.com/stephenc62950"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Locate unique weapons on the map. Marker colors distinguish finds in the world from items sold in different types of shops.",
+  "url": "https://github.com/stephenc62950/tequila-unique-weapons",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/stephenc62950/tequila-unique-weapons",
+    "https://github.com/stephenc62950/tequila-unique-weapons/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

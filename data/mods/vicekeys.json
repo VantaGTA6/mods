@@ -1,0 +1,38 @@
+{
+  "id": "vicekeys",
+  "name": "ViceKeys",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Cynicalfocus123",
+      "url": "https://github.com/Cynicalfocus123"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "controls"
+  ],
+  "description": "Configure keyboard and mouse controls for playing through Darner.",
+  "url": "https://github.com/Cynicalfocus123/ViceKeys",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Cynicalfocus123/ViceKeys",
+    "https://github.com/Cynicalfocus123/ViceKeys/releases/tag/v0.13"
+  ],
+  "related_mods": []
+}

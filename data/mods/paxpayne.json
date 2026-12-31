@@ -1,0 +1,38 @@
+{
+  "id": "paxpayne",
+  "name": "PaxPayne",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pixl27",
+      "url": "https://github.com/pixl27"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Dive in any direction, slow time and keep shooting from the ground with a standalone movement plugin.",
+  "url": "https://github.com/pixl27/PaxPayne",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/pixl27/PaxPayne",
+    "https://github.com/pixl27/PaxPayne/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "automove-vi",
+  "name": "AutoMove VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "glitchwd",
+      "url": "https://github.com/glitchwd"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "autopilot"
+  ],
+  "description": "Let the character walk or drive automatically and manage travel from a local browser panel on a phone or computer.",
+  "url": "https://github.com/glitchwd/automove-vi",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "CSS"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/glitchwd/automove-vi",
+    "https://github.com/glitchwd/automove-vi/releases/tag/v0.0.1"
+  ],
+  "related_mods": []
+}

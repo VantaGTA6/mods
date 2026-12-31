@@ -1,0 +1,38 @@
+{
+  "id": "leonida-fuel",
+  "name": "Leonida Fuel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Paradox101",
+      "url": "https://github.com/Paradox101"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "refueling"
+  ],
+  "description": "Arrange fuel deliveries for boats, helicopters and planes in story mode by calling a fuel truck.",
+  "url": "https://github.com/Paradox101/leonida-fuel",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Paradox101/leonida-fuel",
+    "https://github.com/Paradox101/leonida-fuel/releases/tag/v0.2.2"
+  ],
+  "related_mods": []
+}

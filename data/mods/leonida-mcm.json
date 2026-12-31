@@ -1,0 +1,40 @@
+{
+  "id": "leonida-mcm",
+  "name": "Leonida MCM",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "0ping0",
+      "url": "https://github.com/0ping0"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "settings"
+  ],
+  "description": "Give participating mods a shared configuration page in the pause menu. Includes a protocol and integration guide for developers.",
+  "url": "https://github.com/0ping0/Leonida-MCM",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/0ping0/Leonida-MCM",
+    "https://github.com/0ping0/Leonida-MCM/releases/tag/0.1.2"
+  ],
+  "related_mods": [
+    "universal-settings"
+  ]
+}

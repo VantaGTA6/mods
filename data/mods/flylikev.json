@@ -1,0 +1,37 @@
+{
+  "id": "flylikev",
+  "name": "FlyLikeV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TronaxYT",
+      "url": "https://github.com/TronaxYT"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight"
+  ],
+  "description": "Free the number pad from camera controls in PengVIn to fly planes and helicopters with classic PC bindings.",
+  "url": "https://github.com/TronaxYT/FlyLikeV",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TronaxYT/FlyLikeV"
+  ],
+  "related_mods": []
+}

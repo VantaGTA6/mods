@@ -1,0 +1,40 @@
+{
+  "id": "dead-signal",
+  "name": "Dead Signal",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Tuxxego",
+      "url": "https://github.com/Tuxxego"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "outbreak"
+  ],
+  "description": "Simulate an outbreak among nearby pedestrians with shamblers, runners and lingerers. Change the spread rate, trigger a surge or pause infection.",
+  "url": "https://github.com/Tuxxego/DeadSignal",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Tuxxego/DeadSignal"
+  ],
+  "related_mods": [
+    "dead-city",
+    "leonida-undead"
+  ]
+}

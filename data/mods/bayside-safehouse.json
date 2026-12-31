@@ -1,0 +1,40 @@
+{
+  "id": "bayside-safehouse",
+  "name": "Bayside Safehouse",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "apartment"
+  ],
+  "description": "Regain access to the Bayside apartment after the end of Chapter 3.",
+  "url": "https://github.com/sjackp/bayside-safehouse",
+  "license": "Custom terms",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sjackp/bayside-safehouse",
+    "https://github.com/sjackp/bayside-safehouse/releases/tag/v0.1.1"
+  ],
+  "related_mods": [
+    "y-hotel-safehouse"
+  ]
+}

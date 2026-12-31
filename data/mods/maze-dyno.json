@@ -1,0 +1,40 @@
+{
+  "id": "maze-dyno",
+  "name": "Maze Dyno",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rfg533",
+      "url": "https://github.com/rfg533"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "performance"
+  ],
+  "description": "Run a dynamometer test from the phone to compare vehicle performance before and after an engine swap.",
+  "url": "https://github.com/rfg533/MazeDyno",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/rfg533/MazeDyno"
+  ],
+  "related_mods": [
+    "maze-speedworks",
+    "maze-center"
+  ]
+}

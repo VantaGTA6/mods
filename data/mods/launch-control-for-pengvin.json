@@ -1,0 +1,38 @@
+{
+  "id": "launch-control-for-pengvin",
+  "name": "Launch Control for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OGShotz",
+      "url": "https://github.com/OGShotz"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Hold a chosen engine speed at a standstill, then release the handbrake to launch the car on Linux.",
+  "url": "https://github.com/OGShotz/pengvin-launch-control",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/OGShotz/pengvin-launch-control",
+    "https://github.com/OGShotz/pengvin-launch-control/releases/tag/v2.1.1"
+  ],
+  "related_mods": []
+}

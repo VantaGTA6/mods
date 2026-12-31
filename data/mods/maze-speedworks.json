@@ -1,0 +1,41 @@
+{
+  "id": "maze-speedworks",
+  "name": "Maze Speedworks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rfg533",
+      "url": "https://github.com/rfg533"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Tune vehicles at workshops with options for engine swaps and armor. The project also supports separate parts packs.",
+  "url": "https://github.com/rfg533/MazeSpeedworks",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/rfg533/MazeSpeedworks",
+    "https://github.com/rfg533/MazeSpeedworks/releases/tag/v1.4.1"
+  ],
+  "related_mods": [
+    "maze-dyno",
+    "maze-center"
+  ]
+}

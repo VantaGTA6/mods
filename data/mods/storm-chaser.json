@@ -1,0 +1,38 @@
+{
+  "id": "storm-chaser",
+  "name": "Storm Chaser",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ANobody-59",
+      "url": "https://github.com/ANobody-59"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Chase hurricanes and experiment with severe weather using controls in the VISE menu.",
+  "url": "https://github.com/ANobody-59/Storm-Chaser",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ANobody-59/Storm-Chaser",
+    "https://github.com/ANobody-59/Storm-Chaser/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

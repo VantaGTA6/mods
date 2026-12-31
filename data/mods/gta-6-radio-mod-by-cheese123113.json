@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-radio-mod-by-cheese123113",
+  "name": "GTA 6 Radio Mod by cheese123113",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cheese123113",
+      "url": "https://github.com/cheese123113"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlist"
+  ],
+  "description": "Search the game's radio tracks by station, mark favorites and queue songs for the car or earbuds.",
+  "url": "https://github.com/cheese123113/gta6-radio-mod",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/cheese123113/gta6-radio-mod",
+    "https://github.com/cheese123113/gta6-radio-mod/releases/tag/v16.1.1"
+  ],
+  "related_mods": []
+}

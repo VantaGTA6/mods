@@ -1,0 +1,37 @@
+{
+  "id": "saltgrass-freight",
+  "name": "Saltgrass Freight",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Garulf",
+      "url": "https://github.com/Garulf"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "trucking"
+  ],
+  "description": "Pick up trucking work from a dedicated phone app and haul freight between stops.",
+  "url": "https://github.com/Garulf/larp-saltgrass",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Garulf/larp-saltgrass"
+  ],
+  "related_mods": []
+}

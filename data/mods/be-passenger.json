@@ -1,0 +1,40 @@
+{
+  "id": "be-passenger",
+  "name": "Be Passenger",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AxelF07",
+      "url": "https://github.com/AxelF07"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "passenger"
+  ],
+  "description": "Board a nearby vehicle in a passenger seat using the door animation. The Windows and Linux builds share one codebase.",
+  "url": "https://github.com/AxelF07/be-passenger",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/AxelF07/be-passenger",
+    "https://github.com/AxelF07/be-passenger/releases/tag/v1.0.8"
+  ],
+  "related_mods": []
+}

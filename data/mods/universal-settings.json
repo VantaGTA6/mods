@@ -1,0 +1,39 @@
+{
+  "id": "universal-settings",
+  "name": "Universal Settings",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "superepicfuntime",
+      "url": "https://github.com/superepicfuntime"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "settings"
+  ],
+  "description": "Expose participating mods' settings through native pause controls in the VISE Plugins section.",
+  "url": "https://github.com/superepicfuntime/UniversalSettings",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/superepicfuntime/UniversalSettings"
+  ],
+  "related_mods": [
+    "leonida-mcm"
+  ]
+}

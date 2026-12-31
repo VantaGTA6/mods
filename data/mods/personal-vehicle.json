@@ -1,0 +1,40 @@
+{
+  "id": "personal-vehicle",
+  "name": "Personal Vehicle",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "ownership"
+  ],
+  "description": "Register the current car as Jason's or Lucia's personal vehicle through the game's vehicle system.",
+  "url": "https://github.com/FunniMonki/PersonalVehicle",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FunniMonki/PersonalVehicle",
+    "https://github.com/FunniMonki/PersonalVehicle/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "kerosene"
+  ]
+}

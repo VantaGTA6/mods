@@ -1,0 +1,38 @@
+{
+  "id": "calm-sea",
+  "name": "Calm Sea",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rafael2019",
+      "url": "https://github.com/Rafael2019"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "accessibility"
+  ],
+  "description": "Make diving less stressful by reducing underwater haze and removing encounters with marine animals.",
+  "url": "https://github.com/Rafael2019/calm-sea",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Rafael2019/calm-sea",
+    "https://github.com/Rafael2019/calm-sea/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

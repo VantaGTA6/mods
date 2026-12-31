@@ -1,0 +1,38 @@
+{
+  "id": "leonida-speedoworks",
+  "name": "Leonida Speedoworks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wnonymoux-rgb",
+      "url": "https://github.com/wnonymoux-rgb"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speedometer"
+  ],
+  "description": "Give individual vehicles their own instrument dials instead of sharing a single speedometer design.",
+  "url": "https://github.com/wnonymoux-rgb/leonida-speedoworks",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/wnonymoux-rgb/leonida-speedoworks",
+    "https://github.com/wnonymoux-rgb/leonida-speedoworks/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "freemap-360",
+  "name": "FreeMap 360",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ywsav",
+      "url": "https://github.com/ywsav"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Rotate the pause map through a full circle, tilt toward street level and zoom closer.",
+  "url": "https://github.com/ywsav/FreeMap360",
+  "license": "Custom terms",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ywsav/FreeMap360",
+    "https://github.com/ywsav/FreeMap360/releases/tag/v0.5.1"
+  ],
+  "related_mods": []
+}

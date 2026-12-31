@@ -1,0 +1,38 @@
+{
+  "id": "native-input",
+  "name": "Native Input",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "nxni21",
+      "url": "https://github.com/nxni21"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "keybindings"
+  ],
+  "description": "Manage keyboard and mouse bindings for PengVIn. Inspect the actions sharing a key to spot conflicts between controls.",
+  "url": "https://github.com/nxni21/Native-Input",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/nxni21/Native-Input",
+    "https://github.com/nxni21/Native-Input/releases/tag/v2.6.2"
+  ],
+  "related_mods": []
+}

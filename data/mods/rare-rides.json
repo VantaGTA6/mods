@@ -1,0 +1,37 @@
+{
+  "id": "rare-rides",
+  "name": "Rare Rides",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "imintheclub",
+      "url": "https://github.com/imintheclub"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Manage a garage through Kerosene with an option to save an attached trailer and its cargo vehicles.",
+  "url": "https://github.com/imintheclub/kerosene-garage-manager-addon",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/imintheclub/kerosene-garage-manager-addon"
+  ],
+  "related_mods": []
+}

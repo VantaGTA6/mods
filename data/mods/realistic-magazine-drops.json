@@ -1,0 +1,39 @@
+{
+  "id": "realistic-magazine-drops",
+  "name": "Realistic Magazine Drops",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TrueViceMods",
+      "url": "https://github.com/TrueViceMods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "reload"
+  ],
+  "description": "Add dropped magazines during player reloads. This standalone plugin works separately from Manual Chambering.",
+  "url": "https://github.com/TrueViceMods/GTA6-Real-Magazine-Drops",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TrueViceMods/GTA6-Real-Magazine-Drops"
+  ],
+  "related_mods": [
+    "manual-chambering"
+  ]
+}

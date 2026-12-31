@@ -1,0 +1,38 @@
+{
+  "id": "gta6-radio-ro",
+  "name": "GTA6 Radio RO",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cipriansimion2584-cmyk",
+      "url": "https://github.com/cipriansimion2584-cmyk"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "romania"
+  ],
+  "description": "Listen to live Romanian stations through the vehicle radio wheel without a separate overlay.",
+  "url": "https://github.com/cipriansimion2584-cmyk/gta6-radio-ro",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/cipriansimion2584-cmyk/gta6-radio-ro",
+    "https://github.com/cipriansimion2584-cmyk/gta6-radio-ro/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

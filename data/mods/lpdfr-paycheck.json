@@ -1,0 +1,43 @@
+{
+  "id": "lpdfr-paycheck",
+  "name": "LPDFR Paycheck",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MobScripting",
+      "url": "https://github.com/MobScripting"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "lpdfr"
+  ],
+  "description": "Earn a wage for police shifts in LPDFR career mode. Pay rises with the officer's rank.",
+  "url": "https://github.com/MobScripting/LPDFR-Paycheck",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "LPDFR"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/MobScripting/LPDFR-Paycheck",
+    "https://github.com/MobScripting/LPDFR-Paycheck/releases/tag/v1.0"
+  ],
+  "related_mods": [
+    "lpdfr",
+    "lpdfr-body-camera"
+  ]
+}

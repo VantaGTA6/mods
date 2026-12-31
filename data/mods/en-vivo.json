@@ -1,0 +1,38 @@
+{
+  "id": "en-vivo",
+  "name": "EN VIVO",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ecupe",
+      "url": "https://github.com/ecupe"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Build a streaming setup, upgrade the computer and go live as part of a single-player career.",
+  "url": "https://github.com/ecupe/en-vivo",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ecupe/en-vivo",
+    "https://github.com/ecupe/en-vivo/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

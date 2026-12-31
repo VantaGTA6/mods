@@ -1,0 +1,43 @@
+{
+  "id": "lpdfr-body-camera",
+  "name": "LPDFR Body Camera",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LPDFRMOD",
+      "url": "https://github.com/LPDFRMOD"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "lpdfr"
+  ],
+  "description": "Attach a chest camera to the officer in LPDFR. It activates during incidents and adds a recording stamp to the screen.",
+  "url": "https://github.com/LPDFRMOD/LPDFR-Body-Camera",
+  "license": "Custom terms",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "LPDFR"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/LPDFRMOD/LPDFR-Body-Camera",
+    "https://github.com/LPDFRMOD/LPDFR-Body-Camera/releases/tag/v1.0.1"
+  ],
+  "related_mods": [
+    "lpdfr",
+    "lpdfr-paycheck"
+  ]
+}

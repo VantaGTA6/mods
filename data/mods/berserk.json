@@ -1,0 +1,39 @@
+{
+  "id": "berserk",
+  "name": "Berserk",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kGierek",
+      "url": "https://github.com/kGierek"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "combat"
+  ],
+  "description": "Increase weapon firing speed with each kill, up to twice the normal rate. The bonus fades between fights.",
+  "url": "https://github.com/kGierek/berserk",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/kGierek/berserk",
+    "https://github.com/kGierek/berserk/releases/tag/0.1.0"
+  ],
+  "related_mods": []
+}

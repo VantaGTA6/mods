@@ -1,0 +1,40 @@
+{
+  "id": "anyshop",
+  "name": "AnyShop",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "workshops"
+  ],
+  "description": "Make specialist modifications available at any tuning shop that services the current car.",
+  "url": "https://github.com/FunniMonki/AnyShop",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FunniMonki/AnyShop",
+    "https://github.com/FunniMonki/AnyShop/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "kerosene"
+  ]
+}

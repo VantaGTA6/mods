@@ -1,0 +1,38 @@
+{
+  "id": "glasses-mode-switch",
+  "name": "Glasses Mode Switch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "discoink-git",
+      "url": "https://github.com/discoink-git"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "eyewear"
+  ],
+  "description": "Choose how the character wears sunglasses outside safehouses, including pushing them up onto the head.",
+  "url": "https://github.com/discoink-git/gtavi-glasses-mode-switch",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/discoink-git/gtavi-glasses-mode-switch",
+    "https://github.com/discoink-git/gtavi-glasses-mode-switch/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

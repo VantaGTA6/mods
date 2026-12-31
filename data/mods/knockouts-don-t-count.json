@@ -1,0 +1,38 @@
+{
+  "id": "knockouts-don-t-count",
+  "name": "Knockouts Don't Count",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "81hp",
+      "url": "https://github.com/81hp"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "reputation"
+  ],
+  "description": "Keep nonfatal knockouts from reducing the Criminal Profile of Jason or Lucia.",
+  "url": "https://github.com/81hp/knockouts-dont-count",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/81hp/knockouts-dont-count",
+    "https://github.com/81hp/knockouts-dont-count/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "autoport",
+  "name": "Autoport",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "AlphaJack",
+      "url": "https://github.com/AlphaJack"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "loader"
+  ],
+  "description": "Organize vehicle mod archives in a dedicated directory for loading through VISE or PengVIn.",
+  "url": "https://github.com/AlphaJack/autoport",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/AlphaJack/autoport",
+    "https://github.com/AlphaJack/autoport/releases/tag/v0.0.2"
+  ],
+  "related_mods": []
+}
