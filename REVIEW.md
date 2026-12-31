@@ -92,3 +92,7 @@ Added 100 public author repositories after checking their identities, documentat
 All 100 new project URLs and 79 release links returned HTTP 200 with the expected repository ID. Five requests required a retry. The 24 new image links decoded in Chrome on the local production build. Eight replace earlier illustrations and 16 accompany new projects. The catalog now has 300 linked previews and 700 illustrations. These are catalog totals, not an availability check of the 276 previous images.
 
 The 624 previously illustrated cards were reviewed for media. The project pages and GitHub API both returned 404 for Better Officer, Police Monitor, InteractME, Scooter Bros Garage and Zombie Leonida · The Horde. The public responses do not distinguish removal from restricted access. Retain the records pending confirmation. Revolut-GTA6 redirects to Vaultline-GTA6 and should not be counted a second time.
+
+## 31 December 2026 · Jrm prototype
+
+The 1,000-project batch was followed by one separately reviewed demo. Four original YouTube pages shared the channel ID UCCekklwx09BmgyahloDLNRw (@jrm311). The creator describes the project as a work in progress. The December 27–29 videos (platform dates) cover gameplay, the atomic attack, MechaGodzilla and Shin Godzilla. Treat these as one prototype. No public release, game compatibility, reuse rights or runtime verification are established. Only the reviewed URLs are permitted. No third-party images or embedded media were added.

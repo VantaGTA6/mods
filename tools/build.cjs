@@ -8,7 +8,17 @@ const validateVersions = ajv.compile(require('../schema/versions.json'))
 const root = path.join(__dirname, '..')
 const read = file => JSON.parse(fs.readFileSync(path.join(root, 'data', file), 'utf8'))
 const hosts = new Set(['github.com','git.gtahub.st','gitlab.com','aviary.at','qb9c.github.io'])
+// Only reviewed creator recordings. No arbitrary video URLs, embeds or redirects.
+const demos = new Map([
+  ['godzilla-by-jrm', {
+    author:'https://www.youtube.com/@jrm311',
+    clips:['T2jcZs6V8v8','7Ki3cJkovqU','tp7cDhjsHKE','ar9O0LM_6II']
+      .map(id=>'https://www.youtube.com/watch?v='+id)
+  }]
+])
+const reviewedLinks=new Set([...demos.values()].flatMap(d=>[d.author,...d.clips]))
 function safeURL(value) {
+  if(reviewedLinks.has(value))return new URL(value)
   const u = new URL(value)
   if (u.protocol !== 'https:' || !hosts.has(u.host) || u.username || u.password ||
       u.search || u.hash || /[\s\\%]|\/(?:releases\/download|raw|archive)\/|\.(zip|dll|exe|asi|7z|rar)$/i.test(value))
@@ -35,7 +45,15 @@ function catalog(mods, versions, categories) {
     if (!validate(m)) throw Error(m.id+' '+ajv.errorsText(validate.errors))
     unique(ids,m.id)
     const u = safeURL(m.url)
-    if (applications.has(m.id)) {
+    const demo=demos.get(m.id)
+    if(demo){
+      if(m.url!==demo.clips[0] || m.authors.length!==1 || m.authors[0].url!==demo.author ||
+         m.stage!=='Prototype' || m.verification!=='Demo' ||
+         JSON.stringify(m.sources)!==JSON.stringify(demo.clips) || versions.some(v=>v.id===m.id))
+        throw Error('Review demo evidence '+m.id)
+    } else if([m.url,...m.sources,...m.authors.map(a=>a.url)].some(s=>reviewedLinks.has(s))){
+      throw Error('Unrelated demo link '+m.id)
+    } else if (applications.has(m.id)) {
       if (m.url!==applications.get(m.id) || m.kind!=='Tool') throw Error('Invalid application '+m.id)
     } else if (!['github.com','git.gtahub.st','gitlab.com'].includes(u.host) ||
         !/^\/[\w.-]+\/[\w.-]+$/.test(u.pathname) || /\.git$/i.test(u.pathname))

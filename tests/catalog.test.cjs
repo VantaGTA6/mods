@@ -70,3 +70,14 @@ test('first publication on Vanta stays independent of upstream and review dates'
   assert.equal(mods.find(m=>m.id==='epilogue-vi').added,'2026-12-29')
   assert.ok(mods.every(m=>/^\d{4}-\d{2}-\d{2}$/.test(m.added)))
 })
+
+test('creator demos require reviewed evidence and cannot imply releases',()=>{
+  const select=ms=>ms.find(m=>m.id==='godzilla-by-jrm')
+  const demo=select(input)
+  assert.equal(demo.sources.length,4)
+  assert.throws(()=>safeURL(demo.url+'&list=other'))
+  assert.throws(()=>safeURL('https://www.youtube.com/watch?v=abcdefghijk'))
+  assert.throws(()=>altered(ms=>select(ms).stage='Released'),/demo evidence/)
+  assert.throws(()=>altered(ms=>select(ms).authors[0].url=ms[0].authors[0].url),/demo evidence/)
+  assert.throws(()=>altered(ms=>ms[0].sources.push(demo.url)),/Unrelated demo/)
+})

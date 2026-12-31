@@ -1,0 +1,43 @@
+{
+  "id": "godzilla-by-jrm",
+  "name": "Godzilla by Jrm",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Jrm",
+      "url": "https://www.youtube.com/@jrm311"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "kaiju",
+    "mechagodzilla",
+    "shin-godzilla",
+    "atomic-breath"
+  ],
+  "description": "Jrm's work-in-progress videos show a choice between facing Godzilla as Jason or Lucia and controlling the monster. The demos also feature atomic breath, MechaGodzilla and Shin Godzilla. No public release has been verified.",
+  "url": "https://www.youtube.com/watch?v=T2jcZs6V8v8",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Prototype",
+  "verification": "Demo",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://www.youtube.com/watch?v=T2jcZs6V8v8",
+    "https://www.youtube.com/watch?v=7Ki3cJkovqU",
+    "https://www.youtube.com/watch?v=tp7cDhjsHKE",
+    "https://www.youtube.com/watch?v=ar9O0LM_6II"
+  ],
+  "related_mods": []
+}

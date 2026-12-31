@@ -811,7 +811,8 @@ function openProject(m){
   title.id='title'
   const byline=el('div','credits',tr('by ','por '))
   for(const a of m.authors)byline.append(link(a.name,a.url))
-  const pub=link(translate('View project ↗'),m.url,'primary')
+  const video=m.url.startsWith('https://www.youtube.com/watch?v=')
+  const pub=link(video?tr('Watch demo ↗','Ver demonstração ↗'):translate('View project ↗'),m.url,'primary')
   const heading=el('div','projectHeading'),main=el('div')
   main.append(el('span','category',translate(m.category)),title,byline)
   heading.append(main,pub)
@@ -836,7 +837,8 @@ function openProject(m){
   const sources=el('div','sources')
   for(const url of m.sources){
     const label=url.includes('/LICENSE')?'License':url.includes('/releases')?'Release notes':url.endsWith('CHANGELOG.md')?'Changelog':new URL(url).hostname
-    sources.append(link(label+' ↗',url))
+    const source=video?tr('Demo ','Demonstração ')+(m.sources.indexOf(url)+1):label
+    sources.append(link(source+' ↗',url))
   }
   if(previews[m.id])sources.append(link(translate('Original preview'),previews[m.id]))
   sources.append(link(tr('Permanent page','Página permanente'),'project/'+m.id+'/'+(location.protocol==='file:'?'index.html':'')))

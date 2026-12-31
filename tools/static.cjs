@@ -181,7 +181,7 @@ ${canonical}
       keywords:m.tags,creditText:m.authors.map(a=>a.name).join(', '),image:pic}
     const body=`<div class="hero"><div><h1>${esc(name)}</h1>
 <p>By ${byline}</p><p>${esc(m.description)}</p>
-<div class="links">${external(m.url,'View project ↗','primary')} ${link('../../#'+id,'Open in catalog')}</div></div>
+<div class="links">${external(m.url,m.url.startsWith('https://www.youtube.com/watch?v=')?'Watch demo ↗':'View project ↗','primary')} ${link('../../#'+id,'Open in catalog')}</div></div>
 ${src?`<figure><img src="${esc(src)}" width="640" height="360" alt="${esc(caption+' for '+name)}" decoding="async"><figcaption>${caption}${pic?' · '+external(pic,'Original preview'):''}</figcaption></figure>`:''}</div>
 <h2>Project details</h2><dl>${Object.entries(facts).map(([label,val])=>{
       const value=[val].flat().filter(x=>x&&x!=='unknown').join(', ')

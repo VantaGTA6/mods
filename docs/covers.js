@@ -115,6 +115,7 @@ window.vantaCover=(()=>{
     web:repeat(10,i=>group(0,0,1,line('M0 0V-122M0 -92Q26 -69 54 -74M0 -48Q14 -30 28 -39',blue,4),i*36))+circle(0,0,19,pink),bolt
   }
   const subjects={
+    'godzilla-by-jrm':'storm',
     'fpv-drone-for-gta-vi':'drone',
     'parkour-for-gta-vi':'shoe',
     'armes-uniques-pour-tequila':'map',
