@@ -3,18 +3,25 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": ">=22"
+    "node": ">=22.12.0"
   },
   "scripts": {
-    "build": "node tools/build.cjs",
-    "check": "node tools/build.cjs --check",
+    "build": "node tools/build.cjs && node tools/media.cjs && node tools/static.cjs",
+    "check": "node tools/build.cjs --check && node tools/media.cjs",
     "test": "node --test tests/*.test.cjs",
     "ui": "node tests/browser.cjs",
-    "monitor": "node tools/monitor.cjs"
+    "monitor": "node tools/monitor.cjs",
+    "pages": "npm run check && node tools/package.cjs",
+    "bench": "node tools/bench.cjs",
+    "scale": "node tests/scale.cjs",
+    "quality": "node tests/quality.cjs"
   },
   "devDependencies": {
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
-    "puppeteer-core": "24.43.1"
+    "puppeteer-core": "26.3.0",
+    "axe-core": "4.14.1",
+    "clean-css": "5.3.3",
+    "terser": "5.51.4"
   }
 }

@@ -56,10 +56,15 @@ function catalog(mods, versions, categories) {
     unique(seenVersions,v.id+'@'+v.version)
   }
   for(const id of Object.keys(added))if(!ids.has(id))throw Error('Unknown catalog date ID '+id)
+  const histories=new Map()
+  for(const v of versions){
+    if(!histories.has(v.id))histories.set(v.id,[])
+    histories.get(v.id).push(v)
+  }
   return mods.map(m=>{
     if(!validDate(added[m.id])||added[m.id]>new Date().toISOString().slice(0,10))throw Error('Invalid catalog date '+m.id)
     if(m.related_mods.some(id=>!ids.has(id)||id===m.id)) throw Error('Invalid relation '+m.id)
-    const history=versions.filter(v=>v.id===m.id)
+    const history=histories.get(m.id)||[]
     if(m.verification==='Release notes' && !history[0]?.date) throw Error('Missing release date '+m.id)
     return {...m,history,added:added[m.id]}
   }).sort((a,b)=>a.id<b.id?-1:1)
@@ -79,7 +84,7 @@ if (require.main===module) {
   const items=loadCatalog(), data=output(items), target=path.join(root,'docs/data.js')
   const index=path.join(root,'docs/index.html')
   const html=fs.readFileSync(index,'utf8')
-  const versioned=html.replace(/(src|href)="(data\.js|previews\.js|covers\.js|multiplayer\.js|servers\.js|app\.js|site\.css)(?:\?v=[\w.-]+)?"/g,(_,attr,file)=>{
+  const versioned=html.replace(/(src|href|data-module)="(search\.js|data\.js|previews\.js|covers\.js|multiplayer\.js|servers\.js|app\.js|site\.css)(?:\?v=[\w.-]+)?"/g,(_,attr,file)=>{
     const bytes=file==='data.js'?data:fs.readFileSync(path.join(root,'docs',file))
     const version=require('node:crypto').createHash('sha256').update(bytes).digest('hex').slice(0,12)
     return attr+'="'+file+'?v='+version+'"'

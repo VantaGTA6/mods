@@ -4,6 +4,9 @@ try{pt=localStorage.getItem('vanta-locale')==='pt'}catch{}
 const tr=(en,br)=>pt?br:en
 const $ = id => document.getElementById(id)
 const translations={
+  'Loading server list…':'Carregando servidores…','Project directory':'Diretório de projetos','Public servers':'Servidores públicos',
+  'Previous page':'Página anterior','Multiplayer guide':'Guia multiplayer',
+  'Skip to results':'Pular para os resultados',
   "Explore": "Explorar",
   "Saved": "Salvos",
   "Submit a mod": "Enviar mod",
@@ -180,7 +183,6 @@ function icon(name){
 }
 document.querySelectorAll('[data-icon]').forEach(n=>n.append(icon(n.dataset.icon)))
 const button=(label,cls,click)=>Object.assign(el('button',cls,label),{onclick:click})
-const values=(m,k)=>[m[k]].flat()
 const display=v=>v==='unknown'?'Unknown':v
 const names=m=>m.authors.map(a=>a.name).join(', ')
 const calendar=new Intl.DateTimeFormat(tr('en-GB','pt-BR'),{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
@@ -190,10 +192,19 @@ function addedDate(m){
   time.dateTime=m.added
   return time
 }
-const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ø','o')
-const keywords=new Map(all.map(m=>[m,normalize([m.name,m.id,names(m),m.description,m.tags,m.category,m.framework,m.language,m.kind,m.license].join(' ').replaceAll(',',' '))]))
-const options=Object.fromEntries(['category',...Object.keys(fields)].map(k=>[k,
-  [...new Set(all.flatMap(m=>values(m,k)))].sort((a,b)=>a==='unknown'?1:b==='unknown'?-1:a.localeCompare(b,'en'))]))
+const normalize=window.VantaSearch.normalize
+const search=window.VantaSearch.create(all,Object.keys(fields))
+const options=Object.fromEntries(['category',...Object.keys(fields)].map(k=>[k,new Set()]))
+const sizes=new Map()
+for(const m of all){
+  sizes.set(m.category,(sizes.get(m.category)||0)+1)
+  for(const k in options){
+    const value=m[k]
+    if(Array.isArray(value))for(const v of value)options[k].add(v)
+    else options[k].add(value)
+  }
+}
+for(const k in options)options[k]=[...options[k]].sort((a,b)=>a==='unknown'?1:b==='unknown'?-1:a.localeCompare(b,'en'))
 let pins=new Set(),compact=false,saved=false,category='',selection={},draft,items=[],messageTimer
 try{
   pins=new Set(JSON.parse(localStorage.getItem('vanta.pins')||'[]').filter(id=>byId.has(id)))
@@ -219,8 +230,9 @@ function bookmark(m){
       if(saved){
         const index=items.indexOf(m)
         render()
-        if(index>=mounted)appendBatch(index+1)
-        ;($('list').querySelectorAll('.pin')[Math.min(index,items.length-1)]||$('saved')).focus({preventScroll:true})
+        const next=Math.min(index,items.length-1)
+        reveal(next)
+        ;($('list').querySelectorAll('.pin')[next-pageStart]||$('saved')).focus({preventScroll:true})
       }
       notify(message)
     }else{
@@ -251,9 +263,27 @@ const lazyPreview=new IntersectionObserver(entries=>{
   for(const {target,isIntersecting} of entries){
     if(!isIntersecting)continue
     lazyPreview.unobserve(target)
-    target.src=target.dataset.cover?window.vantaCover(target.dataset.cover):target.dataset.src
+    if(!target.isConnected)continue
+    if(target.dataset.cover)target.src=window.vantaCover(target.dataset.cover)
+    else setPreview(target,target.dataset.id,target.dataset.src,'card')
   }
 },{rootMargin:'120px'})
+function setPreview(img,id,original,role){
+  const v=window.previewVariants?.[id]
+  if(v){
+    img.width=v.width
+    img.height=v.height
+    img.sizes=role==='card'?'(max-width: 540px) 95vw, (max-width: 1080px) 46vw, 350px':role==='hero'?'(max-width: 1400px) 96vw, 1320px':'850px'
+    img.srcset=v.srcset
+    const fail=img.onerror
+    img.onerror=()=>{
+      img.onerror=fail
+      img.removeAttribute('srcset')
+      img.src=original
+    }
+  }
+  img.src=v?(role==='card'?v.src:v.hero):original
+}
 function artwork(m,detail=false){
   const wrap=el('div','art')
   const src=previews[m.id]
@@ -267,7 +297,8 @@ function artwork(m,detail=false){
     if(!window.vantaCover?.has(m.id)){fallback();return wrap}
     wrap.classList.add('illustrated')
     const picture=el('img')
-    picture.alt='Illustration for '+m.name
+    picture.alt=detail?tr('Illustration for ','Ilustração de ')+m.name:''
+    picture.width=640;picture.height=360;picture.decoding='async'
     picture.onerror=()=>{
       wrap.classList.remove('illustrated')
       wrap.replaceChildren(...wrap.querySelectorAll('.pin'))
@@ -282,13 +313,15 @@ function artwork(m,detail=false){
     return wrap
   }
   const img=document.createElement('img')
-  img.alt=detail?m.name+' project preview':''
+  if(!detail)img.fetchPriority='low'
+  img.alt=detail?tr('Preview of ','Prévia de ')+m.name:''
   img.referrerPolicy='no-referrer'
   img.decoding='async'
   img.onerror=()=>{img.remove();fallback()}
   wrap.append(img)
-  if(detail)img.src=src
+  if(detail)setPreview(img,m.id,src,'detail')
   else{
+    img.dataset.id=m.id
     img.dataset.src=src
     lazyPreview.observe(img)
   }
@@ -296,9 +329,9 @@ function artwork(m,detail=false){
 }
 function card(m){
   const c=el('article','card')
-  const a=link('','#'+m.id,'open')
+  const a=link('','project/'+m.id+'/'+(location.protocol==='file:'?'index.html':''),'open')
+  a.dataset.project=m.id
   a.id=m.id+'-row'
-  a.setAttribute('aria-label',tr('View ','Ver ')+m.name+tr(' by ',' por ')+names(m))
   a.setAttribute('aria-haspopup','dialog')
   const content=el('div','copy')
   const label=el('div','category',translate(m.category))
@@ -316,28 +349,44 @@ function card(m){
   return c
 }
 // Keep filtering and keyboard navigation on the complete results, mount only nearby cards.
-const cards=new Map()
-const more=$('moreProjects'),batch=36
-let mounted=0
+// Eight batches, then explicit paging. Off-page cards are not retained.
+const more=$('moreProjects'),previousPage=$('previousPage'),batch=18,pageSize=8*batch
+let mounted=0,pageStart=0
 function appendBatch(end=mounted+batch){
   const fragment=document.createDocumentFragment()
-  while(mounted<Math.min(end,items.length)){
-    const m=items[mounted++]
-    if(!cards.has(m))cards.set(m,card(m))
-    const row=cards.get(m)
-    refreshPin(row.querySelector('[data-pin]'))
-    fragment.append(row)
-  }
+  while(mounted<Math.min(end,items.length,pageStart+pageSize))fragment.append(card(items[mounted++]))
   $('list').append(fragment)
   more.hidden=mounted>=items.length
+  more.textContent=mounted===pageStart+pageSize?tr('Next page','Próxima página'):tr('Show more projects','Mostrar mais projetos')
+  previousPage.hidden=!pageStart
+  $('range').textContent=items.length? (pageStart+1)+'–'+mounted+' / '+items.length:''
 }
+function mountPage(start,end=start+batch){
+  for(const img of $('list').querySelectorAll('img'))lazyPreview.unobserve(img)
+  $('list').replaceChildren()
+  pageStart=mounted=start
+  appendBatch(end)
+}
+function reveal(i){
+  if(i<0)return
+  if(i<pageStart||i>=pageStart+pageSize)mountPage(Math.floor(i/pageSize)*pageSize,i+1)
+  else if(i>=mounted)appendBatch(i+1)
+}
+function turn(start){
+  mountPage(start)
+  $('results').scrollIntoView({block:'start'})
+  $(items[start].id+'-row').focus({preventScroll:true})
+}
+previousPage.onclick=()=>turn(Math.max(0,pageStart-pageSize))
 more.onclick=()=>{
+  if(mounted>=items.length)return
+  if(mounted===pageStart+pageSize)return turn(mounted)
   const next=items[mounted],focus=document.activeElement===more
   appendBatch()
   if(next&&focus)$(next.id+'-row').focus()
 }
 new IntersectionObserver(entries=>{
-  if(!multiplayer&&!more.hidden&&entries.some(e=>e.isIntersecting)&&more.getBoundingClientRect().top<innerHeight+600)appendBatch()
+  if(!multiplayer&&!more.hidden&&mounted<pageStart+pageSize&&document.activeElement!==more&&entries.some(e=>e.isIntersecting)&&more.getBoundingClientRect().top<innerHeight+600)appendBatch()
 },{rootMargin:'600px 0px'}).observe(more)
 let multiplayer=false
 function restore(){
@@ -378,30 +427,25 @@ function switchTab(value){
   reset()
   window.scrollTo(0,0)
 }
-function matches(filters,cat=category,ignore=''){
-  const terms=normalize($('q').value).trim().split(/\s+/)
-  const keys=Object.keys(filters).filter(k=>k!==ignore&&filters[k].length)
-  return all.filter(m=>(!saved||pins.has(m.id))&&(!cat||m.category===cat)&&
-    terms.every(t=>keywords.get(m).includes(t))&&
-    keys.every(k=>filters[k].some(v=>values(m,k).includes(v))))
-}
+let sortMode
+const compareName=new Intl.Collator('en').compare
+const featuredRank=new Map(featured.map((id,i)=>[id,i]))
 function order(a,b){
-  if($('order').value==='featured'){
+  if(sortMode==='featured'){
     if(!!previews[a.id]!==!!previews[b.id])return previews[a.id]?-1:1
-    const rank=m=>featured.includes(m.id)?featured.indexOf(m.id):featured.length
-    if(rank(a)!==rank(b))return rank(a)-rank(b)
+    const diff=(featuredRank.get(a.id)??featured.length)-(featuredRank.get(b.id)??featured.length)
+    if(diff)return diff
   }
-  if($('order').value==='added'&&a.added!==b.added)return b.added.localeCompare(a.added)
-  if($('order').value==='date'){
+  if(sortMode==='added'&&a.added!==b.added)return b.added.localeCompare(a.added)
+  if(sortMode==='date'){
     const diff=(b.history[0]?.date||'').localeCompare(a.history[0]?.date||'')
     if(diff)return diff
   }
-  return a.name.localeCompare(b.name,'en')
+  return compareName(a.name,b.name)
 }
 const nav=el('nav','cats')
-nav.setAttribute('aria-label','Browse categories')
+nav.setAttribute('aria-label',tr('Browse categories','Explorar categorias'))
 // Keep the biggest sections within reach, without moving them as filters change.
-const sizes=new Map(options.category.map(c=>[c,all.filter(m=>m.category===c).length]))
 const categoriesBySize=options.category.slice().sort((a,b)=>sizes.get(b)-sizes.get(a))
 const navButtons=['',...categoriesBySize].map(v=>{
   const b=button('','cat',()=>{
@@ -423,10 +467,10 @@ function moveNav(){
 narrow.addEventListener('change',moveNav)
 moveNav()
 $('locale').textContent=tr('PT','EN')
-$('locale').setAttribute('aria-label',tr('Português brasileiro','English'))
+$('locale').setAttribute('aria-label',tr('PT · Português brasileiro','EN · English'))
 $('locale').onclick=()=>{try{localStorage.setItem('vanta-locale',tr('pt','en'));location.reload()}catch{notify('Storage unavailable')}}
 document.documentElement.lang=tr('en','pt-BR')
-let searchServers,inspectServer,loadServers
+let searchServers=()=>[],inspectServer,loadServers
 const sheet=el('dialog','sheet')
 sheet.setAttribute('aria-labelledby','sheetTitle')
 document.body.append(sheet)
@@ -453,8 +497,8 @@ function quick(m){
 }
 const finder=button('Ctrl K','finder',palette)
 finder.prepend(icon('search'))
-finder.setAttribute('aria-label',tr('Search everything','Busca global'))
-$('locale').before(finder)
+finder.setAttribute('aria-label',tr('Search everything · Ctrl K','Busca global · Ctrl K'))
+document.querySelector('.finder').replaceWith(finder)
 function palette(){
   const content=panel(tr('Search Vanta','Buscar na Vanta'))
   const input=el('input'),results=el('div','matches')
@@ -464,7 +508,7 @@ function palette(){
   content.append(input,results)
   function fill(){
     const term=normalize(input.value.trim())
-    const mods=all.filter(m=>keywords.get(m).includes(term)).sort((a,b)=>Number(normalize(b.name).includes(term))-Number(normalize(a.name).includes(term))).slice(0,6)
+    const mods=search.run({query:term}).items.slice(0,6)
     const servers=searchServers().filter(s=>normalize([s.name,s.p,...s.tags].join(' ')).includes(term)).slice(0,6)
     results.replaceChildren()
     for(const m of mods)results.append(button(m.name+' · '+translate(m.category),'',()=>quick(m)))
@@ -485,7 +529,7 @@ function palette(){
   fill()
   if(!searchServers().length){
     results.append(el('small','hint',tr('Checking servers…','Consultando servidores…')))
-    loadServers().then(()=>{if(input.isConnected)fill()})
+    ensureServers().then(ok=>ok&&input.isConnected?loadServers():null).then(()=>{if(input.isConnected)fill()})
   }
 }
 document.addEventListener('keydown',e=>{
@@ -513,14 +557,17 @@ function showPickArt(){
   img.alt=''
   img.referrerPolicy='no-referrer'
   img.decoding='async'
-  img.onload=()=>{
-    if(img.parentNode!==backdrop)return
+  img.fetchPriority='high'
+  img.onload=async()=>{
+    try{await img.decode()}catch{return}
+    if(img.parentNode!==backdrop||backdrop.dataset.id!==id)return
     img.classList.add('ready')
     if(!original)pickTitle.append(el('span','artLabel',tr('Illustration','Ilustração')))
   }
   img.onerror=()=>img.remove()
   backdrop.append(img)
-  img.src=src
+  if(original)setPreview(img,id,src,'hero')
+  else img.src=src
 }
 const pickTitle=button('','',()=>quick(picks[slide]))
 function rotate(step){
@@ -539,7 +586,35 @@ pickTitle.setAttribute('aria-live','polite')
 spotlight.prepend(el('small','',tr('EDITOR’S PICK','DESTAQUE')))
 $('hero').append(spotlight)
 rotate(0)
-const showServers=setupServers()
+// Load the server browser only for Multiplayer or the cross-catalog palette.
+let setup,loading
+function ensureServers(){
+  if(setup)return Promise.resolve(true)
+  if(loading)return loading
+  loading=new Promise(resolve=>{
+    const script=document.createElement('script')
+    script.src=$('multiplayer').dataset.module
+    const fail=()=>{
+      script.remove()
+      loading=null
+      $('svTime').textContent=tr('Server browser unavailable. Retry with Refresh.','Lista indisponível. Tente Atualizar.')
+      $('svRefresh').onclick=()=>showServers(true)
+      resolve(false)
+    }
+    script.onerror=fail
+    script.onload=()=>{
+      if(typeof setupServers!=='function')return fail()
+      setup=setupServers()
+      resolve(true)
+    }
+    document.head.append(script)
+  })
+  return loading
+}
+function showServers(active){
+  if(setup)return setup(active)
+  if(active)ensureServers().then(ok=>{if(ok)setup(multiplayer)})
+}
 function discovery(){
   spotlight.hidden=saved||!!category||!!$('q').value||$('order').value!=='featured'
   showPickArt()
@@ -556,7 +631,7 @@ function discovery(){
     c.setAttribute('aria-pressed',category===v)
     picks.push(c)
   }
-  $('discover').replaceChildren(...(saved?[button(tr('★ Favorite servers','★ Servidores favoritos'),'',()=>{switchTab('multiplayer');if($('starOnly').ariaPressed!=='true')$('starOnly').click()})]:picks))
+  $('discover').replaceChildren(...(saved?[button(tr('★ Favorite servers','★ Servidores favoritos'),'',()=>{switchTab('multiplayer');ensureServers().then(ok=>{if(ok&&multiplayer&&$('starOnly').ariaPressed!=='true')$('starOnly').click()})})]:picks))
 }
 const directory=window.multiplayer
 let mpType='All'
@@ -602,11 +677,12 @@ function render(){
     return
   }
   discovery()
-  const base=matches(selection,'')
+  sortMode=$('order').value
   const previous=items
-  items=(category?base.filter(m=>m.category===category):base).sort(order)
+  const result=search.run({query:$('q').value,filters:selection,category,pins:saved?pins:null,order,rank:sortMode==='featured'})
+  items=result.items
   for(const {b,v} of navButtons){
-    const n=v?base.filter(m=>m.category===v).length:base.length
+    const n=result.categories.get(v)||0
     b.lastChild.textContent=n
     b.setAttribute('aria-pressed',v===category)
     b.disabled=!!v&&!n&&v!==category
@@ -615,7 +691,7 @@ function render(){
   $('explore').setAttribute('aria-pressed',!saved)
   $('heading').textContent=translate(category||(saved?'Saved projects':$('q').value.trim()?'Search results':'All projects'))
   $('count').textContent=items.length
-  $('count').setAttribute('aria-label',items.length+' projects')
+  $('count').setAttribute('aria-label',items.length+tr(' projects',' projetos'))
   $('sorting').textContent=$('order').selectedOptions[0].text
   $('grid').setAttribute('aria-pressed',!compact)
   $('compact').setAttribute('aria-pressed',compact)
@@ -624,7 +700,7 @@ function render(){
   active.replaceChildren()
   function chip(label,fn){
     const b=button(label,'chip',()=>{fn();sync();$('results').focus({preventScroll:true})})
-    b.setAttribute('aria-label','Remove '+label)
+    b.setAttribute('aria-label',tr('Remove ','Remover ')+label)
     b.append(icon('close'))
     active.append(b)
   }
@@ -640,9 +716,7 @@ function render(){
   const list=$('list')
   list.classList.toggle('compact',compact)
   if(!items.length||items.length!==previous.length||items.some((m,i)=>previous[i]!==m)){
-    list.replaceChildren()
-    mounted=0
-    appendBatch()
+    mountPage(0)
   }
   if(!items.length){
     const onlySaved=saved&&!pins.size
@@ -657,37 +731,38 @@ function render(){
 // Preview changes without mutating the applied filters until the user accepts.
 options.kind.sort((a,b)=>(a==='Mod'?-1:b==='Mod'?1:0))
 const groups=[]
-for(const [key,title] of Object.entries(fields)){
-  const group=el('details')
-  const summary=el('summary','',title)
-  const picked=el('span')
-  group.dataset.key=key
-  summary.append(picked,icon('down'))
-  group.append(summary)
-  const checks=options[key].map(value=>{
-    const label=el('label')
-    const box=el('input')
-    box.type='checkbox'
-    box.name=key
-    box.value=value
-    const number=el('small')
-    label.append(box,el('span','',filterLabel(key,value)),number)
-    group.append(label)
-    box.onchange=()=>{
-      const current=draft[key]||[]
-      draft[key]=box.checked?[...current,value]:current.filter(x=>x!==value)
-      preview()
-    }
-    return {box,number,value}
-  })
-  $('groups').append(group)
-  groups.push({key,group,picked,checks})
+function buildFilters(){
+  for(const [key,title] of Object.entries(fields)){
+    const group=el('details')
+    const summary=el('summary','',title)
+    const picked=el('span')
+    group.dataset.key=key
+    summary.append(picked,icon('down'))
+    group.append(summary)
+    const checks=options[key].map(value=>{
+      const label=el('label')
+      const box=el('input')
+      box.type='checkbox'
+      box.name=key
+      box.value=value
+      const number=el('small')
+      label.append(box,el('span','',filterLabel(key,value)),number)
+      group.append(label)
+      box.onchange=()=>{
+        const current=draft[key]||[]
+        draft[key]=box.checked?[...current,value]:current.filter(x=>x!==value)
+        preview()
+      }
+      return {box,number,value}
+    })
+    $('groups').append(group)
+    groups.push({key,group,picked,checks})
+  }
 }
 function preview(){
+  const result=search.run({query:$('q').value,filters:draft,category,pins:saved?pins:null,facets:true})
   for(const {key,picked,checks} of groups){
-    const other=matches(draft,category,key)
-    const counts=new Map()
-    for(const m of other)for(const v of values(m,key))counts.set(v,(counts.get(v)||0)+1)
+    const counts=result.counts[key]
     picked.textContent=draft[key]?.length||''
     for(const {box,number,value} of checks){
       const count=counts.get(value)||0
@@ -696,11 +771,12 @@ function preview(){
       box.disabled=!box.checked&&!count
     }
   }
-  const n=matches(draft).length
+  const n=result.items.length
   $('apply').disabled=n===0&&Object.values(draft).flat().length>0
   $('apply').textContent=n?tr('Show ','Mostrar ')+n+(n===1?tr(' project',' projeto'):tr(' projects',' projetos')):$('apply').disabled?translate('No matches'):translate('Apply filters')
 }
 $('toggle').onclick=()=>{
+  if(!groups.length)buildFilters()
   draft=structuredClone(selection)
   for(const {group,key} of groups)group.open=key==='kind'||key==='mode'||!!draft[key]?.length
   preview()
@@ -763,6 +839,7 @@ function openProject(m){
     sources.append(link(label+' ↗',url))
   }
   if(previews[m.id])sources.append(link(translate('Original preview'),previews[m.id]))
+  sources.append(link(tr('Permanent page','Página permanente'),'project/'+m.id+'/'+(location.protocol==='file:'?'index.html':'')))
   body.append(sources)
   if(m.related_mods.length){
     const related=el('div','sources')
@@ -787,7 +864,7 @@ function route(){
     current=null
     if(saved)render()
     const index=items.indexOf(byId.get(opener||old.id))
-    if(index>=mounted)appendBatch(index+1)
+    reveal(index)
     const target=$((opener||old.id)+'-row')||$('results')
     opener=null
     target.focus({preventScroll:true})
@@ -812,10 +889,11 @@ function navigate(id){
   route()
 }
 document.addEventListener('click',event=>{
-  const a=event.target.closest('a[href^="#"]')
-  if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||!byId.has(a.hash.slice(1)))return
+  const a=event.target.closest('a[data-project],a[href^="#"]')
+  const id=a?.dataset.project||a?.hash.slice(1)
+  if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||!byId.has(id))return
   event.preventDefault()
-  navigate(a.hash.slice(1))
+  navigate(id)
 })
 for(const d of document.querySelectorAll('dialog')){
   d.oncancel=e=>{e.preventDefault();close(d)}
@@ -837,4 +915,5 @@ window.addEventListener('popstate',()=>{restore();render();route()})
 window.addEventListener('hashchange',()=>{if(location.hash.slice(1)!==current?.id)route()})
 restore()
 render()
+document.body.classList.remove('boot')
 route()

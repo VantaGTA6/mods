@@ -3,3 +3,12 @@ reports/
 docs/servers.json
 *.log
 .env*
+
+docs/project/
+docs/category/
+docs/author/
+docs/multiplayer/
+docs/404.html
+docs/sitemap.xml
+docs/.nojekyll
+_site/

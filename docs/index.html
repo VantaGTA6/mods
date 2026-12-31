@@ -6,29 +6,40 @@
 <meta name="theme-color" content="#0d1117">
 <meta name="description" content="Explore GTA VI mods, tools and frameworks. Filter by category, find projects for your setup and save your favorites.">
 <title>Vanta Mods · GTA VI catalog</title>
-<link rel="icon" href="vanta-96.png" type="image/png">
-<link rel="stylesheet" href="site.css?v=1797c381a2c5">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://raw.githubusercontent.com https://portwatch-vi.xyz https://i.imgur.com; connect-src 'self' https://portwatch-vi.xyz; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://vantagta6.github.io/mods/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vanta Mods">
+<meta property="og:title" content="Vanta Mods · GTA VI catalog">
+<meta property="og:description" content="Discover GTA VI mods, tools, multiplayer projects and frameworks.">
+<meta property="og:url" content="https://vantagta6.github.io/mods/">
+<meta property="og:image" content="https://vantagta6.github.io/mods/vanta.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Vanta Mods","url":"https://vantagta6.github.io/mods/"}</script>
+<link rel="icon" href="media/brand-96.webp" type="image/webp">
+<link rel="stylesheet" href="site.css?v=e3317e25ed2d">
 <script defer src="data.js?v=3030db11ee16"></script>
 <script defer src="previews.js?v=f1d6338026b3"></script>
 <script defer src="multiplayer.js?v=3069877e229f"></script>
 <script defer src="covers.js?v=854beaaabf52"></script>
-<script defer src="servers.js?v=3995dd81ea2f"></script>
-<script defer src="app.js?v=a0ded9e3cd3f"></script>
+<script defer src="search.js?v=da1de1059b1f"></script>
+<script defer src="app.js?v=46b03d4dbf4f"></script>
 </head>
-<body>
+<body class="boot">
 <a class="skip" href="#results">Skip to results</a>
 <header><div class="wrap bar">
-<a href="./" class="brand"><img src="vanta-96.png" style="height:auto" alt="" width="32" height="32">Vanta Mods</a>
+<a href="./" class="brand"><img src="vanta-96.png" srcset="media/brand-32.webp 32w, media/brand-64.webp 64w, media/brand-96.webp 96w" sizes="32px" style="height:auto" alt="" width="32" height="32">Vanta Mods</a>
 <nav aria-label="Catalog"><button id="explore" aria-pressed="true">Explore</button>
 <button id="saved" aria-pressed="false"><span data-icon="bookmark"></span>Saved <span id="total" hidden></span></button>
-<button id="multiplayer" aria-pressed="false">Multiplayer</button></nav>
-<button id="locale" aria-label="Português brasileiro">PT</button><div class="links"><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
+<button id="multiplayer" data-module="servers.js?v=b4bb7efa73fb" aria-pressed="false">Multiplayer</button></nav>
+<button class="finder" disabled aria-hidden="true">Ctrl K</button><button id="locale" aria-label="Português brasileiro">PT</button><div class="links"><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a>
 <a href="https://discord.gg/kn4qXazS9N" target="_blank" rel="noopener noreferrer">Discord &#8599;</a>
 <a href="https://github.com/VantaGTA6/mods">GitHub ↗</a>
 <a class="submit" href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml"><span aria-hidden="true">+</span> Submit a mod</a></div>
 </div></header>
 <main class="wrap">
-<noscript>Enable JavaScript to browse this catalog or <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">open its data on GitHub</a>.</noscript>
+<noscript><a href="category/">Project directory</a> · Enable JavaScript to browse this catalog or <a href="https://github.com/VantaGTA6/mods/tree/main/data/mods">open its data on GitHub</a>.</noscript>
 <section id="directory" hidden tabindex="-1" aria-label="Multiplayer">
 <div class="mpIntro"><div><h1 id="mpTitle">Find your <span>server</span></h1><p id="mpSub">GTA VI multiplayer · Public server browser</p></div><div id="pulse"><strong id="svPlayers"></strong><span id="playing"></span></div></div>
 <div class="svTabs" role="group" aria-label="Multiplayer view">
@@ -64,9 +75,9 @@
 </section>
 </section>
 <section id="hero" aria-label="Search">
-<h1>Explore <span>GTA VI</span> mods</h1>
+<h1>Discover <span>GTA VI</span> mods</h1>
 <label class="search"><span data-icon="search"></span>
-<input id="q" type="search" aria-label="Search projects" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label><div class="chips" id="discover"></div>
+<input id="q" type="search" aria-label="Search projects" placeholder="Search mods, authors, tags…" autocomplete="off"><kbd>/</kbd></label><div class="chips" id="discover"><span>Editor’s picks</span><span>New releases</span><span>Gameplay</span><span>Vehicles</span><span>Roleplay &amp; Life</span></div>
 </section>
 <div class="layout">
 <aside id="sidebar"></aside>
@@ -80,12 +91,12 @@
 <div class="view" role="group" aria-label="Layout"><button aria-label="Grid view" id="grid" data-icon="grid"></button><button aria-label="List view" id="compact" data-icon="list"></button></div>
 </div></div>
 <div id="active" hidden></div>
-<div id="list"></div>
-<button id="moreProjects" hidden>Show more projects</button>
+<button id="previousPage" class="control" hidden>Previous page</button><div id="list"></div>
+<span id="range" class="sr" role="status"></span><button id="moreProjects" hidden>Show more projects</button>
 </section>
 </div>
 </main>
-<footer class="wrap"><span>Independent community catalog · Previews by project authors · Illustrations by Vanta.</span><a href="https://github.com/VantaGTA6/mods">GitHub ↗</a><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a><a href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml">Submit a mod ↗</a><a href="https://discord.gg/kn4qXazS9N" target="_blank" rel="noopener noreferrer">Discord &#8599;</a></footer>
+<footer class="wrap"><a href="category/">Project directory</a><a href="multiplayer/">Multiplayer guide</a><span>Independent community catalog · Previews by project authors · Illustrations by Vanta.</span><a href="https://github.com/VantaGTA6/mods">GitHub ↗</a><a href="https://vantagta6.github.io/natives/">Vanta Natives ↗</a><a href="https://github.com/VantaGTA6/mods/issues/new?template=submit-mod.yml">Submit a mod ↗</a><a href="https://discord.gg/kn4qXazS9N" target="_blank" rel="noopener noreferrer">Discord &#8599;</a></footer>
 <dialog id="categories" aria-labelledby="catTitle">
 <div class="dialogHead"><h2 id="catTitle">Categories</h2><button data-close data-icon="close" aria-label="Close categories"></button></div>
 <div id="categorySheet"></div></dialog>

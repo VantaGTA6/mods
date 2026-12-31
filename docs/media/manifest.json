@@ -1,0 +1,32 @@
+{
+  "brand": {
+    "file": "vanta.png",
+    "rights": "Vanta-owned brand mark",
+    "sha256": "52449483842733e3209b62b615b5fd907de48717eded59d08953dd34c71c37ce",
+    "width": 512,
+    "height": 512,
+    "outputs": [
+      {
+        "target": "brand-32.webp",
+        "width": 32,
+        "height": 32,
+        "bytes": 780,
+        "sha256": "f37a7b6925aecf773820994cb5bf7b51e9f31554dfcafe8775f2cd00b45f9fe2"
+      },
+      {
+        "target": "brand-64.webp",
+        "width": 64,
+        "height": 64,
+        "bytes": 1704,
+        "sha256": "5bd4a25805c7ba2673816c5f4a03fb16f3db4fa79f82cff203e16e9854b434d8"
+      },
+      {
+        "target": "brand-96.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2766,
+        "sha256": "7b49e6ecea40d81a1100344133d921c46d142edd8e1d27e4b34b14aa2d0c4cbe"
+      }
+    ]
+  }
+}

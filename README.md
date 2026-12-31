@@ -26,21 +26,26 @@ We checked that newly listed repositories were public, nonempty and accessible u
 
 ## Run locally
 
-Open `docs/index.html` directly. No server, account or mod installation is required. For development use Node.js 22 and Chrome, setting `CHROME_PATH` to the executable if needed.
+Open `docs/index.html` directly. No server, account or mod installation is required. For development use Node.js 22.12+ and Chrome, setting `CHROME_PATH` to the executable if needed.
 
 ```sh
-npm install --ignore-scripts
+npm ci --ignore-scripts
 npm run build
 npm run check
 npm test
 npm run ui
+npm run pages
+npm run quality
+npm run scale
 ```
 
 Edit records under `data/mods` and observations under `data/versions.json`. The build validates both schemas, canonical identities, allowed URLs, related IDs, categories and release evidence before generating `docs/data.js`. The catalog works offline. Optional previews load on demand from raw.githubusercontent.com with no referrer. Each URL in docs/previews.js must point to a visually reviewed image from the project README pinned to a commit in that same repository. Missing images fall back to a category icon. Source files use LF line endings.
 
 ## Publication and monitoring
 
-Choose **Settings ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Pages ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ GitHub Actions**. The Catalog workflow checks pull requests and deploys only the validated `docs` directory on main. Run Catalog manually after changing Pages settings if necessary. Verify the deployment URL and a direct link such as [Dead City](https://vantagta6.github.io/mods/#dead-city).
+Choose **Settings → Pages → GitHub Actions**. Catalog builds and tests a fresh `_site/` from validated sources, then uploads that directory on main. Only the deployment step adds an optional server snapshot. Check [the catalog](https://vantagta6.github.io/mods/), an [old hash](https://vantagta6.github.io/mods/#dead-city) and the [permanent page](https://vantagta6.github.io/mods/project/dead-city/). Use a clean checkout for publication. Never put reports, engineering notes or raw audits into the published folder.
+
+Run `npm run build` after data or interface changes, then commit the input records, tracked data and updated asset references together. Generated route directories are ignored. `npm run pages` validates sources and builds the minified artifact separately. Use `SITE_ROOT=_site` for the full UI suite against it. A failed build should never be published. Preserve IDs across renames. See [routes](engineering/static.md), [media](engineering/media.md) and [search](engineering/search.md).
 
 Daily review is configured for 12:17 UTC. It checks source and author links, lists GitHub release candidates and searches two GitHub topics for new repositories. It only produces a JSON artifact. Run `npm run monitor` for a local report in `reports/review.json`. HEAD failures, redirects and release candidates need human review. Check the first scheduled run separately from a manual run.
 

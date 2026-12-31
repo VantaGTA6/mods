@@ -40,7 +40,7 @@ function setupServers(){
   let stars=new Set(),only=false
   try{stars=new Set(JSON.parse(localStorage.getItem(store)||'[]'))}catch{}
   $('surprise').title=tr('Pick a matching server','Sortear um servidor entre os resultados')
-  $('surprise').setAttribute('aria-label',$('surprise').title)
+  $('surprise').setAttribute('aria-label',$('surprise').textContent+' · '+$('surprise').title)
   const grid=$('svRows')
   document.querySelector('.find').insertBefore($('svSearch'),$('surprise'))
   const colors={fastermp:'#b899ff',vimp:'#ff81ac',americasm:'#72cfff',leonidamp:'#ffbc70'}
@@ -91,7 +91,8 @@ function setupServers(){
   const label=m=>Object.hasOwn(labels,m)?labels[m]:m
   const languages=new Intl.DisplayNames([tr('en','pt-BR')],{type:'language'})
   const lang=s=>/^[a-z]{2,3}$/i.test(s)?languages.of(s):s
-  let feed,failed=false,busy=false,last=0,limit=40,visible=false
+  let failures=0,nextPoll=0,pending=false
+  let feed,failed=false,busy=false,limit=40,visible=false
   // Only store public server keys and filter choices, never addresses or search text.
   const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}
   const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{notify(tr('Session only','Somente nesta sessão'))}}
@@ -262,7 +263,7 @@ function setupServers(){
       const details=[label(s.mode),s.langs.join(' / ').toUpperCase(),s.access,...s.tags.filter(t=>t!==s.mode).slice(0,3)]
       info.append(title,el('p','',details.filter(Boolean).join(' · ')))
       const players=el('strong','svCount',(s.n??'?')+' / '+(s.max||'?'))
-      players.setAttribute('aria-label',players.textContent+' players')
+      players.setAttribute('aria-label',players.textContent+tr(' players',' jogadores'))
       const meter=el('span')
       meter.style.width=(s.max?Math.min(100,100*s.n/s.max):0)+'%'
       players.append(meter)
@@ -305,11 +306,29 @@ function setupServers(){
     $('svMore').hidden=limit>=rows.length
     $('svMore').textContent=tr('Show more (','Mostrar mais (')+Math.max(0,rows.length-limit)+tr(' remaining)',' restantes)')
   }
-  async function refresh(background=false){
+  function applyFeed(){
+    pending=false
+    const rows=feed.servers
+    optionsFor(network,[...feed.platforms.map(p=>p.id),...rows.map(s=>s.p)],platform)
+    optionsFor(language,rows.flatMap(s=>s.langs),lang)
+    optionsFor(mode,rows.map(s=>s.mode),label)
+    if(!restored){
+      for(const c of [network,mode,language,sort])if([...c.options].some(o=>o.value===prefs[c.id]))c.value=prefs[c.id]
+      access.checked=prefs.open===true
+      restored=true
+    }
+    renderServers()
+  }
+  function reading(){
+    return document.hidden||!!document.querySelector('dialog[open]')||
+      $('serverPanel').contains(document.activeElement)||$('svRows').matches(':hover')||
+      !!getSelection()?.toString()
+  }
+  async function refresh(background=false,automatic=false){
     if(busy||(!visible&&!background))return
     busy=true
     $('svRefresh').disabled=true
-    $('svRefresh').textContent='Refreshing…'
+    $('svRefresh').textContent=tr('Refreshing…','Atualizando…')
     try{
       const request=async url=>{
         const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:AbortSignal.timeout(10000)})
@@ -322,29 +341,24 @@ function setupServers(){
         if(!feed&&location.protocol!=='file:')feed=await request('./servers.json')
       }
       if(!feed)throw Error()
-      const rows=feed.servers
-      optionsFor(network,[...feed.platforms.map(p=>p.id),...rows.map(s=>s.p)],platform)
-      optionsFor(language,rows.flatMap(s=>s.langs),lang)
-      optionsFor(mode,rows.map(s=>s.mode),label)
-      if(!restored){
-        for(const c of [network,mode,language,sort])if([...c.options].some(o=>o.value===prefs[c.id]))c.value=prefs[c.id]
-        access.checked=prefs.open===true
-        restored=true
-      }
-      renderServers()
+      if(automatic&&grid.querySelector('.svRow')&&reading()){pending=true;return}
+      applyFeed()
     }catch{
+      failed=true
       if(!feed)grid.replaceChildren()
       $('svTime').textContent=tr('Server list unavailable. Retry or open PortWatch below.','Lista indisponível. Tente novamente ou abra o PortWatch.')
       $('svTime').classList.add('stale')
     }finally{
-      last=Date.now()
+      const last=Date.now()
+      failures=failed?Math.min(failures+1,4):0
+      nextPoll=last+(failed?Math.min(600000,60000*2**failures)+Math.random()*10000:60000)
       busy=false
       $('svRefresh').disabled=false
       $('svRefresh').textContent=translate('Refresh')
     }
   }
   for(const c of controls)c.oninput=()=>{limit=40;if(c!==q)save(prefsKey,{svPlatform:network.value,svMode:mode.value,svLanguage:language.value,svSort:sort.value,open:access.checked});renderServers()}
-  $('svRefresh').onclick=refresh
+  $('svRefresh').onclick=()=>refresh()
   $('svMore').onclick=()=>{limit+=40;renderServers()}
   $('svReset').onclick=()=>{
     for(const c of controls)if(c.tagName==='SELECT')c.selectedIndex=0
@@ -354,12 +368,16 @@ function setupServers(){
     renderServers()
   }
   function tick(){
-    if(visible&&!document.querySelector('dialog[open]')&&!document.hidden&&Date.now()-last>=60000){
-      if($('svRows').contains(document.activeElement))return
-      refresh()
+    if(!visible||document.hidden)return
+    if(feed&&Date.now()-feed.updated>300000&&!$('svTime').classList.contains('stale')){
+      $('svTime').classList.add('stale')
+      $('svTime').prepend(tr('Stale · ','Desatualizado · '))
     }
+    if(feed&&reading())return
+    if(pending)applyFeed()
+    if(Date.now()>=nextPoll)refresh(false,true)
   }
-  setInterval(tick,15000)
+  let timer
   document.addEventListener('visibilitychange',tick)
   function show(servers){
     $('pulse').hidden=!servers
@@ -370,6 +388,8 @@ function setupServers(){
     $('mpServers').setAttribute('aria-pressed',servers)
     $('mpProjects').setAttribute('aria-pressed',!servers)
     visible=servers&&!$('directory').hidden
+    clearInterval(timer)
+    if(visible)timer=setInterval(tick,15000)
     tick()
   }
   $('mpServers').onclick=()=>show(true)

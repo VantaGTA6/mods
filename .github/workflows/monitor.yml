@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 22
-      - run: npm install --ignore-scripts --no-fund --no-audit
+      - run: npm ci --ignore-scripts --no-fund --no-audit
       - run: npm run check && npm test
       - run: npm run monitor
         env:

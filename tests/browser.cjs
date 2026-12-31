@@ -2,7 +2,7 @@ const assert=require('node:assert/strict')
 const path=require('node:path')
 const {pathToFileURL}=require('node:url')
 const puppeteer=require('puppeteer-core')
-const url=pathToFileURL(path.resolve(__dirname,'../docs/index.html')).href
+const url=pathToFileURL(path.resolve(process.env.SITE_ROOT||'docs','index.html')).href
 async function test(){
   const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH||'/usr/bin/google-chrome',
     pipe:true,headless:true,args:process.env.CI?['--no-sandbox']:[]})
@@ -34,14 +34,39 @@ async function test(){
     const errors=[]
     page.on('pageerror',e=>errors.push(e.message))
     page.on('requestfailed',r=>errors.push(r.url().slice(0,100)))
-    page.setDefaultTimeout(5000)
+    page.setDefaultTimeout(8000)
     await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}])
     const count=()=>page.$$eval('.card',rows=>rows.length)
+    // Traverse every page and validate complete, unique coverage without retaining detached nodes.
+    let snapshot
     const check=async n=>{
       assert.equal(await page.$eval('#count',e=>Number(e.textContent)),n)
-      await page.evaluate(()=>{const b=document.querySelector('#moreProjects');while(!b.hidden){const n=document.querySelectorAll('.card').length;b.dispatchEvent(new MouseEvent('click'));if(document.querySelectorAll('.card').length<=n)throw Error('Batch failed')}})
-      assert.equal(await count(),n)
+      snapshot=await page.evaluate(()=>{
+        const b=document.querySelector('#moreProjects'),prev=document.querySelector('#previousPage')
+        const result=[]
+        let seen=0
+        while(!prev.hidden)prev.click()
+        for(;;){
+          const rows=Array.from(document.querySelectorAll('.card'))
+          if(rows.length>144)throw Error('Unbounded catalog')
+          if(b.hidden||rows.length===144){
+            result.push(...rows.map(c=>[c.querySelector('.open').dataset.project,c.querySelector('time')?.dateTime,!!c.querySelector('.illustrated')]))
+          }
+          if(b.hidden)break
+          if(++seen>catalog.length)throw Error('Paging failed')
+          b.click()
+        }
+        while(!prev.hidden)prev.click()
+        return result
+      })
+      assert.equal(snapshot.length,n)
+      assert.equal(new Set(snapshot.map(r=>r[0])).size,n)
     }
+    const reach=async id=>page.evaluate(id=>{
+      const prev=document.querySelector('#previousPage'),next=document.querySelector('#moreProjects')
+      while(!prev.hidden)prev.click()
+      while(!document.getElementById(id+'-row')&&!next.hidden)next.click()
+    },id)
     const fits=async()=>{
       const overflow=await page.evaluate(()=>[document.documentElement,...document.querySelectorAll('.layout,.toolbar,.card,.copy,dialog[open],dialog[open] article')]
         .filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>[e.id||e.className,e.scrollWidth,e.clientWidth]))
@@ -66,7 +91,7 @@ async function test(){
       assert.ok(await count()<size)
       await check(size)
       await page.evaluate(()=>window.scrollTo(0,0))
-      assert.equal(await page.$$eval('.card .illustrated',nodes=>nodes.length),await page.evaluate(()=>catalog.filter(m=>!previews[m.id]&&vantaCover.has(m.id)).length))
+      assert.equal(snapshot.filter(r=>r[2]).length,await page.evaluate(()=>catalog.filter(m=>!previews[m.id]&&vantaCover.has(m.id)).length))
       if(width===1440){
         await page.evaluate(async()=>{
           const urls=catalog.filter(m=>!previews[m.id]&&vantaCover.has(m.id)).map(m=>vantaCover(m.id))
@@ -80,6 +105,7 @@ async function test(){
           }
         })
       }
+      await reach('vanta-zombies')
       await page.$eval('#vanta-zombies-row',e=>e.scrollIntoView({block:'center'}))
       await page.waitForFunction(()=>document.querySelector('#vanta-zombies-row img').naturalWidth>0)
       await click('#vanta-zombies-row')
@@ -198,12 +224,15 @@ async function test(){
       await click('#explore')
       await check(size)
       for(const id of ['vanta-explorer','vanta-world-editor','twinport','vi-stance','vi-markers','glass-car-screen']){
+        await reach(id)
         const img='#'+id+'-row img'
         await page.$eval(img,node=>node.scrollIntoView({block:'center'}))
         await page.waitForFunction(s=>document.querySelector(s)?.naturalWidth>0,{},img)
         assert.equal(await page.$eval(img,node=>getComputedStyle(node).objectFit),'contain',id+' must show the full preview')
       }
+      await reach('vanta-zombies')
       assert.ok(await page.$('.card .illustrated .artLabel'))
+      await reach('vanta-explorer')
       await page.evaluate(()=>window.scrollTo(0,0))
       await fits()
       await page.waitForFunction(()=>document.querySelector('.card img').naturalWidth>0)
@@ -233,6 +262,7 @@ async function test(){
       await check(expected)
       await page.type('#q','swat')
       await check(1)
+      await reach('dead-city')
       await click('#dead-city-row')
       await title('Dead City')
       await fits()
@@ -251,6 +281,7 @@ async function test(){
       await check(size)
       await click('#compact')
       await fits()
+      await reach('dead-city')
       await click('#dead-city-row')
       await title('Dead City')
       await click('#next')
@@ -274,12 +305,12 @@ async function test(){
       await click('#grid')
       await page.select('#order','added')
       await check(size)
-      const added=await page.$$eval('.card time',rows=>rows.map(t=>t.dateTime))
+      const added=snapshot.map(r=>r[1])
       assert.equal(added.length,size)
       assert.deepEqual(added,[...added].sort().reverse())
       await page.select('#order','date')
       await check(size)
-      const dates=await page.$$eval('.open',rows=>rows.map(r=>window.catalog.find(m=>m.id===r.hash.slice(1)).history[0]?.date||''))
+      const dates=await page.evaluate(rows=>rows.map(r=>window.catalog.find(m=>m.id===r[0]).history[0]?.date||''),snapshot)
       assert.deepEqual(dates,[...dates].sort().reverse())
       await page.goto(url+'#hl2-mashup')
       await page.waitForFunction(()=>document.querySelector('#detail[open] #title')?.textContent.includes('Half-Life'))
