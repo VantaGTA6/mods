@@ -1,0 +1,37 @@
+{
+  "id": "operacion-vi",
+  "name": "Operación VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dotoriano",
+      "url": "https://github.com/dotoriano"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "challenges"
+  ],
+  "description": "Take on driving challenges through a phone contact and manage cash, a garage and a team as you progress in story mode.",
+  "url": "https://github.com/dotoriano/operacion-vi",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dotoriano/operacion-vi"
+  ],
+  "related_mods": []
+}

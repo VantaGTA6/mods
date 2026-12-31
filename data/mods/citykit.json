@@ -1,0 +1,38 @@
+{
+  "id": "citykit",
+  "name": "CityKit",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "suckbus",
+      "url": "https://github.com/suckbus"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Manage several local GTA VI runner installations from a Windows interface written in Rust with egui.",
+  "url": "https://github.com/suckbus/CityKit",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/suckbus/CityKit",
+    "https://github.com/suckbus/CityKit/releases/tag/v1.1.10"
+  ],
+  "related_mods": []
+}

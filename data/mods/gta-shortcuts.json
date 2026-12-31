@@ -1,0 +1,38 @@
+{
+  "id": "gta-shortcuts",
+  "name": "GTA Shortcuts",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BrianJr03",
+      "url": "https://github.com/BrianJr03"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "shortcuts"
+  ],
+  "description": "Display a reference for mod controls beside the open weapon wheel while holding L1 on PS5.",
+  "url": "https://github.com/BrianJr03/gta-shortcuts",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BrianJr03/gta-shortcuts",
+    "https://github.com/BrianJr03/gta-shortcuts/releases/tag/v1.5.0"
+  ],
+  "related_mods": []
+}

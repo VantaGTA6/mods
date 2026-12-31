@@ -1,0 +1,38 @@
+{
+  "id": "speedforce",
+  "name": "SpeedForce",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "derhoodaus-commits",
+      "url": "https://github.com/derhoodaus-commits"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "speed"
+  ],
+  "description": "Run up buildings and across water, slow the world around you and use lightning attacks as a speedster.",
+  "url": "https://github.com/derhoodaus-commits/SpeedForce",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/derhoodaus-commits/SpeedForce",
+    "https://github.com/derhoodaus-commits/SpeedForce/releases/tag/v1.3.1"
+  ],
+  "related_mods": []
+}

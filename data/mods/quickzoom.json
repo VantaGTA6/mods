@@ -1,0 +1,42 @@
+{
+  "id": "quickzoom",
+  "name": "QuickZoom",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "legal7k",
+      "url": "https://github.com/legal7k"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "minimap"
+  ],
+  "description": "Temporarily widen the x3GPS minimap view for four seconds with a tap on the directional pad. Tap again to restart the timer.",
+  "url": "https://github.com/legal7k/QuickZoom",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "x3GPS"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/legal7k/QuickZoom",
+    "https://github.com/legal7k/QuickZoom/releases/tag/v0.2.0"
+  ],
+  "related_mods": [
+    "x3gps"
+  ]
+}

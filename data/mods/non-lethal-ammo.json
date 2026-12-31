@@ -1,0 +1,38 @@
+{
+  "id": "non-lethal-ammo",
+  "name": "Non-Lethal Ammo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BLSPBlackDeath",
+      "url": "https://github.com/BLSPBlackDeath"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "ammunition"
+  ],
+  "description": "Purchase non-lethal rounds in gun stores and switch ammunition types with a single key during story mode.",
+  "url": "https://github.com/BLSPBlackDeath/NonLethalAmmo",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BLSPBlackDeath/NonLethalAmmo",
+    "https://github.com/BLSPBlackDeath/NonLethalAmmo/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

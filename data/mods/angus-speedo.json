@@ -1,0 +1,37 @@
+{
+  "id": "angus-speedo",
+  "name": "Angus Speedo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AngusBangus",
+      "url": "https://github.com/AngusBangus"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speedometer"
+  ],
+  "description": "Combine a digital road speed display with a moving tachometer needle and an illuminated arc driven by actual engine RPM.",
+  "url": "https://github.com/AngusBangus/angus-speedo",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/AngusBangus/angus-speedo"
+  ],
+  "related_mods": []
+}

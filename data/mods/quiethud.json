@@ -1,0 +1,38 @@
+{
+  "id": "quiethud",
+  "name": "QuietHud",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "carree-dotcom",
+      "url": "https://github.com/carree-dotcom"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hud"
+  ],
+  "description": "Keep the minimap hidden while driving and call it up with the down button on the directional pad.",
+  "url": "https://github.com/carree-dotcom/QuietHud",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/carree-dotcom/QuietHud",
+    "https://github.com/carree-dotcom/QuietHud/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

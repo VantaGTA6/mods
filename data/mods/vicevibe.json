@@ -1,0 +1,38 @@
+{
+  "id": "vicevibe",
+  "name": "ViceVibe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DonJatory",
+      "url": "https://github.com/DonJatory"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "video"
+  ],
+  "description": "Browse TikTok videos and live streams from the in-game phone on Windows with controller support.",
+  "url": "https://github.com/DonJatory/ViceVibe",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/DonJatory/ViceVibe",
+    "https://github.com/DonJatory/ViceVibe/releases/tag/v1.3"
+  ],
+  "related_mods": []
+}

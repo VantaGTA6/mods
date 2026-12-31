@@ -1,0 +1,38 @@
+{
+  "id": "kerosene-fov",
+  "name": "Kerosene FOV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ReddomYkyaK",
+      "url": "https://github.com/ReddomYkyaK"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Adjust the field of view when using Kerosene's first-person camera mode.",
+  "url": "https://github.com/ReddomYkyaK/KeroseneFOV",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ReddomYkyaK/KeroseneFOV",
+    "https://github.com/ReddomYkyaK/KeroseneFOV/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

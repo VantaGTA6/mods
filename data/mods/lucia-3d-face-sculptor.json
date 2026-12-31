@@ -1,0 +1,38 @@
+{
+  "id": "lucia-3d-face-sculptor",
+  "name": "Lucia 3D Face Sculptor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hhcwjss",
+      "url": "https://github.com/hhcwjss"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "appearance"
+  ],
+  "description": "Reshape Lucia's face in real time and switch between saved face presets in a standalone appearance editor.",
+  "url": "https://github.com/hhcwjss/LuciaFaceSculpt",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/hhcwjss/LuciaFaceSculpt",
+    "https://github.com/hhcwjss/LuciaFaceSculpt/releases/tag/v1.4.0"
+  ],
+  "related_mods": []
+}

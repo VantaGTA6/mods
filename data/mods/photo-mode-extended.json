@@ -1,0 +1,38 @@
+{
+  "id": "photo-mode-extended",
+  "name": "Photo Mode Extended",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "elmaleek03",
+      "url": "https://github.com/elmaleek03"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "photography"
+  ],
+  "description": "Extend the existing photo mode with a free camera, wider zoom, roll controls, lighting presets and higher resolution captures.",
+  "url": "https://github.com/elmaleek03/PhotoModeExtended",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/elmaleek03/PhotoModeExtended",
+    "https://github.com/elmaleek03/PhotoModeExtended/releases/tag/v0.9.4"
+  ],
+  "related_mods": []
+}

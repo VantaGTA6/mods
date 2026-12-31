@@ -1,0 +1,38 @@
+{
+  "id": "tdb-bike-life",
+  "name": "TDB Bike Life",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TheDonBro",
+      "url": "https://github.com/TheDonBro"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "motorcycles"
+  ],
+  "description": "Perform wheelies and motocross tricks with custom bikes in offline story mode on PC.",
+  "url": "https://github.com/TheDonBro/TDBBikeLife",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TheDonBro/TDBBikeLife",
+    "https://github.com/TheDonBro/TDBBikeLife/releases/tag/1.5"
+  ],
+  "related_mods": []
+}

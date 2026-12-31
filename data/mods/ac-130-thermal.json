@@ -1,0 +1,39 @@
+{
+  "id": "ac-130-thermal",
+  "name": "AC-130 Thermal",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NubokoYT",
+      "url": "https://github.com/NubokoYT"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "thermal"
+  ],
+  "description": "Add heat silhouettes and vehicle heat effects to ViceMods' AC-130 Gunship. This experimental extension also includes visibility diagnostics.",
+  "url": "https://github.com/NubokoYT/ac130-thermal",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "AC-130 Gunship"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NubokoYT/ac130-thermal"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "leonida-outfitters",
+  "name": "Leonida Outfitters",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SirReborn",
+      "url": "https://github.com/SirReborn"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Open Wardrobe Studio from the pause menu to browse and change clothing on compatible PC setups.",
+  "url": "https://github.com/SirReborn/leonida-outfitters",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/SirReborn/leonida-outfitters",
+    "https://github.com/SirReborn/leonida-outfitters/releases/tag/v2.4.1"
+  ],
+  "related_mods": []
+}

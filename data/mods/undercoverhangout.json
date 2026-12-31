@@ -1,0 +1,37 @@
+{
+  "id": "undercoverhangout",
+  "name": "UndercoverHangout",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "weedeater-png",
+      "url": "https://github.com/weedeater-png"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "partner"
+  ],
+  "description": "Meet Lucia and visit Muscle Sands as Jason during the undercover segment of Chapter 4.",
+  "url": "https://github.com/weedeater-png/undercover-hangout",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/weedeater-png/undercover-hangout"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "veyron",
+  "name": "Veyron",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "itzdaimy",
+      "url": "https://github.com/itzdaimy"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Bring up a compact panel in the upper left corner of the screen during offline story mode. The menu is in early development.",
+  "url": "https://github.com/itzdaimy/Veyron",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/itzdaimy/Veyron",
+    "https://github.com/itzdaimy/Veyron/releases/tag/v0.7.2"
+  ],
+  "related_mods": []
+}

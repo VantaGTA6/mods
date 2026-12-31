@@ -1,0 +1,39 @@
+{
+  "id": "sleeping-around-rv-camper",
+  "name": "Sleeping Around RV Camper",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjackp",
+      "url": "https://github.com/sjackp"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "camping"
+  ],
+  "description": "Register and customize a Moocher or Trotter, walk around inside, change outfits, store bags and sleep in the camper.",
+  "url": "https://github.com/sjackp/sleeping-around-rv-camper",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sjackp/sleeping-around-rv-camper"
+  ],
+  "related_mods": [
+    "off-the-grid"
+  ]
+}

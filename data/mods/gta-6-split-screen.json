@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-split-screen",
+  "name": "GTA 6 Split Screen",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xolde50-spec",
+      "url": "https://github.com/xolde50-spec"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Explore as Jason and Lucia on one PC with the screen split horizontally. The initial version supports free roam but excludes two-player missions.",
+  "url": "https://github.com/xolde50-spec/GTA6-Split-Screen",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/xolde50-spec/GTA6-Split-Screen",
+    "https://github.com/xolde50-spec/GTA6-Split-Screen/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

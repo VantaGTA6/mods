@@ -1,0 +1,38 @@
+{
+  "id": "grand-theft-horizon",
+  "name": "Grand Theft Horizon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NeverNice87",
+      "url": "https://github.com/NeverNice87"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Combine progressive steering, an adjustable chase camera, manual shifting and an odometer in a PengVIn driving mod.",
+  "url": "https://github.com/NeverNice87/Grand-Theft-Horizon",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NeverNice87/Grand-Theft-Horizon",
+    "https://github.com/NeverNice87/Grand-Theft-Horizon/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

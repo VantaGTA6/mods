@@ -1,0 +1,37 @@
+{
+  "id": "salle-de-cinema",
+  "name": "Salle de cinéma",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zdix795-blip",
+      "url": "https://github.com/zdix795-blip"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "cinema"
+  ],
+  "description": "Visit a cinema in downtown Vice City and play your own videos on its large screen.",
+  "url": "https://github.com/zdix795-blip/salle-de-cinema",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/zdix795-blip/salle-de-cinema"
+  ],
+  "related_mods": []
+}

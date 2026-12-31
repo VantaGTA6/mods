@@ -1,0 +1,40 @@
+{
+  "id": "ugc-races",
+  "name": "UGC Races",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "meta-hub",
+      "url": "https://github.com/meta-hub"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "races"
+  ],
+  "description": "Set up multiplayer races on existing circuits in gta6-ugc-mp. Drivers choose the course and lap count at a race marker.",
+  "url": "https://github.com/meta-hub/ugc-races",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "gta6-ugc-mp"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/meta-hub/ugc-races",
+    "https://github.com/meta-hub/ugc-races/releases/tag/v0.5.1"
+  ],
+  "related_mods": []
+}

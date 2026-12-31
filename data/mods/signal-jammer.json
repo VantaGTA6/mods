@@ -1,0 +1,37 @@
+{
+  "id": "signal-jammer",
+  "name": "Signal Jammer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Hxze420",
+      "url": "https://github.com/Hxze420"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "trackers"
+  ],
+  "description": "Toggle a device in the phone's plugin list to keep advanced vehicle trackers quiet during story-mode thefts.",
+  "url": "https://github.com/Hxze420/signal_jammer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Hxze420/signal_jammer"
+  ],
+  "related_mods": []
+}

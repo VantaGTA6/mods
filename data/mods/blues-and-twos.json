@@ -1,0 +1,38 @@
+{
+  "id": "blues-and-twos",
+  "name": "Blues and Twos",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ameliaslogisticalsolutions-cmyk",
+      "url": "https://github.com/ameliaslogisticalsolutions-cmyk"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "emergency"
+  ],
+  "description": "Outfit vehicles with emergency lights and fittings in story mode. Position each component to build police and security vehicles.",
+  "url": "https://github.com/ameliaslogisticalsolutions-cmyk/BluesAndTwos",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ameliaslogisticalsolutions-cmyk/BluesAndTwos",
+    "https://github.com/ameliaslogisticalsolutions-cmyk/BluesAndTwos/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vi-mp-essentials",
+  "name": "VI:MP Essentials",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Atomik0",
+      "url": "https://github.com/Atomik0"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "resources"
+  ],
+  "description": "Add modular resources to VI:MP servers for notifications, synchronized time and weather, a death screen and staff controls.",
+  "url": "https://github.com/Atomik0/vimp-essentials",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Atomik0/vimp-essentials"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

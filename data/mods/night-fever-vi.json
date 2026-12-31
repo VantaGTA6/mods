@@ -1,0 +1,41 @@
+{
+  "id": "night-fever-vi",
+  "name": "Night Fever VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yourclippedff3",
+      "url": "https://github.com/yourclippedff3"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "infection"
+  ],
+  "description": "Start as the first infected character, bite pedestrians and follow the outbreak as it spreads. Scratched victims can leave the area before turning.",
+  "url": "https://github.com/yourclippedff3/Night-Fever",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/yourclippedff3/Night-Fever",
+    "https://github.com/yourclippedff3/Night-Fever/releases/tag/v1.13.1"
+  ],
+  "related_mods": [
+    "dead-signal",
+    "cod-black-ops-zombies"
+  ]
+}

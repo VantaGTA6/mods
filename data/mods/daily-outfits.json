@@ -1,0 +1,38 @@
+{
+  "id": "daily-outfits",
+  "name": "Daily Outfits",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JGtm",
+      "url": "https://github.com/JGtm"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Let the inactive protagonist change clothes so that switching between Jason and Lucia reveals a different outfit.",
+  "url": "https://github.com/JGtm/DailyOutfits",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/JGtm/DailyOutfits",
+    "https://github.com/JGtm/DailyOutfits/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

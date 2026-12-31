@@ -1,0 +1,38 @@
+{
+  "id": "modifyuniques",
+  "name": "ModifyUniques",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MachZeroO-n-e",
+      "url": "https://github.com/MachZeroO-n-e"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Fit suppressors to unique weapons while keeping their distinctive appearance. The author targets Vodka Continued.",
+  "url": "https://github.com/MachZeroO-n-e/ModifyUniques",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/MachZeroO-n-e/ModifyUniques",
+    "https://github.com/MachZeroO-n-e/ModifyUniques/releases/tag/v0.8.9"
+  ],
+  "related_mods": []
+}

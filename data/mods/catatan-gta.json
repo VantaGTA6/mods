@@ -1,0 +1,37 @@
+{
+  "id": "catatan-gta",
+  "name": "Catatan GTA",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "rafifdzaky27",
+      "url": "https://github.com/rafifdzaky27"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "monitoring"
+  ],
+  "description": "Monitor GTA VI sessions from a second display on Linux and record frame rates, memory use and hardware activity without an in-game overlay.",
+  "url": "https://github.com/rafifdzaky27/gta-session-monitor",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/rafifdzaky27/gta-session-monitor"
+  ],
+  "related_mods": []
+}

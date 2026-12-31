@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-save-names-for-ps5",
+  "name": "GTA VI Save Names for PS5",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BrianJr03",
+      "url": "https://github.com/BrianJr03"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "saves"
+  ],
+  "description": "Give manual saves recognizable names in the Load menu using a phone browser connected to a modified PlayStation 5.",
+  "url": "https://github.com/BrianJr03/gta6-save-names-ps5",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BrianJr03/gta6-save-names-ps5",
+    "https://github.com/BrianJr03/gta6-save-names-ps5/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

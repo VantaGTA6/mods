@@ -1,0 +1,38 @@
+{
+  "id": "marlin",
+  "name": "Marlin",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DercooleTyp10",
+      "url": "https://github.com/DercooleTyp10"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Open a compact ViceHook menu for story mode with controls drawn outside the game.",
+  "url": "https://github.com/DercooleTyp10/marlin",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/DercooleTyp10/marlin",
+    "https://github.com/DercooleTyp10/marlin/releases/tag/v1.5"
+  ],
+  "related_mods": []
+}

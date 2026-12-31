@@ -1,0 +1,38 @@
+{
+  "id": "xm-menu",
+  "name": "XM Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "medusa8833-ship-it",
+      "url": "https://github.com/medusa8833-ship-it"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Use a ViceHook mod menu intended for offline single-player sessions on PC.",
+  "url": "https://github.com/medusa8833-ship-it/XM-Menu",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/medusa8833-ship-it/XM-Menu",
+    "https://github.com/medusa8833-ship-it/XM-Menu/releases/tag/v1.3"
+  ],
+  "related_mods": []
+}

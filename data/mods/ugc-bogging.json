@@ -1,0 +1,42 @@
+{
+  "id": "ugc-bogging",
+  "name": "UGC Bogging",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "meta-hub",
+      "url": "https://github.com/meta-hub"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "terrain"
+  ],
+  "description": "Give soft ground less grip in gta6-ugc-mp. Wheelspin digs vehicles deeper and rain makes the terrain softer. Requires the Vehicles resource.",
+  "url": "https://github.com/meta-hub/ugc-bogging",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "gta6-ugc-mp",
+    "Vehicles"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/meta-hub/ugc-bogging"
+  ],
+  "related_mods": [
+    "ugc-winch"
+  ]
+}

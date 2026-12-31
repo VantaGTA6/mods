@@ -1,0 +1,40 @@
+{
+  "id": "gunpoint-orders",
+  "name": "Gunpoint Orders",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peak-Enjoyer",
+      "url": "https://github.com/Peak-Enjoyer"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "commands"
+  ],
+  "description": "Aim at a pedestrian and issue one of fifteen commands, including a demand to raise their hands. Characters respond with their own voices.",
+  "url": "https://github.com/Peak-Enjoyer/gta6-gunpoint-orders",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Peak-Enjoyer/gta6-gunpoint-orders",
+    "https://github.com/Peak-Enjoyer/gta6-gunpoint-orders/releases/tag/v1.2"
+  ],
+  "related_mods": [
+    "ivy-weapon-loadouts"
+  ]
+}

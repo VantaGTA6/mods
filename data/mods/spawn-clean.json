@@ -1,0 +1,38 @@
+{
+  "id": "spawn-clean",
+  "name": "Spawn Clean",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zhouxiang12138-dotcom",
+      "url": "https://github.com/zhouxiang12138-dotcom"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "spawner"
+  ],
+  "description": "Clear the alarm, tracker and stolen status of vehicles spawned and automatically entered through ViceMenu.",
+  "url": "https://github.com/zhouxiang12138-dotcom/GTA6-Spawn-Alarm-Tracker-Remover",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/zhouxiang12138-dotcom/GTA6-Spawn-Alarm-Tracker-Remover",
+    "https://github.com/zhouxiang12138-dotcom/GTA6-Spawn-Alarm-Tracker-Remover/releases/tag/v3.0.0"
+  ],
+  "related_mods": []
+}

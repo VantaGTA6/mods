@@ -1,0 +1,39 @@
+{
+  "id": "better-scooter-bros",
+  "name": "Better Scooter Bros",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Aijul",
+      "url": "https://github.com/Aijul"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "repairs"
+  ],
+  "description": "Keep the character inside the vehicle during a Scooter Bros repair call on Windows or Linux.",
+  "url": "https://github.com/Aijul/better-scooter-bros",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE",
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Aijul/better-scooter-bros",
+    "https://github.com/Aijul/better-scooter-bros/releases/tag/v0.8.1"
+  ],
+  "related_mods": []
+}

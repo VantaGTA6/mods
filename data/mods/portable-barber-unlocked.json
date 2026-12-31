@@ -1,0 +1,37 @@
+{
+  "id": "portable-barber-unlocked",
+  "name": "Portable Barber Unlocked",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DementePR",
+      "url": "https://github.com/DementePR"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hairstyles"
+  ],
+  "description": "Choose hairstyles for Jason and Lucia from a portable menu that includes styles normally seen on pedestrians.",
+  "url": "https://github.com/DementePR/Portable-Barber-Unlocked",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/DementePR/Portable-Barber-Unlocked"
+  ],
+  "related_mods": []
+}

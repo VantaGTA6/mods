@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-chaos-mode",
+  "name": "GTA VI Chaos Mode",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CutterKnight",
+      "url": "https://github.com/CutterKnight"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "chaos"
+  ],
+  "description": "Toggle a series of random gameplay effects with a key. The author reports testing on Vodka only.",
+  "url": "https://github.com/CutterKnight/Chaos-Mode",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/CutterKnight/Chaos-Mode",
+    "https://github.com/CutterKnight/Chaos-Mode/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

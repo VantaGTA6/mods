@@ -1,0 +1,37 @@
+{
+  "id": "malunggay-pandesal-cart",
+  "name": "Malunggay Pandesal Cart",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "strifejeyz",
+      "url": "https://github.com/strifejeyz"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "sidecar"
+  ],
+  "description": "Ride a motorcycle with a Filipino bread cart attached as a sidecar. The cart plays a street vendor's call as it travels.",
+  "url": "https://github.com/strifejeyz/gta6-malunggay-pandesal-mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/strifejeyz/gta6-malunggay-pandesal-mod"
+  ],
+  "related_mods": []
+}

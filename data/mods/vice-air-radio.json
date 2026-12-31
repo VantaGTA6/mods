@@ -1,0 +1,37 @@
+{
+  "id": "vice-air-radio",
+  "name": "Vice Air Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jon2281",
+      "url": "https://github.com/jon2281"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Choose Spotify, YouTube Music or personal tracks from the phone and listen in the car with DJ Nina between songs.",
+  "url": "https://github.com/jon2281/Vice-Air-Radio",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/jon2281/Vice-Air-Radio"
+  ],
+  "related_mods": []
+}

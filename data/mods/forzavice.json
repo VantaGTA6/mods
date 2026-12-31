@@ -1,0 +1,38 @@
+{
+  "id": "forzavice",
+  "name": "ForzaVICE",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "t12lve",
+      "url": "https://github.com/t12lve"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Build a chain of driving skills and track the current multiplier on a HUD inspired by Forza Horizon.",
+  "url": "https://github.com/t12lve/ForzaVICE",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/t12lve/ForzaVICE",
+    "https://github.com/t12lve/ForzaVICE/releases/tag/v2.1.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "melee-moves",
+  "name": "Melee Moves",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peak-Enjoyer",
+      "url": "https://github.com/Peak-Enjoyer"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "melee"
+  ],
+  "description": "Cycle through existing punches, kicks and grabs on successive presses of the attack button in story mode.",
+  "url": "https://github.com/Peak-Enjoyer/gta6-melee-moves",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Peak-Enjoyer/gta6-melee-moves",
+    "https://github.com/Peak-Enjoyer/gta6-melee-moves/releases/tag/v2.0"
+  ],
+  "related_mods": [
+    "ivy-weapon-loadouts"
+  ]
+}

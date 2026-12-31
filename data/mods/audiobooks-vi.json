@@ -1,0 +1,38 @@
+{
+  "id": "audiobooks-vi",
+  "name": "Audiobooks VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "korpsicle",
+      "url": "https://github.com/korpsicle"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "audiobooks"
+  ],
+  "description": "Select a personal audiobook station on the radio wheel and listen through car speakers or headphones on foot.",
+  "url": "https://github.com/korpsicle/audiobooks-vi",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/korpsicle/audiobooks-vi",
+    "https://github.com/korpsicle/audiobooks-vi/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

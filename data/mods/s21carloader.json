@@ -1,0 +1,38 @@
+{
+  "id": "s21carloader",
+  "name": "s21carloader",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "trustxix",
+      "url": "https://github.com/trustxix"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "addons"
+  ],
+  "description": "Load compatible add-on cars through the vehicle loader for Vodka and Larp More Better.",
+  "url": "https://github.com/trustxix/gta6-mod-s21carloader",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/trustxix/gta6-mod-s21carloader",
+    "https://github.com/trustxix/gta6-mod-s21carloader/releases/tag/v1.3-tx.1"
+  ],
+  "related_mods": []
+}

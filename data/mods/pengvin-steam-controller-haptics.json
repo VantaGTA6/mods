@@ -1,0 +1,37 @@
+{
+  "id": "pengvin-steam-controller-haptics",
+  "name": "PengVIn Steam Controller Haptics",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Tidusneo",
+      "url": "https://github.com/Tidusneo"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "haptics"
+  ],
+  "description": "Route police radio, phone and GPS audio cues to the grips of the 2026 Steam Controller on PengVIn.",
+  "url": "https://github.com/Tidusneo/pengvin-steam-controller",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Shell"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Tidusneo/pengvin-steam-controller"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "workout-plus",
+  "name": "Workout Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OfficerDoofyGTA",
+      "url": "https://github.com/OfficerDoofyGTA"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "fitness"
+  ],
+  "description": "Follow a phased treadmill or exercise bike routine with a warm-up, sustained effort and a cool-down. Adjust the duration of each phase.",
+  "url": "https://github.com/OfficerDoofyGTA/Workout-Plus",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/OfficerDoofyGTA/Workout-Plus"
+  ],
+  "related_mods": []
+}

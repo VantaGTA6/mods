@@ -1,0 +1,40 @@
+{
+  "id": "ivy-clothes",
+  "name": "IVY Clothes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peak-Enjoyer",
+      "url": "https://github.com/Peak-Enjoyer"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Browse clothes, gloves and masks for either protagonist through the IVY wardrobe, including pieces worn by other characters.",
+  "url": "https://github.com/Peak-Enjoyer/gta6-clothes",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Peak-Enjoyer/gta6-clothes",
+    "https://github.com/Peak-Enjoyer/gta6-clothes/releases/tag/v3.6"
+  ],
+  "related_mods": [
+    "ivy-weapon-loadouts"
+  ]
+}

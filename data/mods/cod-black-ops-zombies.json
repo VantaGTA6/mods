@@ -1,0 +1,39 @@
+{
+  "id": "cod-black-ops-zombies",
+  "name": "CoD Black Ops Zombies",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Zombies & Survival",
+  "tags": [
+    "survival"
+  ],
+  "description": "Survive waves in a marked arena using VIper. Start a match at your current location or choose an area such as the docks or scrapyard.",
+  "url": "https://github.com/viper-mods/mod-black-ops-zombies",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-black-ops-zombies"
+  ],
+  "related_mods": [
+    "night-fever-vi"
+  ]
+}

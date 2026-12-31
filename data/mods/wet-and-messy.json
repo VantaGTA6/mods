@@ -1,0 +1,38 @@
+{
+  "id": "wet-and-messy",
+  "name": "Wet and Messy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "appearance"
+  ],
+  "description": "Apply rain, sweat, mud or dye pack effects to the player and clear them from a Kerosene menu.",
+  "url": "https://github.com/FunniMonki/WetAndMessy",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FunniMonki/WetAndMessy",
+    "https://github.com/FunniMonki/WetAndMessy/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

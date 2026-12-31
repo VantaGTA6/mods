@@ -1,0 +1,38 @@
+{
+  "id": "route-arrows",
+  "name": "Route Arrows",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SpysyWeeb",
+      "url": "https://github.com/SpysyWeeb"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Follow the GPS route using race arrows projected on the road to reduce the need to look at the minimap.",
+  "url": "https://github.com/SpysyWeeb/route-arrows",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/SpysyWeeb/route-arrows",
+    "https://github.com/SpysyWeeb/route-arrows/releases/tag/v0.10.1"
+  ],
+  "related_mods": []
+}

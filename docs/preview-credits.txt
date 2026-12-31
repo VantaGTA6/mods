@@ -136,6 +136,25 @@ Ringtone6 - Copyright (c) 2026 Daimy
 ViceNativeELS - Copyright (c) 2026 paulohenriquekavasouza
 Maze Dyno - Copyright (c) 2026 maze179 (Maze Dyno) / Copyright (c) 2026 ACDevkit and the Kerosene contributors (Kerosene, its list of vehicle names) / Copyright (c) 2026 Ethan Aldrich (ViceHook SDK)
 
+Black White Menu - Copyright (c) 2026 ZBGC
+DiVIne - Copyright (c) 2026 FreeZy
+GTA 6 Stash Breakdown - Copyright (c) 2026 Stash Breakdown contributors
+NoMoreForcedWalk - Copyright (c) 2026 KRT BRT
+Marlin - Copyright (c) 2026 DercooleTyp10
+Veyron - Copyright (c) 2026 Daimy
+Carbon VI - Copyright (c) 2026 Carbon VI contributors
+Loadout Order - Copyright (c) 2026 JGtm
+Remove Honor - Copyright (c) 2026 Audacity 6
+Retrace - Copyright (c) 2026 JGtm
+BesoOptics - Copyright (c) 2026 BesoOptics
+Vice Shift for SSD Storage - Copyright (c) 2026 Techno Afandi (https://technoafandi.com/)
+vi-bench - Copyright (c) 2026 dayd3v
+Keep Hat and Glasses - Copyright (c) 2026 Yuskay0
+Maze Speedworks - Copyright (c) 2026 rfg533
+Hat Mask and Glasses Together - Copyright (c) 2026 Yuskay0
+Live Leonida Weather - Copyright (c) 2026 vv7r
+ViceGarage - Copyright (c) 2026 ViceGarage
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -213,3 +232,17 @@ ViceGauge - https://github.com/gmllt/ViceGauge
 NativeTransmission - https://github.com/0xAuro/NativeTransmission
 VIVR - https://github.com/thenayr/vivr
 Leonida Collectibles - https://github.com/GiggleX/LeonidaCollectibles
+Extended Radios - https://github.com/albert79711/extended-radios-mod
+Phone Maps - https://github.com/mavis140/phone-maps
+CarBox - https://github.com/illandiii/CarBox
+Florinida FR - https://github.com/ItsMK1/florinida-fr
+Leonida Fuel - https://github.com/Paradox101/leonida-fuel
+Leonida Link - https://github.com/KatanaCZ/leonida-link
+VIce Codex - https://github.com/Nicknrss/vice-codex
+CityKit - https://github.com/suckbus/CityKit
+GTA VI Save Names for PS5 - https://github.com/BrianJr03/gta6-save-names-ps5
+Radio 305 - https://github.com/ZackBeal/radio305-ps5
+Lucia 3D Face Sculptor - https://github.com/hhcwjss/LuciaFaceSculpt
+Character Editor for FasterMP - https://github.com/Psy4Jok3r/character-editor
+AtlasVI - https://github.com/jazzuui/AtlasVI
+ViceMon - https://github.com/PEVsufferer/ViceMon

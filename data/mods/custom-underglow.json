@@ -1,0 +1,39 @@
+{
+  "id": "custom-underglow",
+  "name": "Custom Underglow",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "eonsound",
+      "url": "https://github.com/eonsound"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Cast colored strips of light onto the road beneath a vehicle. Requires ViceHook and ViceMenu.",
+  "url": "https://github.com/eonsound/gta6-custom-underglow",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "ViceMenu"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/eonsound/gta6-custom-underglow"
+  ],
+  "related_mods": []
+}

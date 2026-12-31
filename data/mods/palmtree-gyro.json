@@ -1,0 +1,38 @@
+{
+  "id": "palmtree-gyro",
+  "name": "Palmtree Gyro",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TKrios",
+      "url": "https://github.com/TKrios"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "gyro"
+  ],
+  "description": "Aim by moving a DualSense or DualSense Edge controller with direct gyro input on PC.",
+  "url": "https://github.com/TKrios/palmtree-gyro",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TKrios/palmtree-gyro",
+    "https://github.com/TKrios/palmtree-gyro/releases/tag/v1.1.0-rc.1"
+  ],
+  "related_mods": []
+}

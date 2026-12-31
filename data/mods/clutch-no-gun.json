@@ -1,0 +1,38 @@
+{
+  "id": "clutch-no-gun",
+  "name": "Clutch No Gun",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "shapowed",
+      "url": "https://github.com/shapowed"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "controls"
+  ],
+  "description": "Stop weapon actions from interfering with manual driving when the clutch is mapped to the left shoulder button.",
+  "url": "https://github.com/shapowed/GTA-6-kerosene-clutch-weapon-fix",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/shapowed/GTA-6-kerosene-clutch-weapon-fix",
+    "https://github.com/shapowed/GTA-6-kerosene-clutch-weapon-fix/releases/tag/1.0.1-clutchfix"
+  ],
+  "related_mods": []
+}

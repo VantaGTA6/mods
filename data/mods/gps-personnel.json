@@ -1,0 +1,38 @@
+{
+  "id": "gps-personnel",
+  "name": "GPS Personnel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ducratif",
+      "url": "https://github.com/Ducratif"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Set a waypoint and follow spoken navigation or use the driving assistant in Windows story mode.",
+  "url": "https://github.com/Ducratif/gps-personnel",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Ducratif/gps-personnel",
+    "https://github.com/Ducratif/gps-personnel/releases/tag/1.0.0"
+  ],
+  "related_mods": []
+}

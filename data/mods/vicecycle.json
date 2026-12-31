@@ -1,0 +1,38 @@
+{
+  "id": "vicecycle",
+  "name": "ViceCycle",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Justabadplayer",
+      "url": "https://github.com/Justabadplayer"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "cycling"
+  ],
+  "description": "Pedal an indoor bicycle to ride in the game using Bluetooth cycling sensors on Windows. A controller handles steering and braking.",
+  "url": "https://github.com/Justabadplayer/vicecycle",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Justabadplayer/vicecycle",
+    "https://github.com/Justabadplayer/vicecycle/releases/tag/v0.3.0-rc.1"
+  ],
+  "related_mods": []
+}

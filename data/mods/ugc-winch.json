@@ -1,0 +1,41 @@
+{
+  "id": "ugc-winch",
+  "name": "UGC Winch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "meta-hub",
+      "url": "https://github.com/meta-hub"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "towing"
+  ],
+  "description": "Fit front and rear winches on cars in gta6-ugc-mp. Attach the line to a tree or another vehicle and adjust the rope length.",
+  "url": "https://github.com/meta-hub/ugc-winch",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "gta6-ugc-mp"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/meta-hub/ugc-winch"
+  ],
+  "related_mods": [
+    "ugc-bogging"
+  ]
+}

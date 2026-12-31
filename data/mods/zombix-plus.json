@@ -1,0 +1,37 @@
+{
+  "id": "zombix-plus",
+  "name": "Zombix Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OfficerDoofyGTA",
+      "url": "https://github.com/OfficerDoofyGTA"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "healing"
+  ],
+  "description": "Configure how many Zombix bottles the player can carry and how much health a single bottle restores in story mode.",
+  "url": "https://github.com/OfficerDoofyGTA/Zombix-Plus",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/OfficerDoofyGTA/Zombix-Plus"
+  ],
+  "related_mods": []
+}

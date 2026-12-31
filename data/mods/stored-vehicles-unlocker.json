@@ -1,0 +1,37 @@
+{
+  "id": "stored-vehicles-unlocker",
+  "name": "Stored Vehicles Unlocker",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Raise the number of vehicles that can be stored using a freestanding VIper plugin with selectable slot limits.",
+  "url": "https://github.com/viper-mods/mod-stored-vehicles-unlocker",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-stored-vehicles-unlocker"
+  ],
+  "related_mods": []
+}

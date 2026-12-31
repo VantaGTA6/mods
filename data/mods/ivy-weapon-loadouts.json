@@ -1,0 +1,43 @@
+{
+  "id": "ivy-weapon-loadouts",
+  "name": "IVY Weapon Loadouts",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peak-Enjoyer",
+      "url": "https://github.com/Peak-Enjoyer"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Store sets of weapons with their attachments and colors, then restore a saved configuration from the IVY menu.",
+  "url": "https://github.com/Peak-Enjoyer/gta6-weapon-loadouts",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Peak-Enjoyer/gta6-weapon-loadouts",
+    "https://github.com/Peak-Enjoyer/gta6-weapon-loadouts/releases/tag/v3.6"
+  ],
+  "related_mods": [
+    "ivy-clothes",
+    "melee-moves",
+    "gunpoint-orders",
+    "interiors-by-peak-enjoyer"
+  ]
+}

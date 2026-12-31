@@ -1,0 +1,38 @@
+{
+  "id": "vice-shift-for-ssd-storage",
+  "name": "Vice Shift for SSD Storage",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "TechnoAfandi",
+      "url": "https://github.com/TechnoAfandi"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "storage"
+  ],
+  "description": "Keep a GTA VI installation on a hard drive while relocating selected large files to an SSD.",
+  "url": "https://github.com/TechnoAfandi/Vice-Shift",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TechnoAfandi/Vice-Shift",
+    "https://github.com/TechnoAfandi/Vice-Shift/releases/tag/v1.4.2"
+  ],
+  "related_mods": []
+}

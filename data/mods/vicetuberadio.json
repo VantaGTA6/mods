@@ -1,0 +1,38 @@
+{
+  "id": "vicetuberadio",
+  "name": "VIceTubeRadio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Nicknrss",
+      "url": "https://github.com/Nicknrss"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Play YouTube Music through car speakers and use a controller to choose tracks under the radio wheel.",
+  "url": "https://github.com/Nicknrss/VIceTubeRadio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Nicknrss/VIceTubeRadio",
+    "https://github.com/Nicknrss/VIceTubeRadio/releases/tag/v0.4.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "interiors-by-peak-enjoyer",
+  "name": "Interiors by Peak-Enjoyer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peak-Enjoyer",
+      "url": "https://github.com/Peak-Enjoyer"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "doors"
+  ],
+  "description": "Locate nearby doors and interiors and try opening locked entrances. The author marks this story-mode script as unfinished.",
+  "url": "https://github.com/Peak-Enjoyer/gta6-interiors",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Peak-Enjoyer/gta6-interiors",
+    "https://github.com/Peak-Enjoyer/gta6-interiors/releases/tag/v1.2-test"
+  ],
+  "related_mods": [
+    "ivy-weapon-loadouts"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bodykit",
+  "name": "BodyKit",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "boopy666",
+      "url": "https://github.com/boopy666"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "weight"
+  ],
+  "description": "Let Jason and Lucia gain or lose visible body weight as their eating habits change. Choose where the changes appear first.",
+  "url": "https://github.com/boopy666/BodyKit",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/boopy666/BodyKit"
+  ],
+  "related_mods": []
+}

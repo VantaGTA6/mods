@@ -1,0 +1,38 @@
+{
+  "id": "fakeu-tv",
+  "name": "FaKeU TV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TjGai",
+      "url": "https://github.com/TjGai"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "television"
+  ],
+  "description": "Use the television inside GTA VI to play videos from services including iQIYI, Youku and Tencent Video.",
+  "url": "https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases",
+    "https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases/tag/v3.2.12"
+  ],
+  "related_mods": []
+}

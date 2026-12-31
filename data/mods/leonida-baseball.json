@@ -1,0 +1,37 @@
+{
+  "id": "leonida-baseball",
+  "name": "Leonida Baseball",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "domkerrs6",
+      "url": "https://github.com/domkerrs6"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "baseball"
+  ],
+  "description": "Pitch, bat, field and run the bases in matches lasting one, three, five or nine innings with a dedicated scoreboard and minimap.",
+  "url": "https://github.com/domkerrs6/leonida-baseball",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/domkerrs6/leonida-baseball"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "4k-for-potatoes",
+  "name": "4K for Potatoes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "affifuddin-hazam",
+      "url": "https://github.com/affifuddin-hazam"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "photography"
+  ],
+  "description": "Save an extra Photo Studio image at twice the width and height of the original. A 1080p shot produces a second 4K file.",
+  "url": "https://github.com/affifuddin-hazam/4K-for-Potatoes",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/affifuddin-hazam/4K-for-Potatoes",
+    "https://github.com/affifuddin-hazam/4K-for-Potatoes/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

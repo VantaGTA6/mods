@@ -1,0 +1,38 @@
+{
+  "id": "radio-305",
+  "name": "Radio 305",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ZackBeal",
+      "url": "https://github.com/ZackBeal"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Add a radio wheel station for music from folders, USB drives, AirPlay, DLNA or a personal Soloist client on PS5.",
+  "url": "https://github.com/ZackBeal/radio305-ps5",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ZackBeal/radio305-ps5",
+    "https://github.com/ZackBeal/radio305-ps5/releases/tag/v1.1.1-alpha.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gentle",
+  "name": "Gentle",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dfndmods",
+      "url": "https://github.com/dfndmods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Use a keyboard and mouse to vary walking and driving speed, lean against a parked car and adjust minigame controls.",
+  "url": "https://github.com/dfndmods/gentle",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dfndmods/gentle",
+    "https://github.com/dfndmods/gentle/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

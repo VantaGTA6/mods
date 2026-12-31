@@ -1,0 +1,38 @@
+{
+  "id": "ragdoll-control",
+  "name": "Ragdoll Control",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "ragdoll"
+  ],
+  "description": "Trigger a fall with a hotkey, steer the character while down and choose manual or automatic recovery.",
+  "url": "https://github.com/FunniMonki/RagdollControl",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FunniMonki/RagdollControl",
+    "https://github.com/FunniMonki/RagdollControl/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

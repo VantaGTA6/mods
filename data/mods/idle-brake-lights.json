@@ -1,0 +1,38 @@
+{
+  "id": "idle-brake-lights",
+  "name": "Idle Brake Lights",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "waverion",
+      "url": "https://github.com/waverion"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "lights"
+  ],
+  "description": "Keep brake lights on while stopped with the engine running, including the lights on an attached trailer.",
+  "url": "https://github.com/waverion/idle-brake-lights",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/waverion/idle-brake-lights",
+    "https://github.com/waverion/idle-brake-lights/releases/tag/v1.1.1"
+  ],
+  "related_mods": []
+}

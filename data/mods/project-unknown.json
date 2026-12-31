@@ -1,0 +1,38 @@
+{
+  "id": "project-unknown",
+  "name": "Project Unknown",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "whosjono",
+      "url": "https://github.com/whosjono"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menu"
+  ],
+  "description": "Access a mod menu built for VISE on Larp More Better. The repository includes the C++ implementation and menu assets.",
+  "url": "https://github.com/whosjono/Project-Unknown",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/whosjono/Project-Unknown",
+    "https://github.com/whosjono/Project-Unknown/releases/tag/v0.9.58"
+  ],
+  "related_mods": []
+}

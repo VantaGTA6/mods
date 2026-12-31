@@ -1,0 +1,38 @@
+{
+  "id": "vicetime",
+  "name": "ViceTime",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kosse89",
+      "url": "https://github.com/Kosse89"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "clock"
+  ],
+  "description": "Synchronize the game clock with Windows or select a city using a VISE clock plugin and a companion ViceHook phone app.",
+  "url": "https://github.com/Kosse89/ViceTime",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Kosse89/ViceTime"
+  ],
+  "related_mods": []
+}

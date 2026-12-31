@@ -1,0 +1,37 @@
+{
+  "id": "vi-qssr",
+  "name": "VI.QSSR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Clippy95",
+      "url": "https://github.com/Clippy95"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "upscaling"
+  ],
+  "description": "Add Quick Spectral Super Resolution on supported base PS5 builds of GTA VI. The project requires a modified console.",
+  "url": "https://github.com/Clippy95/VI.QSSR",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Clippy95/VI.QSSR"
+  ],
+  "related_mods": []
+}

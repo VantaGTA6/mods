@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-save-transfer-manager",
+  "name": "GTA VI Save Transfer Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "xHYBH",
+      "url": "https://github.com/xHYBH"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Inspect story saves and transfer data between compatible PC runners with a portable Windows tool.",
+  "url": "https://github.com/xHYBH/GTA-VI-Save-Transfer-Manager",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/xHYBH/GTA-VI-Save-Transfer-Manager",
+    "https://github.com/xHYBH/GTA-VI-Save-Transfer-Manager/releases/tag/v0.1.9"
+  ],
+  "related_mods": []
+}

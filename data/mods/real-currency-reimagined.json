@@ -1,0 +1,37 @@
+{
+  "id": "real-currency-reimagined",
+  "name": "Real Currency Reimagined",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Likesmod",
+      "url": "https://github.com/Likesmod"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "currency"
+  ],
+  "description": "Choose a different look for banknotes in the pause menu and apply it after a restart. The source archive omits the banknote textures.",
+  "url": "https://github.com/Likesmod/Real-Currency-Reimagined",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Likesmod/Real-Currency-Reimagined"
+  ],
+  "related_mods": []
+}

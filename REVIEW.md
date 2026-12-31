@@ -104,3 +104,12 @@ Reviewed 99 additional projects against author documentation on GitHub and GitLa
 - Count Sunburn FM (VI OpenWorld Radio) and Wanted Together (gta6coop) once each. Exclude the moved RadioHaptics repo and the alternate Doloresgotchi listing.
 - VISE More Tiles expands capacity. App Dock groups registrations. NoMoreForcedWalk changes movement, while Sprint Indoors and Hotel Fast Travel also offers a hotel shortcut. These are separate implementations.
 - Linked 23 new entries and 2 older entries to pinned author media. Credits are in docs/preview-credits.txt. Retained illustrative covers when image rights or provenance were unclear.
+
+## 31 December 2026 · 1,200-project review
+
+Added 100 projects from public GitHub repositories with author documentation and 69 dated release records. Catalog dates refer to editorial inclusion. No in-game verification.
+
+- Excluded the separate HearClear distribution repository, the VIStancer derivative VItuning Car Sleep and the ambiguous VaultBreach listing. Vice Shift for SSD Storage manages files, while ViceShift changes driving controls.
+- The IVY modules share their menu. Each entry documents a distinct feature and repository. KIKI MENU provides the menu required by Feux d'artifice. UGC Races, UGC Winch and UGC Bogging are separate server resources.
+- Night Fever VI simulates spreading infection. CoD Black Ops Zombies runs arena rounds. Zombix Plus changes medicine capacity and healing, not enemy behavior.
+- Added 22 previews to previously illustrated projects and 10 to new entries. Pinned graphics and interface previews are credited in docs/preview-credits.txt. Author artwork is not proof of gameplay.

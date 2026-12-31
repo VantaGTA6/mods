@@ -1,0 +1,38 @@
+{
+  "id": "carbox",
+  "name": "CarBox",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "illandiii",
+      "url": "https://github.com/illandiii"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dealership"
+  ],
+  "description": "Browse add-on cars from a phone app, pay with the story-mode bank balance and request delivery of an owned vehicle.",
+  "url": "https://github.com/illandiii/CarBox",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/illandiii/CarBox",
+    "https://github.com/illandiii/CarBox/releases/tag/v3.3.1"
+  ],
+  "related_mods": []
+}

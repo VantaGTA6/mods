@@ -1,0 +1,38 @@
+{
+  "id": "better-vehicle-cam",
+  "name": "Better Vehicle Cam",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dtrack2",
+      "url": "https://github.com/dtrack2"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "camera"
+  ],
+  "description": "Drive from the driver's perspective or choose from six third-person cameras with options for motion blur, dashcam and VHS effects.",
+  "url": "https://github.com/dtrack2/better-vehicle-cam",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dtrack2/better-vehicle-cam",
+    "https://github.com/dtrack2/better-vehicle-cam/releases/tag/v5.30"
+  ],
+  "related_mods": []
+}

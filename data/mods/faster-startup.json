@@ -1,0 +1,38 @@
+{
+  "id": "faster-startup",
+  "name": "Faster Startup",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Zlizz3R",
+      "url": "https://github.com/Zlizz3R"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "startup"
+  ],
+  "description": "Shorten the sequence before gameplay by skipping startup steps on supported PC runners.",
+  "url": "https://github.com/Zlizz3R/faster-startup",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Zlizz3R/faster-startup",
+    "https://github.com/Zlizz3R/faster-startup/releases/tag/v1.2.5"
+  ],
+  "related_mods": []
+}

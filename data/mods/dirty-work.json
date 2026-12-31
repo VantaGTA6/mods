@@ -1,0 +1,37 @@
+{
+  "id": "dirty-work",
+  "name": "Dirty Work",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wolfganglocks-source",
+      "url": "https://github.com/wolfganglocks-source"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Build a criminal career in offline play and choose assignments around the state from the character's phone.",
+  "url": "https://github.com/wolfganglocks-source/Dirty-Work",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/wolfganglocks-source/Dirty-Work"
+  ],
+  "related_mods": []
+}

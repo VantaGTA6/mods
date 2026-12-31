@@ -1,0 +1,37 @@
+{
+  "id": "homestead-estates-property-rentals",
+  "name": "Homestead Estates Property Rentals",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "discoink-git",
+      "url": "https://github.com/discoink-git"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "rentals"
+  ],
+  "description": "Rent out owned Homestead properties through a smartphone app and negotiate with tenants in WhatUp.",
+  "url": "https://github.com/discoink-git/homestead-rentals",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/discoink-git/homestead-rentals"
+  ],
+  "related_mods": []
+}

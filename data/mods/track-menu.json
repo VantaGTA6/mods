@@ -1,0 +1,38 @@
+{
+  "id": "track-menu",
+  "name": "Track Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yDarkJS",
+      "url": "https://github.com/yDarkJS"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "local"
+  ],
+  "description": "Play music from local files through a custom audio system for the PS5 edition of GTA VI.",
+  "url": "https://github.com/yDarkJS/Track-Menu",
+  "license": "unknown",
+  "source": "Release only",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/yDarkJS/Track-Menu",
+    "https://github.com/yDarkJS/Track-Menu/releases/tag/v0.4.2-beta"
+  ],
+  "related_mods": []
+}

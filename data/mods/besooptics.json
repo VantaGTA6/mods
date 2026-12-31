@@ -1,0 +1,38 @@
+{
+  "id": "besooptics",
+  "name": "BesoOptics",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "16sudo",
+      "url": "https://github.com/16sudo"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "optics"
+  ],
+  "description": "Customize scopes and red dot sights by adjusting the game's reticle textures, colors and scale.",
+  "url": "https://github.com/16sudo/BesoOptics",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/16sudo/BesoOptics",
+    "https://github.com/16sudo/BesoOptics/releases/tag/v2.5.0"
+  ],
+  "related_mods": []
+}

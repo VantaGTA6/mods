@@ -1,0 +1,38 @@
+{
+  "id": "vi-bench",
+  "name": "vi-bench",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "dayd3v",
+      "url": "https://github.com/dayd3v"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "benchmark"
+  ],
+  "description": "Compare PC translation layers with repeatable drives through eight scenes and collect frame times for the selected builds.",
+  "url": "https://github.com/dayd3v/vi-bench",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dayd3v/vi-bench",
+    "https://github.com/dayd3v/vi-bench/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

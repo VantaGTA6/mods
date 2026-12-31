@@ -1,0 +1,39 @@
+{
+  "id": "kiki-menu",
+  "name": "KIKI MENU",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zdix795-blip",
+      "url": "https://github.com/zdix795-blip"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "addons"
+  ],
+  "description": "Provide a shared menu for add-ons by kiki and zdix, including the Feux d'artifice fireworks script.",
+  "url": "https://github.com/zdix795-blip/kiki-menu",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/zdix795-blip/kiki-menu"
+  ],
+  "related_mods": [
+    "feux-d-artifice"
+  ]
+}

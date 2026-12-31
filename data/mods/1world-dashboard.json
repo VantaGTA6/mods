@@ -1,0 +1,39 @@
+{
+  "id": "1world-dashboard",
+  "name": "1World Dashboard",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "1World-Studios",
+      "url": "https://github.com/1World-Studios"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dashboard"
+  ],
+  "description": "Customize individual cockpit gauges in a dashboard overlay with a frosted glass theme.",
+  "url": "https://github.com/1World-Studios/1World-Dashboard",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/1World-Studios/1World-Dashboard",
+    "https://github.com/1World-Studios/1World-Dashboard/releases/tag/v4.2.1"
+  ],
+  "related_mods": []
+}

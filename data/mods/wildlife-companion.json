@@ -1,0 +1,38 @@
+{
+  "id": "wildlife-companion",
+  "name": "Wildlife Companion",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CrendiL13",
+      "url": "https://github.com/CrendiL13"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "animals"
+  ],
+  "description": "Tame animals including dogs, pigs and alligators. Companions can defend the player and carry bags with their contents.",
+  "url": "https://github.com/CrendiL13/Wildlife-Companion",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/CrendiL13/Wildlife-Companion",
+    "https://github.com/CrendiL13/Wildlife-Companion/releases/tag/v1.0.6-darts"
+  ],
+  "related_mods": []
+}

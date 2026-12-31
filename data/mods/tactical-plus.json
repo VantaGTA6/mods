@@ -1,0 +1,38 @@
+{
+  "id": "tactical-plus",
+  "name": "Tactical Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JailenMods",
+      "url": "https://github.com/JailenMods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "attachments"
+  ],
+  "description": "Swap weapon attachments in real time in story mode with a selection interface inspired by Battlefield 2042.",
+  "url": "https://github.com/JailenMods/Tactical-Plus",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/JailenMods/Tactical-Plus",
+    "https://github.com/JailenMods/Tactical-Plus/releases/tag/v1.9"
+  ],
+  "related_mods": []
+}

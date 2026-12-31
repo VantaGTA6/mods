@@ -1,0 +1,38 @@
+{
+  "id": "save-the-birds",
+  "name": "Save the Birds",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Whoudiny",
+      "url": "https://github.com/Whoudiny"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "wildlife"
+  ],
+  "description": "Give birds a chance to tumble, recover and take flight again after accidental collisions in story mode.",
+  "url": "https://github.com/Whoudiny/save-the-birds",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Whoudiny/save-the-birds",
+    "https://github.com/Whoudiny/save-the-birds/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

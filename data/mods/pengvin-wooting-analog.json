@@ -1,0 +1,38 @@
+{
+  "id": "pengvin-wooting-analog",
+  "name": "PengVIn Wooting Analog",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "breningham",
+      "url": "https://github.com/breningham"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "keyboard"
+  ],
+  "description": "Vary input strength with the depth of a Wooting keypress while retaining normal mouse control.",
+  "url": "https://github.com/breningham/pengvin-wooting-analog",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/breningham/pengvin-wooting-analog",
+    "https://github.com/breningham/pengvin-wooting-analog/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

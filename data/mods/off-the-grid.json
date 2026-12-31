@@ -1,0 +1,40 @@
+{
+  "id": "off-the-grid",
+  "name": "Off the Grid",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ShammerIt",
+      "url": "https://github.com/ShammerIt"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "camping"
+  ],
+  "description": "Buy a camper, pitch a tent, cook outdoors or load a kayak onto a pickup. Leave the camp in place for trips to town.",
+  "url": "https://github.com/ShammerIt/Off-the-Grid",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ShammerIt/Off-the-Grid",
+    "https://github.com/ShammerIt/Off-the-Grid/releases/tag/v1.1.1"
+  ],
+  "related_mods": [
+    "sleeping-around-rv-camper"
+  ]
+}

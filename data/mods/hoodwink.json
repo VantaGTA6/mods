@@ -1,0 +1,38 @@
+{
+  "id": "hoodwink",
+  "name": "Hoodwink",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bubb4rd",
+      "url": "https://github.com/bubb4rd"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "stocks"
+  ],
+  "description": "Trade options on the in-game phone and affect a company's fortunes by targeting its stores or trucks in offline play.",
+  "url": "https://github.com/bubb4rd/hoodwink",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/bubb4rd/hoodwink",
+    "https://github.com/bubb4rd/hoodwink/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

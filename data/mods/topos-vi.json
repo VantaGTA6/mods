@@ -1,0 +1,38 @@
+{
+  "id": "topos-vi",
+  "name": "Topos VI",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "RealDCLN",
+      "url": "https://github.com/RealDCLN"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "mapping"
+  ],
+  "description": "Turn geographic data into add-on maps. The project starts with the Venetian Harbour and Old Town of Heraklion in Crete.",
+  "url": "https://github.com/RealDCLN/topos-vi",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/RealDCLN/topos-vi",
+    "https://github.com/RealDCLN/topos-vi/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vinput",
+  "name": "VInput",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fyrlin",
+      "url": "https://github.com/fyrlin"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Play offline with keyboard and mouse on a modified PS5. The camera follows mouse movement and the game displays key prompts.",
+  "url": "https://github.com/fyrlin/VInput",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/fyrlin/VInput",
+    "https://github.com/fyrlin/VInput/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

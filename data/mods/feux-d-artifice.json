@@ -1,0 +1,41 @@
+{
+  "id": "feux-d-artifice",
+  "name": "Feux d'artifice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zdix795-blip",
+      "url": "https://github.com/zdix795-blip"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "fireworks"
+  ],
+  "description": "Set off fireworks with a Luau script and character gestures. Requires KIKI MENU V3.",
+  "url": "https://github.com/zdix795-blip/feux-artifice",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "KIKI MENU V3"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/zdix795-blip/feux-artifice"
+  ],
+  "related_mods": [
+    "kiki-menu"
+  ]
+}

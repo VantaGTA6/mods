@@ -1,0 +1,37 @@
+{
+  "id": "dance-with-me",
+  "name": "Dance With Me",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NxtGenOutlaw",
+      "url": "https://github.com/NxtGenOutlaw"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "dance"
+  ],
+  "description": "Invite a club patron to dance in story mode. Characters who accept can follow the player and join them on the dance floor.",
+  "url": "https://github.com/NxtGenOutlaw/Dance-With-Me",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NxtGenOutlaw/Dance-With-Me"
+  ],
+  "related_mods": []
+}
