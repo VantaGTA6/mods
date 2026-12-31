@@ -1,0 +1,38 @@
+{
+  "id": "dualsense-lightbar-indicator",
+  "name": "DualSense Lightbar Indicator",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rdtg",
+      "url": "https://gitlab.com/rdtg"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Display health, stamina or wanted status on a DualSense light bar on Windows with VISE or ScriptHook VI.",
+  "url": "https://gitlab.com/rdtg/dualsense-lightbar-indicator",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://gitlab.com/rdtg/dualsense-lightbar-indicator",
+    "https://gitlab.com/rdtg/dualsense-lightbar-indicator/-/releases/0.1.0"
+  ],
+  "related_mods": []
+}

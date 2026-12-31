@@ -1,0 +1,37 @@
+{
+  "id": "calorieseditor",
+  "name": "CaloriesEditor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "f0rreta",
+      "url": "https://github.com/f0rreta"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "calories"
+  ],
+  "description": "Set the calorie value of the currently controlled character through a VISE plugin.",
+  "url": "https://github.com/f0rreta/CaloriesEditor",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/f0rreta/CaloriesEditor"
+  ],
+  "related_mods": []
+}

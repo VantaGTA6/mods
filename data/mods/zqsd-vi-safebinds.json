@@ -1,0 +1,38 @@
+{
+  "id": "zqsd-vi-safebinds",
+  "name": "ZQSD VI SafeBinds",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "avalondrey",
+      "url": "https://github.com/avalondrey"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "keyboard"
+  ],
+  "description": "Keep AZERTY controls consistent across Windows installations and create a backup before writing new bindings.",
+  "url": "https://github.com/avalondrey/touches-azerty-gta6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/avalondrey/touches-azerty-gta6",
+    "https://github.com/avalondrey/touches-azerty-gta6/releases/tag/v1.0.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "divine",
+  "name": "DiVIne",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "balukaa00",
+      "url": "https://github.com/balukaa00"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Open a standalone ASI mod menu for story mode with its own interface.",
+  "url": "https://github.com/balukaa00/DiVIne",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/balukaa00/DiVIne",
+    "https://github.com/balukaa00/DiVIne/releases/tag/v2.3"
+  ],
+  "related_mods": []
+}

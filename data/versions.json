@@ -4366,5 +4366,539 @@
     "version": "1.0.0",
     "date": "2026-12-29",
     "evidence": "https://github.com/Frosty9999/Frosted-Homes-Storage/releases/tag/v1.0.0"
+  },
+  {
+    "id": "skinhaircolor",
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/NatheJRosell/Hair-and-Skin-color-changer/releases/tag/v1.0.0"
+  },
+  {
+    "id": "qualy-first-person-audio-fix",
+    "version": "1.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/oQualy/Qualy-First-Person-Audio-Fix/releases/tag/v1.0"
+  },
+  {
+    "id": "qualyexhaustboost",
+    "version": "1.2",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/oQualy/QualyExhaustBoost/releases/tag/v1.2"
+  },
+  {
+    "id": "quietstreets",
+    "version": "2.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/bepesStudios/QuietStreets/releases/tag/2.0"
+  },
+  {
+    "id": "vitube",
+    "version": "0.0.3-teste.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/WamanaDev/VITube/releases/tag/v0.0.3-teste.1"
+  },
+  {
+    "id": "sonora-radio-for-pengvin",
+    "version": "0.3.3",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/cyroz1/sonora-radio/releases/tag/v0.3.3"
+  },
+  {
+    "id": "skindicate",
+    "version": "1.0.3",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/reyjendiz/skindicate/releases/tag/v1.0.3"
+  },
+  {
+    "id": "derestricted",
+    "version": "0.1.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Dr1mS/Derestricted/releases/tag/v0.1.0"
+  },
+  {
+    "id": "whispers",
+    "version": "0.34.2",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/JGtm/Whispers/releases/tag/v0.34.2"
+  },
+  {
+    "id": "character-editor-for-fastermp",
+    "version": "1.0.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Psy4Jok3r/character-editor/releases/tag/v1.0.1"
+  },
+  {
+    "id": "laird-scopes",
+    "version": "1.3.1",
+    "date": "2026-12-30",
+    "evidence": "https://gitlab.com/alesimula/gta6-red-dot-redemption/-/releases/v1.3.1"
+  },
+  {
+    "id": "cc4vi-converter",
+    "version": "1.2.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/slpgdnght/cc4vi-converter/releases/tag/v1.2.0"
+  },
+  {
+    "id": "quetra-fr",
+    "version": "3.5.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/ceyceyquetra/Quetra-FR/releases/tag/v3.5.0"
+  },
+  {
+    "id": "lucia-native",
+    "version": "0.1.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/TheSlientnight/LuciaNative/releases/tag/v0.1.1"
+  },
+  {
+    "id": "viui",
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mraerozz/viui/releases/tag/v0.3.0"
+  },
+  {
+    "id": "gta-vi-mod-sandbox",
+    "version": "0.8.7",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/arbuzikkUE/gta-vi-mod-sandbox/releases/tag/v0.8.7"
+  },
+  {
+    "id": "subtitles-plus",
+    "version": "1.3.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/nemojinn/subtitles-plus/releases/tag/v1.3.0"
+  },
+  {
+    "id": "sunburn-fm",
+    "version": "1.2.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/UnimpressivelyRural/Sunburn-FM/releases/tag/v1.2.0"
+  },
+  {
+    "id": "gta-vi-story-mode",
+    "version": "1.1.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/CapraCoding/StoryMode/releases/tag/1.1.1"
+  },
+  {
+    "id": "carsutra-mod-shop",
+    "version": "2026.12.30",
+    "date": "2026-12-30",
+    "evidence": "https://gitlab.com/WorldSmithVI/CarSutra/-/releases/v2026.12.30"
+  },
+  {
+    "id": "formula-gta",
+    "version": "1.1.0-rc.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/pancakeofwallst/formulagta/releases/tag/v1.1.0-rc.1"
+  },
+  {
+    "id": "true-hulls",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/andizla/true-hulls/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vice-city-3d",
+    "version": "1.0.2",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/bwcon/vice-city-3d/releases/tag/v1.0.2"
+  },
+  {
+    "id": "atlasvi",
+    "version": "1.14.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/jazzuui/AtlasVI/releases/tag/v1.14.0"
+  },
+  {
+    "id": "angelia",
+    "version": "0.2.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Dr1mS/Angelia/releases/tag/v0.2.2"
+  },
+  {
+    "id": "gta-6-playtime-calculator",
+    "version": "1.17",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/NottyNo/GTA6-Playtime-Calculator/releases/tag/v1.17"
+  },
+  {
+    "id": "bodysurgery",
+    "version": "2.0.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/f0rreta/BodySurgery/releases/tag/v2.0.0"
+  },
+  {
+    "id": "darkgrittydrivingvi",
+    "version": "1.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/SlopCityMods/DarkGrittyDrivingVI/releases/tag/v1.0"
+  },
+  {
+    "id": "leonida-link",
+    "version": "1.4.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/KatanaCZ/leonida-link/releases/tag/v1.4.1"
+  },
+  {
+    "id": "vise-more-tiles",
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/grosskeks/More-App-slots/releases/tag/1.0.0"
+  },
+  {
+    "id": "propeller-hat",
+    "version": "1.8.0",
+    "date": "2026-12-25",
+    "evidence": "https://gitlab.com/rdtg/propeller-hat-mod/-/releases/1.8.0"
+  },
+  {
+    "id": "better-speedometer",
+    "version": "1.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Yannam-Builds/better-speedometer/releases/tag/v1.1.0"
+  },
+  {
+    "id": "gascanrefuel",
+    "version": "0.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/tag/0.2"
+  },
+  {
+    "id": "bigger-wallet",
+    "version": "1.1",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/huarata/BiggerWallet/releases/tag/v1.1"
+  },
+  {
+    "id": "wall-phase-and-interior-explorer",
+    "version": "1.1.0",
+    "date": "2026-12-25",
+    "evidence": "https://gitlab.com/probaishok/gta6-wall-phase/-/releases/v1.1.0"
+  },
+  {
+    "id": "vitals",
+    "version": "0.3.4",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/MistaOmega/VItals/releases/tag/v0.3.4"
+  },
+  {
+    "id": "shrike",
+    "version": "2.4.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/chencu5958/Shrike/releases/tag/v2.4.0"
+  },
+  {
+    "id": "rubblerollback",
+    "version": "0.9.5",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/BJ-Hawk/RubbleRollback/releases/tag/v0.9.5"
+  },
+  {
+    "id": "vise-mod-studio",
+    "version": "1.0.5",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/triksterismm/VISE-Mod-Studio/releases/tag/v1.0.5"
+  },
+  {
+    "id": "divine",
+    "version": "2.3",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/balukaa00/DiVIne/releases/tag/v2.3"
+  },
+  {
+    "id": "no-star-glare",
+    "version": "1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/FeelFried/No-star-glare-GTA6/releases/tag/1.0"
+  },
+  {
+    "id": "diamond-casino",
+    "version": "0.4.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/itzdaimy/DiamondCasino/releases/tag/v0.4.0"
+  },
+  {
+    "id": "radioimportervi",
+    "version": "1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/SlopCityMods/RadioImporterVI/releases/tag/v1.0"
+  },
+  {
+    "id": "remove-honor",
+    "version": "0.2.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Audacity6L/Remove-Honor/releases/tag/v0.2.0"
+  },
+  {
+    "id": "wager-fight-club",
+    "version": "1.4.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/KronosQC21/KronosWagerFightClub/releases/tag/v1.4.0"
+  },
+  {
+    "id": "loadout-order",
+    "version": "0.5.2",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/JGtm/OutfitOrder/releases/tag/v0.5.2"
+  },
+  {
+    "id": "fire-without-screen-shake",
+    "version": "1.0.4",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/yuroBH/FireWithoutScreenShake/releases/tag/v1.0.4"
+  },
+  {
+    "id": "nomoreforcedwalk",
+    "version": "1.1.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/KRTBRT/NoMoreForcedWalk/releases/tag/v1.1.0"
+  },
+  {
+    "id": "retrace",
+    "version": "0.17.1",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/JGtm/Retrace/releases/tag/v0.17.1"
+  },
+  {
+    "id": "vice-motor-vault",
+    "version": "2.9.6",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/PedroFlaminio/vice-motor-vault/releases/tag/v2.9.6"
+  },
+  {
+    "id": "zqsd-vi-safebinds",
+    "version": "1.0.2",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/avalondrey/touches-azerty-gta6/releases/tag/v1.0.2"
+  },
+  {
+    "id": "clerk-shop",
+    "version": "0.7.3",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/majiclama97531-creator/clerk-shop/releases/tag/v0.7.3"
+  },
+  {
+    "id": "individual-accessories",
+    "version": "1.2.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Matheuszita/Individual-Accessories/releases/tag/v1.2.2"
+  },
+  {
+    "id": "makeup-keeper",
+    "version": "1.1.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/432832189/larp-makeup-keeper/releases/tag/v1.1.1"
+  },
+  {
+    "id": "grand-theft-drone-vi",
+    "version": "0.12.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/LinuxStork/GrandTheftDroneVI/releases/tag/v0.12.1"
+  },
+  {
+    "id": "pump-and-dump",
+    "version": "0.7.3-rc.1",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/cursssed/PumpDump/releases/tag/v0.7.3-rc.1"
+  },
+  {
+    "id": "police-radio-ds4",
+    "version": "0.8.0-alpha.1",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/fabricioply/police-radio-ds4/releases/tag/v0.8.0-alpha.1"
+  },
+  {
+    "id": "x3console",
+    "version": "0.1.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/Alexr03/x3Console/releases/tag/v0.1.1"
+  },
+  {
+    "id": "dirty-money",
+    "version": "0.44.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/tyeterry1-ctrl/dirty-money/releases/tag/v0.44.0"
+  },
+  {
+    "id": "x3inferno",
+    "version": "0.1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Alexr03/x3Inferno/releases/tag/v0.1.0"
+  },
+  {
+    "id": "vicegauge",
+    "version": "0.1.0-beta.1",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/gmllt/ViceGauge/releases/tag/v0.1.0-beta.1"
+  },
+  {
+    "id": "nativetransmission",
+    "version": "0.9.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/0xAuro/NativeTransmission/releases/tag/v0.9.1"
+  },
+  {
+    "id": "custom-radio-for-pengvin",
+    "version": "0.2.6",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Atitla/pengvin-custom-radio/releases/tag/v0.2.6"
+  },
+  {
+    "id": "app-dock",
+    "version": "0.1.1",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/alladeen321123/app-dock/releases/tag/v0.1.1"
+  },
+  {
+    "id": "leonida-shiftworks",
+    "version": "0.9.2",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/CarbonatedSnot/Leonida-Shiftworks/releases/tag/v0.9.2"
+  },
+  {
+    "id": "dualsense-lightbar-indicator",
+    "version": "0.1.0",
+    "date": "2026-12-18",
+    "evidence": "https://gitlab.com/rdtg/dualsense-lightbar-indicator/-/releases/0.1.0"
+  },
+  {
+    "id": "nativequit",
+    "version": "0.7.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/0xAuro/NativeQuit/releases/tag/v0.7.1"
+  },
+  {
+    "id": "speedometer-for-menyoo-dx12",
+    "version": "2.9.2",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Fantastic-Dave/speedo-menyoo/releases/tag/v2.9.2"
+  },
+  {
+    "id": "allgarages99",
+    "version": "1.0.4",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/psd8p9czyk-lang/AllGarages99/releases/tag/v1.0.4"
+  },
+  {
+    "id": "gtavimap-native",
+    "version": "0.6.35",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/sizzlins/gtavimap-native/releases/tag/v0.6.35"
+  },
+  {
+    "id": "nativefirstperson",
+    "version": "0.7.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/0xAuro/NativeFirstPerson/releases/tag/v0.7.1"
+  },
+  {
+    "id": "completionistvi",
+    "version": "1.6.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/bigFloofster/completionistVI/releases/tag/v1.6.0"
+  },
+  {
+    "id": "pet-menu-for-vicehook",
+    "version": "3.1",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/donsmods-gta6/petmenu/releases/tag/v3.1"
+  },
+  {
+    "id": "vise-tobii",
+    "version": "0.4.0",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/dedmuus/VISE-Tobii/releases/tag/v0.4.0"
+  },
+  {
+    "id": "viceunbound",
+    "version": "1.0.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/paulohenriquekavasouza/viceunbound/releases/tag/v1.0.1"
+  },
+  {
+    "id": "keyboard-rgb-for-gta-vi",
+    "version": "1.0.0",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/KrcBulve/gta-vi-keyboard-rgb/releases/tag/v1.0.0"
+  },
+  {
+    "id": "content-filter",
+    "version": "2.0.1",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/schr5500/npc-clothing-filter/releases/tag/v2.0.1"
+  },
+  {
+    "id": "audacity-6-modloader",
+    "version": "1.0.1",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Audacity6L/Audacity-6-Modloader/releases/tag/v1.0.1"
+  },
+  {
+    "id": "sprint-indoors-and-hotel-fast-travel",
+    "version": "1.1.0",
+    "date": "2026-12-21",
+    "evidence": "https://gitlab.com/Derksniff/gta6-sprint-indoors-hotel-fast-travel/-/releases/v1.1.0"
+  },
+  {
+    "id": "karma-control",
+    "version": "1.1.1",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/fartcannon420/karma-control/releases/tag/v1.1.1"
+  },
+  {
+    "id": "own-radio",
+    "version": "1.0.0",
+    "date": "2026-12-10",
+    "evidence": "https://github.com/Cosatal/Own-Radio/releases/tag/v1.0.0"
+  },
+  {
+    "id": "ringtone6",
+    "version": "0.1.0",
+    "date": "2026-12-11",
+    "evidence": "https://github.com/itzdaimy/Ringtone6/releases/tag/v0.1.0"
+  },
+  {
+    "id": "vicenativeels",
+    "version": "1.1.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/paulohenriquekavasouza/vicenativeels/releases/tag/v1.1.1"
+  },
+  {
+    "id": "yt-playlist-radio",
+    "version": "1.1.0",
+    "date": "2026-12-10",
+    "evidence": "https://github.com/dkznnsx/yt-playlist-radio/releases/tag/v1.1.0"
+  },
+  {
+    "id": "vicemon",
+    "version": "1.2.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/PEVsufferer/ViceMon/releases/tag/v1.2.1"
+  },
+  {
+    "id": "protagonist-swap-mod",
+    "version": "3.1.1",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/tag/v3.1.1"
+  },
+  {
+    "id": "wanted-together",
+    "version": "0.5.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/TalonEye/Wanted-Together/releases/tag/v0.5.0"
+  },
+  {
+    "id": "mimi-s-police-settings",
+    "version": "1.7.2",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/Mimiasfff/Mimis-police-overhall/releases/tag/1.7.2"
+  },
+  {
+    "id": "larp-trainer",
+    "version": "0.4.0-rc",
+    "date": "2026-12-10",
+    "evidence": "https://github.com/Yoshi-233/larp-trainer/releases/tag/0.4.0-rc"
   }
 ]

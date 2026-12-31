@@ -1,0 +1,40 @@
+{
+  "id": "nativefirstperson",
+  "name": "NativeFirstPerson",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "0xAuro",
+      "url": "https://github.com/0xAuro"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "perspective"
+  ],
+  "description": "Activate the game's native first-person camera through a standalone VISE plugin.",
+  "url": "https://github.com/0xAuro/NativeFirstPerson",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/0xAuro/NativeFirstPerson",
+    "https://github.com/0xAuro/NativeFirstPerson/releases/tag/v0.7.1"
+  ],
+  "related_mods": [
+    "true-first-person-head-camera"
+  ]
+}

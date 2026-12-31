@@ -1,0 +1,38 @@
+{
+  "id": "quietstreets",
+  "name": "QuietStreets",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bepesStudios",
+      "url": "https://github.com/bepesStudios"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "ambient"
+  ],
+  "description": "Mute selected background voice lines without turning down all the dialogue in the game.",
+  "url": "https://github.com/bepesStudios/QuietStreets",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/bepesStudios/QuietStreets",
+    "https://github.com/bepesStudios/QuietStreets/releases/tag/2.0"
+  ],
+  "related_mods": []
+}

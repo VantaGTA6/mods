@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-playtime-calculator",
+  "name": "GTA 6 Playtime Calculator",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "NottyNo",
+      "url": "https://github.com/NottyNo"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Compare time spent on individual GTA VI saves from a desktop interface.",
+  "url": "https://github.com/NottyNo/GTA6-Playtime-Calculator",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NottyNo/GTA6-Playtime-Calculator",
+    "https://github.com/NottyNo/GTA6-Playtime-Calculator/releases/tag/v1.17"
+  ],
+  "related_mods": []
+}

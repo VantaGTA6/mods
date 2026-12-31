@@ -1,0 +1,38 @@
+{
+  "id": "yt-playlist-radio",
+  "name": "YT Playlist Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dkznnsx",
+      "url": "https://github.com/dkznnsx"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlists"
+  ],
+  "description": "Listen to YouTube and YouTube Music playlists through a radio station in the game.",
+  "url": "https://github.com/dkznnsx/yt-playlist-radio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dkznnsx/yt-playlist-radio",
+    "https://github.com/dkznnsx/yt-playlist-radio/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

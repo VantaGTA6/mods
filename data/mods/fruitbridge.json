@@ -1,0 +1,37 @@
+{
+  "id": "fruitbridge",
+  "name": "FruitBridge",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "f-taj",
+      "url": "https://github.com/f-taj"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "android"
+  ],
+  "description": "Display a connected Android device on the game's 3D phone through PengVIn on Linux.",
+  "url": "https://github.com/f-taj/FruitBridge",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/f-taj/FruitBridge"
+  ],
+  "related_mods": []
+}

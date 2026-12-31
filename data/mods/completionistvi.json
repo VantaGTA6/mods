@@ -1,0 +1,38 @@
+{
+  "id": "completionistvi",
+  "name": "CompletionistVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bigFloofster",
+      "url": "https://github.com/bigFloofster"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "progress"
+  ],
+  "description": "Check which objectives are missing for full completion and navigate to remaining activities from a menu.",
+  "url": "https://github.com/bigFloofster/completionistVI",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/bigFloofster/completionistVI",
+    "https://github.com/bigFloofster/completionistVI/releases/tag/v1.6.0"
+  ],
+  "related_mods": []
+}

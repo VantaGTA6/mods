@@ -1,0 +1,38 @@
+{
+  "id": "own-radio",
+  "name": "Own Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Cosatal",
+      "url": "https://github.com/Cosatal"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Tune to an additional station to hear tracks from a folder on the PC through an in-process audio player.",
+  "url": "https://github.com/Cosatal/Own-Radio",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Cosatal/Own-Radio",
+    "https://github.com/Cosatal/Own-Radio/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

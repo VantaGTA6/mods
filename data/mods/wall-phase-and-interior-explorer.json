@@ -1,0 +1,38 @@
+{
+  "id": "wall-phase-and-interior-explorer",
+  "name": "Wall Phase and Interior Explorer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "probaishok",
+      "url": "https://gitlab.com/probaishok"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "exploration"
+  ],
+  "description": "Pass through walls to explore the inside of buildings with a VISE Luau script.",
+  "url": "https://gitlab.com/probaishok/gta6-wall-phase",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://gitlab.com/probaishok/gta6-wall-phase",
+    "https://gitlab.com/probaishok/gta6-wall-phase/-/releases/v1.1.0"
+  ],
+  "related_mods": []
+}

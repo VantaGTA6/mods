@@ -1,0 +1,38 @@
+{
+  "id": "dirty-money",
+  "name": "Dirty Money",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tyeterry1-ctrl",
+      "url": "https://github.com/tyeterry1-ctrl"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "business"
+  ],
+  "description": "Start with limited resources and build a network of criminal businesses in single-player story mode.",
+  "url": "https://github.com/tyeterry1-ctrl/dirty-money",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/tyeterry1-ctrl/dirty-money",
+    "https://github.com/tyeterry1-ctrl/dirty-money/releases/tag/v0.44.0"
+  ],
+  "related_mods": []
+}

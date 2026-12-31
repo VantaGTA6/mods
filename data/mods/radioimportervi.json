@@ -1,0 +1,38 @@
+{
+  "id": "radioimportervi",
+  "name": "RadioImporterVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SlopCityMods",
+      "url": "https://github.com/SlopCityMods"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "stations"
+  ],
+  "description": "Bring radio stations from other GTA titles you own to the GTA VI station wheel.",
+  "url": "https://github.com/SlopCityMods/RadioImporterVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/SlopCityMods/RadioImporterVI",
+    "https://github.com/SlopCityMods/RadioImporterVI/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

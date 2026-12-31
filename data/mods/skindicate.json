@@ -1,0 +1,40 @@
+{
+  "id": "skindicate",
+  "name": "Skindicate",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "reyjendiz",
+      "url": "https://github.com/reyjendiz"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "tattoos"
+  ],
+  "description": "Bring custom tattoo designs into the game for Jason and Lucia with the VISE loader.",
+  "url": "https://github.com/reyjendiz/skindicate",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/reyjendiz/skindicate",
+    "https://github.com/reyjendiz/skindicate/releases/tag/v1.0.3"
+  ],
+  "related_mods": [
+    "tattoo-overwrite"
+  ]
+}

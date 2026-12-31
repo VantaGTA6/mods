@@ -1,0 +1,38 @@
+{
+  "id": "police-radio-ds4",
+  "name": "Police Radio DS4",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fabricioply",
+      "url": "https://github.com/fabricioply"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "scanner"
+  ],
+  "description": "Route police scanner audio to the DualShock 4 speaker over USB or Bluetooth. The author describes support as experimental.",
+  "url": "https://github.com/fabricioply/police-radio-ds4",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/fabricioply/police-radio-ds4",
+    "https://github.com/fabricioply/police-radio-ds4/releases/tag/v0.8.0-alpha.1"
+  ],
+  "related_mods": []
+}

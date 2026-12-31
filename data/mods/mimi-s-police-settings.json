@@ -1,0 +1,38 @@
+{
+  "id": "mimi-s-police-settings",
+  "name": "Mimi's Police Settings",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Mimiasfff",
+      "url": "https://github.com/Mimiasfff"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "cameras"
+  ],
+  "description": "Adjust police settings in offline story mode and browse speed camera locations using the map filter on Larp City.",
+  "url": "https://github.com/Mimiasfff/Mimis-police-overhall",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Mimiasfff/Mimis-police-overhall",
+    "https://github.com/Mimiasfff/Mimis-police-overhall/releases/tag/1.7.2"
+  ],
+  "related_mods": []
+}

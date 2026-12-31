@@ -1,0 +1,38 @@
+{
+  "id": "individual-accessories",
+  "name": "Individual Accessories",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Matheuszita",
+      "url": "https://github.com/Matheuszita"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "accessories"
+  ],
+  "description": "Equip hats and glasses separately or take them off again for either Jason or Lucia.",
+  "url": "https://github.com/Matheuszita/Individual-Accessories",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Matheuszita/Individual-Accessories",
+    "https://github.com/Matheuszita/Individual-Accessories/releases/tag/v1.2.2"
+  ],
+  "related_mods": []
+}

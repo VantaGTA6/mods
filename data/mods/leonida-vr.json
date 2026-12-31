@@ -1,0 +1,37 @@
+{
+  "id": "leonida-vr",
+  "name": "Leonida VR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Daniel-191",
+      "url": "https://github.com/Daniel-191"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "tracking"
+  ],
+  "description": "Explore in free roam with head tracking on an Oculus Rift S using LarpCity.",
+  "url": "https://github.com/Daniel-191/Leonida-VR",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Daniel-191/Leonida-VR"
+  ],
+  "related_mods": []
+}

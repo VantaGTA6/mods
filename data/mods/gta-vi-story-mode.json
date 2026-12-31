@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-story-mode",
+  "name": "GTA VI Story Mode",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CapraCoding",
+      "url": "https://github.com/CapraCoding"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Use a list of available missions to jump to the next story encounter and cut down on travel during repeat playthroughs.",
+  "url": "https://github.com/CapraCoding/StoryMode",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/CapraCoding/StoryMode",
+    "https://github.com/CapraCoding/StoryMode/releases/tag/1.1.1"
+  ],
+  "related_mods": []
+}

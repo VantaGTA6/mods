@@ -1,0 +1,40 @@
+{
+  "id": "shrike",
+  "name": "Shrike",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "chencu5958",
+      "url": "https://github.com/chencu5958"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "apps"
+  ],
+  "description": "Develop in-game phone apps in TypeScript or TSX with a Rust runtime, QuickJS and Kestrel UI.",
+  "url": "https://github.com/chencu5958/Shrike",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/chencu5958/Shrike",
+    "https://github.com/chencu5958/Shrike/releases/tag/v2.4.0"
+  ],
+  "related_mods": [
+    "vise-app-template"
+  ]
+}

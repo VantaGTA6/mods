@@ -1,0 +1,38 @@
+{
+  "id": "nativetransmission",
+  "name": "NativeTransmission",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "0xAuro",
+      "url": "https://github.com/0xAuro"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "transmission"
+  ],
+  "description": "Switch between automatic and manual shifting, configure launch control and use range and splitter controls on heavy trucks.",
+  "url": "https://github.com/0xAuro/NativeTransmission",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/0xAuro/NativeTransmission",
+    "https://github.com/0xAuro/NativeTransmission/releases/tag/v0.9.1"
+  ],
+  "related_mods": []
+}

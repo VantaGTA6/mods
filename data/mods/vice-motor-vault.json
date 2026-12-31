@@ -1,0 +1,38 @@
+{
+  "id": "vice-motor-vault",
+  "name": "Vice Motor Vault",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PedroFlaminio",
+      "url": "https://github.com/PedroFlaminio"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "spawner"
+  ],
+  "description": "Browse vehicles in story mode, spawn one in front of the character and keep favorites on a shortlist.",
+  "url": "https://github.com/PedroFlaminio/vice-motor-vault",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/PedroFlaminio/vice-motor-vault",
+    "https://github.com/PedroFlaminio/vice-motor-vault/releases/tag/v2.9.6"
+  ],
+  "related_mods": []
+}

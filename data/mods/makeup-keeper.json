@@ -1,0 +1,38 @@
+{
+  "id": "makeup-keeper",
+  "name": "Makeup Keeper",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "432832189",
+      "url": "https://github.com/432832189"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "makeup"
+  ],
+  "description": "Keep Lucia's makeup in place and change her look through a VISE plugin.",
+  "url": "https://github.com/432832189/larp-makeup-keeper",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/432832189/larp-makeup-keeper",
+    "https://github.com/432832189/larp-makeup-keeper/releases/tag/v1.1.1"
+  ],
+  "related_mods": []
+}

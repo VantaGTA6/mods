@@ -1,0 +1,38 @@
+{
+  "id": "lucia-native",
+  "name": "Lucia Native",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TheSlientnight",
+      "url": "https://github.com/TheSlientnight"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "appearance"
+  ],
+  "description": "Import a character preset from ModMee and apply its appearance to Lucia when entering story mode.",
+  "url": "https://github.com/TheSlientnight/LuciaNative",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TheSlientnight/LuciaNative",
+    "https://github.com/TheSlientnight/LuciaNative/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

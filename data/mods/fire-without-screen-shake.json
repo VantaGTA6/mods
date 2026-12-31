@@ -1,0 +1,38 @@
+{
+  "id": "fire-without-screen-shake",
+  "name": "Fire Without Screen Shake",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yuroBH",
+      "url": "https://github.com/yuroBH"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Reduce camera shake when firing weapons with a plugin that can load from a runner's mods directory.",
+  "url": "https://github.com/yuroBH/FireWithoutScreenShake",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/yuroBH/FireWithoutScreenShake",
+    "https://github.com/yuroBH/FireWithoutScreenShake/releases/tag/v1.0.4"
+  ],
+  "related_mods": []
+}

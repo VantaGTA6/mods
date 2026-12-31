@@ -1,0 +1,38 @@
+{
+  "id": "sonora-radio-for-pengvin",
+  "name": "Sonora Radio for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cyroz1",
+      "url": "https://github.com/cyroz1"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "linux"
+  ],
+  "description": "Route Sonora through PipeWire on Linux and see the next three tracks on the radio wheel. The author describes live playback as experimental.",
+  "url": "https://github.com/cyroz1/sonora-radio",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/cyroz1/sonora-radio",
+    "https://github.com/cyroz1/sonora-radio/releases/tag/v0.3.3"
+  ],
+  "related_mods": []
+}

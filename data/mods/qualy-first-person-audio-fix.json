@@ -1,0 +1,38 @@
+{
+  "id": "qualy-first-person-audio-fix",
+  "name": "Qualy First-Person Audio Fix",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "oQualy",
+      "url": "https://github.com/oQualy"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "audio"
+  ],
+  "description": "Correct the side-to-side position of the listener when driving a car in first person while retaining the original orientation.",
+  "url": "https://github.com/oQualy/Qualy-First-Person-Audio-Fix",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/oQualy/Qualy-First-Person-Audio-Fix",
+    "https://github.com/oQualy/Qualy-First-Person-Audio-Fix/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "app-dock",
+  "name": "App Dock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "alladeen321123",
+      "url": "https://github.com/alladeen321123"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "apps"
+  ],
+  "description": "Group compatible VISE apps under a single phone tile and launch individual apps with the controller.",
+  "url": "https://github.com/alladeen321123/app-dock",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/alladeen321123/app-dock",
+    "https://github.com/alladeen321123/app-dock/releases/tag/v0.1.1"
+  ],
+  "related_mods": [
+    "vise-more-tiles"
+  ]
+}

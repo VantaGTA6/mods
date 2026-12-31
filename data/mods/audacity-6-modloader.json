@@ -1,0 +1,38 @@
+{
+  "id": "audacity-6-modloader",
+  "name": "Audacity 6 Modloader",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Audacity6L",
+      "url": "https://github.com/Audacity6L"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "sdk"
+  ],
+  "description": "Develop plugins using a Rust SDK and a loader designed to isolate faults between GTA VI mods.",
+  "url": "https://github.com/Audacity6L/Audacity-6-Modloader",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Audacity6L/Audacity-6-Modloader",
+    "https://github.com/Audacity6L/Audacity-6-Modloader/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

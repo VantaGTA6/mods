@@ -1,0 +1,38 @@
+{
+  "id": "true-hulls",
+  "name": "True Hulls",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "andizla",
+      "url": "https://github.com/andizla"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "boats"
+  ],
+  "description": "Change how boats handle on the water using a dedicated Luau script for VISE.",
+  "url": "https://github.com/andizla/true-hulls",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/andizla/true-hulls",
+    "https://github.com/andizla/true-hulls/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

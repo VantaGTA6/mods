@@ -1,0 +1,38 @@
+{
+  "id": "propeller-hat",
+  "name": "Propeller Hat",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rdtg",
+      "url": "https://gitlab.com/rdtg"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hats"
+  ],
+  "description": "Replace a beanie for each protagonist with a propeller hat that spins and add the matching hats to store racks.",
+  "url": "https://gitlab.com/rdtg/propeller-hat-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://gitlab.com/rdtg/propeller-hat-mod",
+    "https://gitlab.com/rdtg/propeller-hat-mod/-/releases/1.8.0"
+  ],
+  "related_mods": []
+}

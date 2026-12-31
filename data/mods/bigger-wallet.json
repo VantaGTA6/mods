@@ -1,0 +1,38 @@
+{
+  "id": "bigger-wallet",
+  "name": "Bigger Wallet",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "huarata",
+      "url": "https://github.com/huarata"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "wallet"
+  ],
+  "description": "Set a higher story-mode wallet limit from the Kerosene menu. Changing the cap does not grant extra cash.",
+  "url": "https://github.com/huarata/BiggerWallet",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/huarata/BiggerWallet",
+    "https://github.com/huarata/BiggerWallet/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

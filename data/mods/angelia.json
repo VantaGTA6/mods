@@ -1,0 +1,38 @@
+{
+  "id": "angelia",
+  "name": "Angelia",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Dr1mS",
+      "url": "https://github.com/Dr1mS"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "assistant"
+  ],
+  "description": "Follow a Claude coding session from the in-game phone while playing GTA VI.",
+  "url": "https://github.com/Dr1mS/Angelia",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Dr1mS/Angelia",
+    "https://github.com/Dr1mS/Angelia/releases/tag/v0.2.2"
+  ],
+  "related_mods": []
+}

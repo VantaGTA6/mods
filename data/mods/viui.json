@@ -1,0 +1,38 @@
+{
+  "id": "viui",
+  "name": "VIUI",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "mraerozz",
+      "url": "https://github.com/mraerozz"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "interface"
+  ],
+  "description": "Build mouse and keyboard interfaces for PengVIn and reload Luau themes while designing menus, wheels and HUD widgets.",
+  "url": "https://github.com/mraerozz/viui",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/mraerozz/viui",
+    "https://github.com/mraerozz/viui/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

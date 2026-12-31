@@ -1,0 +1,38 @@
+{
+  "id": "pet-menu-for-vicehook",
+  "name": "Pet Menu for ViceHook",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "donsmods-gta6",
+      "url": "https://github.com/donsmods-gta6"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "pets"
+  ],
+  "description": "Spawn cats and dogs, pick names for them and take them along in vehicles.",
+  "url": "https://github.com/donsmods-gta6/petmenu",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/donsmods-gta6/petmenu",
+    "https://github.com/donsmods-gta6/petmenu/releases/tag/v3.1"
+  ],
+  "related_mods": []
+}

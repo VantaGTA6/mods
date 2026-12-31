@@ -1,0 +1,38 @@
+{
+  "id": "atlasvi",
+  "name": "AtlasVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jazzuui",
+      "url": "https://github.com/jazzuui"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "editor"
+  ],
+  "description": "Fly over the world and edit islands from inside GTA VI using a VISE-based editor.",
+  "url": "https://github.com/jazzuui/AtlasVI",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/jazzuui/AtlasVI",
+    "https://github.com/jazzuui/AtlasVI/releases/tag/v1.14.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "better-speedometer",
+  "name": "Better Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Yannam-Builds",
+      "url": "https://github.com/Yannam-Builds"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speedometer"
+  ],
+  "description": "Replace Kerosene's speed readout with vehicle gauges for gear, engine speed, fuel or battery and boost.",
+  "url": "https://github.com/Yannam-Builds/better-speedometer",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Yannam-Builds/better-speedometer",
+    "https://github.com/Yannam-Builds/better-speedometer/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

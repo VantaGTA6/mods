@@ -1,0 +1,38 @@
+{
+  "id": "qualyexhaustboost",
+  "name": "QualyExhaustBoost",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "oQualy",
+      "url": "https://github.com/oQualy"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "exhaust"
+  ],
+  "description": "Change the sound and visual effects of vehicle exhaust with a dedicated VISE plugin.",
+  "url": "https://github.com/oQualy/QualyExhaustBoost",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/oQualy/QualyExhaustBoost",
+    "https://github.com/oQualy/QualyExhaustBoost/releases/tag/v1.2"
+  ],
+  "related_mods": []
+}

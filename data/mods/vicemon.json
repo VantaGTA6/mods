@@ -1,0 +1,38 @@
+{
+  "id": "vicemon",
+  "name": "ViceMon",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "PEVsufferer",
+      "url": "https://github.com/PEVsufferer"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "benchmark"
+  ],
+  "description": "Track DirectX 12 performance in an overlay and export benchmark results as FrameView-compatible CSV files.",
+  "url": "https://github.com/PEVsufferer/ViceMon",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/PEVsufferer/ViceMon",
+    "https://github.com/PEVsufferer/ViceMon/releases/tag/v1.2.1"
+  ],
+  "related_mods": []
+}

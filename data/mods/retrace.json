@@ -1,0 +1,38 @@
+{
+  "id": "retrace",
+  "name": "Retrace",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JGtm",
+      "url": "https://github.com/JGtm"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "routes"
+  ],
+  "description": "Record a journey by land, sea or air in story mode, then watch the route play back on the map.",
+  "url": "https://github.com/JGtm/Retrace",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/JGtm/Retrace",
+    "https://github.com/JGtm/Retrace/releases/tag/v0.17.1"
+  ],
+  "related_mods": []
+}

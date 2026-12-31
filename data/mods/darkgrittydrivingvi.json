@@ -1,0 +1,38 @@
+{
+  "id": "darkgrittydrivingvi",
+  "name": "DarkGrittyDrivingVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SlopCityMods",
+      "url": "https://github.com/SlopCityMods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "handling"
+  ],
+  "description": "Bring driving physics inspired by GTA IV to vehicles in GTA VI through VISE.",
+  "url": "https://github.com/SlopCityMods/DarkGrittyDrivingVI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/SlopCityMods/DarkGrittyDrivingVI",
+    "https://github.com/SlopCityMods/DarkGrittyDrivingVI/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bodysurgery",
+  "name": "BodySurgery",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "f0rreta",
+      "url": "https://github.com/f0rreta"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "appearance"
+  ],
+  "description": "Edit character body parameters in game with a lightweight VISE appearance editor.",
+  "url": "https://github.com/f0rreta/BodySurgery",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/f0rreta/BodySurgery",
+    "https://github.com/f0rreta/BodySurgery/releases/tag/v2.0.0"
+  ],
+  "related_mods": []
+}

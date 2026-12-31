@@ -1,0 +1,38 @@
+{
+  "id": "subtitles-plus",
+  "name": "Subtitles Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nemojinn",
+      "url": "https://github.com/nemojinn"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Add captions for radio, podcasts, television, street conversations and phone videos. Language coverage varies by source.",
+  "url": "https://github.com/nemojinn/subtitles-plus",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/nemojinn/subtitles-plus",
+    "https://github.com/nemojinn/subtitles-plus/releases/tag/v1.3.0"
+  ],
+  "related_mods": []
+}

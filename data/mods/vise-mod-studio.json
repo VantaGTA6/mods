@@ -1,0 +1,38 @@
+{
+  "id": "vise-mod-studio",
+  "name": "VISE Mod Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "triksterismm",
+      "url": "https://github.com/triksterismm"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "manager"
+  ],
+  "description": "Manage VISE mods across multiple runners from one desktop application and switch the active runner.",
+  "url": "https://github.com/triksterismm/VISE-Mod-Studio",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/triksterismm/VISE-Mod-Studio",
+    "https://github.com/triksterismm/VISE-Mod-Studio/releases/tag/v1.0.5"
+  ],
+  "related_mods": []
+}

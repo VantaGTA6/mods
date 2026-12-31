@@ -1,0 +1,38 @@
+{
+  "id": "gascanrefuel",
+  "name": "GasCanRefuel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "marksam95",
+      "url": "https://github.com/marksam95"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "refuel"
+  ],
+  "description": "Refuel a vehicle manually from a gas can using a VISE script for Larp.",
+  "url": "https://github.com/marksam95/VI-Gas-Can-Refuel",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/marksam95/VI-Gas-Can-Refuel",
+    "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/tag/0.2"
+  ],
+  "related_mods": []
+}

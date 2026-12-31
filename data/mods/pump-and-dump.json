@@ -1,0 +1,38 @@
+{
+  "id": "pump-and-dump",
+  "name": "Pump and Dump",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cursssed",
+      "url": "https://github.com/cursssed"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "simulation"
+  ],
+  "description": "Practice trading with fictional funds on the in-game phone. The app requests live quotes from external services.",
+  "url": "https://github.com/cursssed/PumpDump",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/cursssed/PumpDump",
+    "https://github.com/cursssed/PumpDump/releases/tag/v0.7.3-rc.1"
+  ],
+  "related_mods": []
+}

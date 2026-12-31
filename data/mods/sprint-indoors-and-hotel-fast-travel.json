@@ -1,0 +1,40 @@
+{
+  "id": "sprint-indoors-and-hotel-fast-travel",
+  "name": "Sprint Indoors and Hotel Fast Travel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Derksniff",
+      "url": "https://gitlab.com/Derksniff"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "travel"
+  ],
+  "description": "Run inside shops and safe houses or skip the elevator between a hotel lobby and your room. Feature support depends on the loader.",
+  "url": "https://gitlab.com/Derksniff/gta6-sprint-indoors-hotel-fast-travel",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://gitlab.com/Derksniff/gta6-sprint-indoors-hotel-fast-travel",
+    "https://gitlab.com/Derksniff/gta6-sprint-indoors-hotel-fast-travel/-/releases/v1.1.0"
+  ],
+  "related_mods": [
+    "nomoreforcedwalk"
+  ]
+}

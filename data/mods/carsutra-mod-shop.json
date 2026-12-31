@@ -1,0 +1,38 @@
+{
+  "id": "carsutra-mod-shop",
+  "name": "CarSutra Mod Shop",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "WorldSmithVI",
+      "url": "https://gitlab.com/WorldSmithVI"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Try parts from other models on the current vehicle before buying them. The shop also covers boats and aircraft.",
+  "url": "https://gitlab.com/WorldSmithVI/CarSutra",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://gitlab.com/WorldSmithVI/CarSutra",
+    "https://gitlab.com/WorldSmithVI/CarSutra/-/releases/v2026.12.30"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vice-city-3d",
+  "name": "Vice City 3D",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bwcon",
+      "url": "https://github.com/bwcon"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "stereo"
+  ],
+  "description": "Display story mode in stereoscopic 3D with side-by-side or vertically stacked views.",
+  "url": "https://github.com/bwcon/vice-city-3d",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/bwcon/vice-city-3d",
+    "https://github.com/bwcon/vice-city-3d/releases/tag/v1.0.2"
+  ],
+  "related_mods": []
+}

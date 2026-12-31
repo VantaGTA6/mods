@@ -120,6 +120,22 @@ Leonida Law - Copyright (c) 2026 skinytea & Neon
 VicePulse - Copyright (c) 2026 Ghosty224
 Ober Eats - Copyright (c) 2026 BryanCisf (https://github.com/BryanCisf30) / Portions Copyright (c) 2026 Patasnijak (Fish Basket) / Portions Copyright (c) 2026 armaku (Ober Driver) / Portions Copyright (c) 2026 letilav0 (VISE)
 
+QuietStreets - Copyright (c) 2026 bepesStudios
+Whispers - Copyright (c) 2026 JGtm
+Bigger Wallet - Copyright (c) 2026 huarata
+VItals - Copyright (c) 2026 MistaOmega
+Diamond Casino - Copyright (c) 2026 Daimy
+Pump and Dump - Copyright (c) 2026 Astolpho Sylvain (cursssed)
+Police Radio DS4 - Copyright (c) 2026 fabricioply
+x3Console - Copyright (c) 2026 Alexr03
+x3Inferno - Copyright (c) 2026 Alexr03
+Speedometer for Menyoo DX12 - Copyright (c) 2026 speedo-menyoo contributors
+AllGarages99 - Copyright (c) 2026 AllGarages99 contributors
+ViceUnbound - Copyright (c) 2026 paulohenriquekavasouza
+Ringtone6 - Copyright (c) 2026 Daimy
+ViceNativeELS - Copyright (c) 2026 paulohenriquekavasouza
+Maze Dyno - Copyright (c) 2026 maze179 (Maze Dyno) / Copyright (c) 2026 ACDevkit and the Kerosene contributors (Kerosene, its list of vehicle names) / Copyright (c) 2026 Ethan Aldrich (ViceHook SDK)
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -187,3 +203,13 @@ Free Radio FM for PC - https://github.com/corgan2222/pc-free-radio-fm
 Teknivice - https://github.com/mrfrenchbox/teknivice
 Phone Dialer VI - https://github.com/Anonymize242/phone-dialer-vi
 Autoport - https://github.com/AlphaJack/autoport
+CC4VI Converter - https://github.com/slpgdnght/cc4vi-converter
+Subtitles Plus - https://github.com/nemojinn/subtitles-plus
+Formula GTA - https://github.com/pancakeofwallst/formulagta
+Vice City 3D - https://github.com/bwcon/vice-city-3d
+GTA 6 Playtime Calculator - https://github.com/NottyNo/GTA6-Playtime-Calculator
+Grand Theft Drone VI - https://github.com/LinuxStork/GrandTheftDroneVI
+ViceGauge - https://github.com/gmllt/ViceGauge
+NativeTransmission - https://github.com/0xAuro/NativeTransmission
+VIVR - https://github.com/thenayr/vivr
+Leonida Collectibles - https://github.com/GiggleX/LeonidaCollectibles

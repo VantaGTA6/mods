@@ -1,0 +1,38 @@
+{
+  "id": "derestricted",
+  "name": "Derestricted",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Dr1mS",
+      "url": "https://github.com/Dr1mS"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "bikes"
+  ],
+  "description": "Raise the speed of electric bicycles and the scooter for short trips through the city.",
+  "url": "https://github.com/Dr1mS/Derestricted",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Dr1mS/Derestricted",
+    "https://github.com/Dr1mS/Derestricted/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

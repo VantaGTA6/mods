@@ -1,0 +1,38 @@
+{
+  "id": "x3inferno",
+  "name": "x3Inferno",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Alexr03",
+      "url": "https://github.com/Alexr03"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "fire"
+  ],
+  "description": "Add a trail of flames and a column of dark smoke along the wreckage of a crashed plane.",
+  "url": "https://github.com/Alexr03/x3Inferno",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Alexr03/x3Inferno",
+    "https://github.com/Alexr03/x3Inferno/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

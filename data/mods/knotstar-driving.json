@@ -1,0 +1,37 @@
+{
+  "id": "knotstar-driving",
+  "name": "KnotStar Driving",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "timeisgettingold",
+      "url": "https://github.com/timeisgettingold"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "arcade"
+  ],
+  "description": "Switch road cars to arcade handling inspired by Need for Speed and Asphalt, with different driving presets.",
+  "url": "https://github.com/timeisgettingold/KnotStar-Driving",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/timeisgettingold/KnotStar-Driving"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "leonida-playbook",
+  "name": "Leonida Playbook",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "apoclypse27",
+      "url": "https://github.com/apoclypse27"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "challenges"
+  ],
+  "description": "Draw a random activity for your next session and keep scores and previous draws locally in the browser.",
+  "url": "https://github.com/apoclypse27/Leonida-playbook",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/apoclypse27/Leonida-playbook"
+  ],
+  "related_mods": []
+}

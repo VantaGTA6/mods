@@ -1,0 +1,38 @@
+{
+  "id": "keyboard-rgb-for-gta-vi",
+  "name": "Keyboard RGB for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KrcBulve",
+      "url": "https://github.com/KrcBulve"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Synchronize Corsair keyboard lighting with single-player events. Police effects include flashing red and blue lights.",
+  "url": "https://github.com/KrcBulve/gta-vi-keyboard-rgb",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/KrcBulve/gta-vi-keyboard-rgb",
+    "https://github.com/KrcBulve/gta-vi-keyboard-rgb/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

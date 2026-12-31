@@ -1,0 +1,38 @@
+{
+  "id": "no-star-glare",
+  "name": "No Star Glare",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FeelFried",
+      "url": "https://github.com/FeelFried"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "glare"
+  ],
+  "description": "Remove the star-shaped glare effect with a small script for VISE.",
+  "url": "https://github.com/FeelFried/No-star-glare-GTA6",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FeelFried/No-star-glare-GTA6",
+    "https://github.com/FeelFried/No-star-glare-GTA6/releases/tag/1.0"
+  ],
+  "related_mods": []
+}

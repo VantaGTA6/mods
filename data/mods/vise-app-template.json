@@ -1,0 +1,39 @@
+{
+  "id": "vise-app-template",
+  "name": "VISE App Template",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "grosskeks",
+      "url": "https://github.com/grosskeks"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "template"
+  ],
+  "description": "Learn how to build a phone app in Luau from a complete VISE example by grosskeks. Reuse requires attribution.",
+  "url": "https://github.com/grosskeks/VIPhoneApp",
+  "license": "CC-BY-4.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/grosskeks/VIPhoneApp"
+  ],
+  "related_mods": [
+    "shrike"
+  ]
+}

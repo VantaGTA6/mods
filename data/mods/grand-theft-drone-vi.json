@@ -1,0 +1,39 @@
+{
+  "id": "grand-theft-drone-vi",
+  "name": "Grand Theft Drone VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LinuxStork",
+      "url": "https://github.com/LinuxStork"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "fpv"
+  ],
+  "description": "Pilot one of three quadcopters with an RC transmitter or gamepad in free roam and drone races.",
+  "url": "https://github.com/LinuxStork/GrandTheftDroneVI",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/LinuxStork/GrandTheftDroneVI",
+    "https://github.com/LinuxStork/GrandTheftDroneVI/releases/tag/v0.12.1"
+  ],
+  "related_mods": []
+}

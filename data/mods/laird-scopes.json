@@ -1,0 +1,38 @@
+{
+  "id": "laird-scopes",
+  "name": "Laird Scopes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "alesimula",
+      "url": "https://gitlab.com/alesimula"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "optics"
+  ],
+  "description": "Browse eleven additional scopes at Ammu-Nation for the Laird 350, fit a rear sight or remove the optic altogether.",
+  "url": "https://gitlab.com/alesimula/gta6-red-dot-redemption",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://gitlab.com/alesimula/gta6-red-dot-redemption",
+    "https://gitlab.com/alesimula/gta6-red-dot-redemption/-/releases/v1.3.1"
+  ],
+  "related_mods": []
+}

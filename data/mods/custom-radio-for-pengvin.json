@@ -1,0 +1,38 @@
+{
+  "id": "custom-radio-for-pengvin",
+  "name": "Custom Radio for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Atitla",
+      "url": "https://github.com/Atitla"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "local"
+  ],
+  "description": "Add a station to the radio wheel that plays audio files from the computer on Linux.",
+  "url": "https://github.com/Atitla/pengvin-custom-radio",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Atitla/pengvin-custom-radio",
+    "https://github.com/Atitla/pengvin-custom-radio/releases/tag/v0.2.6"
+  ],
+  "related_mods": []
+}

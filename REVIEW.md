@@ -96,3 +96,11 @@ The 624 previously illustrated cards were reviewed for media. The project pages 
 ## 31 December 2026 · Jrm prototype
 
 The 1,000-project batch was followed by one separately reviewed demo. Four original YouTube pages shared the channel ID UCCekklwx09BmgyahloDLNRw (@jrm311). The creator describes the project as a work in progress. The December 27–29 videos (platform dates) cover gameplay, the atomic attack, MechaGodzilla and Shin Godzilla. Treat these as one prototype. No public release, game compatibility, reuse rights or runtime verification are established. Only the reviewed URLs are permitted. No third-party images or embedded media were added.
+
+## 31 December 2026 · 1,100-project review
+
+Reviewed 99 additional projects against author documentation on GitHub and GitLab. PortWatch and GTA6Help were discovery sources. Directory listings and mirrors do not count as separate releases. Recorded 89 dated release observations. These are documentation checks, not in-game tests.
+
+- Count Sunburn FM (VI OpenWorld Radio) and Wanted Together (gta6coop) once each. Exclude the moved RadioHaptics repo and the alternate Doloresgotchi listing.
+- VISE More Tiles expands capacity. App Dock groups registrations. NoMoreForcedWalk changes movement, while Sprint Indoors and Hotel Fast Travel also offers a hotel shortcut. These are separate implementations.
+- Linked 23 new entries and 2 older entries to pinned author media. Credits are in docs/preview-credits.txt. Retained illustrative covers when image rights or provenance were unclear.

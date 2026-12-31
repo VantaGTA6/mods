@@ -1,0 +1,37 @@
+{
+  "id": "viceshot",
+  "name": "ViceShot",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "therealyoy0",
+      "url": "https://github.com/therealyoy0"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "photography"
+  ],
+  "description": "Frame shots in the existing photo studio with a free camera, motion blur, spinning wheels and lighting for the car.",
+  "url": "https://github.com/therealyoy0/ViceShot",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/therealyoy0/ViceShot"
+  ],
+  "related_mods": []
+}

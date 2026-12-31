@@ -1,0 +1,38 @@
+{
+  "id": "remove-honor",
+  "name": "Remove Honor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Audacity6L",
+      "url": "https://github.com/Audacity6L"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "honor"
+  ],
+  "description": "Disable the honor system in story mode and keep the character on the professional setting.",
+  "url": "https://github.com/Audacity6L/Remove-Honor",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Audacity6L/Remove-Honor",
+    "https://github.com/Audacity6L/Remove-Honor/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

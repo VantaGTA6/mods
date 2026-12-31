@@ -1,0 +1,39 @@
+{
+  "id": "true-first-person-head-camera",
+  "name": "True First Person Head Camera",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lacimaci01",
+      "url": "https://github.com/Lacimaci01"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Use a head-mounted first-person perspective in single-player with a VISE Luau script.",
+  "url": "https://github.com/Lacimaci01/firstpersonforVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Lacimaci01/firstpersonforVI"
+  ],
+  "related_mods": [
+    "nativefirstperson"
+  ]
+}

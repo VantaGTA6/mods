@@ -1,0 +1,38 @@
+{
+  "id": "formula-gta",
+  "name": "Formula GTA",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pancakeofwallst",
+      "url": "https://github.com/pancakeofwallst"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Change how opponents compete in races to reduce sudden catch-up collisions, particularly in supercar events.",
+  "url": "https://github.com/pancakeofwallst/formulagta",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/pancakeofwallst/formulagta",
+    "https://github.com/pancakeofwallst/formulagta/releases/tag/v1.1.0-rc.1"
+  ],
+  "related_mods": []
+}

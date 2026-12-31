@@ -1,0 +1,38 @@
+{
+  "id": "wanted-together",
+  "name": "Wanted Together",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TalonEye",
+      "url": "https://github.com/TalonEye"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Host a two-player story session by address, ride in the same car and revive a downed friend. Previously called gta6coop.",
+  "url": "https://github.com/TalonEye/Wanted-Together",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TalonEye/Wanted-Together",
+    "https://github.com/TalonEye/Wanted-Together/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

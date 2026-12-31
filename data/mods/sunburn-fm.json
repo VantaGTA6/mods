@@ -1,0 +1,38 @@
+{
+  "id": "sunburn-fm",
+  "name": "Sunburn FM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "UnimpressivelyRural",
+      "url": "https://github.com/UnimpressivelyRural"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "spotify"
+  ],
+  "description": "Build radio stations from Spotify playlists and keep the current track playing after leaving the car. Previously called VI OpenWorld Radio.",
+  "url": "https://github.com/UnimpressivelyRural/Sunburn-FM",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/UnimpressivelyRural/Sunburn-FM",
+    "https://github.com/UnimpressivelyRural/Sunburn-FM/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

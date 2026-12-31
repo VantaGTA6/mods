@@ -1,0 +1,38 @@
+{
+  "id": "speedometer-for-menyoo-dx12",
+  "name": "Speedometer for Menyoo DX12",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Fantastic-Dave",
+      "url": "https://github.com/Fantastic-Dave"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "hud"
+  ],
+  "description": "Add a customizable speedometer to the driving HUD through Menyoo DX12 in offline single-player.",
+  "url": "https://github.com/Fantastic-Dave/speedo-menyoo",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Fantastic-Dave/speedo-menyoo",
+    "https://github.com/Fantastic-Dave/speedo-menyoo/releases/tag/v2.9.2"
+  ],
+  "related_mods": []
+}

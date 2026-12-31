@@ -1,0 +1,38 @@
+{
+  "id": "vise-tobii",
+  "name": "VISE Tobii",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dedmuus",
+      "url": "https://github.com/dedmuus"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "tracking"
+  ],
+  "description": "Look around in first person by moving your head or gaze with a Tobii tracker. This test build retains mouse and controller input.",
+  "url": "https://github.com/dedmuus/VISE-Tobii",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dedmuus/VISE-Tobii",
+    "https://github.com/dedmuus/VISE-Tobii/releases/tag/v0.4.0"
+  ],
+  "related_mods": []
+}

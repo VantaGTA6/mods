@@ -1,0 +1,38 @@
+{
+  "id": "x3console",
+  "name": "x3Console",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Alexr03",
+      "url": "https://github.com/Alexr03"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "console"
+  ],
+  "description": "Drop down a console to read color-coded game and mod logs and enter commands without switching windows.",
+  "url": "https://github.com/Alexr03/x3Console",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Alexr03/x3Console",
+    "https://github.com/Alexr03/x3Console/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

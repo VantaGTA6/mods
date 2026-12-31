@@ -1,0 +1,38 @@
+{
+  "id": "ringtone6",
+  "name": "Ringtone6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "itzdaimy",
+      "url": "https://github.com/itzdaimy"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "ringtone"
+  ],
+  "description": "Choose a WAV or MP3 file in a Windows utility and make it the default ringtone of the in-game phone.",
+  "url": "https://github.com/itzdaimy/Ringtone6",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/itzdaimy/Ringtone6",
+    "https://github.com/itzdaimy/Ringtone6/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

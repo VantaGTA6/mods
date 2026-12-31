@@ -1,0 +1,39 @@
+{
+  "id": "tattoo-overwrite",
+  "name": "Tattoo Overwrite",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "stefvn-sys",
+      "url": "https://github.com/stefvn-sys"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "tattoos"
+  ],
+  "description": "See which tattoos would disappear when choosing a new design, before paying for the change.",
+  "url": "https://github.com/stefvn-sys/tattoo-overwrite",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/stefvn-sys/tattoo-overwrite"
+  ],
+  "related_mods": [
+    "skindicate"
+  ]
+}

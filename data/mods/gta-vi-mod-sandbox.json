@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-mod-sandbox",
+  "name": "GTA VI Mod Sandbox",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "arbuzikkUE",
+      "url": "https://github.com/arbuzikkUE"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "sandbox"
+  ],
+  "description": "Launch the game and its mods from a separate restricted Windows account to limit their access to personal files.",
+  "url": "https://github.com/arbuzikkUE/gta-vi-mod-sandbox",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/arbuzikkUE/gta-vi-mod-sandbox",
+    "https://github.com/arbuzikkUE/gta-vi-mod-sandbox/releases/tag/v0.8.7"
+  ],
+  "related_mods": []
+}

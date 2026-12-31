@@ -1,0 +1,38 @@
+{
+  "id": "skinhaircolor",
+  "name": "SkinHairColor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NatheJRosell",
+      "url": "https://github.com/NatheJRosell"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hair"
+  ],
+  "description": "Adjust Jason and Lucia's hair color and skin tone independently through a VISE plugin.",
+  "url": "https://github.com/NatheJRosell/Hair-and-Skin-color-changer",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NatheJRosell/Hair-and-Skin-color-changer",
+    "https://github.com/NatheJRosell/Hair-and-Skin-color-changer/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

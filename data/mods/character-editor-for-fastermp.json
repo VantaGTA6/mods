@@ -1,0 +1,38 @@
+{
+  "id": "character-editor-for-fastermp",
+  "name": "Character Editor for FasterMP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Psy4Jok3r",
+      "url": "https://github.com/Psy4Jok3r"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "multiplayer"
+  ],
+  "description": "Preview face, hair, outfits, tattoos and body shape in a character creator for FasterMP servers. Supports keyboard, mouse and controller.",
+  "url": "https://github.com/Psy4Jok3r/character-editor",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Psy4Jok3r/character-editor",
+    "https://github.com/Psy4Jok3r/character-editor/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "leonida-shiftworks",
+  "name": "Leonida ShiftWorks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CarbonatedSnot",
+      "url": "https://github.com/CarbonatedSnot"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "clutch"
+  ],
+  "description": "Operate a manual gearbox and clutch in GTA VI with a dedicated ViceHook driving plugin.",
+  "url": "https://github.com/CarbonatedSnot/Leonida-Shiftworks",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/CarbonatedSnot/Leonida-Shiftworks",
+    "https://github.com/CarbonatedSnot/Leonida-Shiftworks/releases/tag/v0.9.2"
+  ],
+  "related_mods": []
+}

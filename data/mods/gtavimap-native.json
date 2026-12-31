@@ -1,0 +1,38 @@
+{
+  "id": "gtavimap-native",
+  "name": "GTAVIMap Native",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "sizzlins",
+      "url": "https://github.com/sizzlins"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "companion"
+  ],
+  "description": "Keep a Windows companion map open alongside the game. The Rust application renders its map on the CPU.",
+  "url": "https://github.com/sizzlins/gtavimap-native",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sizzlins/gtavimap-native",
+    "https://github.com/sizzlins/gtavimap-native/releases/tag/v0.6.35"
+  ],
+  "related_mods": []
+}

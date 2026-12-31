@@ -1,0 +1,38 @@
+{
+  "id": "cc4vi-converter",
+  "name": "CC4VI Converter",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "slpgdnght",
+      "url": "https://github.com/slpgdnght"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Fit custom outfits from The Sims 4 package files to Jason and Lucia on Windows and add them to a separate wardrobe section.",
+  "url": "https://github.com/slpgdnght/cc4vi-converter",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/slpgdnght/cc4vi-converter",
+    "https://github.com/slpgdnght/cc4vi-converter/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

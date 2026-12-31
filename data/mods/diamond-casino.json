@@ -1,0 +1,38 @@
+{
+  "id": "diamond-casino",
+  "name": "Diamond Casino",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "itzdaimy",
+      "url": "https://github.com/itzdaimy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "casino"
+  ],
+  "description": "Play blackjack and other casino games on the in-game phone using the character's offline story-mode balance.",
+  "url": "https://github.com/itzdaimy/DiamondCasino",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/itzdaimy/DiamondCasino",
+    "https://github.com/itzdaimy/DiamondCasino/releases/tag/v0.4.0"
+  ],
+  "related_mods": []
+}

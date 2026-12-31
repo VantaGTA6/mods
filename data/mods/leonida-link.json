@@ -1,0 +1,38 @@
+{
+  "id": "leonida-link",
+  "name": "Leonida Link",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "KatanaCZ",
+      "url": "https://github.com/KatanaCZ"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "tracking"
+  ],
+  "description": "Send item pickups, mission progress and map changes to Leonida Tracker as you play.",
+  "url": "https://github.com/KatanaCZ/leonida-link",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/KatanaCZ/leonida-link",
+    "https://github.com/KatanaCZ/leonida-link/releases/tag/v1.4.1"
+  ],
+  "related_mods": []
+}

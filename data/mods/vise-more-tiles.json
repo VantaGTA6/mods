@@ -1,0 +1,40 @@
+{
+  "id": "vise-more-tiles",
+  "name": "VISE More Tiles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "grosskeks",
+      "url": "https://github.com/grosskeks"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "apps"
+  ],
+  "description": "Expand the phone registry from 32 to 64 custom tiles and address conflicts between apps that clone a stock screen.",
+  "url": "https://github.com/grosskeks/More-App-slots",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/grosskeks/More-App-slots",
+    "https://github.com/grosskeks/More-App-slots/releases/tag/1.0.0"
+  ],
+  "related_mods": [
+    "app-dock"
+  ]
+}

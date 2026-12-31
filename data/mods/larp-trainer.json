@@ -1,0 +1,38 @@
+{
+  "id": "larp-trainer",
+  "name": "LARP Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Yoshi-233",
+      "url": "https://github.com/Yoshi-233"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Change story-mode stats, clear a wanted level and check active toggles in a Windows keyboard and mouse panel.",
+  "url": "https://github.com/Yoshi-233/larp-trainer",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Yoshi-233/larp-trainer",
+    "https://github.com/Yoshi-233/larp-trainer/releases/tag/0.4.0-rc"
+  ],
+  "related_mods": []
+}

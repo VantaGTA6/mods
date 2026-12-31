@@ -1,0 +1,38 @@
+{
+  "id": "vitals",
+  "name": "VItals",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "MistaOmega",
+      "url": "https://github.com/MistaOmega"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "benchmark"
+  ],
+  "description": "Run a benchmark flight over Leonida from the pause menu and inspect the frame time graph and performance diagnosis.",
+  "url": "https://github.com/MistaOmega/VItals",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/MistaOmega/VItals",
+    "https://github.com/MistaOmega/VItals/releases/tag/v0.3.4"
+  ],
+  "related_mods": []
+}

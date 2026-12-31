@@ -1,0 +1,38 @@
+{
+  "id": "rubblerollback",
+  "name": "RubbleRollback",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BJ-Hawk",
+      "url": "https://github.com/BJ-Hawk"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "towing"
+  ],
+  "description": "Lower a rollback bed, load a car in either direction, secure it and drive the carrier away.",
+  "url": "https://github.com/BJ-Hawk/RubbleRollback",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BJ-Hawk/RubbleRollback",
+    "https://github.com/BJ-Hawk/RubbleRollback/releases/tag/v0.9.5"
+  ],
+  "related_mods": []
+}

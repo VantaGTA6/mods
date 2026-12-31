@@ -1,0 +1,38 @@
+{
+  "id": "protagonist-swap-mod",
+  "name": "Protagonist Swap Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sweet-Victory",
+      "url": "https://github.com/Sweet-Victory"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "characters"
+  ],
+  "description": "Replace Jason or Lucia with another story character and retain protagonist movement, missions and phone access.",
+  "url": "https://github.com/Sweet-Victory/protagonist-swap-mod",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Sweet-Victory/protagonist-swap-mod",
+    "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/tag/v3.1.1"
+  ],
+  "related_mods": []
+}

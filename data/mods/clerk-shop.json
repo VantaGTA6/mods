@@ -1,0 +1,38 @@
+{
+  "id": "clerk-shop",
+  "name": "Clerk Shop",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "majiclama97531-creator",
+      "url": "https://github.com/majiclama97531-creator"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "shopping"
+  ],
+  "description": "Browse the entire clothing shop from the clerk's counter instead of visiting each rack.",
+  "url": "https://github.com/majiclama97531-creator/clerk-shop",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/majiclama97531-creator/clerk-shop",
+    "https://github.com/majiclama97531-creator/clerk-shop/releases/tag/v0.7.3"
+  ],
+  "related_mods": []
+}

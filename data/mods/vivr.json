@@ -1,0 +1,37 @@
+{
+  "id": "vivr",
+  "name": "VIVR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "thenayr",
+      "url": "https://github.com/thenayr"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "stereo"
+  ],
+  "description": "View GTA VI in stereoscopic 3D through a PlayStation VR2 headset with the VIVR project.",
+  "url": "https://github.com/thenayr/vivr",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/thenayr/vivr"
+  ],
+  "related_mods": []
+}

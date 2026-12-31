@@ -1,0 +1,38 @@
+{
+  "id": "content-filter",
+  "name": "Content Filter",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "schr5500",
+      "url": "https://github.com/schr5500"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "filter"
+  ],
+  "description": "Adjust what appears and plays in the game, including character clothing. Formerly known as NPC Clothing Filter.",
+  "url": "https://github.com/schr5500/npc-clothing-filter",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/schr5500/npc-clothing-filter",
+    "https://github.com/schr5500/npc-clothing-filter/releases/tag/v2.0.1"
+  ],
+  "related_mods": []
+}
