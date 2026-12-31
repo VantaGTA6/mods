@@ -19,7 +19,9 @@ function compact(items){
   const keys=Object.keys(items[0])
   const rows=items.map(m=>keys.map(k=>k==='sources'?m.sources.map(s=>s===m.url?0:s):m[k]))
   const json=x=>JSON.stringify(x).replaceAll('<','\\u003c')
-  const body='window.catalog=(()=>{const keys='+json(keys)+';return '+json(rows)+'.map(row=>{const m={};for(let i=0;i<keys.length;i++)m[keys[i]]=row[i];m.sources=m.sources.map(s=>s===0?m.url:s);return m})})();'
+  // Stable shapes avoid dynamic property dictionaries on thousands of records.
+  const shape=keys.map((key,i)=>json(key)+':r['+i+']').join(',')
+  const body='window.catalog='+json(rows)+'.map(r=>{const m={'+shape+'};for(let i=0;i<m.sources.length;i++)if(m.sources[i]===0)m.sources[i]=m.url;return m});'
   const window={}
   require('node:vm').runInNewContext(body,{window})
   assert.deepEqual(JSON.parse(JSON.stringify(window.catalog)),items)
@@ -52,7 +54,7 @@ async function build(){
     }
     if(file==='data.js')console.log('Data bytes / gzip',Buffer.byteLength(bytes),gzipSync(bytes).length)
   }
-  assert(js>0&&css>0&&js<780000*items.length/900+65000&&css<41000&&total<160000+130*Math.max(0,items.length-900),'Initial asset budget exceeded')
+  assert(js>0&&css>0&&js<590000*items.length/900+65000&&css<41000&&total<160000+130*Math.max(0,items.length-900),'Initial asset budget exceeded')
   emit('index.html',output)
   console.log({initialJS:js,css,gzip:total,files,urls:urls.length,elapsedMs:Math.round(performance.now()),peakKiB:process.resourceUsage().maxRSS})
 }
