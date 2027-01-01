@@ -1,0 +1,38 @@
+{
+  "id": "speed-trap",
+  "name": "Speed Trap",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BossGamer-09",
+      "url": "https://github.com/BossGamer-09"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Face radar patrols, camera tickets, license points and warrants for unpaid traffic violations in story mode.",
+  "url": "https://github.com/BossGamer-09/Speed-Trap",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BossGamer-09/Speed-Trap",
+    "https://github.com/BossGamer-09/Speed-Trap/releases/tag/v2.6.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "headknocka-housing",
+  "name": "HEADKNOCKA Housing",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GuttaPaidInFull",
+      "url": "https://github.com/GuttaPaidInFull"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "housing"
+  ],
+  "description": "Offer properties on XEL servers that players can enter through real doors without teleporting to separate instances.",
+  "url": "https://github.com/GuttaPaidInFull/HEADKNOCKA-HOUSING",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP",
+    "XEL"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GuttaPaidInFull/HEADKNOCKA-HOUSING",
+    "https://github.com/GuttaPaidInFull/HEADKNOCKA-HOUSING/releases/tag/v1.8.1"
+  ],
+  "related_mods": []
+}

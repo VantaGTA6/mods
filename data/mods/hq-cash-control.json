@@ -1,0 +1,38 @@
+{
+  "id": "hq-cash-control",
+  "name": "HQ Cash Control",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Amirreza-HQ",
+      "url": "https://github.com/Amirreza-HQ"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking"
+  ],
+  "description": "Adjust cash amounts in three steps or enter numbers directly on PS5 at ATMs, in BuckMe and at Jason's stash.",
+  "url": "https://github.com/Amirreza-HQ/hq-cash-control",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Amirreza-HQ/hq-cash-control",
+    "https://github.com/Amirreza-HQ/hq-cash-control/releases/tag/v1.1.8"
+  ],
+  "related_mods": []
+}

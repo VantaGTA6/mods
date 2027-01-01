@@ -1,0 +1,38 @@
+{
+  "id": "blackline-private",
+  "name": "Blackline Private",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Ghosty224",
+      "url": "https://github.com/Ghosty224"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "chauffeur"
+  ],
+  "description": "Start a chauffeur shift on the phone, collect passengers and earn better ratings and tips by driving smoothly.",
+  "url": "https://github.com/Ghosty224/Blackline-Private",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Ghosty224/Blackline-Private",
+    "https://github.com/Ghosty224/Blackline-Private/releases/tag/v1.3.0"
+  ],
+  "related_mods": []
+}

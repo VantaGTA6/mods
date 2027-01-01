@@ -1,0 +1,38 @@
+{
+  "id": "beach-invasion",
+  "name": "Beach Invasion",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Suat-Gta",
+      "url": "https://github.com/Suat-Gta"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "aliens"
+  ],
+  "description": "Trigger a brief beach encounter with an incoming spaceship, energy beams and aliens chasing the crowd.",
+  "url": "https://github.com/Suat-Gta/beach-invasion",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Suat-Gta/beach-invasion",
+    "https://github.com/Suat-Gta/beach-invasion/releases/tag/v0.2"
+  ],
+  "related_mods": []
+}

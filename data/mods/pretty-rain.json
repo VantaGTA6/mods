@@ -1,0 +1,38 @@
+{
+  "id": "pretty-rain",
+  "name": "Pretty Rain",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cixxwastaken",
+      "url": "https://github.com/cixxwastaken"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Make the game's existing raindrops easier to see in daylight through a VIper rendering adjustment.",
+  "url": "https://github.com/cixxwastaken/viper-pretty-rain",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/cixxwastaken/viper-pretty-rain",
+    "https://github.com/cixxwastaken/viper-pretty-rain/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

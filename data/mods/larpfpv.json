@@ -1,0 +1,38 @@
+{
+  "id": "larpfpv",
+  "name": "LarpFPV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Printathan",
+      "url": "https://github.com/Printathan"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight"
+  ],
+  "description": "Pilot FPV quadcopters and other flying vehicles through the city with a radio controller or gamepad.",
+  "url": "https://github.com/Printathan/LarpFPV",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Printathan/LarpFPV",
+    "https://github.com/Printathan/LarpFPV/releases/tag/v0.17.0"
+  ],
+  "related_mods": []
+}

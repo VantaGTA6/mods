@@ -1,0 +1,37 @@
+{
+  "id": "substances-overhaul",
+  "name": "Substances Overhaul",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Galahad555",
+      "url": "https://github.com/Galahad555"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "survival"
+  ],
+  "description": "Simulate tolerance, dependence and withdrawal for selected substances in story mode.",
+  "url": "https://github.com/Galahad555/gta6-sustances-overhaul",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Galahad555/gta6-sustances-overhaul"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "phantom-doorlock",
+  "name": "Phantom Doorlock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "doors"
+  ],
+  "description": "Scan nearby game doors and configure synchronized locks for single or grouped entrances on FasterMP.",
+  "url": "https://github.com/BlackPhantomm/Phantom-Doorlock",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/Phantom-Doorlock"
+  ],
+  "related_mods": []
+}

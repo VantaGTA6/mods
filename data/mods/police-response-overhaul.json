@@ -1,0 +1,38 @@
+{
+  "id": "police-response-overhaul",
+  "name": "Police Response Overhaul",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "cixxwastaken",
+      "url": "https://github.com/cixxwastaken"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "dispatch"
+  ],
+  "description": "Dispatch patrols from nearby stations with limited staffing. Depleted stations take several game days to recover.",
+  "url": "https://github.com/cixxwastaken/police-response-overhaul",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/cixxwastaken/police-response-overhaul",
+    "https://github.com/cixxwastaken/police-response-overhaul/releases/tag/v0.15.3"
+  ],
+  "related_mods": []
+}

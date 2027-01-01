@@ -1,0 +1,38 @@
+{
+  "id": "wonder-weapons-for-gta-vi",
+  "name": "Wonder Weapons for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SoulDrainedRX",
+      "url": "https://github.com/SoulDrainedRX"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Add eight weapons inspired by Call of Duty Zombies, including air blasts, freezing effects and chain lightning.",
+  "url": "https://github.com/SoulDrainedRX/wonder-weapons-gta-vi",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/SoulDrainedRX/wonder-weapons-gta-vi",
+    "https://github.com/SoulDrainedRX/wonder-weapons-gta-vi/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

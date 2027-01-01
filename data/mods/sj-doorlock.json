@@ -1,0 +1,42 @@
+{
+  "id": "sj-doorlock",
+  "name": "SJ Doorlock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ShibaJr-EXE",
+      "url": "https://github.com/ShibaJr-EXE"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "doors"
+  ],
+  "description": "Create and manage shared door locks inside a VI:MP server using an in-game editor.",
+  "url": "https://github.com/ShibaJr-EXE/sj-doorlock",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ShibaJr-EXE/sj-doorlock",
+    "https://github.com/ShibaJr-EXE/sj-doorlock/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "hillinger-m306-tmr-select-fire",
+  "name": "Hillinger M306 TMR Select Fire",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "THELASTWIBUPLAY",
+      "url": "https://github.com/THELASTWIBUPLAY"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Switch the Hillinger M306 TMR between firing modes, including full-auto, through a ViceHook plugin.",
+  "url": "https://github.com/THELASTWIBUPLAY/M306-TMR",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/THELASTWIBUPLAY/M306-TMR",
+    "https://github.com/THELASTWIBUPLAY/M306-TMR/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

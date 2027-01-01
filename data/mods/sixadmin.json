@@ -1,0 +1,40 @@
+{
+  "id": "sixadmin",
+  "name": "SixAdmin",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "sixM-mod",
+      "url": "https://github.com/sixM-mod"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "administration"
+  ],
+  "description": "Start a FasterMP server, review reports, inspect connected players and restart resources from a self-hosted dashboard.",
+  "url": "https://github.com/sixM-mod/SixAdmin",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/sixM-mod/SixAdmin",
+    "https://github.com/sixM-mod/SixAdmin/releases/tag/v0.4.0-beta.1"
+  ],
+  "related_mods": []
+}

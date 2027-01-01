@@ -1,0 +1,39 @@
+{
+  "id": "phoneradio-for-gta-vi",
+  "name": "PhoneRadio for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Flook777",
+      "url": "https://github.com/Flook777"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Choose YouTube Music tracks from inside the car radio through a player derived from auxVI.",
+  "url": "https://github.com/Flook777/PhoneRadio-GTAVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Flook777/PhoneRadio-GTAVI"
+  ],
+  "related_mods": [
+    "auxvi"
+  ]
+}

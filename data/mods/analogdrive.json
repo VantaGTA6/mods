@@ -1,0 +1,38 @@
+{
+  "id": "analogdrive",
+  "name": "AnalogDrive",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "walia6",
+      "url": "https://github.com/walia6"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "keyboard"
+  ],
+  "description": "Use key travel on a supported Razer keyboard to control steering, throttle and braking on Tequila Native.",
+  "url": "https://github.com/walia6/AnalogDrive",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/walia6/AnalogDrive",
+    "https://github.com/walia6/AnalogDrive/releases/tag/v0.3.0-beta"
+  ],
+  "related_mods": []
+}

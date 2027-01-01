@@ -1,0 +1,37 @@
+{
+  "id": "sancak",
+  "name": "Sancak",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "adam0307a",
+      "url": "https://github.com/adam0307a"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "battles"
+  ],
+  "description": "Command a medieval army in GTA VI free roam through a single-player VISE script.",
+  "url": "https://github.com/adam0307a/gta6-medieval-warfare",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/adam0307a/gta6-medieval-warfare"
+  ],
+  "related_mods": []
+}

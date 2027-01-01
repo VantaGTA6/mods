@@ -1,0 +1,38 @@
+{
+  "id": "purchasable-and-wearable-gloves",
+  "name": "Purchasable and Wearable Gloves",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Clairikus",
+      "url": "https://github.com/Clairikus"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Buy gloves at a clothing store counter and keep them in the wardrobe with other purchases.",
+  "url": "https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod",
+    "https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vice-car-dealership",
+  "name": "VICE Car Dealership",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jayed2003",
+      "url": "https://github.com/jayed2003"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dealership"
+  ],
+  "description": "Buy the Status Auto Imports showroom, stock the floor, clock in and sell cars to walk-in customers.",
+  "url": "https://github.com/jayed2003/VICE-Car-Dealership",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/jayed2003/VICE-Car-Dealership",
+    "https://github.com/jayed2003/VICE-Car-Dealership/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

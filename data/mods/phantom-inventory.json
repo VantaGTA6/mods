@@ -1,0 +1,39 @@
+{
+  "id": "phantom-inventory",
+  "name": "Phantom Inventory",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Manage pockets, wearable bags, vehicle trunks and stashes with server-controlled inventory rules on FasterMP.",
+  "url": "https://github.com/BlackPhantomm/Phantom-Inventory",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/Phantom-Inventory"
+  ],
+  "related_mods": []
+}

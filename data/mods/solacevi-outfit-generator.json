@@ -1,0 +1,40 @@
+{
+  "id": "solacevi-outfit-generator",
+  "name": "SolaceVI Outfit Generator",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "relevant3131",
+      "url": "https://github.com/relevant3131"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Generate looks for either protagonist from a text prompt or paste a GTAFits page into the SolaceVI add-on.",
+  "url": "https://github.com/relevant3131/solacevi-outfit-generator",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "SolaceVI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/relevant3131/solacevi-outfit-generator",
+    "https://github.com/relevant3131/solacevi-outfit-generator/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vinished",
+  "name": "VInished",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Schrubbdiwupp",
+      "url": "https://github.com/Schrubbdiwupp"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "moderation"
+  ],
+  "description": "Stage a van pickup as part of a VI:MP server ban with a custom removal sequence.",
+  "url": "https://github.com/Schrubbdiwupp/VInished",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Schrubbdiwupp/VInished"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

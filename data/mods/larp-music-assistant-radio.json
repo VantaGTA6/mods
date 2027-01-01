@@ -1,0 +1,37 @@
+{
+  "id": "larp-music-assistant-radio",
+  "name": "LARP Music Assistant Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Garulf",
+      "url": "https://github.com/Garulf"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlists"
+  ],
+  "description": "Turn Music Assistant playlists into radio stations and find podcasts on the on-demand page.",
+  "url": "https://github.com/Garulf/larp-ma-radio",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Garulf/larp-ma-radio"
+  ],
+  "related_mods": []
+}

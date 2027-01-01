@@ -1,0 +1,38 @@
+{
+  "id": "npc-insults-to-compliments",
+  "name": "NPC Insults to Compliments",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GrandBirdWatch",
+      "url": "https://github.com/GrandBirdWatch"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dialogue"
+  ],
+  "description": "Change hostile free-roam reactions into compliments and friendly replies from pedestrians and drivers.",
+  "url": "https://github.com/GrandBirdWatch/npc-insults-to-compliments",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GrandBirdWatch/npc-insults-to-compliments",
+    "https://github.com/GrandBirdWatch/npc-insults-to-compliments/releases/tag/v0.2.7"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-web-menu-plus",
+  "name": "GTA VI Web Menu Plus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "krishcshah",
+      "url": "https://github.com/krishcshah"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "remote"
+  ],
+  "description": "Control a PS5 story-mode menu from a phone browser using a page served by the console.",
+  "url": "https://github.com/krishcshah/gta6-web-menu-plus",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/krishcshah/gta6-web-menu-plus",
+    "https://github.com/krishcshah/gta6-web-menu-plus/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "k9-vi",
+  "name": "K9 VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dutchxarms",
+      "url": "https://github.com/dutchxarms"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Deploy a Belgian Malinois to patrol the streets, pursue fleeing suspects and perform takedowns.",
+  "url": "https://github.com/dutchxarms/K9-VI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/dutchxarms/K9-VI"
+  ],
+  "related_mods": []
+}

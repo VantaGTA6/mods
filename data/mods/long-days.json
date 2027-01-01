@@ -1,0 +1,38 @@
+{
+  "id": "long-days",
+  "name": "Long Days",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PL4Y3R-8",
+      "url": "https://github.com/PL4Y3R-8"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "time"
+  ],
+  "description": "Choose a day length between one and 24 real hours. The author reports simulator tests only.",
+  "url": "https://github.com/PL4Y3R-8/LongDays",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/PL4Y3R-8/LongDays",
+    "https://github.com/PL4Y3R-8/LongDays/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

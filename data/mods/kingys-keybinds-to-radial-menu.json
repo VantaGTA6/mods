@@ -1,0 +1,38 @@
+{
+  "id": "kingys-keybinds-to-radial-menu",
+  "name": "Kingys Keybinds to Radial Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kingy420",
+      "url": "https://github.com/Kingy420"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "shortcuts"
+  ],
+  "description": "Collect shortcuts from different mods on a radial selector operated by holding, pointing and releasing.",
+  "url": "https://github.com/Kingy420/kingys-keybinds-to-radial-menu",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Kingy420/kingys-keybinds-to-radial-menu",
+    "https://github.com/Kingy420/kingys-keybinds-to-radial-menu/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

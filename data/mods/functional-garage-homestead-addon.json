@@ -1,0 +1,38 @@
+{
+  "id": "functional-garage-homestead-addon",
+  "name": "Functional Garage Homestead Addon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TAMARRRRRR",
+      "url": "https://github.com/TAMARRRRRR"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "Use Homestead properties as working garages, register additional cars and request stored vehicles.",
+  "url": "https://github.com/TAMARRRRRR/Functional-Garage-Homestead-Addon",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/TAMARRRRRR/Functional-Garage-Homestead-Addon",
+    "https://github.com/TAMARRRRRR/Functional-Garage-Homestead-Addon/releases/tag/v0.6"
+  ],
+  "related_mods": []
+}

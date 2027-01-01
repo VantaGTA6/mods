@@ -1,0 +1,42 @@
+{
+  "id": "sn-scene-creator",
+  "name": "SN Scene Creator",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Schnuble",
+      "url": "https://github.com/Schnuble"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "cutscenes"
+  ],
+  "description": "Build character introductions and vehicle showcase sequences directly inside VI:MP.",
+  "url": "https://github.com/Schnuble/sn-scene",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Schnuble/sn-scene",
+    "https://github.com/Schnuble/sn-scene/releases/tag/v1.1.0"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vicetimecontrol",
+  "name": "ViceTimeControl",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "DaStoatMan",
+      "url": "https://github.com/DaStoatMan"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "time"
+  ],
+  "description": "Set the current hour and adjust the speed of time from an in-game menu that supports multiple loaders.",
+  "url": "https://github.com/DaStoatMan/ViceTimeControl",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/DaStoatMan/ViceTimeControl",
+    "https://github.com/DaStoatMan/ViceTimeControl/releases/tag/1.0.1"
+  ],
+  "related_mods": []
+}

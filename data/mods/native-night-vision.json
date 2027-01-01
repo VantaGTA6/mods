@@ -1,0 +1,38 @@
+{
+  "id": "native-night-vision",
+  "name": "Native Night Vision",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "thisfkngletters",
+      "url": "https://github.com/thisfkngletters"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "visibility"
+  ],
+  "description": "Customize the game's built-in night vision effect, sounds and activation controls from Kerosene.",
+  "url": "https://github.com/thisfkngletters/native-night-vision",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/thisfkngletters/native-night-vision",
+    "https://github.com/thisfkngletters/native-night-vision/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

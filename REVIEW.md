@@ -130,3 +130,12 @@ Derivative projects retained for distinct functionality, with origins documented
 - NaVIdrome replaces the folder scanner in pengvin-custom-radio with clients for personal streaming servers.
 - VILauncher extends Zettrox's Mandyhub with a multiplayer server directory and project management beyond VIctory builds.
 - ViceMMD builds on VI Emotes and adds a Unity workflow for importing dance, camera and lip motion.
+
+## 1 January 2027 · 1,400-project review
+
+Added 100 projects and 65 dated GitHub releases. Verified the repository identity and checked links against the GitHub project and release pages. Editorial dates record inclusion. No in-game verification.
+
+- Excluded an alternate SkateVI port, a cosmetic OpenLeonidaMenu fork and a second Vice Life listing. VentureLab was formerly WashLab. Glade succeeds iFruit Mods.
+- PhoneRadio adapts auxVI for YouTube Music. Universal Radio adds virtual cable input to Spotify Radio. FP Seat Height adapts camera work from fp-drivecam. ViceWalker adds experimental editing to LeonidaWalker.
+- The Phantom resources have separate repositories and functions. SJ Doorlock targets VI:MP and Phantom Doorlock targets FasterMP. Police Response Overhaul simulates station staffing, while Police Response Time changes dispatch delay.
+- Linked 16 previously illustrated entries and 13 new entries to pinned upstream images. See docs/preview-credits.txt for attribution. Project icons, branding, charts and interface mockups are not proof of gameplay. Phantom Weather uses a mockup.

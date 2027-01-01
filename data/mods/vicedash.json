@@ -1,0 +1,37 @@
+{
+  "id": "vicedash",
+  "name": "ViceDash",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Chanakya-Liya",
+      "url": "https://github.com/Chanakya-Liya"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dashboard"
+  ],
+  "description": "Match the driving display to the current vehicle, including a racing layout with a lean meter for superbikes.",
+  "url": "https://github.com/Chanakya-Liya/ViceDash",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Chanakya-Liya/ViceDash"
+  ],
+  "related_mods": []
+}

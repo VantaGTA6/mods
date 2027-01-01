@@ -1,0 +1,38 @@
+{
+  "id": "simple-fps-counter-for-vise",
+  "name": "Simple FPS Counter for VISE",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TheCodingCarson",
+      "url": "https://github.com/TheCodingCarson"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "performance"
+  ],
+  "description": "Display the current frame rate in a configurable bitmap overlay with a pixel-style font.",
+  "url": "https://github.com/TheCodingCarson/Simple-FPS-Counter-GTA-VI-Vise",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/TheCodingCarson/Simple-FPS-Counter-GTA-VI-Vise",
+    "https://github.com/TheCodingCarson/Simple-FPS-Counter-GTA-VI-Vise/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

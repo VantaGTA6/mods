@@ -1,0 +1,39 @@
+{
+  "id": "fence-for-fastermp",
+  "name": "Fence for FasterMP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ViolentProphet",
+      "url": "https://github.com/ViolentProphet"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "economy"
+  ],
+  "description": "Sell filled stash bags to three marked contacts and receive the proceeds in the player's bank wallet.",
+  "url": "https://github.com/ViolentProphet/fence",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ViolentProphet/fence"
+  ],
+  "related_mods": []
+}

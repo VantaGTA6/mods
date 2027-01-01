@@ -1,0 +1,38 @@
+{
+  "id": "police-patrol",
+  "name": "Police Patrol",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LaciaMemeFrame",
+      "url": "https://github.com/LaciaMemeFrame"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "patrol"
+  ],
+  "description": "Start a patrol shift, take dispatch calls, follow GPS routes and issue fines in this Luau prototype.",
+  "url": "https://github.com/LaciaMemeFrame/police-patrol",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/LaciaMemeFrame/police-patrol",
+    "https://github.com/LaciaMemeFrame/police-patrol/releases/tag/v0.6.0"
+  ],
+  "related_mods": []
+}

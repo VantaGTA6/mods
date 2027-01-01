@@ -1,0 +1,37 @@
+{
+  "id": "tire-smoke",
+  "name": "Tire Smoke",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "t12lve",
+      "url": "https://github.com/t12lve"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "drifting"
+  ],
+  "description": "Produce thicker tire smoke during burnouts and drifts through a VISE Luau script.",
+  "url": "https://github.com/t12lve/tire-smoke",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/t12lve/tire-smoke"
+  ],
+  "related_mods": []
+}

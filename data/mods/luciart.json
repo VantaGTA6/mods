@@ -1,0 +1,38 @@
+{
+  "id": "luciart",
+  "name": "Luciart",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "alexsnap109-a11y",
+      "url": "https://github.com/alexsnap109-a11y"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "graffiti"
+  ],
+  "description": "Give Lucia custom wall tags by selecting pictures from a local folder.",
+  "url": "https://github.com/alexsnap109-a11y/luciart",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/alexsnap109-a11y/luciart",
+    "https://github.com/alexsnap109-a11y/luciart/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "celebrity-status",
+  "name": "Celebrity Status",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "CURTARCHITECT24",
+      "url": "https://github.com/CURTARCHITECT24"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "fame"
+  ],
+  "description": "Attract attention from crowds while moving around the city as a celebrity with bodyguards.",
+  "url": "https://github.com/CURTARCHITECT24/Celebrity-Status",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/CURTARCHITECT24/Celebrity-Status",
+    "https://github.com/CURTARCHITECT24/Celebrity-Status/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

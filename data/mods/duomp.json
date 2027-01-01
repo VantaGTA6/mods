@@ -1,0 +1,38 @@
+{
+  "id": "duomp",
+  "name": "Duomp",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Brody987",
+      "url": "https://github.com/Brody987"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Invite friends into a shared world using a join code. The author describes this as a test version with possible freezes.",
+  "url": "https://github.com/Brody987/duomp",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Brody987/duomp",
+    "https://github.com/Brody987/duomp/releases/tag/v0.4.8"
+  ],
+  "related_mods": []
+}

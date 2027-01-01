@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-texture-swap",
+  "name": "GTA VI Texture Swap",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "extralifemike",
+      "url": "https://github.com/extralifemike"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "textures"
+  ],
+  "description": "Mark an individual object in the world and assign it a picture from the desktop without changing other copies of the model.",
+  "url": "https://github.com/extralifemike/gta6-texture-swap",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/extralifemike/gta6-texture-swap",
+    "https://github.com/extralifemike/gta6-texture-swap/releases/tag/v0.7.2"
+  ],
+  "related_mods": []
+}

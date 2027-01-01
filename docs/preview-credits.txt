@@ -165,6 +165,26 @@ Vinyl Studio - Copyright (c) 2026 drdredd007 and Vinyl Studio contributors
 ViceMMD - Copyright (c) 2026 VI Emotes Contributors / Copyright (c) 2026 Everest3111 (ViceMMD)
 shadcn-vi - Copyright (c) 2026 dazacode
 
+Account Name - Copyright (c) 2026 femurfracture
+Wardrobe Freedom - Copyright (c) 2026 RazerCodes
+Leonida Speedoworks - Copyright (c) 2026 Leonida Speedoworks authors
+Simple Camera VI - Copyright (c) 2026 crxhvrd
+AFK Screen - Copyright (c) 2026 davehornik
+VISE More Tiles - Copyright (c) 2026 grosskeks
+Honor and Relationship Lock - Copyright (c) 2027 wilidretsi
+Steady Clock - Copyright (c) 2026 vv7r
+ViceDash - Copyright (c) 2026 Chanakya-Liya
+Speed Trap - Copyright (c) 2026 Speed Trap contributors
+x3TV - Copyright (c) 2026 Alexr03
+NoCompileBar - Copyright (c) 2026 femurfracture
+Kickback - Copyright (c) 2026 femurfracture
+Phantom Inventory - Copyright (c) 2026 Zach Insco
+Phantom Doorlock - Copyright (c) 2026 Zach Insco
+Phantom Weather - Copyright (c) 2026 Zach Insco
+Phantom Postal - Copyright (c) 2026 Zach Insco
+RadioManager and Radio Subtitles - Copyright (c) 2026 Rxdey
+SpeedForce - Copyright (c) 2026 The SpeedForce author
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -268,3 +288,13 @@ RefinedVI - https://github.com/jazzuui/RefinedVI
 Plonk Explorer - https://github.com/bamzcode/plonk-explorer
 SixM by smacket-dev - https://github.com/smacket-dev/SixM
 NaVIdrome - https://github.com/Kriicky/NaVIdrome
+VILauncher - https://github.com/dazacode/vilauncher
+Vanguard Security Services - https://github.com/gaikiegaikie/Vanguard-Security-Services
+VIceStation - https://github.com/Nicknrss/VIceStation
+SixAdmin - https://github.com/sixM-mod/SixAdmin
+VIbe - https://github.com/neversaywanan/VIbe
+VInput - https://github.com/fyrlin/VInput
+ReCast - https://github.com/Chaneklaus/ReCast
+Vice City Studio - https://github.com/DVS-code/Vice-City-Studio
+4K for Potatoes - https://github.com/affifuddin-hazam/4K-for-Potatoes
+Duomp - https://github.com/Brody987/duomp

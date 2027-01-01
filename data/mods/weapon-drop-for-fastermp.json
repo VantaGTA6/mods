@@ -1,0 +1,39 @@
+{
+  "id": "weapon-drop-for-fastermp",
+  "name": "Weapon Drop for FasterMP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ViolentProphet",
+      "url": "https://github.com/ViolentProphet"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Let players drop the weapon they are holding and pick it back up through a shared server resource.",
+  "url": "https://github.com/ViolentProphet/weapon-drop",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ViolentProphet/weapon-drop"
+  ],
+  "related_mods": []
+}

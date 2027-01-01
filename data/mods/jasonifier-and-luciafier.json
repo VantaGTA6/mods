@@ -1,0 +1,37 @@
+{
+  "id": "jasonifier-and-luciafier",
+  "name": "Jasonifier and Luciafier",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "anoxxymane",
+      "url": "https://github.com/anoxxymane"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "editing"
+  ],
+  "description": "Sculpt faces and edit eyes, teeth and textures using an interactive head-wrapping tool for both protagonists.",
+  "url": "https://github.com/anoxxymane/Jasonifier",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/anoxxymane/Jasonifier"
+  ],
+  "related_mods": []
+}

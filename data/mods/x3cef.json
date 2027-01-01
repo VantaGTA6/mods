@@ -1,0 +1,37 @@
+{
+  "id": "x3cef",
+  "name": "x3CEF",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Alexr03",
+      "url": "https://github.com/Alexr03"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "browser"
+  ],
+  "description": "Build HTML, CSS and JavaScript interfaces for menus, shops and HUDs using an embedded browser layer.",
+  "url": "https://github.com/Alexr03/x3CEF",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Alexr03/x3CEF"
+  ],
+  "related_mods": []
+}

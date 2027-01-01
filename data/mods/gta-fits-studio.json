@@ -1,0 +1,39 @@
+{
+  "id": "gta-fits-studio",
+  "name": "GTA Fits Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "bernardomcma",
+      "url": "https://github.com/bernardomcma"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "outfits"
+  ],
+  "description": "Inspect garment mappings from a GTAFits link, export outfit codes and manage PC wardrobe slots through Save Garage.",
+  "url": "https://github.com/bernardomcma/gtafits-studio",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/bernardomcma/gtafits-studio"
+  ],
+  "related_mods": [
+    "save-garage"
+  ]
+}

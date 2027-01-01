@@ -1,0 +1,38 @@
+{
+  "id": "natural-growth-vi",
+  "name": "Natural Growth VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "maintress",
+      "url": "https://github.com/maintress"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "hair"
+  ],
+  "description": "Let hair and facial hair grow over time during story mode with a standalone Luau script.",
+  "url": "https://github.com/maintress/Natural-Growth-VI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/maintress/Natural-Growth-VI",
+    "https://github.com/maintress/Natural-Growth-VI/releases/tag/v0.1.0-beta"
+  ],
+  "related_mods": []
+}

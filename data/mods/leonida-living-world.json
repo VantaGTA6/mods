@@ -1,0 +1,37 @@
+{
+  "id": "leonida-living-world",
+  "name": "Leonida Living World",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ImPanick",
+      "url": "https://github.com/ImPanick"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "simulation"
+  ],
+  "description": "Explore an experimental social simulation for NPC routines. The author reports that in-game features remain gated.",
+  "url": "https://github.com/ImPanick/leonida-living-world",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ImPanick/leonida-living-world"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "truedeath",
+  "name": "TrueDeath",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "EraSoftware",
+      "url": "https://github.com/EraSoftware"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "respawn"
+  ],
+  "description": "Replace the usual death screen with silence and a black screen until normal play resumes.",
+  "url": "https://github.com/EraSoftware/TrueDeath",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/EraSoftware/TrueDeath",
+    "https://github.com/EraSoftware/TrueDeath/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

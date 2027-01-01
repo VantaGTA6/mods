@@ -1,0 +1,38 @@
+{
+  "id": "grand-bird-watch",
+  "name": "Grand Bird Watch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GrandBirdWatch",
+      "url": "https://github.com/GrandBirdWatch"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "wildlife"
+  ],
+  "description": "Track four additional bird species using a call radar and entries in the animal guide.",
+  "url": "https://github.com/GrandBirdWatch/grand-bird-watch",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GrandBirdWatch/grand-bird-watch",
+    "https://github.com/GrandBirdWatch/grand-bird-watch/releases/tag/v0.8.0"
+  ],
+  "related_mods": []
+}

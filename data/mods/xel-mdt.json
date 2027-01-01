@@ -1,0 +1,40 @@
+{
+  "id": "xel-mdt",
+  "name": "XEL MDT",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "beanzouk",
+      "url": "https://github.com/beanzouk"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "dispatch"
+  ],
+  "description": "Give on-duty police a terminal for unit lists, record counts and online character searches on XEL servers.",
+  "url": "https://github.com/beanzouk/BeansMDT-for-FasterMP-",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP",
+    "XEL"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/beanzouk/BeansMDT-for-FasterMP-"
+  ],
+  "related_mods": []
+}

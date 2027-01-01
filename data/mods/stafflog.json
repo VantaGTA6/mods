@@ -1,0 +1,39 @@
+{
+  "id": "stafflog",
+  "name": "StaffLog",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "moderation"
+  ],
+  "description": "Keep incident notes and warnings available to FasterMP staff across shift changes.",
+  "url": "https://github.com/BlackPhantomm/StaffLog",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/StaffLog"
+  ],
+  "related_mods": []
+}

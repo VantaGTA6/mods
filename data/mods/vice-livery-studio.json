@@ -1,0 +1,38 @@
+{
+  "id": "vice-livery-studio",
+  "name": "Vice Livery Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Ekyeil",
+      "url": "https://github.com/Ekyeil"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "liveries"
+  ],
+  "description": "Browse vehicle liveries and extract or replace selected designs from a dedicated workspace.",
+  "url": "https://github.com/Ekyeil/Vice-Livery-Studio",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Ekyeil/Vice-Livery-Studio",
+    "https://github.com/Ekyeil/Vice-Livery-Studio/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

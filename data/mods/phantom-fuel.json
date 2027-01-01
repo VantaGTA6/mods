@@ -1,0 +1,39 @@
+{
+  "id": "phantom-fuel",
+  "name": "Phantom Fuel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "fuel"
+  ],
+  "description": "Add fuel consumption, station interactions, fuel cans and boat refueling to FasterMP vehicles.",
+  "url": "https://github.com/BlackPhantomm/PhantomFuel",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/PhantomFuel"
+  ],
+  "related_mods": []
+}

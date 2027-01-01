@@ -1,0 +1,38 @@
+{
+  "id": "firstpersonrealism",
+  "name": "FirstPersonRealism",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "watafoki",
+      "url": "https://github.com/watafoki"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "perspective"
+  ],
+  "description": "Adjust first-person and third-person camera behavior through a ViceHook camera plugin.",
+  "url": "https://github.com/watafoki/FirstPersonRealism",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/watafoki/FirstPersonRealism",
+    "https://github.com/watafoki/FirstPersonRealism/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

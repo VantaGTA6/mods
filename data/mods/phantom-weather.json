@@ -1,0 +1,39 @@
+{
+  "id": "phantom-weather",
+  "name": "Phantom Weather",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "weather"
+  ],
+  "description": "Set time and weather on FasterMP servers, including custom snow and blizzard effects. The author preview is a UI mockup.",
+  "url": "https://github.com/BlackPhantomm/Phantom-Weather",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/Phantom-Weather"
+  ],
+  "related_mods": []
+}

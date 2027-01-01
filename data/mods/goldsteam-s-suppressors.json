@@ -1,0 +1,37 @@
+{
+  "id": "goldsteam-s-suppressors",
+  "name": "GoldSteam's Suppressors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GoldSteamer",
+      "url": "https://github.com/GoldSteamer"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "attachments"
+  ],
+  "description": "Fit suppressors to pistols, SMGs, carbines and the VF-G1 while preserving the names and appearance of unique weapons.",
+  "url": "https://github.com/GoldSteamer/goldsteams-suppressors",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GoldSteamer/goldsteams-suppressors"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vi-jukebox",
+  "name": "VI Jukebox",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Litchy88",
+      "url": "https://github.com/Litchy88"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "playlists"
+  ],
+  "description": "Access a personal music library through both a radio wheel station and an in-game phone app.",
+  "url": "https://github.com/Litchy88/VI-Jukebox",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Litchy88/VI-Jukebox",
+    "https://github.com/Litchy88/VI-Jukebox/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

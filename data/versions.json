@@ -5704,5 +5704,395 @@
     "version": "0.26.1",
     "date": "2026-12-27",
     "evidence": "https://github.com/Yujisuru/JUNKYARD-----ViceTools/releases/tag/v0.26.1"
+  },
+  {
+    "id": "mod-studio-vi",
+    "version": "0.11.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/feretmarty-art/Mod-Studio-VI/releases/tag/v0.11.0"
+  },
+  {
+    "id": "simple-fps-counter-for-vise",
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/TheCodingCarson/Simple-FPS-Counter-GTA-VI-Vise/releases/tag/v1.0.0"
+  },
+  {
+    "id": "honor-and-relationship-lock",
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/wilidretsi/honor-relationship-lock/releases/tag/v1.0.0"
+  },
+  {
+    "id": "long-days",
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/PL4Y3R-8/LongDays/releases/tag/v1.0.0"
+  },
+  {
+    "id": "wonder-weapons-for-gta-vi",
+    "version": "1.1",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/SoulDrainedRX/wonder-weapons-gta-vi/releases/tag/v1.1"
+  },
+  {
+    "id": "pretty-rain",
+    "version": "0.1.1",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/cixxwastaken/viper-pretty-rain/releases/tag/v0.1.1"
+  },
+  {
+    "id": "police-response-overhaul",
+    "version": "0.15.3",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/cixxwastaken/police-response-overhaul/releases/tag/v0.15.3"
+  },
+  {
+    "id": "vicegram",
+    "version": "2.0.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/yisusmango/gta6-vicegram/releases/tag/v2.0.0"
+  },
+  {
+    "id": "natural-growth-vi",
+    "version": "0.1.0-beta",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/maintress/Natural-Growth-VI/releases/tag/v0.1.0-beta"
+  },
+  {
+    "id": "easy-first-person",
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/yDarkJS/Easy-First-Person/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vice-car-dealership",
+    "version": "1.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/jayed2003/VICE-Car-Dealership/releases/tag/v1.0"
+  },
+  {
+    "id": "police-patrol",
+    "version": "0.6.0",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/LaciaMemeFrame/police-patrol/releases/tag/v0.6.0"
+  },
+  {
+    "id": "solacevi-outfit-generator",
+    "version": "1.2.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/relevant3131/solacevi-outfit-generator/releases/tag/v1.2.0"
+  },
+  {
+    "id": "celebrity-status",
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/CURTARCHITECT24/Celebrity-Status/releases/tag/v1.0.0"
+  },
+  {
+    "id": "analogdrive",
+    "version": "0.3.0-beta",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/walia6/AnalogDrive/releases/tag/v0.3.0-beta"
+  },
+  {
+    "id": "immersive-reload",
+    "version": "0.4.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/kazmodding/ImmersiveReload/releases/tag/v0.4.1"
+  },
+  {
+    "id": "steady-clock",
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/vv7r/steady-clock/releases/tag/v0.1.0"
+  },
+  {
+    "id": "vicewalker",
+    "version": "0.1.3-alpha",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/SUVYY101/VICEWALKER/releases/tag/v0.1.3-alpha"
+  },
+  {
+    "id": "storyforge-for-gta-vi",
+    "version": "2.4.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/423452rrf3e435t/StoryForge-GTA6/releases/tag/v2.4.0"
+  },
+  {
+    "id": "hillinger-m306-tmr-select-fire",
+    "version": "1.1.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/THELASTWIBUPLAY/M306-TMR/releases/tag/v1.1.0"
+  },
+  {
+    "id": "gta-vi-web-menu-plus",
+    "version": "0.5.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/krishcshah/gta6-web-menu-plus/releases/tag/v0.5.0"
+  },
+  {
+    "id": "vicetimecontrol",
+    "version": "1.0.1",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/DaStoatMan/ViceTimeControl/releases/tag/1.0.1"
+  },
+  {
+    "id": "functional-garage-homestead-addon",
+    "version": "0.6",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/TAMARRRRRR/Functional-Garage-Homestead-Addon/releases/tag/v0.6"
+  },
+  {
+    "id": "valoria-weather",
+    "version": "0.4.4",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Biscuitfr/Valoria-Weather/releases/tag/v0.4.4"
+  },
+  {
+    "id": "beach-invasion",
+    "version": "0.2",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Suat-Gta/beach-invasion/releases/tag/v0.2"
+  },
+  {
+    "id": "exit-game",
+    "version": "1.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Commandor90/gta6-exit-game/releases/tag/1.0"
+  },
+  {
+    "id": "gta-vi-hotkey-manager",
+    "version": "2.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/vmirzoyan88/gta-hotkey-manager/releases/tag/v2.0"
+  },
+  {
+    "id": "moroccan-tv",
+    "version": "1.3.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/MSGCLOSE/Moroccan-TV/releases/tag/v1.3.0"
+  },
+  {
+    "id": "vi-vehicle-mods",
+    "version": "0.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/sainsaji/VI-VehicleMods/releases/tag/v0.1.0"
+  },
+  {
+    "id": "duomp",
+    "version": "0.4.8",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Brody987/duomp/releases/tag/v0.4.8"
+  },
+  {
+    "id": "npc-insults-to-compliments",
+    "version": "0.2.7",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/GrandBirdWatch/npc-insults-to-compliments/releases/tag/v0.2.7"
+  },
+  {
+    "id": "gta-vi-universal-radio",
+    "version": "1.0.2",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/complimente/gta6-universalradio-vcable/releases/tag/v1.0.2"
+  },
+  {
+    "id": "digamma-for-ifruit",
+    "version": "0.5.5",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/Bentley734/Digamma-PC/releases/tag/v0.5.5"
+  },
+  {
+    "id": "sixify-for-ifruit",
+    "version": "0.1.3",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/Bentley734/Sixify-PC/releases/tag/v0.1.3"
+  },
+  {
+    "id": "purchasable-and-wearable-gloves",
+    "version": "1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/releases/tag/v1.0"
+  },
+  {
+    "id": "kingys-keybinds-to-radial-menu",
+    "version": "1.0.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Kingy420/kingys-keybinds-to-radial-menu/releases/tag/v1.0.0"
+  },
+  {
+    "id": "speed-trap",
+    "version": "2.6.1",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/BossGamer-09/Speed-Trap/releases/tag/v2.6.1"
+  },
+  {
+    "id": "vice-livery-studio",
+    "version": "1.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/Ekyeil/Vice-Livery-Studio/releases/tag/v1.1.0"
+  },
+  {
+    "id": "vi-jukebox",
+    "version": "1.0.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Litchy88/VI-Jukebox/releases/tag/v1.0.0"
+  },
+  {
+    "id": "truefasttravel",
+    "version": "0.2.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/EraSoftware/TrueFastTravel/releases/tag/v0.2.0"
+  },
+  {
+    "id": "grand-bird-watch",
+    "version": "0.8.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/GrandBirdWatch/grand-bird-watch/releases/tag/v0.8.0"
+  },
+  {
+    "id": "increased-stash-bag-size",
+    "version": "1.1.0",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/Peron4TheWin/IncreasedStashBagSize/releases/tag/v1.1.0"
+  },
+  {
+    "id": "truedeath",
+    "version": "0.2.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/EraSoftware/TrueDeath/releases/tag/v0.2.0"
+  },
+  {
+    "id": "hq-cash-control",
+    "version": "1.1.8",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/Amirreza-HQ/hq-cash-control/releases/tag/v1.1.8"
+  },
+  {
+    "id": "native-night-vision",
+    "version": "1.0.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/thisfkngletters/native-night-vision/releases/tag/v1.0.0"
+  },
+  {
+    "id": "imponte-deluxo-flight-edition",
+    "version": "1.1",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/01010011011000010111011001101001/Deluxo/releases/tag/v1.1"
+  },
+  {
+    "id": "larpfpv",
+    "version": "0.17.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/Printathan/LarpFPV/releases/tag/v0.17.0"
+  },
+  {
+    "id": "firstpersonrealism",
+    "version": "1.0.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/watafoki/FirstPersonRealism/releases/tag/v1.0.0"
+  },
+  {
+    "id": "sj-doorlock",
+    "version": "1.0.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/ShibaJr-EXE/sj-doorlock/releases/tag/v1.0.0"
+  },
+  {
+    "id": "order66",
+    "version": "2.0.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/NEXARYSE/ORDER66/releases/tag/v2.0.0"
+  },
+  {
+    "id": "blackline-private",
+    "version": "1.3.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/Ghosty224/Blackline-Private/releases/tag/v1.3.0"
+  },
+  {
+    "id": "fruitweather",
+    "version": "0.1.2",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/rigid94/FruitWeather/releases/tag/v0.1.2"
+  },
+  {
+    "id": "fp-seat-height",
+    "version": "0.1.2",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/rafety58/fp-seat-height/releases/tag/v0.1.2"
+  },
+  {
+    "id": "gta-vi-texture-swap",
+    "version": "0.7.2",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/extralifemike/gta6-texture-swap/releases/tag/v0.7.2"
+  },
+  {
+    "id": "lua-bench-by-vertxyz",
+    "version": "1.3.0",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/vertzudo/lua-bench-vertxyz/releases/tag/v1.3.0"
+  },
+  {
+    "id": "nocompilebar",
+    "version": "1.0.1",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/femurfracture/NoCompileBar/releases/tag/v1.0.1"
+  },
+  {
+    "id": "kickback",
+    "version": "1.8.2",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/femurfracture/Kickback/releases/tag/v1.8.2"
+  },
+  {
+    "id": "nv2-tuning-app",
+    "version": "1.0-vicehook",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/Nv2Studio/Nv2-Tuning-App/releases/tag/v1.0-vicehook"
+  },
+  {
+    "id": "venturelab",
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Kuronamiqp/VentureLab/releases/tag/v1.0.0"
+  },
+  {
+    "id": "luciart",
+    "version": "1.0.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/alexsnap109-a11y/luciart/releases/tag/v1.0.1"
+  },
+  {
+    "id": "sn-scene-creator",
+    "version": "1.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Schnuble/sn-scene/releases/tag/v1.1.0"
+  },
+  {
+    "id": "headknocka-housing",
+    "version": "1.8.1",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/GuttaPaidInFull/HEADKNOCKA-HOUSING/releases/tag/v1.8.1"
+  },
+  {
+    "id": "sixadmin",
+    "version": "0.4.0-beta.1",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/sixM-mod/SixAdmin/releases/tag/v0.4.0-beta.1"
+  },
+  {
+    "id": "elcon-hud",
+    "version": "1.0.0",
+    "date": "2026-12-22",
+    "evidence": "https://github.com/elconm/elcon_hud/releases/tag/v1.0.0"
+  },
+  {
+    "id": "schnallbox-for-fastermp",
+    "version": "1.4.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/drschnalli/schnallbox-sixm/releases/tag/v1.4.0"
   }
 ]

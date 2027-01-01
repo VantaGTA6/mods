@@ -1,0 +1,38 @@
+{
+  "id": "truefasttravel",
+  "name": "TrueFastTravel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "EraSoftware",
+      "url": "https://github.com/EraSoftware"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "travel"
+  ],
+  "description": "Choose regional travel destinations from the pause map through a native VISE plugin.",
+  "url": "https://github.com/EraSoftware/TrueFastTravel",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/EraSoftware/TrueFastTravel",
+    "https://github.com/EraSoftware/TrueFastTravel/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

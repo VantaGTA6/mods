@@ -1,0 +1,37 @@
+{
+  "id": "living-leonida",
+  "name": "Living Leonida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Finvarraz",
+      "url": "https://github.com/Finvarraz"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "routines"
+  ],
+  "description": "Find familiar story characters at work and at home throughout the day, with conversations at their usual meeting spots.",
+  "url": "https://github.com/Finvarraz/Living-Leonida",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Finvarraz/Living-Leonida"
+  ],
+  "related_mods": []
+}

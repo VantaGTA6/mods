@@ -1,0 +1,38 @@
+{
+  "id": "vi-vehicle-mods",
+  "name": "VI Vehicle Mods",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "sainsaji",
+      "url": "https://github.com/sainsaji"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "models"
+  ],
+  "description": "Prepare a custom GLB vehicle model for use in the PS5 edition of GTA VI.",
+  "url": "https://github.com/sainsaji/VI-VehicleMods",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/sainsaji/VI-VehicleMods",
+    "https://github.com/sainsaji/VI-VehicleMods/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

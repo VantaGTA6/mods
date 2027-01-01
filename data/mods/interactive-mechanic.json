@@ -1,0 +1,37 @@
+{
+  "id": "interactive-mechanic",
+  "name": "Interactive Mechanic",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "repairs"
+  ],
+  "description": "Walk around a vehicle and inspect individual parts on foot using prompts that depend on where you stand.",
+  "url": "https://github.com/viper-mods/mod-interactive-mechanic",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/viper-mods/mod-interactive-mechanic"
+  ],
+  "related_mods": []
+}

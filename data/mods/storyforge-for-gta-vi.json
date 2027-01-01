@@ -1,0 +1,38 @@
+{
+  "id": "storyforge-for-gta-vi",
+  "name": "StoryForge for GTA VI",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "423452rrf3e435t",
+      "url": "https://github.com/423452rrf3e435t"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "missions"
+  ],
+  "description": "Inspect active story objectives, navigate to mission locations and manage save backups from Kerosene.",
+  "url": "https://github.com/423452rrf3e435t/StoryForge-GTA6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/423452rrf3e435t/StoryForge-GTA6",
+    "https://github.com/423452rrf3e435t/StoryForge-GTA6/releases/tag/v2.4.0"
+  ],
+  "related_mods": []
+}

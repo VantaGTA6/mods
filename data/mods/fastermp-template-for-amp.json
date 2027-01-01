@@ -1,0 +1,39 @@
+{
+  "id": "fastermp-template-for-amp",
+  "name": "FasterMP Template for AMP",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Curtisg890",
+      "url": "https://github.com/Curtisg890"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "hosting"
+  ],
+  "description": "Create and manage a FasterMP dedicated server from CubeCoders AMP with a community deployment template.",
+  "url": "https://github.com/Curtisg890/AMP-FasterMP",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Shell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "CubeCoders AMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Curtisg890/AMP-FasterMP"
+  ],
+  "related_mods": []
+}

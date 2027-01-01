@@ -1,0 +1,41 @@
+{
+  "id": "jobcreator-for-vi-mp",
+  "name": "Jobcreator for VI MP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rayovallecas17",
+      "url": "https://github.com/rayovallecas17"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Define jobs, salaries, ranks, shops and crafting routes for VI:MP organizations without writing code.",
+  "url": "https://github.com/rayovallecas17/vimp-jobcreator",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/rayovallecas17/vimp-jobcreator"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

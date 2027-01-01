@@ -1,0 +1,37 @@
+{
+  "id": "glade-mod-manager",
+  "name": "Glade Mod Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "thehillbeyondthisone",
+      "url": "https://github.com/thehillbeyondthisone"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "profiles"
+  ],
+  "description": "Manage Windows single-player mod profiles and toggle individual components to isolate problems without renaming files.",
+  "url": "https://github.com/thehillbeyondthisone/Glade-Mod-Manager",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/thehillbeyondthisone/Glade-Mod-Manager"
+  ],
+  "related_mods": []
+}

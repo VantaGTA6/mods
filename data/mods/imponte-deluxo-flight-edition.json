@@ -1,0 +1,38 @@
+{
+  "id": "imponte-deluxo-flight-edition",
+  "name": "Imponte Deluxo Flight Edition",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "01010011011000010111011001101001",
+      "url": "https://github.com/01010011011000010111011001101001"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "flight"
+  ],
+  "description": "Transform a road car into a flying vehicle with retracting wings, folding wheels and an interactive cockpit.",
+  "url": "https://github.com/01010011011000010111011001101001/Deluxo",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/01010011011000010111011001101001/Deluxo",
+    "https://github.com/01010011011000010111011001101001/Deluxo/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

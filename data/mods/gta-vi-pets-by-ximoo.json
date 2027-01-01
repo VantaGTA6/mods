@@ -1,0 +1,37 @@
+{
+  "id": "gta-vi-pets-by-ximoo",
+  "name": "GTA VI Pets by ximoo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ximoo",
+      "url": "https://github.com/ximoo"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "companions"
+  ],
+  "description": "Adopt a dog, cat or alligator, keep a roster of three pets and switch the companion that follows you.",
+  "url": "https://github.com/ximoo/GTAVI-pets-mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ximoo/GTAVI-pets-mod"
+  ],
+  "related_mods": []
+}

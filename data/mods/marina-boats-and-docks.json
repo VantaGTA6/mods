@@ -1,0 +1,37 @@
+{
+  "id": "marina-boats-and-docks",
+  "name": "MARINA Boats and Docks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "XTBK",
+      "url": "https://github.com/XTBK"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "boating"
+  ],
+  "description": "Buy boats from the phone, store them at owned docks and customize paint, names and engine upgrades.",
+  "url": "https://github.com/XTBK/marina-boats-and-docks",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/XTBK/marina-boats-and-docks"
+  ],
+  "related_mods": []
+}

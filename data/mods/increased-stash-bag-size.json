@@ -1,0 +1,38 @@
+{
+  "id": "increased-stash-bag-size",
+  "name": "Increased Stash Bag Size",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Peron4TheWin",
+      "url": "https://github.com/Peron4TheWin"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "storage"
+  ],
+  "description": "Increase the amount a stash bag can carry with a ViceHook extension.",
+  "url": "https://github.com/Peron4TheWin/IncreasedStashBagSize",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Peron4TheWin/IncreasedStashBagSize",
+    "https://github.com/Peron4TheWin/IncreasedStashBagSize/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

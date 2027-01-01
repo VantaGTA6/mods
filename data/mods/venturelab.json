@@ -1,0 +1,38 @@
+{
+  "id": "venturelab",
+  "name": "VentureLab",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kuronamiqp",
+      "url": "https://github.com/Kuronamiqp"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "business"
+  ],
+  "description": "Run businesses and manage an expanded story-mode economy in the project previously called WashLab.",
+  "url": "https://github.com/Kuronamiqp/VentureLab",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Kuronamiqp/VentureLab",
+    "https://github.com/Kuronamiqp/VentureLab/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

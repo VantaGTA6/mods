@@ -1,0 +1,39 @@
+{
+  "id": "sixm-typescript-framework",
+  "name": "SixM TypeScript Framework",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Leonnoirsr",
+      "url": "https://github.com/Leonnoirsr"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "typescript"
+  ],
+  "description": "Write client and server resources in TypeScript and compile them to Luau for SixM and FasterMP.",
+  "url": "https://github.com/Leonnoirsr/sixM-ts-framework",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Leonnoirsr/sixM-ts-framework"
+  ],
+  "related_mods": []
+}

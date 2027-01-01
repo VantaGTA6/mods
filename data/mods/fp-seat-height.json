@@ -1,0 +1,40 @@
+{
+  "id": "fp-seat-height",
+  "name": "FP Seat Height",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rafety58",
+      "url": "https://github.com/rafety58"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "camera"
+  ],
+  "description": "Adjust the first-person driving camera position in PengVIn using camera work adapted from fp-drivecam.",
+  "url": "https://github.com/rafety58/fp-seat-height",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/rafety58/fp-seat-height",
+    "https://github.com/rafety58/fp-seat-height/releases/tag/v0.1.2"
+  ],
+  "related_mods": [
+    "fp-drivecam"
+  ]
+}

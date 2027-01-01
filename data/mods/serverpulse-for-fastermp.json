@@ -1,0 +1,39 @@
+{
+  "id": "serverpulse-for-fastermp",
+  "name": "ServerPulse for FasterMP",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "monitoring"
+  ],
+  "description": "Send live player counts, peak activity, uptime and server announcements to Discord or Fluxer.",
+  "url": "https://github.com/BlackPhantomm/ServerPulse",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/ServerPulse"
+  ],
+  "related_mods": []
+}

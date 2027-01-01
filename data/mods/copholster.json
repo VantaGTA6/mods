@@ -1,0 +1,37 @@
+{
+  "id": "copholster",
+  "name": "CopHolster",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dutchxarms",
+      "url": "https://github.com/dutchxarms"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "police"
+  ],
+  "description": "Add holster animations to police roleplay scenes through VISE.",
+  "url": "https://github.com/dutchxarms/GTA6-Copholster",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/dutchxarms/GTA6-Copholster"
+  ],
+  "related_mods": []
+}

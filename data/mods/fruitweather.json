@@ -1,0 +1,40 @@
+{
+  "id": "fruitweather",
+  "name": "FruitWeather",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rigid94",
+      "url": "https://github.com/rigid94"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "forecast"
+  ],
+  "description": "Check forecasts, storm warnings and rain radar on the phone through a FruitBasket app.",
+  "url": "https://github.com/rigid94/FruitWeather",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FruitBasket"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/rigid94/FruitWeather",
+    "https://github.com/rigid94/FruitWeather/releases/tag/v0.1.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-hotkey-manager",
+  "name": "GTA VI Hotkey Manager",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "vmirzoyan88",
+      "url": "https://github.com/vmirzoyan88"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "shortcuts"
+  ],
+  "description": "List shortcuts across PC mods, locate key conflicts and change or revert individual assignments.",
+  "url": "https://github.com/vmirzoyan88/gta-hotkey-manager",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Go"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/vmirzoyan88/gta-hotkey-manager",
+    "https://github.com/vmirzoyan88/gta-hotkey-manager/releases/tag/v2.0"
+  ],
+  "related_mods": []
+}

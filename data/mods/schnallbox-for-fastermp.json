@@ -1,0 +1,40 @@
+{
+  "id": "schnallbox-for-fastermp",
+  "name": "Schnallbox for FasterMP",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "drschnalli",
+      "url": "https://github.com/drschnalli"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "browser"
+  ],
+  "description": "Browse FasterMP servers on Apple silicon Macs and optionally launch through VODKA from a SwiftUI interface.",
+  "url": "https://github.com/drschnalli/schnallbox-sixm",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Swift"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/drschnalli/schnallbox-sixm",
+    "https://github.com/drschnalli/schnallbox-sixm/releases/tag/v1.4.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "moroccan-tv",
+  "name": "Moroccan TV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "MSGCLOSE",
+      "url": "https://github.com/MSGCLOSE"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "television"
+  ],
+  "description": "Use an in-world television to switch between live channels, Moroccan radio and web video services.",
+  "url": "https://github.com/MSGCLOSE/Moroccan-TV",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/MSGCLOSE/Moroccan-TV",
+    "https://github.com/MSGCLOSE/Moroccan-TV/releases/tag/v1.3.0"
+  ],
+  "related_mods": []
+}

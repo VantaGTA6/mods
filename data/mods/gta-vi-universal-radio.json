@@ -1,0 +1,40 @@
+{
+  "id": "gta-vi-universal-radio",
+  "name": "GTA VI Universal Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "complimente",
+      "url": "https://github.com/complimente"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "audio"
+  ],
+  "description": "Route desktop audio into the car radio through a virtual audio cable instead of requiring a Spotify session.",
+  "url": "https://github.com/complimente/gta6-universalradio-vcable",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/complimente/gta6-universalradio-vcable",
+    "https://github.com/complimente/gta6-universalradio-vcable/releases/tag/v1.0.2"
+  ],
+  "related_mods": [
+    "spotify-radio"
+  ]
+}

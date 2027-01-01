@@ -1,0 +1,38 @@
+{
+  "id": "valoria-weather",
+  "name": "Valoria Weather",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Biscuitfr",
+      "url": "https://github.com/Biscuitfr"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "winter"
+  ],
+  "description": "Set snowfall separately from ground coverage and watch snow settle over roads, vehicles and footprints.",
+  "url": "https://github.com/Biscuitfr/Valoria-Weather",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Biscuitfr/Valoria-Weather",
+    "https://github.com/Biscuitfr/Valoria-Weather/releases/tag/v0.4.4"
+  ],
+  "related_mods": []
+}

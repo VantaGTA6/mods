@@ -1,0 +1,39 @@
+{
+  "id": "mod-studio-vi",
+  "name": "Mod Studio VI",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "feretmarty-art",
+      "url": "https://github.com/feretmarty-art"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Organize VISE and ViceHook mods together for the same game session from a portable Windows desktop app.",
+  "url": "https://github.com/feretmarty-art/Mod-Studio-VI",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/feretmarty-art/Mod-Studio-VI",
+    "https://github.com/feretmarty-art/Mod-Studio-VI/releases/tag/v0.11.0"
+  ],
+  "related_mods": []
+}

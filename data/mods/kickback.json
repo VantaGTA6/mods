@@ -1,0 +1,38 @@
+{
+  "id": "kickback",
+  "name": "Kickback",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "femurfracture",
+      "url": "https://github.com/femurfracture"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dualsense"
+  ],
+  "description": "Vary DualSense throttle and brake resistance by vehicle weight, length and top speed.",
+  "url": "https://github.com/femurfracture/Kickback",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/femurfracture/Kickback",
+    "https://github.com/femurfracture/Kickback/releases/tag/v1.8.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "x3tv",
+  "name": "x3TV",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Alexr03",
+      "url": "https://github.com/Alexr03"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "browser"
+  ],
+  "description": "Choose a nearby television and assign it a web page, with a separate address for each screen.",
+  "url": "https://github.com/Alexr03/x3TV",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Alexr03/x3TV"
+  ],
+  "related_mods": [
+    "x3cef"
+  ]
+}

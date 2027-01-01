@@ -1,0 +1,38 @@
+{
+  "id": "vicegram",
+  "name": "ViceGram",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yisusmango",
+      "url": "https://github.com/yisusmango"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "social"
+  ],
+  "description": "Leave shared notes and photos at locations in story mode and read other players' comments asynchronously.",
+  "url": "https://github.com/yisusmango/gta6-vicegram",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/yisusmango/gta6-vicegram",
+    "https://github.com/yisusmango/gta6-vicegram/releases/tag/v2.0.0"
+  ],
+  "related_mods": []
+}

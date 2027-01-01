@@ -1,0 +1,40 @@
+{
+  "id": "elcon-hud",
+  "name": "elcon HUD",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "elconm",
+      "url": "https://github.com/elconm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "hud"
+  ],
+  "description": "Let each FasterMP player customize job, rank, status indicators, location and vehicle information.",
+  "url": "https://github.com/elconm/elcon_hud",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/elconm/elcon_hud",
+    "https://github.com/elconm/elcon_hud/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

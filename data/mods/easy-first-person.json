@@ -1,0 +1,40 @@
+{
+  "id": "easy-first-person",
+  "name": "Easy First Person",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "yDarkJS",
+      "url": "https://github.com/yDarkJS"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "perspective"
+  ],
+  "description": "Switch to a first-person view during GTA VI story mode on PS5.",
+  "url": "https://github.com/yDarkJS/Easy-First-Person",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VIModLoader"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/yDarkJS/Easy-First-Person",
+    "https://github.com/yDarkJS/Easy-First-Person/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

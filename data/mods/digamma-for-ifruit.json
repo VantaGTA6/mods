@@ -1,0 +1,38 @@
+{
+  "id": "digamma-for-ifruit",
+  "name": "Digamma for iFruit",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Bentley734",
+      "url": "https://github.com/Bentley734"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "retro"
+  ],
+  "description": "Use the phone to play your own retro games across six systems and return to recent sessions with Quick Resume.",
+  "url": "https://github.com/Bentley734/Digamma-PC",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Bentley734/Digamma-PC",
+    "https://github.com/Bentley734/Digamma-PC/releases/tag/v0.5.5"
+  ],
+  "related_mods": []
+}

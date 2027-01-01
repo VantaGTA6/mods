@@ -1,0 +1,40 @@
+{
+  "id": "lua-bench-by-vertxyz",
+  "name": "Lua Bench by Vertxyz",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "vertzudo",
+      "url": "https://github.com/vertzudo"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "benchmark"
+  ],
+  "description": "Run repeatable frame-rate benchmarks through a ViceMenu Lua script across supported PC builds.",
+  "url": "https://github.com/vertzudo/lua-bench-vertxyz",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "ViceMenu"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/vertzudo/lua-bench-vertxyz",
+    "https://github.com/vertzudo/lua-bench-vertxyz/releases/tag/v1.3.0"
+  ],
+  "related_mods": []
+}

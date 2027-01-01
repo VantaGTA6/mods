@@ -1,0 +1,38 @@
+{
+  "id": "order66",
+  "name": "ORDER66",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NEXARYSE",
+      "url": "https://github.com/NEXARYSE"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "powers"
+  ],
+  "description": "Equip seven lightsabers and use Force abilities in offline story mode.",
+  "url": "https://github.com/NEXARYSE/ORDER66",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/NEXARYSE/ORDER66",
+    "https://github.com/NEXARYSE/ORDER66/releases/tag/v2.0.0"
+  ],
+  "related_mods": []
+}

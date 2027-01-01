@@ -1,0 +1,38 @@
+{
+  "id": "honor-and-relationship-lock",
+  "name": "Honor and Relationship Lock",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wilidretsi",
+      "url": "https://github.com/wilidretsi"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "relationship"
+  ],
+  "description": "Freeze both protagonists' criminal profiles and their relationship with a single key and unlock them when ready.",
+  "url": "https://github.com/wilidretsi/honor-relationship-lock",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/wilidretsi/honor-relationship-lock",
+    "https://github.com/wilidretsi/honor-relationship-lock/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

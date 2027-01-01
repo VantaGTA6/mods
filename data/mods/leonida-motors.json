@@ -1,0 +1,37 @@
+{
+  "id": "leonida-motors",
+  "name": "Leonida Motors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Deadlineem",
+      "url": "https://github.com/Deadlineem"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dealership"
+  ],
+  "description": "Browse a dealership on the in-game phone and track vehicle mileage with an odometer.",
+  "url": "https://github.com/Deadlineem/LeonidaMotors",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Deadlineem/LeonidaMotors"
+  ],
+  "related_mods": []
+}

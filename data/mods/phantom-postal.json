@@ -1,0 +1,39 @@
+{
+  "id": "phantom-postal",
+  "name": "Phantom Postal",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "postals"
+  ],
+  "description": "Place postal codes, zones and map markers in one FasterMP editor or let the server generate them.",
+  "url": "https://github.com/BlackPhantomm/Phantom-Postal",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/Phantom-Postal"
+  ],
+  "related_mods": []
+}

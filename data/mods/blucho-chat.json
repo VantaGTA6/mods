@@ -1,0 +1,41 @@
+{
+  "id": "blucho-chat",
+  "name": "Blucho Chat",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bluuuuuser",
+      "url": "https://github.com/bluuuuuser"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "roleplay"
+  ],
+  "description": "Add a customizable roleplay chat interface to a VI:MP server.",
+  "url": "https://github.com/bluuuuuser/blucho-chat-GTA-6-SCRIPT",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/bluuuuuser/blucho-chat-GTA-6-SCRIPT"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}
