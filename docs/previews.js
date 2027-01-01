@@ -1,5 +1,7 @@
 // Reviewed project README images, pinned to upstream revisions.
 window.previews = {
+  "vice-patch": "https://raw.githubusercontent.com/HexAbyss/vice-patch/ab7178fb39f512c5a3f701cdc0f8c0b1e0a364bb/art/vice-patch-banner.png",
+  "perfect-aim": "https://raw.githubusercontent.com/garuspl/gta6-perfect-aim/579b916dd5cedcb7c591cafa182c7080ed0c9210/docs/banner.png",
   "mod-studio-vi": "https://raw.githubusercontent.com/feretmarty-art/Mod-Studio-VI/6a00bef66abf1c4dfa3fa13a2d18b6ffe36892c4/images/icone.png",
   "audacity-6-modloader": "https://raw.githubusercontent.com/Audacity6L/Audacity-6-Modloader/8b48f3f56e59d6ca56e6efb3c88ec06dcd6f935a/assets/icon.png",
   "better-speedometer": "https://raw.githubusercontent.com/Yannam-Builds/better-speedometer/2dc8cb3da82d419b3551142451ab568bcf3418b5/docs/icon-transparent.png",

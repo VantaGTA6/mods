@@ -1,0 +1,38 @@
+{
+  "id": "highlight-aware-enemies",
+  "name": "Highlight Aware Enemies",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "big-dutchy",
+      "url": "https://github.com/big-dutchy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "awareness"
+  ],
+  "description": "Distinguishes attackers from enemies searching for the player using red and yellow highlights in focus mode.",
+  "url": "https://github.com/big-dutchy/hae",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/big-dutchy/hae",
+    "https://github.com/big-dutchy/hae/releases/tag/1.1.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "special-weapons-buyable",
+  "name": "Special Weapons Buyable",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Solilord",
+      "url": "https://github.com/Solilord"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "shops"
+  ],
+  "description": "Makes special weapons available for purchase at gun shops in story mode.",
+  "url": "https://github.com/Solilord/special-weapons-buyable",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Solilord/special-weapons-buyable",
+    "https://github.com/Solilord/special-weapons-buyable/releases/tag/v1.4.1"
+  ],
+  "related_mods": []
+}

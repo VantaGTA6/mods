@@ -1,0 +1,38 @@
+{
+  "id": "perfect-aim",
+  "name": "Perfect Aim",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "garuspl",
+      "url": "https://github.com/garuspl"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Controls random bullet spread per weapon for both hip fire and aimed shots in single player.",
+  "url": "https://github.com/garuspl/gta6-perfect-aim",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/garuspl/gta6-perfect-aim",
+    "https://github.com/garuspl/gta6-perfect-aim/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

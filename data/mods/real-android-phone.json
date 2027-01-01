@@ -1,0 +1,38 @@
+{
+  "id": "real-android-phone",
+  "name": "Real Android Phone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bwcon",
+      "url": "https://github.com/bwcon"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "phone"
+  ],
+  "description": "Mirrors a connected Android device on the in-game phone and accepts mouse input.",
+  "url": "https://github.com/bwcon/vice-real-phone",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/bwcon/vice-real-phone",
+    "https://github.com/bwcon/vice-real-phone/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

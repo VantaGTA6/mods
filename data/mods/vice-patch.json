@@ -1,0 +1,38 @@
+{
+  "id": "vice-patch",
+  "name": "Vice Patch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HexAbyss",
+      "url": "https://github.com/HexAbyss"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "fixes"
+  ],
+  "description": "Adds a pause-menu exit option with save and cancel choices alongside a page for mods.",
+  "url": "https://github.com/HexAbyss/vice-patch",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/HexAbyss/vice-patch",
+    "https://github.com/HexAbyss/vice-patch/releases/tag/v1.4.0"
+  ],
+  "related_mods": []
+}

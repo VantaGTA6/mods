@@ -1,0 +1,42 @@
+{
+  "id": "viui-pack-survival-cross",
+  "name": "VIUI Pack Survival Cross",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mraerozz",
+      "url": "https://github.com/mraerozz"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "hud"
+  ],
+  "description": "Moves the VIUI weapon selector to the shoulder and adds a segmented corner HUD.",
+  "url": "https://github.com/mraerozz/viui-pack-survival-cross",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": [
+    "VIUI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/mraerozz/viui-pack-survival-cross",
+    "https://github.com/mraerozz/viui-pack-survival-cross/releases/tag/v0.3.0"
+  ],
+  "related_mods": [
+    "viui"
+  ]
+}

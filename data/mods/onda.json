@@ -1,0 +1,38 @@
+{
+  "id": "onda",
+  "name": "ONDA",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "OndaRadio",
+      "url": "https://github.com/OndaRadio"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Connects a Windows desktop music player to the in-game radio for listening to local tracks.",
+  "url": "https://github.com/OndaRadio/Onda",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/OndaRadio/Onda",
+    "https://github.com/OndaRadio/Onda/releases/tag/v1.0.0.80"
+  ],
+  "related_mods": []
+}

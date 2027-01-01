@@ -1,0 +1,38 @@
+{
+  "id": "portalworks",
+  "name": "PortalWorks",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nfmous",
+      "url": "https://github.com/nfmous"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "portals"
+  ],
+  "description": "Place linked portals on walls, floors and ceilings and move through them on foot or in a car. The beta has known issues.",
+  "url": "https://github.com/nfmous/PortalWorks",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/nfmous/PortalWorks",
+    "https://github.com/nfmous/PortalWorks/releases/tag/v0.22.5"
+  ],
+  "related_mods": []
+}

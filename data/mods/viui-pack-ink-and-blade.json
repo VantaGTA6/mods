@@ -1,0 +1,42 @@
+{
+  "id": "viui-pack-ink-and-blade",
+  "name": "VIUI Pack Ink and Blade",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mraerozz",
+      "url": "https://github.com/mraerozz"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "menus"
+  ],
+  "description": "Gives the VIUI pause, settings and photo menus an ink-wash and torn-paper design.",
+  "url": "https://github.com/mraerozz/viui-pack-ink-blade",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": [
+    "VIUI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/mraerozz/viui-pack-ink-blade",
+    "https://github.com/mraerozz/viui-pack-ink-blade/releases/tag/v0.3.0"
+  ],
+  "related_mods": [
+    "viui"
+  ]
+}

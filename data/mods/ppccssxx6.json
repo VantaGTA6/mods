@@ -1,0 +1,38 @@
+{
+  "id": "ppccssxx6",
+  "name": "PPCCSSXX6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FeelFried",
+      "url": "https://github.com/FeelFried"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "television"
+  ],
+  "description": "Displays PCSX2 gameplay and audio through an in-game television using the player's own games and BIOS.",
+  "url": "https://github.com/FeelFried/PPCCSSXX6",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/FeelFried/PPCCSSXX6",
+    "https://github.com/FeelFried/PPCCSSXX6/releases/tag/1.0"
+  ],
+  "related_mods": []
+}

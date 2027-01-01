@@ -149,3 +149,46 @@ Added 100 projects and 60 dated GitHub releases. Verified the repository identit
 - Leonida Damacy expands GTAmari with World Tour. OwlTrainer builds on MKTrainerVI. Cookie Trainer derives from Kerosene. The Infamous, Forge, Save VI and ViceHex editors acknowledge Save Garage and offer distinct interfaces or workflows. See related entries.
 - PerPlex and ViceTube describe work in progress. GTA6PC Drone is a standalone prototype. Do not infer playable releases from project listings.
 - Linked 19 previously illustrated entries and 14 new entries to pinned upstream images. See docs/preview-credits.txt for attribution. Project icons, branding, charts and interface mockups are not proof of gameplay. GTA Replay and SlimSpeedo use the authors' rendered previews. Nova Trainer Blue credits OpenLeonidaMenu. A second vault-breaching listing was withheld due to possible overlap.
+
+## 1 January 2027 · public releases with reported use
+
+Reviewed 38 additional projects with public release assets listed. Author statements and PortWatch build reports are project-level evidence. They may cover older versions or include developer votes. No packages were downloaded or run. The two credited MIT banners are artwork, not gameplay.
+
+- [Blood & Chrome](https://github.com/Napo29/blood-and-chrome/releases/tag/v1.1.0-beta.1) · Author reports beta testing with VISE 1.2.2. [PortWatch](https://portwatch-vi.xyz/mods/#blood-chrome) 1/1 positive votes, 1 build rows flagged dev.
+- [Glock 17 by Vausito](https://github.com/Vausito/glock-17/releases/tag/v1.0.0) · Author reports testing with VISE 1.2.1. [PortWatch](https://portwatch-vi.xyz/mods/#glock-17) 1/1 positive votes, 1 build rows flagged dev.
+- [VIUI Pack Survival Cross](https://github.com/mraerozz/viui-pack-survival-cross/releases/tag/v0.3.0) · VIUI add-on. [PortWatch](https://portwatch-vi.xyz/mods/#viui-pack-survival-cross) 1/1 positive votes, 1 build rows flagged dev.
+- [VIUI Pack Ink and Blade](https://github.com/mraerozz/viui-pack-ink-blade/releases/tag/v0.3.0) · VIUI add-on. [PortWatch](https://portwatch-vi.xyz/mods/#viui-pack-ink-blade) 1/1 positive votes, 1 build rows flagged dev.
+- [Wardrobe Wheel](https://github.com/NoPantsDev/wardrobe-wheel/releases/tag/v1.3.1) · Author warns of possible nudity. [PortWatch](https://portwatch-vi.xyz/mods/#wardrobe-wheel) 2/2 positive votes, 1 build rows flagged dev.
+- [Highlight Aware Enemies](https://github.com/big-dutchy/hae/releases/tag/1.1.2) · Author reports testing with VISE 1.2.1. [PortWatch](https://portwatch-vi.xyz/mods/#highlight-aware-enemies-hae) 1/1 positive votes, 1 build rows flagged dev.
+- [ONDA](https://github.com/OndaRadio/Onda/releases/tag/v1.0.0.80) · Reports may concern earlier builds. [PortWatch](https://portwatch-vi.xyz/mods/#onda) 5/5 positive votes, 5 build rows flagged dev.
+- [CarsVIMod](https://github.com/Lqpv/CarsVIMod/releases/tag/v1.9.0) · Final update according to author. [PortWatch](https://portwatch-vi.xyz/mods/#carsvimod) 2/2 positive votes, 0 build rows flagged dev.
+- [PPCCSSXX6](https://github.com/FeelFried/PPCCSSXX6/releases/tag/1.0) · Author documents Anachronic testing. [PortWatch](https://portwatch-vi.xyz/mods/#ppccssxx6) 2/2 positive votes, 2 build rows flagged dev.
+- [Rock Hard](https://github.com/JickDohnson/rock-hard/releases/tag/v0.3.2) · PengVIn on Linux or separate Windows version. [PortWatch](https://portwatch-vi.xyz/mods/#rock-hard) 2/2 positive votes, 2 build rows flagged dev.
+- [Perfect Aim](https://github.com/garuspl/gta6-perfect-aim/releases/tag/v1.1.0) · See developer feedback. [PortWatch](https://portwatch-vi.xyz/mods/#perfect-aim) 3/3 positive votes, 3 build rows flagged dev.
+- [ViceRedline](https://github.com/paulohenriquekavasouza/viceredline/releases/tag/v1.0.3-alpha) · Alpha release. [PortWatch](https://portwatch-vi.xyz/mods/#viceredline) 2/2 positive votes, 2 build rows flagged dev.
+- [ScamDuel](https://github.com/dadsmallbuk1/ScamDuel/releases/tag/v1.0.0) · Author reports tests on LarpCity and Victory Bogdy. [PortWatch](https://portwatch-vi.xyz/mods/#scamduel) 2/2 positive votes, 2 build rows flagged dev.
+- [Real Android Phone](https://github.com/bwcon/vice-real-phone/releases/tag/v1.1.0) · Author describes testing with a Galaxy S23. [PortWatch](https://portwatch-vi.xyz/mods/#real-android-phone) 3/3 positive votes, 0 build rows flagged dev.
+- [Vice Patch](https://github.com/HexAbyss/vice-patch/releases/tag/v1.4.0) · See project feedback. [PortWatch](https://portwatch-vi.xyz/mods/#vice-patch) 8/8 positive votes, 0 build rows flagged dev.
+- [GTA VI Türkçe Yama by vicdum](https://github.com/vicdum/gta-6-turkce-yama/releases/tag/v1.1.2) · See developer feedback. [PortWatch](https://portwatch-vi.xyz/mods/#gta-vi-t-rk-e-yama-100-turkish-localizat) 2/2 positive votes, 2 build rows flagged dev.
+- [Special Weapons Buyable](https://github.com/Solilord/special-weapons-buyable/releases/tag/v1.4.1) · Author tested VISE 0.9.10 and cites a user on 1.2.1.
+- [Leonida Sense](https://github.com/hisenbergburgendy-ops/Leonida-Sense/releases/tag/v1.0.5) · Author tested Tequila native only.
+- [Leonida Loadouts](https://github.com/hisenbergburgendy-ops/Leonida-Loadouts/releases/tag/v2.1.2) · Author tested Tequila native only.
+- [Chop Shop Job](https://github.com/SevenDueces/Chop-Shop-Job/releases/tag/ChopShop) · Author tested VIModLoader beta 0.36.1 and vise-luau 0.2.0.
+- [Real Jewelry Stores](https://github.com/jnsdias/real-jewelry-stores/releases/tag/v1.0.0) · Author tested VISE 1.2.2 on Tequila.
+- [Slow Burner](https://github.com/GuyliandeJong/slow-burner/releases/tag/v1.0) · Author tested VISE 1.0.1.
+- [Fair Race](https://github.com/GuyliandeJong/fair-race/releases/tag/v1.0) · Author tested VISE 1.0.1.
+- [Clear Water](https://github.com/nilszh/clear-water/releases/tag/v1.0) · Author tested VISE 0.9.0.
+- [Scuba Anywhere](https://github.com/nilszh/scuba-anywhere/releases/tag/v1.0.1) · Author tested VISE 0.9.0.
+- [Ober Driver](https://github.com/armaku-mods/OberDriver/releases/tag/v0.8.1) · Author reports Windows testing only.
+- [Unknown Menu](https://github.com/fsiuhgshiqoih32/unknown-menu/releases/tag/v0.4.0-beta) · Author tested the beta on foxhound 0.8.2 and upstream VIctory.
+- [WorldSmith Trainer VI](https://gitlab.com/WorldSmithVI/WorldSmithTrainerVI/-/releases/v2026.12.30) · GitLab release and PortWatch feedback. [PortWatch](https://portwatch-vi.xyz/mods/#worldsmith-trainer-vi) 5/5 positive votes, 0 build rows flagged dev.
+- [Yacht Life Extended](https://github.com/Paradox101/yacht-life-extended/releases/tag/v0.0.5) · Author tested on one PC and one game version.
+- [GTA 6 Family-Friendly](https://github.com/Silentfan86/GTA-6-family-friendly/releases/tag/v1.0-beta) · Author tested Vodka Continued and Tequila.
+- [LarpCity Speedometer](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/tag/v1.0.10) · Author verified in game with ViceHook 0.9.0 and VISE 0.5.0.
+- [Valoria Radio](https://github.com/Biscuitfr/Valoria-Radio/releases/tag/v1.0.0) · Author tested Windows x64 with VISE 1.0.0.
+- [VI-FirstPerson](https://github.com/erfet/VI-FirstPerson/releases/tag/v1.1.1) · Author confirmed Darner and cnf / larp.
+- [Spotify Picker for iFruit](https://github.com/Flyturt/i-Fruit-Spotify/releases/tag/v4.0.0) · Author tested on VODKA.
+- [CG84 BetterVI Menus and UW](https://github.com/JustBlan1984/CG84-BetterVI-Menus-UW/releases/tag/v1.0) · Author tested one PC at 3440 by 1440.
+- [PortalWorks](https://github.com/nfmous/PortalWorks/releases/tag/v0.22.5) · Author reports one PC tested with VISE 1.1.0.
+- [Good Boy by ekiy](https://github.com/alexsnap109-a11y/good-boy/releases/tag/v1.14.0) · Author tested LarpMoreBetter 0.9.1 and VISE 1.2.0.
+- [Simple Cinematic Camera Mod](https://github.com/embrayage/Simple-Cinematic-Camera-Mod/releases/tag/v0.3.1) · Author reports live testing on Vodka 0.7.0 DLSS5 Ultra Lab only.

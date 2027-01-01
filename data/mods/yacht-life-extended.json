@@ -1,0 +1,38 @@
+{
+  "id": "yacht-life-extended",
+  "name": "Yacht Life Extended",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Paradox101",
+      "url": "https://github.com/Paradox101"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing"
+  ],
+  "description": "Expands Vadim Pavliukevich's Yacht Life with a captain, seating while underway and interior editing.",
+  "url": "https://github.com/Paradox101/yacht-life-extended",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Paradox101/yacht-life-extended",
+    "https://github.com/Paradox101/yacht-life-extended/releases/tag/v0.0.5"
+  ],
+  "related_mods": []
+}

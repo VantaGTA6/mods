@@ -1,0 +1,38 @@
+{
+  "id": "leonida-loadouts",
+  "name": "Leonida Loadouts",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hisenbergburgendy-ops",
+      "url": "https://github.com/hisenbergburgendy-ops"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Change weapon components from a selection wheel and keep the loadout across sessions.",
+  "url": "https://github.com/hisenbergburgendy-ops/Leonida-Loadouts",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/hisenbergburgendy-ops/Leonida-Loadouts",
+    "https://github.com/hisenbergburgendy-ops/Leonida-Loadouts/releases/tag/v2.1.2"
+  ],
+  "related_mods": []
+}

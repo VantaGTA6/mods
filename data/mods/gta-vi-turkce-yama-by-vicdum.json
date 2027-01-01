@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-turkce-yama-by-vicdum",
+  "name": "GTA VI Türkçe Yama by vicdum",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "vicdum",
+      "url": "https://github.com/vicdum"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "localization"
+  ],
+  "description": "Provides an unofficial Turkish translation for menus and subtitles on PengVIn.",
+  "url": "https://github.com/vicdum/gta-6-turkce-yama",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/vicdum/gta-6-turkce-yama",
+    "https://github.com/vicdum/gta-6-turkce-yama/releases/tag/v1.1.2"
+  ],
+  "related_mods": []
+}

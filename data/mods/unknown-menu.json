@@ -1,0 +1,38 @@
+{
+  "id": "unknown-menu",
+  "name": "Unknown Menu",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fsiuhgshiqoih32",
+      "url": "https://github.com/fsiuhgshiqoih32"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Opens an in-game trainer menu with F8 on compatible VIctory builds.",
+  "url": "https://github.com/fsiuhgshiqoih32/unknown-menu",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/fsiuhgshiqoih32/unknown-menu",
+    "https://github.com/fsiuhgshiqoih32/unknown-menu/releases/tag/v0.4.0-beta"
+  ],
+  "related_mods": []
+}

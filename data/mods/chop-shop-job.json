@@ -1,0 +1,40 @@
+{
+  "id": "chop-shop-job",
+  "name": "Chop Shop Job",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SevenDueces",
+      "url": "https://github.com/SevenDueces"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Run a chop shop from a supported garage and deliver stolen vehicles for payouts based on class, damage and distance.",
+  "url": "https://github.com/SevenDueces/Chop-Shop-Job",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VIModLoader"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/SevenDueces/Chop-Shop-Job",
+    "https://github.com/SevenDueces/Chop-Shop-Job/releases/tag/ChopShop"
+  ],
+  "related_mods": []
+}

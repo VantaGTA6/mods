@@ -1,0 +1,41 @@
+{
+  "id": "spotify-picker-for-ifruit",
+  "name": "Spotify Picker for iFruit",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Flyturt",
+      "url": "https://github.com/Flyturt"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "spotify"
+  ],
+  "description": "Browse tracks from the currently playing Spotify playlist using the in-game iFruit phone. Requires Spotify Premium.",
+  "url": "https://github.com/Flyturt/i-Fruit-Spotify",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "iFruit",
+    "Spotify Premium"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Flyturt/i-Fruit-Spotify",
+    "https://github.com/Flyturt/i-Fruit-Spotify/releases/tag/v4.0.0"
+  ],
+  "related_mods": []
+}

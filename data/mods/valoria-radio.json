@@ -1,0 +1,38 @@
+{
+  "id": "valoria-radio",
+  "name": "Valoria Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Biscuitfr",
+      "url": "https://github.com/Biscuitfr"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Adds twelve live stations from seven countries to the radio wheel on Windows.",
+  "url": "https://github.com/Biscuitfr/Valoria-Radio",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Biscuitfr/Valoria-Radio",
+    "https://github.com/Biscuitfr/Valoria-Radio/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

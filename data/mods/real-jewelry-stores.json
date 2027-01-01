@@ -1,0 +1,38 @@
+{
+  "id": "real-jewelry-stores",
+  "name": "Real Jewelry Stores",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jnsdias",
+      "url": "https://github.com/jnsdias"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "shops"
+  ],
+  "description": "Try on and buy jewelry at stores and pawn counters as Jason or Lucia.",
+  "url": "https://github.com/jnsdias/real-jewelry-stores",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/jnsdias/real-jewelry-stores",
+    "https://github.com/jnsdias/real-jewelry-stores/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

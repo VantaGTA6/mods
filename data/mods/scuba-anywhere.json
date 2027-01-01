@@ -1,0 +1,38 @@
+{
+  "id": "scuba-anywhere",
+  "name": "Scuba Anywhere",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nilszh",
+      "url": "https://github.com/nilszh"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "diving"
+  ],
+  "description": "Equip or remove scuba gear on land, on a boat or at the beach with a single key.",
+  "url": "https://github.com/nilszh/scuba-anywhere",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/nilszh/scuba-anywhere",
+    "https://github.com/nilszh/scuba-anywhere/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

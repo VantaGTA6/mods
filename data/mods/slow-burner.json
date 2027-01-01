@@ -1,0 +1,38 @@
+{
+  "id": "slow-burner",
+  "name": "Slow Burner",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GuyliandeJong",
+      "url": "https://github.com/GuyliandeJong"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "time"
+  ],
+  "description": "Smoke a cigar to pass time in story mode.",
+  "url": "https://github.com/GuyliandeJong/slow-burner",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GuyliandeJong/slow-burner",
+    "https://github.com/GuyliandeJong/slow-burner/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

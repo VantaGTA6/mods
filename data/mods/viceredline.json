@@ -1,0 +1,38 @@
+{
+  "id": "viceredline",
+  "name": "ViceRedline",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "paulohenriquekavasouza",
+      "url": "https://github.com/paulohenriquekavasouza"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "targeting"
+  ],
+  "description": "Uses the built-in targeting reticle to lock onto vehicles with mounted weapons.",
+  "url": "https://github.com/paulohenriquekavasouza/viceredline",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/paulohenriquekavasouza/viceredline",
+    "https://github.com/paulohenriquekavasouza/viceredline/releases/tag/v1.0.3-alpha"
+  ],
+  "related_mods": []
+}

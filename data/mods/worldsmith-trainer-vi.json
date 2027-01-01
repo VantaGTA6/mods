@@ -1,0 +1,38 @@
+{
+  "id": "worldsmith-trainer-vi",
+  "name": "WorldSmith Trainer VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "WorldSmithVI",
+      "url": "https://gitlab.com/WorldSmithVI"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Manage bodyguards, weather and screen effects through a standalone in-game trainer.",
+  "url": "https://gitlab.com/WorldSmithVI/WorldSmithTrainerVI",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://gitlab.com/WorldSmithVI/WorldSmithTrainerVI",
+    "https://gitlab.com/WorldSmithVI/WorldSmithTrainerVI/-/releases/v2026.12.30"
+  ],
+  "related_mods": []
+}

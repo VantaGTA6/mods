@@ -1,0 +1,38 @@
+{
+  "id": "blood-chrome",
+  "name": "Blood & Chrome",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Napo29",
+      "url": "https://github.com/Napo29"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "missions"
+  ],
+  "description": "Join the Final Chapter motorcycle club and progress from prospect to president through biker missions.",
+  "url": "https://github.com/Napo29/blood-and-chrome",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Napo29/blood-and-chrome",
+    "https://github.com/Napo29/blood-and-chrome/releases/tag/v1.1.0-beta.1"
+  ],
+  "related_mods": []
+}

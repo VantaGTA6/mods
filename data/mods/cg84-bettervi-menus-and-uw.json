@@ -1,0 +1,38 @@
+{
+  "id": "cg84-bettervi-menus-and-uw",
+  "name": "CG84 BetterVI Menus and UW",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JustBlan1984",
+      "url": "https://github.com/JustBlan1984"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "ultrawide"
+  ],
+  "description": "Fits the pause menu, map and HUD to ultrawide displays and adjusts menu frame rates on Suspect Native.",
+  "url": "https://github.com/JustBlan1984/CG84-BetterVI-Menus-UW",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/JustBlan1984/CG84-BetterVI-Menus-UW",
+    "https://github.com/JustBlan1984/CG84-BetterVI-Menus-UW/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

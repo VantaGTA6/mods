@@ -1,0 +1,38 @@
+{
+  "id": "wardrobe-wheel",
+  "name": "Wardrobe Wheel",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NoPantsDev",
+      "url": "https://github.com/NoPantsDev"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Adds a clothes tab to the weapon wheel for toggling individual layers. Contains adult content.",
+  "url": "https://github.com/NoPantsDev/wardrobe-wheel",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/NoPantsDev/wardrobe-wheel",
+    "https://github.com/NoPantsDev/wardrobe-wheel/releases/tag/v1.3.1"
+  ],
+  "related_mods": []
+}

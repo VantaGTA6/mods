@@ -1,0 +1,41 @@
+{
+  "id": "simple-cinematic-camera-mod",
+  "name": "Simple Cinematic Camera Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "embrayage",
+      "url": "https://github.com/embrayage"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Control vehicle camera shots from a VISE panel backed by a local Python and Frida helper. Experimental preview.",
+  "url": "https://github.com/embrayage/Simple-Cinematic-Camera-Mod",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "Python 3.11 or newer",
+    "Frida"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/embrayage/Simple-Cinematic-Camera-Mod",
+    "https://github.com/embrayage/Simple-Cinematic-Camera-Mod/releases/tag/v0.3.1"
+  ],
+  "related_mods": []
+}

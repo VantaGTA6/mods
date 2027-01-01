@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-family-friendly",
+  "name": "GTA 6 Family-Friendly",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Silentfan86",
+      "url": "https://github.com/Silentfan86"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "exploration"
+  ],
+  "description": "A story-mode exploration preset that suppresses weapons, fights, police chases and missions. It does not guarantee age suitability.",
+  "url": "https://github.com/Silentfan86/GTA-6-family-friendly",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Silentfan86/GTA-6-family-friendly",
+    "https://github.com/Silentfan86/GTA-6-family-friendly/releases/tag/v1.0-beta"
+  ],
+  "related_mods": []
+}

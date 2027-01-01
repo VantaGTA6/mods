@@ -1,0 +1,38 @@
+{
+  "id": "glock-17-by-vausito",
+  "name": "Glock 17 by Vausito",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vausito",
+      "url": "https://github.com/Vausito"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Changes the Klose K17 model, inventory icon and name while retaining its weapon stats.",
+  "url": "https://github.com/Vausito/glock-17",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Vausito/glock-17",
+    "https://github.com/Vausito/glock-17/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

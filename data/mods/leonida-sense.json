@@ -1,0 +1,38 @@
+{
+  "id": "leonida-sense",
+  "name": "Leonida Sense",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hisenbergburgendy-ops",
+      "url": "https://github.com/hisenbergburgendy-ops"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "radar"
+  ],
+  "description": "Adds contextual minimap indicators for police and hostile characters in story mode.",
+  "url": "https://github.com/hisenbergburgendy-ops/Leonida-Sense",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/hisenbergburgendy-ops/Leonida-Sense",
+    "https://github.com/hisenbergburgendy-ops/Leonida-Sense/releases/tag/v1.0.5"
+  ],
+  "related_mods": []
+}

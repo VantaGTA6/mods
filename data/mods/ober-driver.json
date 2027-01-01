@@ -1,0 +1,38 @@
+{
+  "id": "ober-driver",
+  "name": "Ober Driver",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "armaku-mods",
+      "url": "https://github.com/armaku-mods"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "jobs"
+  ],
+  "description": "Start a ride-hailing shift from a phone app, drive fares and track daily earnings.",
+  "url": "https://github.com/armaku-mods/OberDriver",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/armaku-mods/OberDriver",
+    "https://github.com/armaku-mods/OberDriver/releases/tag/v0.8.1"
+  ],
+  "related_mods": []
+}

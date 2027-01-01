@@ -6454,5 +6454,233 @@
     "version": "0.2.0",
     "date": "2026-12-31",
     "evidence": "https://github.com/Kompetankedi/gta6-port-cleaner/releases/tag/v0.2.0"
+  },
+  {
+    "id": "blood-chrome",
+    "version": "1.1.0-beta.1",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/Napo29/blood-and-chrome/releases/tag/v1.1.0-beta.1"
+  },
+  {
+    "id": "glock-17-by-vausito",
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Vausito/glock-17/releases/tag/v1.0.0"
+  },
+  {
+    "id": "viui-pack-survival-cross",
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mraerozz/viui-pack-survival-cross/releases/tag/v0.3.0"
+  },
+  {
+    "id": "viui-pack-ink-and-blade",
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mraerozz/viui-pack-ink-blade/releases/tag/v0.3.0"
+  },
+  {
+    "id": "wardrobe-wheel",
+    "version": "1.3.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/NoPantsDev/wardrobe-wheel/releases/tag/v1.3.1"
+  },
+  {
+    "id": "highlight-aware-enemies",
+    "version": "1.1.2",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/big-dutchy/hae/releases/tag/1.1.2"
+  },
+  {
+    "id": "onda",
+    "version": "1.0.0.80",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/OndaRadio/Onda/releases/tag/v1.0.0.80"
+  },
+  {
+    "id": "carsvimod",
+    "version": "1.9.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Lqpv/CarsVIMod/releases/tag/v1.9.0"
+  },
+  {
+    "id": "ppccssxx6",
+    "version": "1.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/FeelFried/PPCCSSXX6/releases/tag/1.0"
+  },
+  {
+    "id": "rock-hard",
+    "version": "0.3.2",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/JickDohnson/rock-hard/releases/tag/v0.3.2"
+  },
+  {
+    "id": "perfect-aim",
+    "version": "1.1.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/garuspl/gta6-perfect-aim/releases/tag/v1.1.0"
+  },
+  {
+    "id": "viceredline",
+    "version": "1.0.3-alpha",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/paulohenriquekavasouza/viceredline/releases/tag/v1.0.3-alpha"
+  },
+  {
+    "id": "scamduel",
+    "version": "1.0.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/dadsmallbuk1/ScamDuel/releases/tag/v1.0.0"
+  },
+  {
+    "id": "real-android-phone",
+    "version": "1.1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/bwcon/vice-real-phone/releases/tag/v1.1.0"
+  },
+  {
+    "id": "vice-patch",
+    "version": "1.4.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/HexAbyss/vice-patch/releases/tag/v1.4.0"
+  },
+  {
+    "id": "gta-vi-turkce-yama-by-vicdum",
+    "version": "1.1.2",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/vicdum/gta-6-turkce-yama/releases/tag/v1.1.2"
+  },
+  {
+    "id": "special-weapons-buyable",
+    "version": "1.4.1",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/Solilord/special-weapons-buyable/releases/tag/v1.4.1"
+  },
+  {
+    "id": "leonida-sense",
+    "version": "1.0.5",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/hisenbergburgendy-ops/Leonida-Sense/releases/tag/v1.0.5"
+  },
+  {
+    "id": "leonida-loadouts",
+    "version": "2.1.2",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/hisenbergburgendy-ops/Leonida-Loadouts/releases/tag/v2.1.2"
+  },
+  {
+    "id": "chop-shop-job",
+    "version": "1.0.3",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/SevenDueces/Chop-Shop-Job/releases/tag/ChopShop"
+  },
+  {
+    "id": "real-jewelry-stores",
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/jnsdias/real-jewelry-stores/releases/tag/v1.0.0"
+  },
+  {
+    "id": "slow-burner",
+    "version": "1.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/GuyliandeJong/slow-burner/releases/tag/v1.0"
+  },
+  {
+    "id": "fair-race",
+    "version": "1.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/GuyliandeJong/fair-race/releases/tag/v1.0"
+  },
+  {
+    "id": "clear-water",
+    "version": "1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/nilszh/clear-water/releases/tag/v1.0"
+  },
+  {
+    "id": "scuba-anywhere",
+    "version": "1.0.1",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/nilszh/scuba-anywhere/releases/tag/v1.0.1"
+  },
+  {
+    "id": "ober-driver",
+    "version": "0.8.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/armaku-mods/OberDriver/releases/tag/v0.8.1"
+  },
+  {
+    "id": "unknown-menu",
+    "version": "0.4.0-beta",
+    "date": "2026-12-01",
+    "evidence": "https://github.com/fsiuhgshiqoih32/unknown-menu/releases/tag/v0.4.0-beta"
+  },
+  {
+    "id": "worldsmith-trainer-vi",
+    "version": "2026.12.30",
+    "date": "2026-12-30",
+    "evidence": "https://gitlab.com/WorldSmithVI/WorldSmithTrainerVI/-/releases/v2026.12.30"
+  },
+  {
+    "id": "yacht-life-extended",
+    "version": "0.0.5",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Paradox101/yacht-life-extended/releases/tag/v0.0.5"
+  },
+  {
+    "id": "gta-6-family-friendly",
+    "version": "1.0-beta",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/Silentfan86/GTA-6-family-friendly/releases/tag/v1.0-beta"
+  },
+  {
+    "id": "larpcity-speedometer",
+    "version": "1.0.10",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/tag/v1.0.10"
+  },
+  {
+    "id": "valoria-radio",
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Biscuitfr/Valoria-Radio/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vi-firstperson",
+    "version": "1.1.1",
+    "date": "2026-12-05",
+    "evidence": "https://github.com/erfet/VI-FirstPerson/releases/tag/v1.1.1"
+  },
+  {
+    "id": "spotify-picker-for-ifruit",
+    "version": "4.0.0",
+    "date": "2026-12-16",
+    "evidence": "https://github.com/Flyturt/i-Fruit-Spotify/releases/tag/v4.0.0"
+  },
+  {
+    "id": "cg84-bettervi-menus-and-uw",
+    "version": "1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/JustBlan1984/CG84-BetterVI-Menus-UW/releases/tag/v1.0"
+  },
+  {
+    "id": "portalworks",
+    "version": "0.22.5",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/nfmous/PortalWorks/releases/tag/v0.22.5"
+  },
+  {
+    "id": "good-boy-by-ekiy",
+    "version": "1.14.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/alexsnap109-a11y/good-boy/releases/tag/v1.14.0"
+  },
+  {
+    "id": "simple-cinematic-camera-mod",
+    "version": "0.3.1",
+    "date": "2026-12-13",
+    "evidence": "https://github.com/embrayage/Simple-Cinematic-Camera-Mod/releases/tag/v0.3.1"
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "id": "rock-hard",
+  "name": "Rock Hard",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JickDohnson",
+      "url": "https://github.com/JickDohnson"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "rhythm"
+  ],
+  "description": "Play a guitar or bass rhythm game on the in-game phone or console. Also offers a Windows edition.",
+  "url": "https://github.com/JickDohnson/rock-hard",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/JickDohnson/rock-hard",
+    "https://github.com/JickDohnson/rock-hard/releases/tag/v0.3.2"
+  ],
+  "related_mods": []
+}

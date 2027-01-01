@@ -1,0 +1,38 @@
+{
+  "id": "good-boy-by-ekiy",
+  "name": "Good Boy by ekiy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ekiy",
+      "url": "https://github.com/alexsnap109-a11y"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "pets"
+  ],
+  "description": "Adds a companion dog with leash controls and behavior for fights in single player.",
+  "url": "https://github.com/alexsnap109-a11y/good-boy",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/alexsnap109-a11y/good-boy",
+    "https://github.com/alexsnap109-a11y/good-boy/releases/tag/v1.14.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vi-firstperson",
+  "name": "VI-FirstPerson",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "erfet",
+      "url": "https://github.com/erfet"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Adds a first-person view and adjustable field of view for the Xbox Series 1.0.2.1 build running on PC.",
+  "url": "https://github.com/erfet/VI-FirstPerson",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/erfet/VI-FirstPerson",
+    "https://github.com/erfet/VI-FirstPerson/releases/tag/v1.1.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "clear-water",
+  "name": "Clear Water",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nilszh",
+      "url": "https://github.com/nilszh"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "diving"
+  ],
+  "description": "Toggle clearer underwater visibility while diving without changing the view above water.",
+  "url": "https://github.com/nilszh/clear-water",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/nilszh/clear-water",
+    "https://github.com/nilszh/clear-water/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

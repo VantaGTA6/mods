@@ -1,0 +1,38 @@
+{
+  "id": "carsvimod",
+  "name": "CarsVIMod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lqpv",
+      "url": "https://github.com/Lqpv"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "customization"
+  ],
+  "description": "Expands garage access and provides a workshop editor for liveries and window stickers.",
+  "url": "https://github.com/Lqpv/CarsVIMod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Lqpv/CarsVIMod",
+    "https://github.com/Lqpv/CarsVIMod/releases/tag/v1.9.0"
+  ],
+  "related_mods": []
+}

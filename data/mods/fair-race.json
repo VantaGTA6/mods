@@ -1,0 +1,38 @@
+{
+  "id": "fair-race",
+  "name": "Fair Race",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GuyliandeJong",
+      "url": "https://github.com/GuyliandeJong"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Disables collisions between racers at Gellhorn Raceway during story races.",
+  "url": "https://github.com/GuyliandeJong/fair-race",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GuyliandeJong/fair-race",
+    "https://github.com/GuyliandeJong/fair-race/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

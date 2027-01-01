@@ -1,0 +1,38 @@
+{
+  "id": "larpcity-speedometer",
+  "name": "LarpCity Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Miatafreak-LC-Mods",
+      "url": "https://github.com/Miatafreak-LC-Mods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "hud"
+  ],
+  "description": "Draws an analog speedometer and tachometer directly into the game frame on LarpCity.",
+  "url": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer",
+    "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/tag/v1.0.10"
+  ],
+  "related_mods": []
+}
