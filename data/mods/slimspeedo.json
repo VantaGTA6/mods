@@ -1,0 +1,40 @@
+{
+  "id": "slimspeedo",
+  "name": "SlimSpeedo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mirrox1337",
+      "url": "https://github.com/mirrox1337"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speedometer"
+  ],
+  "description": "Read speed and trip information in a narrow bar along the bottom of the screen with ViceMenu.",
+  "url": "https://github.com/mirrox1337/slimspeedo",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "ViceMenu"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/mirrox1337/slimspeedo",
+    "https://github.com/mirrox1337/slimspeedo/releases/tag/v6.0.2"
+  ],
+  "related_mods": []
+}

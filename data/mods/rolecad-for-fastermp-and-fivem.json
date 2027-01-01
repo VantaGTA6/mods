@@ -1,0 +1,40 @@
+{
+  "id": "rolecad-for-fastermp-and-fivem",
+  "name": "RoleCAD for FasterMP and FiveM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RoleCAD",
+      "url": "https://github.com/RoleCAD"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "dispatch"
+  ],
+  "description": "Connect a roleplay server to hosted emergency dispatch with a records tablet, service calls and a live unit map.",
+  "url": "https://github.com/RoleCAD/rolecad-fivem",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP or FiveM"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/RoleCAD/rolecad-fivem",
+    "https://github.com/RoleCAD/rolecad-fivem/releases/tag/v1.3.0"
+  ],
+  "related_mods": []
+}

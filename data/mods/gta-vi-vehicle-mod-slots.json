@@ -1,0 +1,37 @@
+{
+  "id": "gta-vi-vehicle-mod-slots",
+  "name": "GTA VI Vehicle Mod Slots",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "cj0104FXZ",
+      "url": "https://github.com/cj0104FXZ"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "reference"
+  ],
+  "description": "Search a bilingual reference to vehicle customization slots and their hashes.",
+  "url": "https://github.com/cj0104FXZ/GTA-VI-Vehicle-Mod-Slots",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/cj0104FXZ/GTA-VI-Vehicle-Mod-Slots"
+  ],
+  "related_mods": []
+}

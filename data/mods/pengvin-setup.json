@@ -1,0 +1,38 @@
+{
+  "id": "pengvin-setup",
+  "name": "PengVIn Setup",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Discodave-Glitch",
+      "url": "https://github.com/Discodave-Glitch"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "linux"
+  ],
+  "description": "Walk through PengVIn setup on Linux desktops and handhelds and create separate game and launcher shortcuts.",
+  "url": "https://github.com/Discodave-Glitch/pengvin-deck-pack",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Discodave-Glitch/pengvin-deck-pack",
+    "https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/tag/v3.2.1"
+  ],
+  "related_mods": []
+}

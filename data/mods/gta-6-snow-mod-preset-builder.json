@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-snow-mod-preset-builder",
+  "name": "GTA 6 Snow Mod Preset Builder",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gta6-snow",
+      "url": "https://github.com/gta6-snow"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "weather"
+  ],
+  "description": "Configure winter weather through a desktop preset builder for Leonida's dormant snow settings.",
+  "url": "https://github.com/gta6-snow/gta-6-snow-mod",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/gta6-snow/gta-6-snow-mod",
+    "https://github.com/gta6-snow/gta-6-snow-mod/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

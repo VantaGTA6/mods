@@ -1,0 +1,39 @@
+{
+  "id": "night-shops-fix",
+  "name": "Night Shops Fix",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "altesockensuppe",
+      "url": "https://github.com/altesockensuppe"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "shops"
+  ],
+  "description": "Reduce distance-check overhead to help All Businesses Close at Night stay within the VISE script budget.",
+  "url": "https://github.com/altesockensuppe/gta6-night-shops",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "All Businesses Close at Night"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/altesockensuppe/gta6-night-shops"
+  ],
+  "related_mods": []
+}

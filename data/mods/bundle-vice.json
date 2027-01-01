@@ -1,0 +1,38 @@
+{
+  "id": "bundle-vice",
+  "name": "Bundle Vice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "V-de-Vito",
+      "url": "https://github.com/V-de-Vito"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "apps"
+  ],
+  "description": "Open eight phone apps from one hub with a shared balance and a quick menu that steps aside during missions.",
+  "url": "https://github.com/V-de-Vito/Vice-Bundle",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/V-de-Vito/Vice-Bundle",
+    "https://github.com/V-de-Vito/Vice-Bundle/releases/tag/v3.0.1"
+  ],
+  "related_mods": []
+}

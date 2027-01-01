@@ -1,0 +1,37 @@
+{
+  "id": "leonida-field-journal",
+  "name": "Leonida Field Journal",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "ImPanick",
+      "url": "https://github.com/ImPanick"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "research"
+  ],
+  "description": "Record controlled gameplay observations in an offline notebook with fixed checklists. Capture remains disabled in the prototype.",
+  "url": "https://github.com/ImPanick/leonida-field-journal",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ImPanick/leonida-field-journal"
+  ],
+  "related_mods": []
+}

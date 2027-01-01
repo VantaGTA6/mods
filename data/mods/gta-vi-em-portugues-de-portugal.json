@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-em-portugues-de-portugal",
+  "name": "GTA VI em Português de Portugal",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Xb4con1",
+      "url": "https://github.com/Xb4con1"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "localization"
+  ],
+  "description": "Use a European Portuguese text adaptation designed for the Tequila environment.",
+  "url": "https://github.com/Xb4con1/GTA6-ptPT-Tequila",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Xb4con1/GTA6-ptPT-Tequila",
+    "https://github.com/Xb4con1/GTA6-ptPT-Tequila/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

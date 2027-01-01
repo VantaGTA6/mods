@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-menu-by-raringm",
+  "name": "GTA VI Menu by RaringM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "RaringM",
+      "url": "https://github.com/RaringM"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Navigate a controller-operated PS5 menu styled after the game interface in English or Spanish.",
+  "url": "https://github.com/RaringM/ps5-gtavi-menu",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/RaringM/ps5-gtavi-menu",
+    "https://github.com/RaringM/ps5-gtavi-menu/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

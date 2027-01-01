@@ -1,0 +1,37 @@
+{
+  "id": "leonida-atlas-by-apenning-hub",
+  "name": "Leonida Atlas by apenning-hub",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "apenning-hub",
+      "url": "https://github.com/apenning-hub"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Ask about shops or missable activities and see the answers pinned on an interactive map.",
+  "url": "https://github.com/apenning-hub/leonida-atlas-map",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Swift"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/apenning-hub/leonida-atlas-map"
+  ],
+  "related_mods": []
+}

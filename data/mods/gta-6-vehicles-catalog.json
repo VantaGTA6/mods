@@ -1,0 +1,37 @@
+{
+  "id": "gta-6-vehicles-catalog",
+  "name": "GTA 6 Vehicles Catalog",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "j-hrq",
+      "url": "https://github.com/j-hrq"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "reference"
+  ],
+  "description": "Match game vehicles to real-world inspirations in a bilingual English and Brazilian Portuguese catalog.",
+  "url": "https://github.com/j-hrq/leonida-vehicles-catalog",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/j-hrq/leonida-vehicles-catalog"
+  ],
+  "related_mods": []
+}

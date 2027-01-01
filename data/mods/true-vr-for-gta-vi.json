@@ -1,0 +1,38 @@
+{
+  "id": "true-vr-for-gta-vi",
+  "name": "TRUE VR for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "rikyroky91-commits",
+      "url": "https://github.com/rikyroky91-commits"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Drive, aim and throw punches with motion controls in a PS5 virtual reality project.",
+  "url": "https://github.com/rikyroky91-commits/TRUE-VR-mod-for-GTA-6",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/rikyroky91-commits/TRUE-VR-mod-for-GTA-6",
+    "https://github.com/rikyroky91-commits/TRUE-VR-mod-for-GTA-6/releases/tag/v2.1.2-true-vr"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pay-and-spray-exclusive-vehicles",
+  "name": "Pay and Spray Exclusive Vehicles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "salohurmann",
+      "url": "https://github.com/salohurmann"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "customization"
+  ],
+  "description": "Allow exclusive vehicles to use Pay 'n' Spray during a running game session.",
+  "url": "https://github.com/salohurmann/gta6-paynspray-unlocker",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/salohurmann/gta6-paynspray-unlocker",
+    "https://github.com/salohurmann/gta6-paynspray-unlocker/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

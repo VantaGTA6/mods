@@ -1,0 +1,38 @@
+{
+  "id": "mod-todoenuno",
+  "name": "Mod-TodoEnUno",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TecnicoLauncher",
+      "url": "https://github.com/TecnicoLauncher"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "controls"
+  ],
+  "description": "Combine field of view, lighting, GPS, speed display and weather controls in a single menu for Suspect.",
+  "url": "https://github.com/TecnicoLauncher/Mod-TodoEnUno",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/TecnicoLauncher/Mod-TodoEnUno",
+    "https://github.com/TecnicoLauncher/Mod-TodoEnUno/releases/tag/v3.2.15"
+  ],
+  "related_mods": []
+}

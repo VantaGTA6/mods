@@ -1,0 +1,37 @@
+{
+  "id": "madhouse",
+  "name": "MADHOUSE",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "FrostyHostMC",
+      "url": "https://github.com/FrostyHostMC"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Manage mods directly from a PS5 through an on-console manager.",
+  "url": "https://github.com/FrostyHostMC/MADHOUSE",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/FrostyHostMC/MADHOUSE"
+  ],
+  "related_mods": []
+}

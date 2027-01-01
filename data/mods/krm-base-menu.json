@@ -1,0 +1,37 @@
+{
+  "id": "krm-base-menu",
+  "name": "KRM Base Menu",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Kr1mX06",
+      "url": "https://github.com/Kr1mX06"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "development"
+  ],
+  "description": "Start a PS5 project from a navigable empty menu with no gameplay actions attached.",
+  "url": "https://github.com/Kr1mX06/krm-base-menu",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Kr1mX06/krm-base-menu"
+  ],
+  "related_mods": []
+}

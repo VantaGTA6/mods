@@ -1,0 +1,37 @@
+{
+  "id": "boat-shop-for-gta-vi",
+  "name": "Boat Shop for GTA VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "XaiZew",
+      "url": "https://github.com/XaiZew"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "boats"
+  ],
+  "description": "Inspect boats at a dock, pay with cash or BuckMe and keep or resell purchased vessels.",
+  "url": "https://github.com/XaiZew/GTAVI_Boat_Shop",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/XaiZew/GTAVI_Boat_Shop"
+  ],
+  "related_mods": []
+}

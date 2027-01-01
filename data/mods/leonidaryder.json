@@ -1,0 +1,38 @@
+{
+  "id": "leonidaryder",
+  "name": "LeonidaRyder",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "PeerRich",
+      "url": "https://github.com/PeerRich"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "controls"
+  ],
+  "description": "Use pedaling on a DH FitLife exercise bike to control acceleration through a Mac Remote Play client.",
+  "url": "https://github.com/PeerRich/LeonidaRyder",
+  "license": "AGPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Objective-C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/PeerRich/LeonidaRyder",
+    "https://github.com/PeerRich/LeonidaRyder/releases/tag/v0.0.7"
+  ],
+  "related_mods": []
+}

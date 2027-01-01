@@ -1,0 +1,38 @@
+{
+  "id": "aizenvi",
+  "name": "AizenVI",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Natryzz",
+      "url": "https://github.com/Natryzz"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "launcher"
+  ],
+  "description": "Select graphics presets and prepare shaders before starting a session from a Windows launcher.",
+  "url": "https://github.com/Natryzz/AizenVI",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Natryzz/AizenVI",
+    "https://github.com/Natryzz/AizenVI/releases/tag/v1.0.4"
+  ],
+  "related_mods": []
+}

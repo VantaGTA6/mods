@@ -1,0 +1,39 @@
+{
+  "id": "save-vi-beta",
+  "name": "Save VI Beta",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "victorschiavinato",
+      "url": "https://github.com/victorschiavinato"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Review manual saves and autosaves separately and edit money, time, characters, inventory and vehicles on Windows.",
+  "url": "https://github.com/victorschiavinato/gtavisaveedit",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/victorschiavinato/gtavisaveedit"
+  ],
+  "related_mods": [
+    "save-garage"
+  ]
+}

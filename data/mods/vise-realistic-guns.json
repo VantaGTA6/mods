@@ -1,0 +1,37 @@
+{
+  "id": "vise-realistic-guns",
+  "name": "VISE Realistic Guns",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "weicongx",
+      "url": "https://github.com/weicongx"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Combine five single-player scripts that change firearm behavior for a more realistic feel.",
+  "url": "https://github.com/weicongx/vise-realistic-guns",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/weicongx/vise-realistic-guns"
+  ],
+  "related_mods": []
+}

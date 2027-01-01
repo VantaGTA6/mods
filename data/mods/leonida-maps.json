@@ -1,0 +1,38 @@
+{
+  "id": "leonida-maps",
+  "name": "Leonida Maps",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Luxbit666",
+      "url": "https://github.com/Luxbit666"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Compare bus, train, bicycle, walking and driving routes to a waypoint from the in-game phone.",
+  "url": "https://github.com/Luxbit666/Leonida-Maps",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Luxbit666/Leonida-Maps",
+    "https://github.com/Luxbit666/Leonida-Maps/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

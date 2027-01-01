@@ -1,0 +1,38 @@
+{
+  "id": "tekila-trainer",
+  "name": "Tekila Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ianjos1993",
+      "url": "https://github.com/ianjos1993"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Use a Worldsmith-derived Vice Neon trainer menu on PC across several community launchers.",
+  "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ianjos1993/TekilaTrainerGTAVI",
+    "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/tag/v1.3.14"
+  ],
+  "related_mods": []
+}

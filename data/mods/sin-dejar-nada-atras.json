@@ -1,0 +1,37 @@
+{
+  "id": "sin-dejar-nada-atras",
+  "name": "Sin dejar nada atrás",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "cpalacio11292",
+      "url": "https://github.com/cpalacio11292"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "progress"
+  ],
+  "description": "Track missions, secrets and collectibles in Spanish on a phone while playing on console.",
+  "url": "https://github.com/cpalacio11292/gta6-companion",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/cpalacio11292/gta6-companion"
+  ],
+  "related_mods": []
+}

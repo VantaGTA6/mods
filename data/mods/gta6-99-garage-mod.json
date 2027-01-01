@@ -1,0 +1,37 @@
+{
+  "id": "gta6-99-garage-mod",
+  "name": "GTA6 99 Garage Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wenroudelemgmo",
+      "url": "https://github.com/wenroudelemgmo"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "Expand the personal vehicle capacity to 99 in the author's C++ project for build 1.0.2.1.",
+  "url": "https://github.com/wenroudelemgmo/GTA6_99Garage_Mod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/wenroudelemgmo/GTA6_99Garage_Mod"
+  ],
+  "related_mods": []
+}

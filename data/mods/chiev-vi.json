@@ -1,0 +1,38 @@
+{
+  "id": "chiev-vi",
+  "name": "Chiev VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lechefdev",
+      "url": "https://github.com/Lechefdev"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Open a story-mode trainer built for ScriptHook VI on supported Windows environments.",
+  "url": "https://github.com/Lechefdev/chiev-vi",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Lechefdev/chiev-vi",
+    "https://github.com/Lechefdev/chiev-vi/releases/tag/v0.7.6"
+  ],
+  "related_mods": []
+}

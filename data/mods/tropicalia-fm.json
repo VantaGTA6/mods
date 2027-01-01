@@ -1,0 +1,38 @@
+{
+  "id": "tropicalia-fm",
+  "name": "Tropicália FM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ysmmfe",
+      "url": "https://github.com/ysmmfe"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Play Spotify through an integrated station on the vehicle radio wheel.",
+  "url": "https://github.com/ysmmfe/tropicalia-fm",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ysmmfe/tropicalia-fm",
+    "https://github.com/ysmmfe/tropicalia-fm/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

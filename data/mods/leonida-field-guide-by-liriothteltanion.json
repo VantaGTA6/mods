@@ -1,0 +1,37 @@
+{
+  "id": "leonida-field-guide-by-liriothteltanion",
+  "name": "Leonida Field Guide by LiriothTeltanion",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "LiriothTeltanion",
+      "url": "https://github.com/LiriothTeltanion"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "missions"
+  ],
+  "description": "Explore a bilingual field guide and carry saved mission progress between devices.",
+  "url": "https://github.com/LiriothTeltanion/LeonidaGuide",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/LiriothTeltanion/LeonidaGuide"
+  ],
+  "related_mods": []
+}

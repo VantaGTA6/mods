@@ -1,0 +1,40 @@
+{
+  "id": "gta-vi-story-co-op-mode",
+  "name": "GTA VI Story Co-op Mode",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "voidlab5",
+      "url": "https://github.com/voidlab5"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Explore a two-player story project built on ReVIved-MP with separate cameras and shared progress.",
+  "url": "https://github.com/voidlab5/story_coop_mode",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "ReVIved-MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/voidlab5/story_coop_mode",
+    "https://github.com/voidlab5/story_coop_mode/releases/tag/v0.9.5"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "luzlink",
+  "name": "LuzLink",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "acuteflower",
+      "url": "https://github.com/acuteflower"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Play as Jason and Lucia in a two-player story project with LAN and peer-to-peer connection options.",
+  "url": "https://github.com/acuteflower/luzlink",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/acuteflower/luzlink",
+    "https://github.com/acuteflower/luzlink/releases/tag/v0.19.2"
+  ],
+  "related_mods": []
+}

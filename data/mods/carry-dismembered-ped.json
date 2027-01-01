@@ -1,0 +1,38 @@
+{
+  "id": "carry-dismembered-ped",
+  "name": "Carry Dismembered Ped",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TG-guy",
+      "url": "https://github.com/TG-guy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "interaction"
+  ],
+  "description": "Use the standard pickup prompt and carry animations on fallen NPCs with missing limbs.",
+  "url": "https://github.com/TG-guy/CarryDismemberedPed",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/TG-guy/CarryDismemberedPed",
+    "https://github.com/TG-guy/CarryDismemberedPed/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

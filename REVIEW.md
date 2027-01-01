@@ -139,3 +139,13 @@ Added 100 projects and 65 dated GitHub releases. Verified the repository identit
 - PhoneRadio adapts auxVI for YouTube Music. Universal Radio adds virtual cable input to Spotify Radio. FP Seat Height adapts camera work from fp-drivecam. ViceWalker adds experimental editing to LeonidaWalker.
 - The Phantom resources have separate repositories and functions. SJ Doorlock targets VI:MP and Phantom Doorlock targets FasterMP. Police Response Overhaul simulates station staffing, while Police Response Time changes dispatch delay.
 - Linked 16 previously illustrated entries and 13 new entries to pinned upstream images. See docs/preview-credits.txt for attribution. Project icons, branding, charts and interface mockups are not proof of gameplay. Phantom Weather uses a mockup.
+
+## 1 January 2027 · 1,500-project review
+
+Added 100 projects and 60 dated GitHub releases. Verified the repository identity and checked links against the GitHub project and release pages. Editorial dates record inclusion. No in-game verification.
+
+- Leonida Link VI is a social phone app, distinct from the Leonida Link progress exporter. Leonida Maps plans transit routes. Sleep In Your Car uses the stopped engine and a timed prompt rather than CarSleep's rear door interaction.
+- Maze Wheels, Engines and Exhausts are separately packaged workshop expansions. RoleCAD is listed once via the resource that explicitly supports FasterMP. Excluded straight ports, translation-only menu forks and alternate packages of existing mods.
+- Leonida Damacy expands GTAmari with World Tour. OwlTrainer builds on MKTrainerVI. Cookie Trainer derives from Kerosene. The Infamous, Forge, Save VI and ViceHex editors acknowledge Save Garage and offer distinct interfaces or workflows. See related entries.
+- PerPlex and ViceTube describe work in progress. GTA6PC Drone is a standalone prototype. Do not infer playable releases from project listings.
+- Linked 19 previously illustrated entries and 14 new entries to pinned upstream images. See docs/preview-credits.txt for attribution. Project icons, branding, charts and interface mockups are not proof of gameplay. GTA Replay and SlimSpeedo use the authors' rendered previews. Nova Trainer Blue credits OpenLeonidaMenu. A second vault-breaching listing was withheld due to possible overlap.

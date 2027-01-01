@@ -1,0 +1,37 @@
+{
+  "id": "tequila-local-co-op",
+  "name": "Tequila Local Co-op",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Atish2007",
+      "url": "https://github.com/Atish2007"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "coop"
+  ],
+  "description": "Explore a local story co-op experiment for two to four players through its patches, build scripts and verification notes.",
+  "url": "https://github.com/Atish2007/gta6-tequila-coop",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Atish2007/gta6-tequila-coop"
+  ],
+  "related_mods": []
+}

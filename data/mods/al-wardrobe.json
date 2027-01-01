@@ -1,0 +1,38 @@
+{
+  "id": "al-wardrobe",
+  "name": "Al-Wardrobe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gybly",
+      "url": "https://github.com/gybly"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Unlock or relock individual garments, sections or whole wardrobe tabs in story mode.",
+  "url": "https://github.com/gybly/Al-Wardrobe",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/gybly/Al-Wardrobe",
+    "https://github.com/gybly/Al-Wardrobe/releases/tag/v0.9.9-alpha"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ai-cestina-for-gta-6",
+  "name": "AI Čeština for GTA 6",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ai-cestina",
+      "url": "https://github.com/ai-cestina"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "localization"
+  ],
+  "description": "Read menus, dialogue, messages and signs in an unofficial AI-assisted Czech translation.",
+  "url": "https://github.com/ai-cestina/gta6-ai-cestina",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ai-cestina/gta6-ai-cestina",
+    "https://github.com/ai-cestina/gta6-ai-cestina/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

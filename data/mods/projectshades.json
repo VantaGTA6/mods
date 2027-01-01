@@ -1,0 +1,37 @@
+{
+  "id": "projectshades",
+  "name": "ProjectShades",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jm9924861-jpg",
+      "url": "https://github.com/jm9924861-jpg"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "scenes"
+  ],
+  "description": "Manage a Windows mod menu and stage scenes through the project's launcher and Scene Studio.",
+  "url": "https://github.com/jm9924861-jpg/projectshades",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/jm9924861-jpg/projectshades"
+  ],
+  "related_mods": []
+}

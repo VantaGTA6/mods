@@ -1,0 +1,37 @@
+{
+  "id": "vicetube",
+  "name": "ViceTube",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dedmuus",
+      "url": "https://github.com/dedmuus"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "video"
+  ],
+  "description": "Follow a proposed phone app for finding and playing YouTube videos. The author marks it as unplayable work in progress.",
+  "url": "https://github.com/dedmuus/ViceTube",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/dedmuus/ViceTube"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "se-speedometer",
+  "name": "SE Speedometer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "StrawberryEggRoll",
+      "url": "https://github.com/StrawberryEggRoll"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speedometer"
+  ],
+  "description": "Show vehicle speed on a round dial, next to the compass or in both places on PengVIn.",
+  "url": "https://github.com/StrawberryEggRoll/SE-Speedometer",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/StrawberryEggRoll/SE-Speedometer",
+    "https://github.com/StrawberryEggRoll/SE-Speedometer/releases/tag/v2.5.0"
+  ],
+  "related_mods": []
+}

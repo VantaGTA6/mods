@@ -1,0 +1,38 @@
+{
+  "id": "beyondvi",
+  "name": "BeyondVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BeyondVI",
+      "url": "https://github.com/BeyondVI"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "needs"
+  ],
+  "description": "Track changing hunger and thirst in an immersion project built around interconnected daily needs.",
+  "url": "https://github.com/BeyondVI/BeyondVI-Project-",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BeyondVI/BeyondVI-Project-",
+    "https://github.com/BeyondVI/BeyondVI-Project-/releases/tag/v1.0.5"
+  ],
+  "related_mods": []
+}

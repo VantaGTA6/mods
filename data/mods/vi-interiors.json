@@ -1,0 +1,38 @@
+{
+  "id": "vi-interiors",
+  "name": "vi-interiors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PhialsBasement",
+      "url": "https://github.com/PhialsBasement"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "interiors"
+  ],
+  "description": "Add enterable interiors with working doors through individual JSON definitions for PengVIn.",
+  "url": "https://github.com/PhialsBasement/vi-interiors",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/PhialsBasement/vi-interiors",
+    "https://github.com/PhialsBasement/vi-interiors/releases/tag/v0.7.1"
+  ],
+  "related_mods": []
+}

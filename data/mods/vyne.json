@@ -1,0 +1,38 @@
+{
+  "id": "vyne",
+  "name": "VYNE",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VYNEMenu",
+      "url": "https://github.com/VYNEMenu"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Use quick commands and add-ons in a cross-platform story-mode menu for Windows and Linux.",
+  "url": "https://github.com/VYNEMenu/VYNE",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/VYNEMenu/VYNE",
+    "https://github.com/VYNEMenu/VYNE/releases/tag/v1.0.7"
+  ],
+  "related_mods": []
+}

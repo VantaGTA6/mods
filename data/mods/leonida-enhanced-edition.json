@@ -1,0 +1,38 @@
+{
+  "id": "leonida-enhanced-edition",
+  "name": "Leonida Enhanced Edition",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lowbit",
+      "url": "https://github.com/lowbit"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "graphics"
+  ],
+  "description": "Combine PS5 display adjustments, rain and weather fixes and a personal music station.",
+  "url": "https://github.com/lowbit/leonida-enhanced-edition",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/lowbit/leonida-enhanced-edition",
+    "https://github.com/lowbit/leonida-enhanced-edition/releases/tag/v3.4.0"
+  ],
+  "related_mods": []
+}

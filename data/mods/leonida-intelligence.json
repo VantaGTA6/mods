@@ -1,0 +1,37 @@
+{
+  "id": "leonida-intelligence",
+  "name": "Leonida Intelligence",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "raphaelterencio",
+      "url": "https://github.com/raphaelterencio"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "progress"
+  ],
+  "description": "Track progress locally with spoiler protection and back up or restore the companion's state using JSON.",
+  "url": "https://github.com/raphaelterencio/leonida-intelligence",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/raphaelterencio/leonida-intelligence"
+  ],
+  "related_mods": []
+}

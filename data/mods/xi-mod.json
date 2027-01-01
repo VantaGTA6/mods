@@ -1,0 +1,38 @@
+{
+  "id": "xi-mod",
+  "name": "XI MOD",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "XxxX0MZ",
+      "url": "https://github.com/XxxX0MZ"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Manage mods locally across game libraries with dedicated support for GTA VI community launchers.",
+  "url": "https://github.com/XxxX0MZ/XI-MOD",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/XxxX0MZ/XI-MOD",
+    "https://github.com/XxxX0MZ/XI-MOD/releases/tag/v2.5.3"
+  ],
+  "related_mods": []
+}

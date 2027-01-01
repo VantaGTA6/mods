@@ -1,0 +1,40 @@
+{
+  "id": "cookie-trainer",
+  "name": "Cookie Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sn7d",
+      "url": "https://github.com/sn7d"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Set up a film shoot with character outfits, vehicle spawning, teleports and character spawning.",
+  "url": "https://github.com/sn7d/Cookie-Trainer",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/sn7d/Cookie-Trainer",
+    "https://github.com/sn7d/Cookie-Trainer/releases/tag/v1.5.1-alpha"
+  ],
+  "related_mods": [
+    "kerosene"
+  ]
+}

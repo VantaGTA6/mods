@@ -1,0 +1,40 @@
+{
+  "id": "infamousgta6-editor-and-companion",
+  "name": "InfamousGTA6 Editor and Companion",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "ChrisTheInfamous-REAL",
+      "url": "https://github.com/ChrisTheInfamous-REAL"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Manage story saves from Windows with a desktop editor and a companion for direct PS5 transfers.",
+  "url": "https://github.com/ChrisTheInfamous-REAL/Infamous-GTA6-Editor-Companion",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ChrisTheInfamous-REAL/Infamous-GTA6-Editor-Companion",
+    "https://github.com/ChrisTheInfamous-REAL/Infamous-GTA6-Editor-Companion/releases/tag/v1.6.0"
+  ],
+  "related_mods": [
+    "save-garage"
+  ]
+}

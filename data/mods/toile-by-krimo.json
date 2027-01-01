@@ -1,0 +1,39 @@
+{
+  "id": "toile-by-krimo",
+  "name": "Toile by Krimo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kr1mX06",
+      "url": "https://github.com/Kr1mX06"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "traversal"
+  ],
+  "description": "Experiment with web swinging, wall running, crawling and flips in a work-in-progress PS5 plugin for CHAMPION.",
+  "url": "https://github.com/Kr1mX06/gta6-spider-man",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "CHAMPION"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Kr1mX06/gta6-spider-man"
+  ],
+  "related_mods": []
+}

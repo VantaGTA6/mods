@@ -1,0 +1,37 @@
+{
+  "id": "gta-vi-platinum-and-100-checklist",
+  "name": "GTA VI Platinum and 100% Checklist",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "atafoa",
+      "url": "https://github.com/atafoa"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "completion"
+  ],
+  "description": "Track trophies, achievements and individual steps toward full completion in a self-contained checklist.",
+  "url": "https://github.com/atafoa/gta6-platinum-checklist",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/atafoa/gta6-platinum-checklist"
+  ],
+  "related_mods": []
+}

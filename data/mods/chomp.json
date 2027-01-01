@@ -1,0 +1,38 @@
+{
+  "id": "chomp",
+  "name": "Chomp",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "dhannyell",
+      "url": "https://github.com/dhannyell"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "archives"
+  ],
+  "description": "Browse local RPF9 archives and preview 3D models and other supported assets in a Rust desktop viewer.",
+  "url": "https://github.com/dhannyell/chomp",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/dhannyell/chomp",
+    "https://github.com/dhannyell/chomp/releases/tag/v1.6.5"
+  ],
+  "related_mods": []
+}

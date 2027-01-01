@@ -1,0 +1,38 @@
+{
+  "id": "sawgrass-launcher",
+  "name": "Sawgrass Launcher",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "grass-mp",
+      "url": "https://github.com/grass-mp"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "launcher"
+  ],
+  "description": "Follow development of the public launcher for Sawgrass multiplayer. The server and client module are maintained separately.",
+  "url": "https://github.com/grass-mp/sawgrass",
+  "license": "AGPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/grass-mp/sawgrass",
+    "https://github.com/grass-mp/sawgrass/releases/tag/v0.4.6"
+  ],
+  "related_mods": []
+}

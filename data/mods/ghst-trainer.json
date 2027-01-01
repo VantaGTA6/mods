@@ -1,0 +1,38 @@
+{
+  "id": "ghst-trainer",
+  "name": "GHST Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ghstace",
+      "url": "https://github.com/ghstace"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Open a compact F4 trainer with a dark translucent interface on VIctory-NVIDIA.",
+  "url": "https://github.com/ghstace/ghst-trainer",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ghstace/ghst-trainer",
+    "https://github.com/ghstace/ghst-trainer/releases/tag/v0.5.11"
+  ],
+  "related_mods": []
+}

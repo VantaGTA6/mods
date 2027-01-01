@@ -1,0 +1,39 @@
+{
+  "id": "fluffyjson",
+  "name": "FluffyJSON",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Desharmonie258",
+      "url": "https://github.com/Desharmonie258"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "customization"
+  ],
+  "description": "Expand the body hair options at Jason's safehouse mirror from two choices to five density levels.",
+  "url": "https://github.com/Desharmonie258/FluffyJSON",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Desharmonie258/FluffyJSON",
+    "https://github.com/Desharmonie258/FluffyJSON/releases/tag/v1.0.3"
+  ],
+  "related_mods": []
+}

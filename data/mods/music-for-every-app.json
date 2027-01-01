@@ -1,0 +1,40 @@
+{
+  "id": "music-for-every-app",
+  "name": "Music for Every App",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Vorobey1234",
+      "url": "https://github.com/Vorobey1234"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Route desktop application audio into a dedicated PC radio station derived from the Spotify Radio engine.",
+  "url": "https://github.com/Vorobey1234/gta-6-music-for-every-app",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Vorobey1234/gta-6-music-for-every-app",
+    "https://github.com/Vorobey1234/gta-6-music-for-every-app/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "spotify-radio"
+  ]
+}

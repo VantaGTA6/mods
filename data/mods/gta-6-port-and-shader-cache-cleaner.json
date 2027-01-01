@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-port-and-shader-cache-cleaner",
+  "name": "GTA 6 Port and Shader Cache Cleaner",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Kompetankedi",
+      "url": "https://github.com/Kompetankedi"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "maintenance"
+  ],
+  "description": "Review port and shader cache cleanup options in a Rust desktop utility with a Turkish interface.",
+  "url": "https://github.com/Kompetankedi/gta6-port-cleaner",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Kompetankedi/gta6-port-cleaner",
+    "https://github.com/Kompetankedi/gta6-port-cleaner/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

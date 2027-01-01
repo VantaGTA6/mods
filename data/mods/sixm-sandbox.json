@@ -1,0 +1,37 @@
+{
+  "id": "sixm-sandbox",
+  "name": "SixM Sandbox",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Opie-Winston",
+      "url": "https://github.com/Opie-Winston"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "prototype"
+  ],
+  "description": "Test a separate free-roam launcher profile that starts without loading a campaign save.",
+  "url": "https://github.com/Opie-Winston/SixM-Sandbox",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Opie-Winston/SixM-Sandbox"
+  ],
+  "related_mods": []
+}

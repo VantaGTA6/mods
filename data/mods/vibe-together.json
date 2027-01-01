@@ -1,0 +1,39 @@
+{
+  "id": "vibe-together",
+  "name": "VIbe Together",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Temerarious",
+      "url": "https://github.com/Temerarious"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Host a lobby from the phone, invite friends and browse public multiplayer servers from one app.",
+  "url": "https://github.com/Temerarious/VIbe-Together",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Temerarious/VIbe-Together",
+    "https://github.com/Temerarious/VIbe-Together/releases/tag/v1.6.0"
+  ],
+  "related_mods": []
+}

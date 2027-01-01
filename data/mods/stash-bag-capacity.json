@@ -1,0 +1,37 @@
+{
+  "id": "stash-bag-capacity",
+  "name": "Stash Bag Capacity",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "gw1337x",
+      "url": "https://github.com/gw1337x"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "storage"
+  ],
+  "description": "Raise the amount of marked bills, jewelry and other loot the stash bag can carry on PengVIn.",
+  "url": "https://github.com/gw1337x/pengvin-stash-bag",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/gw1337x/pengvin-stash-bag"
+  ],
+  "related_mods": []
+}

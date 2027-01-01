@@ -1,0 +1,37 @@
+{
+  "id": "sleep-in-your-car",
+  "name": "Sleep In Your Car",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Clairikus",
+      "url": "https://github.com/Clairikus"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "sleep"
+  ],
+  "description": "Stop the engine and use a timed prompt to sleep for six game hours without leaving the car.",
+  "url": "https://github.com/Clairikus/Sleep-In-Vehicle-",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Clairikus/Sleep-In-Vehicle-"
+  ],
+  "related_mods": []
+}

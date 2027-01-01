@@ -1,0 +1,40 @@
+{
+  "id": "vicehex",
+  "name": "ViceHex",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "spk-c",
+      "url": "https://github.com/spk-c"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Convert and edit story saves across supported console and PC environments.",
+  "url": "https://github.com/spk-c/ViceHex",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/spk-c/ViceHex",
+    "https://github.com/spk-c/ViceHex/releases/tag/v1.39.0"
+  ],
+  "related_mods": [
+    "save-garage"
+  ]
+}

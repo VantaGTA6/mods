@@ -1,0 +1,39 @@
+{
+  "id": "combat-roll-for-sixm",
+  "name": "Combat Roll for SixM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dekusx",
+      "url": "https://github.com/dekusx"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "movement"
+  ],
+  "description": "Roll in multiple directions while staying aligned with the ground and facing the target when aiming.",
+  "url": "https://github.com/dekusx/sixm-combat-roll",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/dekusx/sixm-combat-roll"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "bikestash",
+  "name": "BikeStash",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "matstar862",
+      "url": "https://github.com/matstar862"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "storage"
+  ],
+  "description": "Stow stash bags on motorcycles and transport them to a fence using the familiar vehicle storage controls.",
+  "url": "https://github.com/matstar862/BikeStash",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE",
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/matstar862/BikeStash",
+    "https://github.com/matstar862/BikeStash/releases/tag/v0.14.2"
+  ],
+  "related_mods": []
+}

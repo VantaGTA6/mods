@@ -1,0 +1,38 @@
+{
+  "id": "hotwire-vi",
+  "name": "HOTWIRE VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "LeDegenFr",
+      "url": "https://github.com/LeDegenFr"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Navigate a PS5 story-mode menu in French or English.",
+  "url": "https://github.com/LeDegenFr/ModMenu-GTAVI-FR",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/LeDegenFr/ModMenu-GTAVI-FR",
+    "https://github.com/LeDegenFr/ModMenu-GTAVI-FR/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "leonida-unscripted",
+  "name": "Leonida Unscripted",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "crich98",
+      "url": "https://github.com/crich98"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "missions"
+  ],
+  "description": "Explore the atlas and switch to generated mission prompts from a web companion with adaptive map density.",
+  "url": "https://github.com/crich98/LeonidaUnscripted",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/crich98/LeonidaUnscripted"
+  ],
+  "related_mods": []
+}

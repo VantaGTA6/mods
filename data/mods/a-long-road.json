@@ -1,0 +1,37 @@
+{
+  "id": "a-long-road",
+  "name": "A Long Road",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Pescovisck",
+      "url": "https://github.com/Pescovisck"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "completion"
+  ],
+  "description": "Plan a route to full completion using a Leonida map and a step-by-step checklist.",
+  "url": "https://github.com/Pescovisck/ALongRoad",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Pescovisck/ALongRoad"
+  ],
+  "related_mods": []
+}

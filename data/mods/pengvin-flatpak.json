@@ -1,0 +1,38 @@
+{
+  "id": "pengvin-flatpak",
+  "name": "PengVIn Flatpak",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "piv-pav",
+      "url": "https://github.com/piv-pav"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "linux"
+  ],
+  "description": "Build a versioned Linux Flatpak package for PengVIn from upstream repositories.",
+  "url": "https://github.com/piv-pav/pengvin-flatpak",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Dockerfile"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/piv-pav/pengvin-flatpak",
+    "https://github.com/piv-pav/pengvin-flatpak/releases/tag/v0.3.3"
+  ],
+  "related_mods": []
+}

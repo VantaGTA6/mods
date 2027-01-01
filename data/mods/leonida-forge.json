@@ -1,0 +1,40 @@
+{
+  "id": "leonida-forge",
+  "name": "Leonida Forge",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Gokurotto35",
+      "url": "https://github.com/Gokurotto35"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Edit a PS5 story save to manage funds, garage vehicles, plates, weapons and clothing.",
+  "url": "https://github.com/Gokurotto35/leonida-forge",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Gokurotto35/leonida-forge",
+    "https://github.com/Gokurotto35/leonida-forge/releases/tag/v1.1.0"
+  ],
+  "related_mods": [
+    "save-garage"
+  ]
+}

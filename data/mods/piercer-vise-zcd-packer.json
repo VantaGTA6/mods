@@ -1,0 +1,37 @@
+{
+  "id": "piercer-vise-zcd-packer",
+  "name": "Piercer VISE ZCD Packer",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "PIERCER13",
+      "url": "https://github.com/PIERCER13"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "animations"
+  ],
+  "description": "Organize custom animation files into packs to work around the VISE animation listing limit.",
+  "url": "https://github.com/PIERCER13/piercer_vise-zcd-packer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/PIERCER13/piercer_vise-zcd-packer"
+  ],
+  "related_mods": []
+}

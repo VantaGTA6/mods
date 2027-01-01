@@ -1,0 +1,38 @@
+{
+  "id": "vodka-noyellowtint",
+  "name": "VODKA NoYellowTint",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BigBeardedMan",
+      "url": "https://github.com/BigBeardedMan"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "color"
+  ],
+  "description": "Reduce the warm yellow-green tint of the PC presentation with a standalone color adjustment plugin.",
+  "url": "https://github.com/BigBeardedMan/vodka-no-yellow-tint",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BigBeardedMan/vodka-no-yellow-tint",
+    "https://github.com/BigBeardedMan/vodka-no-yellow-tint/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

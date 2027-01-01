@@ -1,0 +1,40 @@
+{
+  "id": "leonida-link-vi",
+  "name": "Leonida Link VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ssnticrgt",
+      "url": "https://github.com/ssnticrgt"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "social"
+  ],
+  "description": "Exchange camera photos, chat with friends and trade vehicles from a phone app for story mode.",
+  "url": "https://github.com/ssnticrgt/leonida-link-vi",
+  "license": "All rights reserved (personal use only)",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "App Store VI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ssnticrgt/leonida-link-vi",
+    "https://github.com/ssnticrgt/leonida-link-vi/releases/tag/v0.16.1-beta"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "rpf-loader-vi",
+  "name": "RPF Loader VI",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Nazzgy",
+      "url": "https://github.com/Nazzgy"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "archives"
+  ],
+  "description": "Read local archive entries and query their metadata through an experimental read-only plugin API.",
+  "url": "https://github.com/Nazzgy/RPF-Loader-VI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Nazzgy/RPF-Loader-VI",
+    "https://github.com/Nazzgy/RPF-Loader-VI/releases/tag/v0.1.0-alpha.2"
+  ],
+  "related_mods": []
+}

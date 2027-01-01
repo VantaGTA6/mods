@@ -1,0 +1,37 @@
+{
+  "id": "vicefart",
+  "name": "Vicefart",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lucaszx4",
+      "url": "https://github.com/Lucaszx4"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Access an offline story-mode menu implemented as a native ViceHook plugin.",
+  "url": "https://github.com/Lucaszx4/Vicefart",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Lucaszx4/Vicefart"
+  ],
+  "related_mods": []
+}

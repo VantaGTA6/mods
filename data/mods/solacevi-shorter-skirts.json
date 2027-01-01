@@ -1,0 +1,40 @@
+{
+  "id": "solacevi-shorter-skirts",
+  "name": "SolaceVI Shorter Skirts",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "relevant3131",
+      "url": "https://github.com/relevant3131"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Adjust skirt length with a clothing add-on for SolaceVI.",
+  "url": "https://github.com/relevant3131/shorter-skirts",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "SolaceVI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/relevant3131/shorter-skirts",
+    "https://github.com/relevant3131/shorter-skirts/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

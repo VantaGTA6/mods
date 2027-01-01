@@ -1,0 +1,37 @@
+{
+  "id": "rental-mansory",
+  "name": "Rental Mansory",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xDaniau",
+      "url": "https://github.com/xDaniau"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "rental"
+  ],
+  "description": "Replace the rental agency selection with customized cars featuring carbon trim and bold paintwork.",
+  "url": "https://github.com/xDaniau/Rental-Mansory",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xDaniau/Rental-Mansory"
+  ],
+  "related_mods": []
+}

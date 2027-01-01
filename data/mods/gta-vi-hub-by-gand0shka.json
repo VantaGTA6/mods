@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-hub-by-gand0shka",
+  "name": "GTA VI Hub by gand0shka",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "gand0shka",
+      "url": "https://github.com/gand0shka"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Organize game builds and manage their saves from a Windows desktop library.",
+  "url": "https://github.com/gand0shka/GTA-VI-Hub",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/gand0shka/GTA-VI-Hub",
+    "https://github.com/gand0shka/GTA-VI-Hub/releases/tag/v1.1.15"
+  ],
+  "related_mods": []
+}

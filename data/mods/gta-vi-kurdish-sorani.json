@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-kurdish-sorani",
+  "name": "GTA VI Kurdish Sorani",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dnil3x",
+      "url": "https://github.com/dnil3x"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "localization"
+  ],
+  "description": "Build a Sorani Kurdish text localization using the player's own game files.",
+  "url": "https://github.com/dnil3x/gta6-kurdish",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/dnil3x/gta6-kurdish",
+    "https://github.com/dnil3x/gta6-kurdish/releases/tag/v1.1.1"
+  ],
+  "related_mods": []
+}

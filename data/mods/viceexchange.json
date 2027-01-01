@@ -1,0 +1,38 @@
+{
+  "id": "viceexchange",
+  "name": "ViceExchange",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "SaveRift",
+      "url": "https://github.com/SaveRift"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Edit PS5 and Xbox story saves through a browser desktop with installable editor apps.",
+  "url": "https://github.com/SaveRift/ViceExchange",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/SaveRift/ViceExchange",
+    "https://github.com/SaveRift/ViceExchange/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

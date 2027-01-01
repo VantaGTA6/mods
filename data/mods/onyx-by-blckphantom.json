@@ -1,0 +1,39 @@
+{
+  "id": "onyx-by-blckphantom",
+  "name": "Onyx by BlckPhantom",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "BlackPhantomm",
+      "url": "https://github.com/BlackPhantomm"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "roleplay"
+  ],
+  "description": "Prototype a roleplay server with character, job, money and staff resources. The author reports bot testing only.",
+  "url": "https://github.com/BlackPhantomm/Onyx",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BlackPhantomm/Onyx"
+  ],
+  "related_mods": []
+}

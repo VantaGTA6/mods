@@ -1,0 +1,37 @@
+{
+  "id": "gta6pc-drone",
+  "name": "GTA6PC Drone",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Gbetsallot",
+      "url": "https://github.com/Gbetsallot"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "prototype"
+  ],
+  "description": "Explore a standalone flight-control prototype intended for a future drone mod. It has no confirmed game integration.",
+  "url": "https://github.com/Gbetsallot/GTA6PC-DRONE",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Gbetsallot/GTA6PC-DRONE"
+  ],
+  "related_mods": []
+}

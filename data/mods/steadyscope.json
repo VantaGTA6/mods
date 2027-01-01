@@ -1,0 +1,38 @@
+{
+  "id": "steadyscope",
+  "name": "Steadyscope",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "isidrosantiago",
+      "url": "https://github.com/isidrosantiago"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "aiming"
+  ],
+  "description": "Reduce abrupt mouse movement at high magnification when using scopes on VODKA.",
+  "url": "https://github.com/isidrosantiago/steadyscope",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/isidrosantiago/steadyscope",
+    "https://github.com/isidrosantiago/steadyscope/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

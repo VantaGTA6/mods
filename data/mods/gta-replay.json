@@ -1,0 +1,37 @@
+{
+  "id": "gta-replay",
+  "name": "GTA Replay",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BrianJr03",
+      "url": "https://github.com/BrianJr03"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Replay completed missions on PS5 and restore the previous story progress afterward.",
+  "url": "https://github.com/BrianJr03/gta6-mission-replay-ps5",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BrianJr03/gta6-mission-replay-ps5"
+  ],
+  "related_mods": []
+}

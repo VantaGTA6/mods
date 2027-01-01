@@ -1,0 +1,37 @@
+{
+  "id": "falsekeys",
+  "name": "falsekeys",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "eliasertl",
+      "url": "https://github.com/eliasertl"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Configure keyboard and mouse controls from an in-game bindings screen instead of editing an INI file.",
+  "url": "https://github.com/eliasertl/falsekeys",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/eliasertl/falsekeys"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "fruitbasket",
+  "name": "FruitBasket",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "hadobedo",
+      "url": "https://github.com/hadobedo"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "apps"
+  ],
+  "description": "Manage phone apps from the iFruit screen on PS5, including installation, updates and removal.",
+  "url": "https://github.com/hadobedo/FruitBasket",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/hadobedo/FruitBasket",
+    "https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.10"
+  ],
+  "related_mods": []
+}

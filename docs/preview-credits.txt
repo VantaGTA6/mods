@@ -185,6 +185,20 @@ Phantom Postal - Copyright (c) 2026 Zach Insco
 RadioManager and Radio Subtitles - Copyright (c) 2026 Rxdey
 SpeedForce - Copyright (c) 2026 The SpeedForce author
 
+GPS HUD - Copyright (c) 2026 garuspl
+Skindicate - Copyright (c) 2026 Artem Shevchenko
+Saltgrass Freight - Copyright (c) 2026 Garulf
+Vice Livery Studio - Copyright (c) 2026 Ekyeil
+Unlock Doors - Copyright (c) 2026 JamesCicada
+Window Title - Copyright (c) 2026 femurfracture
+SolaceVI Outfit Generator - Copyright (c) 2026 SolaceVI
+Nova Trainer Blue - Copyright (c) 2026 James St-Pierre
+KRM Base Menu - Copyright (c) 2026 Rim-K06510
+Leonida Story Map - Copyright (c) 2026 Muppetsg2
+Cookie Trainer - Copyright (c) 2026 Cookiecodes / Portions copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene)
+GTA VI Save Manager by xposedbones - Copyright (c) 2026 gta-vi-saves-manager contributors
+SlimSpeedo - Copyright (c) 2026 mirrox1337
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -298,3 +312,23 @@ ReCast - https://github.com/Chaneklaus/ReCast
 Vice City Studio - https://github.com/DVS-code/Vice-City-Studio
 4K for Potatoes - https://github.com/affifuddin-hazam/4K-for-Potatoes
 Duomp - https://github.com/Brody987/duomp
+Mod Studio VI - https://github.com/feretmarty-art/Mod-Studio-VI
+Audacity 6 Modloader - https://github.com/Audacity6L/Audacity-6-Modloader
+Better Speedometer - https://github.com/Yannam-Builds/better-speedometer
+NativeQuit - https://github.com/0xAuro/NativeQuit
+ViceShot - https://github.com/therealyoy0/ViceShot
+YAGL - https://github.com/joaovperin/gta-saveswitcher
+gVIro Aim - https://github.com/SixEyedVixen/gVIro-Aim
+Omni Radio - https://github.com/AsrielXuwu/Omni-Radio
+FruitWeather - https://github.com/rigid94/FruitWeather
+GTA6Lens - https://github.com/DVS-code/GTA6Lens
+Curbside - https://github.com/HoodRaticus/Curbside
+QualyExhaustBoost - https://github.com/oQualy/QualyExhaustBoost
+MADHOUSE - https://github.com/FrostyHostMC/MADHOUSE
+GTA VI Hub by gand0shka - https://github.com/gand0shka/GTA-VI-Hub
+VYNE - https://github.com/VYNEMenu/VYNE
+GTA Replay - https://github.com/BrianJr03/gta6-mission-replay-ps5
+VIbe Together - https://github.com/Temerarious/VIbe-Together
+OwlTrainer - https://github.com/rodrigovieira181-cpu/OwlTrainer
+Leonida Forge - https://github.com/Gokurotto35/leonida-forge
+Chiev VI - https://github.com/Lechefdev/chiev-vi

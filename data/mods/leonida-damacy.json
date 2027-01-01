@@ -1,0 +1,40 @@
+{
+  "id": "leonida-damacy",
+  "name": "Leonida Damacy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Bentley734",
+      "url": "https://github.com/Bentley734"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "arcade"
+  ],
+  "description": "Roll through Leonida in a GTAmari expansion with a World Tour mode and a collection book.",
+  "url": "https://github.com/Bentley734/Leonida-Damacy",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Bentley734/Leonida-Damacy",
+    "https://github.com/Bentley734/Leonida-Damacy/releases/tag/v0.53.0"
+  ],
+  "related_mods": [
+    "gtamari"
+  ]
+}

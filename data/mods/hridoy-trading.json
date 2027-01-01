@@ -1,0 +1,37 @@
+{
+  "id": "hridoy-trading",
+  "name": "Hridoy Trading",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hridoyksa15-gif",
+      "url": "https://github.com/hridoyksa15-gif"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "economy"
+  ],
+  "description": "Simulate spot and futures trading from an in-game portfolio with a virtual wallet and multiple asset classes.",
+  "url": "https://github.com/hridoyksa15-gif/Hridoy-Trading",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/hridoyksa15-gif/Hridoy-Trading"
+  ],
+  "related_mods": []
+}

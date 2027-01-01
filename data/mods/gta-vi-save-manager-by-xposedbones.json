@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-save-manager-by-xposedbones",
+  "name": "GTA VI Save Manager by xposedbones",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "xposedbones",
+      "url": "https://github.com/xposedbones"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "saves"
+  ],
+  "description": "Export, label and switch between multiple story saves in a small Windows utility built with Rust.",
+  "url": "https://github.com/xposedbones/gta-vi-saves-manager",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xposedbones/gta-vi-saves-manager",
+    "https://github.com/xposedbones/gta-vi-saves-manager/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

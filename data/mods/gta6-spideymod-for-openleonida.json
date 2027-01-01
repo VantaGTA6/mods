@@ -1,0 +1,39 @@
+{
+  "id": "gta6-spideymod-for-openleonida",
+  "name": "GTA6 Spideymod for OpenLeonida",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "meneerkrabs",
+      "url": "https://github.com/meneerkrabs"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "traversal"
+  ],
+  "description": "Add a web swing toggle to the OpenLeonida self menu for rope-based movement on PS5.",
+  "url": "https://github.com/meneerkrabs/GTA6-Spideymod",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "OpenLeonida"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/meneerkrabs/GTA6-Spideymod"
+  ],
+  "related_mods": []
+}

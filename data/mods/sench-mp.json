@@ -1,0 +1,37 @@
+{
+  "id": "sench-mp",
+  "name": "Sench MP",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "senchsus",
+      "url": "https://github.com/senchsus"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Experiment with privately hosted two-player and three-player co-op sessions on PC.",
+  "url": "https://github.com/senchsus/SenchMP",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/senchsus/SenchMP"
+  ],
+  "related_mods": []
+}

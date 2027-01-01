@@ -1,0 +1,37 @@
+{
+  "id": "leonida-story-map",
+  "name": "Leonida Story Map",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Muppetsg2",
+      "url": "https://github.com/Muppetsg2"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "missions"
+  ],
+  "description": "Set the current chapter and mark completed missions to adapt an interactive map to story progress.",
+  "url": "https://github.com/Muppetsg2/leonida-story-map",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Muppetsg2/leonida-story-map"
+  ],
+  "related_mods": []
+}

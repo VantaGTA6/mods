@@ -1,0 +1,37 @@
+{
+  "id": "perplex",
+  "name": "PerPlex",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ElementZeroS7L",
+      "url": "https://github.com/ElementZeroS7L"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Proposed integration for watching a personal Plex library on safehouse televisions. The author describes an early design without a playable release.",
+  "url": "https://github.com/ElementZeroS7L/PerPlex-GTA6",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/ElementZeroS7L/PerPlex-GTA6"
+  ],
+  "related_mods": []
+}

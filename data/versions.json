@@ -6094,5 +6094,365 @@
     "version": "1.4.0",
     "date": "2026-12-15",
     "evidence": "https://github.com/drschnalli/schnallbox-sixm/releases/tag/v1.4.0"
+  },
+  {
+    "id": "fruitbasket",
+    "version": "0.3.10",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.10"
+  },
+  {
+    "id": "leonidaryder",
+    "version": "0.0.7",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/PeerRich/LeonidaRyder/releases/tag/v0.0.7"
+  },
+  {
+    "id": "leonida-link-vi",
+    "version": "0.16.1-beta",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/ssnticrgt/leonida-link-vi/releases/tag/v0.16.1-beta"
+  },
+  {
+    "id": "bundle-vice",
+    "version": "3.0.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/V-de-Vito/Vice-Bundle/releases/tag/v3.0.1"
+  },
+  {
+    "id": "maze-wheels",
+    "version": "1.1.5",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/rfg533/MazeWheels/releases/tag/v1.1.5"
+  },
+  {
+    "id": "maze-exhausts",
+    "version": "1.0.5",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/rfg533/MazeExhausts/releases/tag/v1.0.5"
+  },
+  {
+    "id": "maze-engines",
+    "version": "1.5.5",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/rfg533/MazeEngines/releases/tag/v1.5.5"
+  },
+  {
+    "id": "beyondvi",
+    "version": "1.0.5",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/BeyondVI/BeyondVI-Project-/releases/tag/v1.0.5"
+  },
+  {
+    "id": "pengvin-setup",
+    "version": "3.2.1",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/tag/v3.2.1"
+  },
+  {
+    "id": "true-vr-for-gta-vi",
+    "version": "2.1.2-true-vr",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/rikyroky91-commits/TRUE-VR-mod-for-GTA-6/releases/tag/v2.1.2-true-vr"
+  },
+  {
+    "id": "gta6-plus-trainer",
+    "version": "1.0.6-v1.4",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/bigdaddy-2142/GTA6-Plus-Trainer/releases/tag/1.0.6-v1.4"
+  },
+  {
+    "id": "se-speedometer",
+    "version": "2.5.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/StrawberryEggRoll/SE-Speedometer/releases/tag/v2.5.0"
+  },
+  {
+    "id": "gta-vi-em-portugues-de-portugal",
+    "version": "1.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/Xb4con1/GTA6-ptPT-Tequila/releases/tag/v1.0"
+  },
+  {
+    "id": "gta-vi-hub-by-gand0shka",
+    "version": "1.1.15",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/gand0shka/GTA-VI-Hub/releases/tag/v1.1.15"
+  },
+  {
+    "id": "leonida-enhanced-edition",
+    "version": "3.4.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/lowbit/leonida-enhanced-edition/releases/tag/v3.4.0"
+  },
+  {
+    "id": "vyne",
+    "version": "1.0.7",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/VYNEMenu/VYNE/releases/tag/v1.0.7"
+  },
+  {
+    "id": "solacevi-shorter-skirts",
+    "version": "1.1.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/relevant3131/shorter-skirts/releases/tag/v1.1.0"
+  },
+  {
+    "id": "infamousgta6-editor-and-companion",
+    "version": "1.6.0",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/ChrisTheInfamous-REAL/Infamous-GTA6-Editor-Companion/releases/tag/v1.6.0"
+  },
+  {
+    "id": "vibe-together",
+    "version": "1.6.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/Temerarious/VIbe-Together/releases/tag/v1.6.0"
+  },
+  {
+    "id": "ai-cestina-for-gta-6",
+    "version": "1.0.3",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/ai-cestina/gta6-ai-cestina/releases/tag/v1.0.3"
+  },
+  {
+    "id": "aizenvi",
+    "version": "1.0.4",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/Natryzz/AizenVI/releases/tag/v1.0.4"
+  },
+  {
+    "id": "gta-vi-menu-by-raringm",
+    "version": "0.1.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/RaringM/ps5-gtavi-menu/releases/tag/v0.1.0"
+  },
+  {
+    "id": "owltrainer",
+    "version": "0.4",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/rodrigovieira181-cpu/OwlTrainer/releases/tag/v0.4"
+  },
+  {
+    "id": "xi-mod",
+    "version": "2.5.3",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/XxxX0MZ/XI-MOD/releases/tag/v2.5.3"
+  },
+  {
+    "id": "pay-and-spray-exclusive-vehicles",
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/salohurmann/gta6-paynspray-unlocker/releases/tag/v1.0.0"
+  },
+  {
+    "id": "pengvin-flatpak",
+    "version": "0.3.3",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/piv-pav/pengvin-flatpak/releases/tag/v0.3.3"
+  },
+  {
+    "id": "leonida-maps",
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Luxbit666/Leonida-Maps/releases/tag/v0.3.0"
+  },
+  {
+    "id": "ghst-trainer",
+    "version": "0.5.11",
+    "date": "2026-12-29",
+    "evidence": "https://github.com/ghstace/ghst-trainer/releases/tag/v0.5.11"
+  },
+  {
+    "id": "mod-todoenuno",
+    "version": "3.2.15",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/TecnicoLauncher/Mod-TodoEnUno/releases/tag/v3.2.15"
+  },
+  {
+    "id": "tekila-trainer",
+    "version": "1.3.14",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/tag/v1.3.14"
+  },
+  {
+    "id": "bikestash",
+    "version": "0.14.2",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/matstar862/BikeStash/releases/tag/v0.14.2"
+  },
+  {
+    "id": "hotwire-vi",
+    "version": "1.1.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/LeDegenFr/ModMenu-GTAVI-FR/releases/tag/v1.1.0"
+  },
+  {
+    "id": "leonida-damacy",
+    "version": "0.53.0",
+    "date": "2026-12-28",
+    "evidence": "https://github.com/Bentley734/Leonida-Damacy/releases/tag/v0.53.0"
+  },
+  {
+    "id": "gta-vi-kurdish-sorani",
+    "version": "1.1.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/dnil3x/gta6-kurdish/releases/tag/v1.1.1"
+  },
+  {
+    "id": "rolecad-for-fastermp-and-fivem",
+    "version": "1.3.0",
+    "date": "2026-12-27",
+    "evidence": "https://github.com/RoleCAD/rolecad-fivem/releases/tag/v1.3.0"
+  },
+  {
+    "id": "vi-interiors",
+    "version": "0.7.1",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/PhialsBasement/vi-interiors/releases/tag/v0.7.1"
+  },
+  {
+    "id": "fluffyjson",
+    "version": "1.0.3",
+    "date": "2026-12-26",
+    "evidence": "https://github.com/Desharmonie258/FluffyJSON/releases/tag/v1.0.3"
+  },
+  {
+    "id": "unbound-by-m3ll0w",
+    "version": "0.6.10-dev",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/m3ll0wSm0ke/UNBOUND/releases/tag/v0.6.10-dev"
+  },
+  {
+    "id": "leonida-forge",
+    "version": "1.1.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/Gokurotto35/leonida-forge/releases/tag/v1.1.0"
+  },
+  {
+    "id": "cookie-trainer",
+    "version": "1.5.1-alpha",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/sn7d/Cookie-Trainer/releases/tag/v1.5.1-alpha"
+  },
+  {
+    "id": "carry-dismembered-ped",
+    "version": "1.0.0",
+    "date": "2026-12-25",
+    "evidence": "https://github.com/TG-guy/CarryDismemberedPed/releases/tag/v1.0.0"
+  },
+  {
+    "id": "steadyscope",
+    "version": "1.0.1",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/isidrosantiago/steadyscope/releases/tag/v1.0.1"
+  },
+  {
+    "id": "al-wardrobe",
+    "version": "0.9.9-alpha",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/gybly/Al-Wardrobe/releases/tag/v0.9.9-alpha"
+  },
+  {
+    "id": "sawgrass-launcher",
+    "version": "0.4.6",
+    "date": "2026-12-23",
+    "evidence": "https://github.com/grass-mp/sawgrass/releases/tag/v0.4.6"
+  },
+  {
+    "id": "viceexchange",
+    "version": "0.1.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/SaveRift/ViceExchange/releases/tag/v0.1.0"
+  },
+  {
+    "id": "tropicalia-fm",
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/ysmmfe/tropicalia-fm/releases/tag/v0.1.0"
+  },
+  {
+    "id": "gta-vi-save-manager-by-xposedbones",
+    "version": "0.1.0",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/xposedbones/gta-vi-saves-manager/releases/tag/v0.1.0"
+  },
+  {
+    "id": "rpf-loader-vi",
+    "version": "0.1.0-alpha.2",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/Nazzgy/RPF-Loader-VI/releases/tag/v0.1.0-alpha.2"
+  },
+  {
+    "id": "gta-6-snow-mod-preset-builder",
+    "version": "1.2.0",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/gta6-snow/gta-6-snow-mod/releases/tag/v1.2.0"
+  },
+  {
+    "id": "vodka-noyellowtint",
+    "version": "1.0.0",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/BigBeardedMan/vodka-no-yellow-tint/releases/tag/v1.0.0"
+  },
+  {
+    "id": "godammo-vi",
+    "version": "1.0.1",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/rxrevrxrev-maker/GodAmmoVI/releases/tag/v1.0.1"
+  },
+  {
+    "id": "slimspeedo",
+    "version": "6.0.2",
+    "date": "2026-12-19",
+    "evidence": "https://github.com/mirrox1337/slimspeedo/releases/tag/v6.0.2"
+  },
+  {
+    "id": "music-for-every-app",
+    "version": "1.0.0",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/Vorobey1234/gta-6-music-for-every-app/releases/tag/v1.0.0"
+  },
+  {
+    "id": "chomp",
+    "version": "1.6.5",
+    "date": "2026-12-18",
+    "evidence": "https://github.com/dhannyell/chomp/releases/tag/v1.6.5"
+  },
+  {
+    "id": "gta-vi-story-co-op-mode",
+    "version": "0.9.5",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/voidlab5/story_coop_mode/releases/tag/v0.9.5"
+  },
+  {
+    "id": "gtavi-hl2-movement",
+    "version": "1.0.0",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/Qubovskyy/GTAVI-HL2-MOVEMENT/releases/tag/1.0.0"
+  },
+  {
+    "id": "chiev-vi",
+    "version": "0.7.6",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/Lechefdev/chiev-vi/releases/tag/v0.7.6"
+  },
+  {
+    "id": "luzlink",
+    "version": "0.19.2",
+    "date": "2026-12-14",
+    "evidence": "https://github.com/acuteflower/luzlink/releases/tag/v0.19.2"
+  },
+  {
+    "id": "vicehex",
+    "version": "1.39.0",
+    "date": "2026-11-29",
+    "evidence": "https://github.com/spk-c/ViceHex/releases/tag/v1.39.0"
+  },
+  {
+    "id": "gta-6-port-and-shader-cache-cleaner",
+    "version": "0.2.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/Kompetankedi/gta6-port-cleaner/releases/tag/v0.2.0"
   }
 ]

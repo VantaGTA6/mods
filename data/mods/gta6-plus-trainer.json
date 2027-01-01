@@ -1,0 +1,40 @@
+{
+  "id": "gta6-plus-trainer",
+  "name": "GTA6 Plus Trainer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bigdaddy-2142",
+      "url": "https://github.com/bigdaddy-2142"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Extend the Travers trainer with a reorganized menu, a compact garage and additional customization settings.",
+  "url": "https://github.com/bigdaddy-2142/GTA6-Plus-Trainer",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "Travers GTA6 Trainer"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/bigdaddy-2142/GTA6-Plus-Trainer",
+    "https://github.com/bigdaddy-2142/GTA6-Plus-Trainer/releases/tag/1.0.6-v1.4"
+  ],
+  "related_mods": []
+}

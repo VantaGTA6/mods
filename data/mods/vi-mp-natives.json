@@ -1,0 +1,39 @@
+{
+  "id": "vi-mp-natives",
+  "name": "VI:MP Natives",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "VI-MP",
+      "url": "https://github.com/VI-MP"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "reference"
+  ],
+  "description": "Look up native hashes, argument types, return values and scripting API entries in a machine-readable reference.",
+  "url": "https://github.com/VI-MP/natives",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/VI-MP/natives"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

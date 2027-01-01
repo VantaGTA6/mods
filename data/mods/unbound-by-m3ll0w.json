@@ -1,0 +1,38 @@
+{
+  "id": "unbound-by-m3ll0w",
+  "name": "UNBOUND by m3ll0w",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "m3ll0wSm0ke",
+      "url": "https://github.com/m3ll0wSm0ke"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "gameplay"
+  ],
+  "description": "Experiment with relaxed story restrictions on weapon use and character interactions. Some emergency responses remain untested in game.",
+  "url": "https://github.com/m3ll0wSm0ke/UNBOUND",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/m3ll0wSm0ke/UNBOUND",
+    "https://github.com/m3ll0wSm0ke/UNBOUND/releases/tag/v0.6.10-dev"
+  ],
+  "related_mods": []
+}
