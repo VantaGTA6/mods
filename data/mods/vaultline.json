@@ -1,0 +1,38 @@
+{
+  "id": "vaultline",
+  "name": "Vaultline",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "maintress",
+      "url": "https://github.com/maintress"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking"
+  ],
+  "description": "Transfer fictional money between BuckMe and a phone wallet, set savings goals and manage three vaults.",
+  "url": "https://github.com/maintress/Vaultline-GTA6",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/maintress/Vaultline-GTA6",
+    "https://github.com/maintress/Vaultline-GTA6/releases/tag/v0.2"
+  ],
+  "related_mods": []
+}

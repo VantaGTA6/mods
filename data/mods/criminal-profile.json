@@ -1,0 +1,40 @@
+{
+  "id": "criminal-profile",
+  "name": "Criminal Profile",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Emichuru",
+      "url": "https://github.com/Emichuru"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "reputation"
+  ],
+  "description": "Choose the criminal profile stage for Jason and Lucia directly in the story mode trainer.",
+  "url": "https://github.com/Emichuru/gta6-criminal-profile",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Emichuru/gta6-criminal-profile",
+    "https://github.com/Emichuru/gta6-criminal-profile/releases/tag/v2.2.0"
+  ],
+  "related_mods": [
+    "professional-profile-only"
+  ]
+}

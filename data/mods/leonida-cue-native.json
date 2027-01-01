@@ -1,0 +1,38 @@
+{
+  "id": "leonida-cue-native",
+  "name": "Leonida Cue Native",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HuafengWuuuuu",
+      "url": "https://github.com/HuafengWuuuuu"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Add Simplified Chinese captions to ambient dialogue, police chatter, broadcasts and songs, with separate display settings for each.",
+  "url": "https://github.com/HuafengWuuuuu/LeonidaCue",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/HuafengWuuuuu/LeonidaCue",
+    "https://github.com/HuafengWuuuuu/LeonidaCue/releases/tag/v0.8.79"
+  ],
+  "related_mods": []
+}

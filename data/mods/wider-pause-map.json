@@ -1,0 +1,37 @@
+{
+  "id": "wider-pause-map",
+  "name": "Wider Pause Map",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Hxze420",
+      "url": "https://github.com/Hxze420"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "zoom"
+  ],
+  "description": "Zoom out roughly twice as far on the story mode pause map for a wider view of routes.",
+  "url": "https://github.com/Hxze420/wider-pause-map",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "PowerShell"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Hxze420/wider-pause-map"
+  ],
+  "related_mods": []
+}

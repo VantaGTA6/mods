@@ -1,0 +1,37 @@
+{
+  "id": "map-blips",
+  "name": "Map Blips",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "C1yHAX",
+      "url": "https://github.com/C1yHAX"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "collectables"
+  ],
+  "description": "Choose which fixed locations to mark, from garages and gas stations to hidden collectibles.",
+  "url": "https://github.com/C1yHAX/map-blibs",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/C1yHAX/map-blibs"
+  ],
+  "related_mods": []
+}

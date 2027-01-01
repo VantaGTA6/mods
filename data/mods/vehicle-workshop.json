@@ -1,0 +1,38 @@
+{
+  "id": "vehicle-workshop",
+  "name": "Vehicle Workshop",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "joe85",
+      "url": "https://github.com/joe85"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "conversion"
+  ],
+  "description": "Preview a GTA V vehicle mod from four angles before importing it through VISE. The conversion workflow is experimental.",
+  "url": "https://github.com/joe85/vehicle-workshop",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/joe85/vehicle-workshop",
+    "https://github.com/joe85/vehicle-workshop/releases/tag/v0.1.8"
+  ],
+  "related_mods": []
+}

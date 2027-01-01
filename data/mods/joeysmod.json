@@ -1,0 +1,39 @@
+{
+  "id": "joeysmod",
+  "name": "JoeysMod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joeross0",
+      "url": "https://github.com/Joeross0"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "sandbox"
+  ],
+  "description": "Move objects with a physics gun and spawn props, vehicles or NPCs in a FasterMP sandbox.",
+  "url": "https://github.com/Joeross0/JoeysMod",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "FasterMP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Joeross0/JoeysMod"
+  ],
+  "related_mods": []
+}

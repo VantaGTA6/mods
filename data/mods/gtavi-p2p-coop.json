@@ -1,0 +1,40 @@
+{
+  "id": "gtavi-p2p-coop",
+  "name": "GTAVI P2P Coop",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ghost86089-bot",
+      "url": "https://github.com/ghost86089-bot"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Connect two to four players in story mode through a peer-to-peer ScriptHook VI plugin.",
+  "url": "https://github.com/ghost86089-bot/GTAVI-P2P-Coop",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "ScriptHook VI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ghost86089-bot/GTAVI-P2P-Coop",
+    "https://github.com/ghost86089-bot/GTAVI-P2P-Coop/releases/tag/v1.9.2"
+  ],
+  "related_mods": []
+}

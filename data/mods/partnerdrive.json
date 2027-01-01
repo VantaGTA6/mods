@@ -1,0 +1,39 @@
+{
+  "id": "partnerdrive",
+  "name": "PartnerDrive",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kazby",
+      "url": "https://github.com/kazby"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Hand driving to the story partner system, follow a waypoint and switch between normal and faster driving.",
+  "url": "https://github.com/kazby/PartnerDrive",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/kazby/PartnerDrive"
+  ],
+  "related_mods": [
+    "hitchride"
+  ]
+}

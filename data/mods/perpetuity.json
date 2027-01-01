@@ -1,0 +1,38 @@
+{
+  "id": "perpetuity",
+  "name": "Perpetuity",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "wShimp",
+      "url": "https://github.com/wShimp"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "rivals"
+  ],
+  "description": "Let survivors of earlier fights return as rivals, take over a gang or offer warnings after a truce.",
+  "url": "https://github.com/wShimp/Perpetuity",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/wShimp/Perpetuity",
+    "https://github.com/wShimp/Perpetuity/releases/tag/v0.7.1-alpha"
+  ],
+  "related_mods": []
+}

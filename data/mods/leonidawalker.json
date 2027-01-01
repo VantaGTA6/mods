@@ -1,0 +1,38 @@
+{
+  "id": "leonidawalker",
+  "name": "LeonidaWalker",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Atlantic1929",
+      "url": "https://github.com/Atlantic1929"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "viewer"
+  ],
+  "description": "Fly through Leonida and inspect models and textures in a separate map viewer.",
+  "url": "https://github.com/Atlantic1929/LeonidaWalker",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Atlantic1929/LeonidaWalker",
+    "https://github.com/Atlantic1929/LeonidaWalker/releases/tag/v0.3.0"
+  ],
+  "related_mods": []
+}

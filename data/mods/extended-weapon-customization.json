@@ -1,0 +1,38 @@
+{
+  "id": "extended-weapon-customization",
+  "name": "Extended Weapon Customization",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "S1N4Y",
+      "url": "https://github.com/S1N4Y"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "magazines"
+  ],
+  "description": "Buy extra magazine options for six rifles alongside the stock parts at the gun shop.",
+  "url": "https://github.com/S1N4Y/Extended-Weapon-Customization",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/S1N4Y/Extended-Weapon-Customization",
+    "https://github.com/S1N4Y/Extended-Weapon-Customization/releases/tag/v0.9.0-beta"
+  ],
+  "related_mods": []
+}

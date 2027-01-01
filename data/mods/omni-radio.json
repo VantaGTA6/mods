@@ -1,0 +1,38 @@
+{
+  "id": "omni-radio",
+  "name": "Omni Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AsrielXuwu",
+      "url": "https://github.com/AsrielXuwu"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Route compatible Linux desktop players into the radio wheel through MPRIS and PipeWire.",
+  "url": "https://github.com/AsrielXuwu/Omni-Radio",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/AsrielXuwu/Omni-Radio",
+    "https://github.com/AsrielXuwu/Omni-Radio/releases/tag/v0.4.5"
+  ],
+  "related_mods": []
+}

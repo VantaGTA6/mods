@@ -1,0 +1,37 @@
+{
+  "id": "kerosene-addons-by-atatotata",
+  "name": "Kerosene Addons by atatotata",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "atatotata",
+      "url": "https://github.com/atatotata"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "factions"
+  ],
+  "description": "Choose standalone trainer extensions including Ped War, which starts nearby fights between selected factions.",
+  "url": "https://github.com/atatotata/kerosene-addons",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/atatotata/kerosene-addons"
+  ],
+  "related_mods": []
+}

@@ -155,6 +155,16 @@ Hat Mask and Glasses Together - Copyright (c) 2026 Yuskay0
 Live Leonida Weather - Copyright (c) 2026 vv7r
 ViceGarage - Copyright (c) 2026 ViceGarage
 
+Serpent - Copyright (c) 2026 grosskeks
+VIceTubeRadio - Copyright (c) 2026 c4k3ss (GTA VI Spotify Radio) / Copyright (c) 2026 Nicknrss (VIceTubeRadio)
+NetEase Radio - Copyright (c) 2026 VideoStarVox
+RewindVI - Copyright (c) 2026 RewindVI contributors
+VK Music - Copyright (c) 2026 Yuskay0 & VK Radio contributors / Portions Copyright (c) 2026 c4k3ss (GTA VI Spotify Radio) / Portions Copyright (c) 2026 imkyku (Cloud Radio / SoundCloud Radio)
+Perpetuity - Copyright (c) 2026 wShimp and Perpetuity contributors
+Vinyl Studio - Copyright (c) 2026 drdredd007 and Vinyl Studio contributors
+ViceMMD - Copyright (c) 2026 VI Emotes Contributors / Copyright (c) 2026 Everest3111 (ViceMMD)
+shadcn-vi - Copyright (c) 2026 dazacode
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -246,3 +256,15 @@ Lucia 3D Face Sculptor - https://github.com/hhcwjss/LuciaFaceSculpt
 Character Editor for FasterMP - https://github.com/Psy4Jok3r/character-editor
 AtlasVI - https://github.com/jazzuui/AtlasVI
 ViceMon - https://github.com/PEVsufferer/ViceMon
+Sonora Radio for PengVIn - https://github.com/cyroz1/sonora-radio
+VIewpoint - https://github.com/zWorksVI/VIewpoint
+GTA 6 Mod Manager PS5 - https://github.com/BrianJr03/gta6-mod-manager-ps5
+Police Registration - https://github.com/illandiii/PoliceRegistration
+Night Drive - https://github.com/NotADonkey44/NightDrive-Reloaded
+VISL - https://github.com/NovoLokoLabs/VISL
+Scroll Wheel Movement Speed Control - https://github.com/yaaawg/Scroll-Wheel-Movement-Speed-Control
+BGStreetRacingSpeedo - https://github.com/nuubcake11/BGStreetRacingSpeedo
+RefinedVI - https://github.com/jazzuui/RefinedVI
+Plonk Explorer - https://github.com/bamzcode/plonk-explorer
+SixM by smacket-dev - https://github.com/smacket-dev/SixM
+NaVIdrome - https://github.com/Kriicky/NaVIdrome

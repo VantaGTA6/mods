@@ -1,0 +1,38 @@
+{
+  "id": "vicestation",
+  "name": "VIceStation",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Nicknrss",
+      "url": "https://github.com/Nicknrss"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "launcher"
+  ],
+  "description": "Organize multiple PC builds, manage updates and keep backups grouped by the version that created them.",
+  "url": "https://github.com/Nicknrss/VIceStation",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Nicknrss/VIceStation",
+    "https://github.com/Nicknrss/VIceStation/releases/tag/v4.0.0"
+  ],
+  "related_mods": []
+}

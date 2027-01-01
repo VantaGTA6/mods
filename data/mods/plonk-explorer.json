@@ -1,0 +1,38 @@
+{
+  "id": "plonk-explorer",
+  "name": "Plonk Explorer",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "bamzcode",
+      "url": "https://github.com/bamzcode"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "archives"
+  ],
+  "description": "Search and preview local game files in an early archive browser. Its published interface previews use sample data.",
+  "url": "https://github.com/bamzcode/plonk-explorer",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "TypeScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/bamzcode/plonk-explorer",
+    "https://github.com/bamzcode/plonk-explorer/releases/tag/v1.2.0"
+  ],
+  "related_mods": []
+}

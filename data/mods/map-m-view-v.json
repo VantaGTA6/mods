@@ -1,0 +1,38 @@
+{
+  "id": "map-m-view-v",
+  "name": "Map M View V",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VERSACHIinc",
+      "url": "https://github.com/VERSACHIinc"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "keyboard"
+  ],
+  "description": "Separate the shared view control so M opens the map and V changes the camera.",
+  "url": "https://github.com/VERSACHIinc/Map-M-View-V",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/VERSACHIinc/Map-M-View-V",
+    "https://github.com/VERSACHIinc/Map-M-View-V/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

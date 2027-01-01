@@ -1,0 +1,38 @@
+{
+  "id": "vilauncher",
+  "name": "VILauncher",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "dazacode",
+      "url": "https://github.com/dazacode"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "launcher"
+  ],
+  "description": "Browse multiplayer projects and select the matching client from one cross-platform server list.",
+  "url": "https://github.com/dazacode/vilauncher",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dazacode/vilauncher",
+    "https://github.com/dazacode/vilauncher/releases/tag/v2.5.6"
+  ],
+  "related_mods": []
+}

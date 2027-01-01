@@ -113,3 +113,20 @@ Added 100 projects from public GitHub repositories with author documentation and
 - The IVY modules share their menu. Each entry documents a distinct feature and repository. KIKI MENU provides the menu required by Feux d'artifice. UGC Races, UGC Winch and UGC Bogging are separate server resources.
 - Night Fever VI simulates spreading infection. CoD Black Ops Zombies runs arena rounds. Zombix Plus changes medicine capacity and healing, not enemy behavior.
 - Added 22 previews to previously illustrated projects and 10 to new entries. Pinned graphics and interface previews are credited in docs/preview-credits.txt. Author artwork is not proof of gameplay.
+
+## 1 January 2027 · 1,300-project review
+
+Added 100 projects with author documentation on GitHub and 65 dated release records. Links were checked on 31 December 2026. Catalog dates refer to editorial inclusion. No in-game verification.
+
+- Excluded Radio 305 for PS5, another ViceHUD Native listing and variants of mods already covered. Checked repository identities, normalized names, authors and feature overlap.
+- Professional Profile Only holds one fixed reputation level. Criminal Profile lets players choose a stage. HitchRide uses an NPC driver, while PartnerDrive uses the story partner driving system.
+- SixM by smacket-dev is an experimental framework. The PlaySixM launcher has a separate author and repository.
+- Linked 7 previously illustrated entries and 14 new entries to upstream artwork or interface images pinned by commit. Credits are in docs/preview-credits.txt. Plonk Explorer uses sample data in its interface preview.
+
+Derivative projects retained for distinct functionality, with origins documented by the maintainers:
+
+- Living Large builds on sweetbellly's Heavy Weight 0.27.3 and connects food, mood and exercise to a daily weight system.
+- VI Keys extends Keyboard and Mouse Settings 0.1.3 by viper-mods with live remapping, a GTA V layout and an in-game editor.
+- NaVIdrome replaces the folder scanner in pengvin-custom-radio with clients for personal streaming servers.
+- VILauncher extends Zettrox's Mandyhub with a multiplayer server directory and project management beyond VIctory builds.
+- ViceMMD builds on VI Emotes and adds a Unity workflow for importing dance, camera and lip motion.

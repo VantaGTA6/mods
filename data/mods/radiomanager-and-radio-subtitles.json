@@ -1,0 +1,38 @@
+{
+  "id": "radiomanager-and-radio-subtitles",
+  "name": "RadioManager and Radio Subtitles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rxdey",
+      "url": "https://github.com/Rxdey"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Switch between local tracks and streams on the radio wheel and read lyrics, broadcast dialogue and police chatter.",
+  "url": "https://github.com/Rxdey/radio-subtitles-mod",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Rxdey/radio-subtitles-mod",
+    "https://github.com/Rxdey/radio-subtitles-mod/releases/tag/v0.7.2"
+  ],
+  "related_mods": []
+}

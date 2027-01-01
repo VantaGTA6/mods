@@ -1,0 +1,37 @@
+{
+  "id": "leonida-sdk-ps5",
+  "name": "Leonida SDK PS5",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "xS3Cx",
+      "url": "https://github.com/xS3Cx"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "sdk"
+  ],
+  "description": "Build PS5 story scripts, HUDs and custom menus with a beta toolkit for Lua and Luau.",
+  "url": "https://github.com/xS3Cx/Leonida-SDK-PS5",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "HTML"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/xS3Cx/Leonida-SDK-PS5"
+  ],
+  "related_mods": []
+}

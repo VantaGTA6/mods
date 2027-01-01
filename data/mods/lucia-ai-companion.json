@@ -1,0 +1,38 @@
+{
+  "id": "lucia-ai-companion",
+  "name": "Lucia AI Companion",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "starleet87-cell",
+      "url": "https://github.com/starleet87-cell"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "companion"
+  ],
+  "description": "Talk to a PS5 companion that can interpret the screen and suggest GPS destinations.",
+  "url": "https://github.com/starleet87-cell/lucia-ai-companion",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/starleet87-cell/lucia-ai-companion",
+    "https://github.com/starleet87-cell/lucia-ai-companion/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

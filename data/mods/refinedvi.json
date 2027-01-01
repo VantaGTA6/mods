@@ -1,0 +1,38 @@
+{
+  "id": "refinedvi",
+  "name": "RefinedVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jazzuui",
+      "url": "https://github.com/jazzuui"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "keyboard"
+  ],
+  "description": "Bind actions to individual keys and operate menus and shops with a mouse on Vodka Continued.",
+  "url": "https://github.com/jazzuui/RefinedVI",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/jazzuui/RefinedVI",
+    "https://github.com/jazzuui/RefinedVI/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

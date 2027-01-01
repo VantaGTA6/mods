@@ -1,0 +1,37 @@
+{
+  "id": "fantsypants-gta-vi-mods",
+  "name": "FAntsyPants GTA VI Mods",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FAntsyPants",
+      "url": "https://github.com/FAntsyPants"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "scripts"
+  ],
+  "description": "Choose Luau scripts that signal GPS turns automatically or change the moon's size when shooting it through a scope.",
+  "url": "https://github.com/FAntsyPants/gta-vi-mods",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FAntsyPants/gta-vi-mods"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vibe",
+  "name": "VIbe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "neversaywanan",
+      "url": "https://github.com/neversaywanan"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Combine bilingual captions and four music services with a shared in-game settings panel.",
+  "url": "https://github.com/neversaywanan/VIbe",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/neversaywanan/VIbe",
+    "https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.6"
+  ],
+  "related_mods": []
+}

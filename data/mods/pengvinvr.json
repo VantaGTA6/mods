@@ -1,0 +1,38 @@
+{
+  "id": "pengvinvr",
+  "name": "PengVInVR",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PenguinVRLab",
+      "url": "https://github.com/PenguinVRLab"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "vr"
+  ],
+  "description": "Try first-person headset tracking and motion-controlled aiming in an early PengVIn VR build.",
+  "url": "https://github.com/PenguinVRLab/PengVInVR",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/PenguinVRLab/PengVInVR",
+    "https://github.com/PenguinVRLab/PengVInVR/releases/tag/v0.4.0"
+  ],
+  "related_mods": []
+}

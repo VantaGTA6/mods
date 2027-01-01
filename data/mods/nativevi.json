@@ -1,0 +1,38 @@
+{
+  "id": "nativevi",
+  "name": "NativeVI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BigEnd1099",
+      "url": "https://github.com/BigEnd1099"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "trainer"
+  ],
+  "description": "Explore an early DirectX 12 trainer with multiple host options. The author marks several controls as unfinished.",
+  "url": "https://github.com/BigEnd1099/NativeVI",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Alpha",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BigEnd1099/NativeVI",
+    "https://github.com/BigEnd1099/NativeVI/releases/tag/v0.2-alpha"
+  ],
+  "related_mods": []
+}

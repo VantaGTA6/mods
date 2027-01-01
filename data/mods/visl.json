@@ -1,0 +1,37 @@
+{
+  "id": "visl",
+  "name": "VISL",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "NovoLokoLabs",
+      "url": "https://github.com/NovoLokoLabs"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "loader"
+  ],
+  "description": "Load scripts and native story mods on PS5 with VI Script Loader.",
+  "url": "https://github.com/NovoLokoLabs/VISL",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NovoLokoLabs/VISL"
+  ],
+  "related_mods": []
+}

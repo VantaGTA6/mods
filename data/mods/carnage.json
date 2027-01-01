@@ -1,0 +1,38 @@
+{
+  "id": "carnage",
+  "name": "Carnage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pixl27",
+      "url": "https://github.com/pixl27"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "finishers"
+  ],
+  "description": "Add combat finishers, injury effects and slow motion to story fights.",
+  "url": "https://github.com/pixl27/Carnage",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/pixl27/Carnage",
+    "https://github.com/pixl27/Carnage/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

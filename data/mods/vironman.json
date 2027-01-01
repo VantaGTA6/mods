@@ -1,0 +1,38 @@
+{
+  "id": "vironman",
+  "name": "VIronMan",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "ApolloVulpez",
+      "url": "https://github.com/ApolloVulpez"
+    }
+  ],
+  "category": "Superpowers",
+  "tags": [
+    "flight"
+  ],
+  "description": "Equip Jason or Lucia with a transforming Mark 85 suit, powered flight, onboard weapons and a helmet display.",
+  "url": "https://github.com/ApolloVulpez/VIronMan",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/ApolloVulpez/VIronMan",
+    "https://github.com/ApolloVulpez/VIronMan/releases/tag/v0.3.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vive-la-fete",
+  "name": "VIve la Fête",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Schrubbdiwupp",
+      "url": "https://github.com/Schrubbdiwupp"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "fireworks"
+  ],
+  "description": "Launch a synchronized fireworks display from a VI:MP admin command, with trails, flashes and shaped bursts.",
+  "url": "https://github.com/Schrubbdiwupp/VIve-la-Fete",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Schrubbdiwupp/VIve-la-Fete"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

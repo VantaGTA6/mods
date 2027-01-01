@@ -1,0 +1,37 @@
+{
+  "id": "vhmm",
+  "name": "VHMM",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "Woovie",
+      "url": "https://github.com/Woovie"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "menus"
+  ],
+  "description": "Register tabs, toggles, choices and actions in a shared ViceHook menu instead of creating a separate interface per plugin.",
+  "url": "https://github.com/Woovie/vicehook-mod-menu",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Woovie/vicehook-mod-menu"
+  ],
+  "related_mods": []
+}

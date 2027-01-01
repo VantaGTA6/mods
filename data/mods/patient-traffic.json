@@ -1,0 +1,37 @@
+{
+  "id": "patient-traffic",
+  "name": "Patient Traffic",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "traffic"
+  ],
+  "description": "Make drivers wait behind the player's stopped car and give it time to move off before following.",
+  "url": "https://github.com/viper-mods/mod-patient-traffic",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-patient-traffic"
+  ],
+  "related_mods": []
+}

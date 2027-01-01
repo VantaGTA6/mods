@@ -1,0 +1,37 @@
+{
+  "id": "keep-engine-running",
+  "name": "Keep Engine Running",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "PAPOMADEIT",
+      "url": "https://github.com/PAPOMADEIT"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "engine"
+  ],
+  "description": "Leave the engine running when stepping out of a vehicle in single-player mode.",
+  "url": "https://github.com/PAPOMADEIT/Keep-Engine-Running",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/PAPOMADEIT/Keep-Engine-Running"
+  ],
+  "related_mods": []
+}

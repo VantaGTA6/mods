@@ -1,0 +1,37 @@
+{
+  "id": "bonnie-and-clyde",
+  "name": "Bonnie and Clyde",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Rssln-0o0",
+      "url": "https://github.com/Rssln-0o0"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "coop"
+  ],
+  "description": "Host a two-player free-roam session as Jason and Lucia for shared drives, robberies and pursuits.",
+  "url": "https://github.com/Rssln-0o0/bonnie_clyde",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Rssln-0o0/bonnie_clyde"
+  ],
+  "related_mods": []
+}

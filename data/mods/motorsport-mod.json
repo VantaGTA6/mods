@@ -1,0 +1,38 @@
+{
+  "id": "motorsport-mod",
+  "name": "Motorsport Mod",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "voidlab5",
+      "url": "https://github.com/voidlab5"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Drive with a clutch and manual gearbox, save tuning sheets and switch dashboard and driving camera views.",
+  "url": "https://github.com/voidlab5/motorsport_mod",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/voidlab5/motorsport_mod",
+    "https://github.com/voidlab5/motorsport_mod/releases/tag/v0.39.6"
+  ],
+  "related_mods": []
+}

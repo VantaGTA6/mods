@@ -1,0 +1,38 @@
+{
+  "id": "vodka-viper",
+  "name": "VODKA-VIper",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "weedude12",
+      "url": "https://github.com/weedude12"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "loader"
+  ],
+  "description": "Load VIper modules through a compatibility plugin for an existing VODKA installation.",
+  "url": "https://github.com/weedude12/vodka-viper",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/weedude12/vodka-viper",
+    "https://github.com/weedude12/vodka-viper/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mod-doctor",
+  "name": "Mod Doctor",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "hypnblur",
+      "url": "https://github.com/hypnblur"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "diagnostics"
+  ],
+  "description": "Scan local Suspect and Vodka installations for missing loaders and mods left behind after updates. Review proposed repairs before applying them.",
+  "url": "https://github.com/hypnblur/Mod-Doctor",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/hypnblur/Mod-Doctor"
+  ],
+  "related_mods": []
+}

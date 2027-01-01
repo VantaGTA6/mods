@@ -1,0 +1,38 @@
+{
+  "id": "map-reveal",
+  "name": "Map Reveal",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nilszh",
+      "url": "https://github.com/nilszh"
+    }
+  ],
+  "category": "Maps & Interiors",
+  "tags": [
+    "exploration"
+  ],
+  "description": "Clear map fog and reveal locations such as hideouts, bars and shops before visiting them.",
+  "url": "https://github.com/nilszh/map-reveal",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/nilszh/map-reveal",
+    "https://github.com/nilszh/map-reveal/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

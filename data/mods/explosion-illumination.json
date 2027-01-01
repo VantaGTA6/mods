@@ -1,0 +1,37 @@
+{
+  "id": "explosion-illumination",
+  "name": "Explosion Illumination",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "NachoLZ",
+      "url": "https://github.com/NachoLZ"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "lighting"
+  ],
+  "description": "Cast light from fires and explosions onto nearby scenery in PengVIn.",
+  "url": "https://github.com/NachoLZ/explosion-illumination",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NachoLZ/explosion-illumination"
+  ],
+  "related_mods": []
+}

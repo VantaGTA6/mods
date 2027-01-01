@@ -1,0 +1,40 @@
+{
+  "id": "professional-profile-only",
+  "name": "Professional Profile Only",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "thortain",
+      "url": "https://github.com/thortain"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "reputation"
+  ],
+  "description": "Keep both protagonists at the Professional criminal profile baseline while leaving the profile screen visible.",
+  "url": "https://github.com/thortain/GTA6-Professional-Profile-Only",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/thortain/GTA6-Professional-Profile-Only",
+    "https://github.com/thortain/GTA6-Professional-Profile-Only/releases/tag/v0.1"
+  ],
+  "related_mods": [
+    "criminal-profile"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "wardrobe-unlock-all",
+  "name": "Wardrobe Unlock All",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Populate a protagonist's wardrobe with clothing, hairstyles and cosmetic options from the trainer.",
+  "url": "https://github.com/FunniMonki/Kerosene-Unlock-All-Wardrobe",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FunniMonki/Kerosene-Unlock-All-Wardrobe"
+  ],
+  "related_mods": []
+}

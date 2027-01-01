@@ -1,0 +1,37 @@
+{
+  "id": "frankenride",
+  "name": "FrankenRide",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FrankenVert",
+      "url": "https://github.com/FrankenVert"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "customization"
+  ],
+  "description": "Swap parts, adjust ride height, fit tracks and save custom vehicle and trailer combinations.",
+  "url": "https://github.com/FrankenVert/FrankenRide",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FrankenVert/FrankenRide"
+  ],
+  "related_mods": []
+}

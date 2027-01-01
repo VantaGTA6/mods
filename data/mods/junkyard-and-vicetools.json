@@ -1,0 +1,38 @@
+{
+  "id": "junkyard-and-vicetools",
+  "name": "JUNKYARD and ViceTools",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "Yujisuru",
+      "url": "https://github.com/Yujisuru"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Prepare custom clothing meshes as replacements for existing wardrobe items on Windows or Linux.",
+  "url": "https://github.com/Yujisuru/JUNKYARD-----ViceTools",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Yujisuru/JUNKYARD-----ViceTools",
+    "https://github.com/Yujisuru/JUNKYARD-----ViceTools/releases/tag/v0.26.1"
+  ],
+  "related_mods": []
+}

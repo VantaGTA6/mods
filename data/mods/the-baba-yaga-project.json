@@ -1,0 +1,38 @@
+{
+  "id": "the-baba-yaga-project",
+  "name": "The Baba Yaga Project",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BabaYagaG34",
+      "url": "https://github.com/BabaYagaG34"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "contracts"
+  ],
+  "description": "Accept story contracts by phone from Chapter 4 onward and spend earned gold coins at the Continental.",
+  "url": "https://github.com/BabaYagaG34/baba-yaga-project",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BabaYagaG34/baba-yaga-project",
+    "https://github.com/BabaYagaG34/baba-yaga-project/releases/tag/v1.8.0"
+  ],
+  "related_mods": []
+}

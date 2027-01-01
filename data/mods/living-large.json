@@ -1,0 +1,37 @@
+{
+  "id": "living-large",
+  "name": "Living Large",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "kazmodding",
+      "url": "https://github.com/kazmodding"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "body"
+  ],
+  "description": "Expand the body size options for Lucia and Jason beyond the standard body fat levels in offline play.",
+  "url": "https://github.com/kazmodding/LivingLarge",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/kazmodding/LivingLarge"
+  ],
+  "related_mods": []
+}

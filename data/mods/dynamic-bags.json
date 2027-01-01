@@ -1,0 +1,37 @@
+{
+  "id": "dynamic-bags",
+  "name": "Dynamic Bags",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xmanstudios16",
+      "url": "https://github.com/xmanstudios16"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "heists"
+  ],
+  "description": "Throw loot bags to crew members or into open trunks and combine partially filled bags.",
+  "url": "https://github.com/xmanstudios16/dynamic-bags",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Lua"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/xmanstudios16/dynamic-bags"
+  ],
+  "related_mods": []
+}

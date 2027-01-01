@@ -1,0 +1,38 @@
+{
+  "id": "no-filter-for-kerosene",
+  "name": "No Filter for Kerosene",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "artinMirzay",
+      "url": "https://github.com/artinMirzay"
+    }
+  ],
+  "category": "Graphics & Environment",
+  "tags": [
+    "graphics"
+  ],
+  "description": "Control five visual effects independently, including the warm tint and road heat shimmer.",
+  "url": "https://github.com/artinMirzay/Kerosene-NoFilter",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/artinMirzay/Kerosene-NoFilter",
+    "https://github.com/artinMirzay/Kerosene-NoFilter/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

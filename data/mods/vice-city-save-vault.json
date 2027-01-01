@@ -1,0 +1,40 @@
+{
+  "id": "vice-city-save-vault",
+  "name": "Vice City Save Vault",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "FreemoV",
+      "url": "https://github.com/FreemoV"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "backups"
+  ],
+  "description": "Sync compatible save files with personal cloud storage and browse local game statistics from Windows.",
+  "url": "https://github.com/FreemoV/gta-vi-save-vault",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FreemoV/gta-vi-save-vault",
+    "https://github.com/FreemoV/gta-vi-save-vault/releases/tag/0.9.1-preview"
+  ],
+  "related_mods": [
+    "yagl"
+  ]
+}

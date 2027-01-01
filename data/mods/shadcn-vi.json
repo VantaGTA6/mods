@@ -1,0 +1,40 @@
+{
+  "id": "shadcn-vi",
+  "name": "shadcn-vi",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "dazacode",
+      "url": "https://github.com/dazacode"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "interface"
+  ],
+  "description": "Build ScriptHook VI menus with a header-only C++20 component library inspired by shadcn/ui.",
+  "url": "https://github.com/dazacode/shadcn-vi",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "ScriptHook VI"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dazacode/shadcn-vi",
+    "https://github.com/dazacode/shadcn-vi/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

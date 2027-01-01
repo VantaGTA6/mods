@@ -1,0 +1,37 @@
+{
+  "id": "virtualcockpit",
+  "name": "Virtualcockpit++",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jeffazmods",
+      "url": "https://github.com/jeffazmods"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dashboard"
+  ],
+  "description": "Add a digital cockpit and driving HUD. The author publishes the source for inspection with reuse restricted.",
+  "url": "https://github.com/jeffazmods/virtualcockpit-plus-sources",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/jeffazmods/virtualcockpit-plus-sources"
+  ],
+  "related_mods": []
+}

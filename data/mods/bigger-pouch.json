@@ -1,0 +1,38 @@
+{
+  "id": "bigger-pouch",
+  "name": "Bigger Pouch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "huarata",
+      "url": "https://github.com/huarata"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "capacity"
+  ],
+  "description": "Raise the carrying limit for throwable explosives from five to a chosen value up to 100 without granting extra items.",
+  "url": "https://github.com/huarata/BiggerPouch",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/huarata/BiggerPouch",
+    "https://github.com/huarata/BiggerPouch/releases/tag/1.0"
+  ],
+  "related_mods": []
+}

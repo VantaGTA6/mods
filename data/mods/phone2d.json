@@ -1,0 +1,38 @@
+{
+  "id": "phone2d",
+  "name": "Phone2D",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "lanadelslayo",
+      "url": "https://github.com/lanadelslayo"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Keep the third-person camera active while using a flat smartphone overlay inspired by GTA V.",
+  "url": "https://github.com/lanadelslayo/2DPhone",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/lanadelslayo/2DPhone",
+    "https://github.com/lanadelslayo/2DPhone/releases/tag/v0.6.4"
+  ],
+  "related_mods": []
+}

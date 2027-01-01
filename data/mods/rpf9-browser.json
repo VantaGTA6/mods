@@ -1,0 +1,37 @@
+{
+  "id": "rpf9-browser",
+  "name": "RPF9 Browser",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "sir-lord-pizza",
+      "url": "https://github.com/sir-lord-pizza"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "archives"
+  ],
+  "description": "Inspect GTA VI archives directly in a browser using files from your local installation.",
+  "url": "https://github.com/sir-lord-pizza/Rpf9-Browser",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sir-lord-pizza/Rpf9-Browser"
+  ],
+  "related_mods": []
+}

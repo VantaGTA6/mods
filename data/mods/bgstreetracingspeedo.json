@@ -1,0 +1,38 @@
+{
+  "id": "bgstreetracingspeedo",
+  "name": "BGStreetRacingSpeedo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nuubcake11",
+      "url": "https://github.com/nuubcake11"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "speedometer"
+  ],
+  "description": "Choose a dial, switch between metric and imperial speeds and preview placement above the minimap or in the opposite corner.",
+  "url": "https://github.com/nuubcake11/BGStreetRacingSpeedo",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/nuubcake11/BGStreetRacingSpeedo",
+    "https://github.com/nuubcake11/BGStreetRacingSpeedo/releases/tag/v0.1.2"
+  ],
+  "related_mods": []
+}

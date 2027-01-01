@@ -1,0 +1,38 @@
+{
+  "id": "buckme-atm-quick-amount",
+  "name": "BuckMe ATM Quick Amount",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "zloreye",
+      "url": "https://github.com/zloreye"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "banking"
+  ],
+  "description": "Choose preset amounts for deposits and withdrawals at BuckMe cash machines.",
+  "url": "https://github.com/zloreye/atm-quick-amount",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/zloreye/atm-quick-amount",
+    "https://github.com/zloreye/atm-quick-amount/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

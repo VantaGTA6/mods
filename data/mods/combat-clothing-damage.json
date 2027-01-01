@@ -1,0 +1,37 @@
+{
+  "id": "combat-clothing-damage",
+  "name": "Combat Clothing Damage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "clothing"
+  ],
+  "description": "Give clothing visible damage during combat using a standalone VIper module.",
+  "url": "https://github.com/viper-mods/mod-combat-clothing-damage",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-combat-clothing-damage"
+  ],
+  "related_mods": []
+}

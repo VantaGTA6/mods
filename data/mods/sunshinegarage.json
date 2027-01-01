@@ -1,0 +1,38 @@
+{
+  "id": "sunshinegarage",
+  "name": "SunshineGarage",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Xyon-FS",
+      "url": "https://github.com/Xyon-FS"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "Browse owned cars on the in-game phone, compare specifications and request a pickup.",
+  "url": "https://github.com/Xyon-FS/SunshineGarage",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Xyon-FS/SunshineGarage",
+    "https://github.com/Xyon-FS/SunshineGarage/releases/tag/v1.1.0-rc.3"
+  ],
+  "related_mods": []
+}

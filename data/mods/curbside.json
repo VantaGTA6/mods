@@ -1,0 +1,38 @@
+{
+  "id": "curbside",
+  "name": "Curbside",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "HoodRaticus",
+      "url": "https://github.com/HoodRaticus"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "dealerships"
+  ],
+  "description": "Buy and sell cars from the phone or visit a dealership in story mode.",
+  "url": "https://github.com/HoodRaticus/Curbside",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/HoodRaticus/Curbside",
+    "https://github.com/HoodRaticus/Curbside/releases/tag/v1.1"
+  ],
+  "related_mods": []
+}

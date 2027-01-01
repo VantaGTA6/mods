@@ -1,0 +1,40 @@
+{
+  "id": "hitchride",
+  "name": "HitchRide",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "hah346",
+      "url": "https://github.com/hah346"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "passenger"
+  ],
+  "description": "Travel with an NPC driver, change the destination or pace and request stops from the passenger seat.",
+  "url": "https://github.com/hah346/HitchRide",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/hah346/HitchRide",
+    "https://github.com/hah346/HitchRide/releases/tag/v0.1.0"
+  ],
+  "related_mods": [
+    "partnerdrive"
+  ]
+}

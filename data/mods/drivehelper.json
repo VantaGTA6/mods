@@ -1,0 +1,38 @@
+{
+  "id": "drivehelper",
+  "name": "DriveHelper",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sjaaksola",
+      "url": "https://github.com/sjaaksola"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "driving"
+  ],
+  "description": "Try experimental automated driving in free roam. The author reports missed exits and unexpected stops.",
+  "url": "https://github.com/sjaaksola/DriveHelper",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/sjaaksola/DriveHelper",
+    "https://github.com/sjaaksola/DriveHelper/releases/tag/v0.17.3"
+  ],
+  "related_mods": []
+}

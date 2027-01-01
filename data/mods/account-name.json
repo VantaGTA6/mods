@@ -1,0 +1,38 @@
+{
+  "id": "account-name",
+  "name": "Account Name",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "femurfracture",
+      "url": "https://github.com/femurfracture"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "profile"
+  ],
+  "description": "Show the Ignition account name instead of the generic offline player label.",
+  "url": "https://github.com/femurfracture/Account-Name",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/femurfracture/Account-Name",
+    "https://github.com/femurfracture/Account-Name/releases/tag/v1.0.1"
+  ],
+  "related_mods": []
+}

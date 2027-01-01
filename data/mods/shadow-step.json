@@ -1,0 +1,38 @@
+{
+  "id": "shadow-step",
+  "name": "Shadow Step",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "braindancelive",
+      "url": "https://github.com/braindancelive"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "stealth"
+  ],
+  "description": "Approach an unaware pedestrian from behind and choose a knockout or attack after grabbing them in this free-roam playtest.",
+  "url": "https://github.com/braindancelive/Shadow-Step",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/braindancelive/Shadow-Step",
+    "https://github.com/braindancelive/Shadow-Step/releases/tag/v0.6.0-test.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bettersettings-vi",
+  "name": "BetterSettings VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Nagatito",
+      "url": "https://github.com/Nagatito"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "wallpapers"
+  ],
+  "description": "Personalize the phone with still or animated wallpapers through a native VISE settings plugin.",
+  "url": "https://github.com/Nagatito/bsvi",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Nagatito/bsvi",
+    "https://github.com/Nagatito/bsvi/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

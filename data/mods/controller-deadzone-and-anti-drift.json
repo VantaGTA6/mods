@@ -1,0 +1,37 @@
+{
+  "id": "controller-deadzone-and-anti-drift",
+  "name": "Controller Deadzone and Anti-Drift",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controller"
+  ],
+  "description": "Tune analog stick dead zones and trigger response to compensate for controller drift.",
+  "url": "https://github.com/viper-mods/mod-controller-deadzone",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-controller-deadzone"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "immersive-timeskip",
+  "name": "Immersive Timeskip",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "legal7k",
+      "url": "https://github.com/legal7k"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "time"
+  ],
+  "description": "Choose a target hour while sitting on a bench and return to the same seat after a view over the city.",
+  "url": "https://github.com/legal7k/ImmersiveTimeskip",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/legal7k/ImmersiveTimeskip",
+    "https://github.com/legal7k/ImmersiveTimeskip/releases/tag/v0.5.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kerosene-suppressor-durability",
+  "name": "Kerosene Suppressor Durability",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FunniMonki",
+      "url": "https://github.com/FunniMonki"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "durability"
+  ],
+  "description": "Track shots through a fitted suppressor so repeated use wears it down.",
+  "url": "https://github.com/FunniMonki/Kerosene-Suppressor-Durability",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/FunniMonki/Kerosene-Suppressor-Durability"
+  ],
+  "related_mods": []
+}

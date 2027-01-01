@@ -1,0 +1,37 @@
+{
+  "id": "furrywardrobe",
+  "name": "FurryWardrobe",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "TNTBomber178",
+      "url": "https://github.com/TNTBomber178"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "wardrobe"
+  ],
+  "description": "Combine outfit editing, character customization, poses and photo controls in a ViceHook wardrobe.",
+  "url": "https://github.com/TNTBomber178/FurryWardrobe",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/TNTBomber178/FurryWardrobe"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "night-drive",
+  "name": "Night Drive",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "NotADonkey44",
+      "url": "https://github.com/NotADonkey44"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "launcher"
+  ],
+  "description": "Configure LARP on Windows and manage native mods, VISE plugins and Luau scripts from the launcher.",
+  "url": "https://github.com/NotADonkey44/NightDrive-Reloaded",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/NotADonkey44/NightDrive-Reloaded",
+    "https://github.com/NotADonkey44/NightDrive-Reloaded/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

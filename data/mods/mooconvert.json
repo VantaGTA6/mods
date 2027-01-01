@@ -1,0 +1,42 @@
+{
+  "id": "mooconvert",
+  "name": "MooConvert",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "EstebanSole",
+      "url": "https://github.com/EstebanSole"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "conversion"
+  ],
+  "description": "Convert FiveM vehicle packs into resources for a VI:MP server. The converter is still under development.",
+  "url": "https://github.com/EstebanSole/MooConvert",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Python"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "VI:MP"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/EstebanSole/MooConvert",
+    "https://github.com/EstebanSole/MooConvert/releases/tag/v1.2.0"
+  ],
+  "related_mods": [
+    "vi-mp"
+  ]
+}

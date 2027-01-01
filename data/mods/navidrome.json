@@ -1,0 +1,38 @@
+{
+  "id": "navidrome",
+  "name": "NaVIdrome",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kriicky",
+      "url": "https://github.com/Kriicky"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Connect a Navidrome, Jellyfin or Plex library to an in-game station without a separate desktop player.",
+  "url": "https://github.com/Kriicky/NaVIdrome",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Kriicky/NaVIdrome",
+    "https://github.com/Kriicky/NaVIdrome/releases/tag/v0.3.2-dev.1"
+  ],
+  "related_mods": []
+}

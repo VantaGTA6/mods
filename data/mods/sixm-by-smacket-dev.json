@@ -1,0 +1,38 @@
+{
+  "id": "sixm-by-smacket-dev",
+  "name": "SixM by smacket-dev",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "smacket-dev",
+      "url": "https://github.com/smacket-dev"
+    }
+  ],
+  "category": "Multiplayer",
+  "tags": [
+    "multiplayer"
+  ],
+  "description": "Experiment with a self-hosted multiplayer server and custom game modes. The project describes Lua, JavaScript and C# scripting goals.",
+  "url": "https://github.com/smacket-dev/SixM",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Multiplayer",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/smacket-dev/SixM",
+    "https://github.com/smacket-dev/SixM/releases/tag/v0.0.92-sixm.7"
+  ],
+  "related_mods": []
+}

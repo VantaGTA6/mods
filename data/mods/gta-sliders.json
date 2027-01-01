@@ -1,0 +1,38 @@
+{
+  "id": "gta-sliders",
+  "name": "GTA Sliders",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BrianJr03",
+      "url": "https://github.com/BrianJr03"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "customization"
+  ],
+  "description": "Adjust body proportions for both protagonists through a live web control panel on a phone or computer.",
+  "url": "https://github.com/BrianJr03/gta-sliders",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BrianJr03/gta-sliders",
+    "https://github.com/BrianJr03/gta-sliders/releases/tag/v8"
+  ],
+  "related_mods": []
+}

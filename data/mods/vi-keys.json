@@ -1,0 +1,37 @@
+{
+  "id": "vi-keys",
+  "name": "VI Keys",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "dreammidnight27",
+      "url": "https://github.com/dreammidnight27"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Use GTA V-style key assignments and edit individual bindings through an in-game menu.",
+  "url": "https://github.com/dreammidnight27/vi-keys",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/dreammidnight27/vi-keys"
+  ],
+  "related_mods": []
+}

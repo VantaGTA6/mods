@@ -1,0 +1,38 @@
+{
+  "id": "yagl",
+  "name": "YAGL",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "joaovperin",
+      "url": "https://github.com/joaovperin"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "launcher"
+  ],
+  "description": "Keep Windows launch profiles, builds, mods and saved games organized in one desktop application.",
+  "url": "https://github.com/joaovperin/gta-saveswitcher",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/joaovperin/gta-saveswitcher",
+    "https://github.com/joaovperin/gta-saveswitcher/releases/tag/v1.0.23"
+  ],
+  "related_mods": []
+}

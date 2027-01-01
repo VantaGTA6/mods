@@ -1,0 +1,38 @@
+{
+  "id": "joune-turkish-dispatch",
+  "name": "Joune Turkish Dispatch",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Joune61",
+      "url": "https://github.com/Joune61"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "localization"
+  ],
+  "description": "Hear Turkish dispatchers, responding units and helicopter calls during police pursuits.",
+  "url": "https://github.com/Joune61/Joune-Turkish-Dispatch",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Joune61/Joune-Turkish-Dispatch",
+    "https://github.com/Joune61/Joune-Turkish-Dispatch/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

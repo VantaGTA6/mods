@@ -1,0 +1,38 @@
+{
+  "id": "spooner-for-kerosene",
+  "name": "Spooner for Kerosene",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Kyuhl",
+      "url": "https://github.com/Kyuhl"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "placement"
+  ],
+  "description": "Arrange objects from a free camera using placement tools inspired by Menyoo's Object Spooner.",
+  "url": "https://github.com/Kyuhl/spooner-kerosene",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Kyuhl/spooner-kerosene",
+    "https://github.com/Kyuhl/spooner-kerosene/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

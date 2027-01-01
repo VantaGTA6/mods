@@ -1,0 +1,38 @@
+{
+  "id": "vinyl-studio",
+  "name": "Vinyl Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "drdredd007",
+      "url": "https://github.com/drdredd007"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "liveries"
+  ],
+  "description": "Design liveries on local vehicle models, save editable projects and export styles for Customizable Liveries.",
+  "url": "https://github.com/drdredd007/VinylStudio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/drdredd007/VinylStudio",
+    "https://github.com/drdredd007/VinylStudio/releases/tag/v1.3.3"
+  ],
+  "related_mods": []
+}

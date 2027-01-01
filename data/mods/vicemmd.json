@@ -1,0 +1,38 @@
+{
+  "id": "vicemmd",
+  "name": "ViceMMD",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Everest3111",
+      "url": "https://github.com/Everest3111"
+    }
+  ],
+  "category": "Animations",
+  "tags": [
+    "dance"
+  ],
+  "description": "Bring MMD dance routines, camera tracks and lip movement into the game using a companion Unity viewer derived from VI Emotes.",
+  "url": "https://github.com/Everest3111/ViceMMD",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Everest3111/ViceMMD",
+    "https://github.com/Everest3111/ViceMMD/releases/tag/v0.5.0-rc1"
+  ],
+  "related_mods": []
+}

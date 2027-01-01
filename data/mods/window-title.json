@@ -1,0 +1,38 @@
+{
+  "id": "window-title",
+  "name": "Window Title",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "femurfracture",
+      "url": "https://github.com/femurfracture"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "window"
+  ],
+  "description": "Keep the game window title and icon consistent across launcher sessions.",
+  "url": "https://github.com/femurfracture/Window-Title",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/femurfracture/Window-Title",
+    "https://github.com/femurfracture/Window-Title/releases/tag/v1.2.2"
+  ],
+  "related_mods": []
+}

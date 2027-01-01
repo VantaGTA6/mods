@@ -1,0 +1,37 @@
+{
+  "id": "weapon-glb-replacer",
+  "name": "Weapon GLB Replacer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "models"
+  ],
+  "description": "Replace weapon and attachment models with custom GLB files using VIper.",
+  "url": "https://github.com/viper-mods/mod-weapon-glb-replacer",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-weapon-glb-replacer"
+  ],
+  "related_mods": []
+}

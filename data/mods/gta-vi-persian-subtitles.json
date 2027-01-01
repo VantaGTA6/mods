@@ -1,0 +1,38 @@
+{
+  "id": "gta-vi-persian-subtitles",
+  "name": "GTA VI Persian Subtitles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "motixo",
+      "url": "https://github.com/motixo"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "translation"
+  ],
+  "description": "Display Persian dialogue subtitles with an optional broader interface translation mode.",
+  "url": "https://github.com/motixo/gta6-persian-subtitles",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/motixo/gta6-persian-subtitles",
+    "https://github.com/motixo/gta6-persian-subtitles/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

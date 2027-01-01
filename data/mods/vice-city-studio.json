@@ -1,0 +1,38 @@
+{
+  "id": "vice-city-studio",
+  "name": "Vice City Studio",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "DVS-code",
+      "url": "https://github.com/DVS-code"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "editing"
+  ],
+  "description": "Inspect vehicles, outfits, animations and map assets in a Windows workspace with script and save tools.",
+  "url": "https://github.com/DVS-code/Vice-City-Studio",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "C#"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/DVS-code/Vice-City-Studio",
+    "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.7.5"
+  ],
+  "related_mods": []
+}

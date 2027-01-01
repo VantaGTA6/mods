@@ -1,0 +1,38 @@
+{
+  "id": "vicewave-vi",
+  "name": "ViceWave VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Yannam-Builds",
+      "url": "https://github.com/Yannam-Builds"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "streaming"
+  ],
+  "description": "Play music from PC sources through a station integrated with the game's radio.",
+  "url": "https://github.com/Yannam-Builds/ViceWave-VI",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/Yannam-Builds/ViceWave-VI",
+    "https://github.com/Yannam-Builds/ViceWave-VI/releases/tag/v2.2.0-beta.1"
+  ],
+  "related_mods": []
+}

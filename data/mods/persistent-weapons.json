@@ -1,0 +1,37 @@
+{
+  "id": "persistent-weapons",
+  "name": "Persistent Weapons",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "viper-mods",
+      "url": "https://github.com/viper-mods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "inventory"
+  ],
+  "description": "Track carried weapons separately for Jason and Lucia and update stored loadouts when new weapons are picked up.",
+  "url": "https://github.com/viper-mods/mod-persistent-weapons",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "VIper"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/viper-mods/mod-persistent-weapons"
+  ],
+  "related_mods": []
+}

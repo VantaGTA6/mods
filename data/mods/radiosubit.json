@@ -1,0 +1,37 @@
+{
+  "id": "radiosubit",
+  "name": "RadioSubIT",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "heska99999-ai",
+      "url": "https://github.com/heska99999-ai"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Read Italian subtitles for radio programs, podcasts and in-game television on FluidPort.",
+  "url": "https://github.com/heska99999-ai/gta-vi-italian-radio-tv-subtitles",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Documented",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/heska99999-ai/gta-vi-italian-radio-tv-subtitles"
+  ],
+  "related_mods": []
+}

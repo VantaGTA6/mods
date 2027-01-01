@@ -1,0 +1,38 @@
+{
+  "id": "police-registration",
+  "name": "Police Registration",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "illandiii",
+      "url": "https://github.com/illandiii"
+    }
+  ],
+  "category": "Police & Emergency",
+  "tags": [
+    "registration"
+  ],
+  "description": "Register police vehicles in story mode and customize their equipment, wheels and window tint.",
+  "url": "https://github.com/illandiii/PoliceRegistration",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/illandiii/PoliceRegistration",
+    "https://github.com/illandiii/PoliceRegistration/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

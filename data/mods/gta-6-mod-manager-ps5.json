@@ -1,0 +1,38 @@
+{
+  "id": "gta-6-mod-manager-ps5",
+  "name": "GTA 6 Mod Manager PS5",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "BrianJr03",
+      "url": "https://github.com/BrianJr03"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "management"
+  ],
+  "description": "Manage multiple PS5 story mods through a shared control page and load them together.",
+  "url": "https://github.com/BrianJr03/gta6-mod-manager-ps5",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2026-12-31",
+  "sources": [
+    "https://github.com/BrianJr03/gta6-mod-manager-ps5",
+    "https://github.com/BrianJr03/gta6-mod-manager-ps5/releases/tag/v3.25.1"
+  ],
+  "related_mods": []
+}
