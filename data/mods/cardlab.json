@@ -1,0 +1,38 @@
+{
+  "id": "cardlab",
+  "name": "CardLab",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "tridec0der",
+      "url": "https://github.com/tridec0der"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "cards"
+  ],
+  "description": "Collect 480 foil cards across 18 sets and inspect them in a binder that carries over earlier discoveries.",
+  "url": "https://github.com/tridec0der/CardLab",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/tridec0der/CardLab",
+    "https://github.com/tridec0der/CardLab/releases/tag/v191.0"
+  ],
+  "related_mods": []
+}

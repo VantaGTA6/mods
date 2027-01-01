@@ -1,0 +1,39 @@
+{
+  "id": "game-menus",
+  "name": "Game Menus",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "jazzuui",
+      "url": "https://github.com/jazzuui"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "menus"
+  ],
+  "description": "Organize playthroughs in Start Menu and toggle mods or adjust their settings in Manage Mods. These menus require a keyboard and mouse.",
+  "url": "https://github.com/jazzuui/Game-Menus",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/jazzuui/Game-Menus",
+    "https://github.com/jazzuui/Game-Menus/releases/tag/start-menu-v1.8.0",
+    "https://github.com/jazzuui/Game-Menus/releases/tag/manage-mods-v3.10.0"
+  ],
+  "related_mods": []
+}

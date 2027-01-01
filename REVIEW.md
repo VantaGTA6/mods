@@ -226,3 +226,26 @@ Linked 18 pinned project graphics, including 15 previously illustrated cards. Se
 - [Cloud Radio](https://github.com/imkyku/gta-vi-soundcloud-radio/releases/tag/v0.1.4) · Audio playback confirmed on an earlier build with VODKA 0.7.7 only.
 - [Real Places for PengVIn](https://github.com/StrawberryEggRoll/real-places/releases/tag/v1.0.0) · Author tested on PengVIn 0.3.0.
 - [Project Oasis](https://github.com/zzXTion/PROJECT-OASIS/releases/tag/v1.1.2) · Author reports a real VODKA installation. Other launcher detection tested through simulations.
+
+## Census review · 1 January 2027
+
+Project pages and release metadata checked. The evidence refers to individual setups and may predate the listed release. No packages executed.
+
+- [VicePeds](https://github.com/FrosttysBots/VicePeds/releases/tag/v1.0.6) — Original author tested on VODKA outside missions. The successor fork is not a separate listing.
+- [CardLab](https://github.com/tridec0der/CardLab/releases/tag/v191.0) — Author reports tests on VODKA with VISE and Americas.
+- [Gore Limit for Larp](https://github.com/Jose76Tron/larp-gore-limit/releases/tag/v1.0.0) — Author reports tests on Windows 11 with Larp 1.3.1 x64 source builds.
+- [Flamingo FM](https://github.com/mayxum/flamingo-fm/releases/tag/v0.2.1) — Author reports in-game Spotify and YouTube Music tests on LARP, not full Apple Music playback.
+- [VIbeStation](https://github.com/Temerarious/Vibestation/releases/tag/v0.2.0) — PortWatch records one positive vote on a developer-flagged build. No independent compatibility claim.
+- [Vice City FPV by bwcon](https://github.com/bwcon/vice-city-fpv/releases/tag/v1.1.0) — Author reports one NVIDIA setup. Different publisher from Claus-GS/ViceFPV. Third-party licenses apply.
+
+## Repository review · 1 January 2027
+
+Public project evidence only. Release assets were listed, never executed. Code licenses do not automatically cover third-party assets.
+
+- [JoyBridge](https://github.com/00078x-boop/JoyBridge/releases/tag/v0.2.4-preview) — The author reports repeated launches and controller return on one DualSense setup with VISE 0.7.1 and VODKA 0.8.1.
+- [Spotify Radio by alexguale0508](https://github.com/alexguale0508/LARP-SpotifyRadio/releases/tag/v2.0.1) — The author tested all three sources in VODKA with VISE and ViceHook. This is a different maintainer and feature set from c4k3ss.
+- [Project Mandy](https://github.com/d8ahazard/ProjectMandy/releases/tag/v1.6.0) — The author tested previews and switching for four appearances. An automatic outfit change can reset Jason’s haircut.
+- [VIModLoader](https://github.com/flashierpeak/VIModLoader/releases/tag/beta-0.36.2) — The author reports tests on firmware 13.42 and game 01.003.001. No blanket compatibility claim.
+- [Game Menus](https://github.com/jazzuui/Game-Menus/releases/tag/start-menu-v1.8.0) — One collection with two release tags. Author tested one setup on Vodka Continued 1.1.3. The MIT code license excludes the pictures.
+- [VODKA Players](https://github.com/topicohunt/vodka-players/releases/tag/v1.0) — The maintainer verified separate saves and profile switching on Windows with VODKA 0.7.5 and build 1.0.2.1.
+- [GTA Native Subs](https://github.com/Zichun18-fk/gta-native-subs/releases/tag/v1.3.2) — The author reports live audio matches for music, police and NPCs on VODKA. Uses the Veyra engine and is distinct from GameSub Overlay.

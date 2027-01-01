@@ -1,0 +1,38 @@
+{
+  "id": "vicepeds",
+  "name": "VicePeds",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "FrosttysBots",
+      "url": "https://github.com/FrosttysBots"
+    }
+  ],
+  "category": "Characters & Clothing",
+  "tags": [
+    "characters"
+  ],
+  "description": "Switch characters on foot and import custom models. Some changes reset after sleeping or changing outfits.",
+  "url": "https://github.com/FrosttysBots/VicePeds",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/FrosttysBots/VicePeds",
+    "https://github.com/FrosttysBots/VicePeds/releases/tag/v1.0.6"
+  ],
+  "related_mods": []
+}

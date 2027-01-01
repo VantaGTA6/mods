@@ -1,5 +1,14 @@
 // Reviewed project README images, pinned to upstream revisions.
 window.previews = {
+  "gta-native-subs": "https://raw.githubusercontent.com/Zichun18-fk/gta-native-subs/1b9cfcb8e6310c82d5921d2282910016c8faef90/docs/images/overlay-demo.png",
+  "vodka-players": "https://raw.githubusercontent.com/topicohunt/vodka-players/4e6f060cb1849268ba1de08e6d59d1c71da00687/docs/images/picker-en.png",
+  "vi-mod-loader": "https://raw.githubusercontent.com/flashierpeak/VIModLoader/1dca19d546b6abe024177ca1ee5b8eba088ab288/assets/logo/logo.png",
+  "gta-6-snow-mod-preset-builder": "https://raw.githubusercontent.com/gta6-snow/gta-6-snow-mod/2d59d6249607758173e685f09a537404851f2025/Screenshots/images2.png",
+  "karma-control": "https://raw.githubusercontent.com/fartcannon420/karma-control/4eff5c0e66f2ef535670335fb1ca70063d348abd/assets/banner.png",
+  "carsleep": "https://raw.githubusercontent.com/eeoonf/ViceCarSleep/d53c6ca32c9185b379b3b3ca77a3c1e69a1ff60b/assets/icon.png",
+  "vice-city-casino": "https://raw.githubusercontent.com/Suat-Gta/vice-city-casino/b6a49fd8eb14d024f9e6288f8c3575cb1c8be35b/media/banner.jpg",
+  "deezer-radio": "https://raw.githubusercontent.com/Johan0o0/GTA-VI-Deezer-Radio/c1f8583dc1e436ea5d6dd810263ec310acfd8708/assets/banner.png",
+  "vicefpv": "https://raw.githubusercontent.com/Claus-GS/ViceFPV/409d4037cac55d735f3d6e3ce1261bc5f3aebdd9/assets/banner.png",
   "steadyscope": "https://raw.githubusercontent.com/isidrosantiago/steadyscope/be3b1e8edae98d16ea48ecd51f8c1818b4096da3/assets/logo.png",
   "police-response-overhaul": "https://raw.githubusercontent.com/cixxwastaken/police-response-overhaul/98d8f546e1b9c73a18939586f7ad03fd7b1697d3/thumbnail.png",
   "maze-exhausts": "https://raw.githubusercontent.com/rfg533/MazeExhausts/c6a8c67936953001551206770d9712138eb74496/cover.jpg",

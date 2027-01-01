@@ -1,0 +1,41 @@
+{
+  "id": "vi-mod-loader",
+  "name": "VIModLoader",
+  "kind": "Framework",
+  "authors": [
+    {
+      "name": "flashierpeak",
+      "url": "https://github.com/flashierpeak"
+    }
+  ],
+  "category": "SDKs & Libraries",
+  "tags": [
+    "plugins"
+  ],
+  "description": "Load compatible PC plugins in the PS5 version of GTA VI and manage them from the pause menu. Support varies by plugin and firmware.",
+  "url": "https://github.com/flashierpeak/VIModLoader",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/flashierpeak/VIModLoader",
+    "https://github.com/flashierpeak/VIModLoader/releases/tag/beta-0.36.2"
+  ],
+  "related_mods": [
+    "chop-shop-job",
+    "easy-first-person"
+  ]
+}

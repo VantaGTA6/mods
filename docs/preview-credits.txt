@@ -1,6 +1,18 @@
 Vanta Mods — linked project UI previews
 MIT License
 
+GTA 6 Snow Mod Preset Builder — Copyright (c) 2026 MSWoodward
+
+Karma Control — Copyright (c) 2026 fartcannon420
+
+CarSleep — Copyright (c) 2026 CarSleep Contributors
+
+Vice City Casino — Copyright (c) 2026 Suat-Gta
+
+Deezer Radio — Copyright (c) 2026 c4k3ss
+
+ViceFPV — Copyright (c) 2026 Claus
+
 Tocaí — Copyright (c) 2026 Valenza.dev
 Flamingo — Copyright (c) 2026 BlackPaw21
 GTA6 Checklist — Copyright (c) 2026 GTA 6 Checklist contributors
@@ -234,6 +246,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Other linked previews from projects using GPLv3 (see upstream terms)
+GTA Native Subs - https://github.com/Zichun18-fk/gta-native-subs (subtitle layout demo with a drawn background)
+VODKA Players - https://github.com/topicohunt/vodka-players (profile picker)
+VIModLoader - https://github.com/flashierpeak/VIModLoader (project logo)
 zVipeers Emergency Menu - https://github.com/dsvipeer/zVipeers-Emergency-Menu-GTA6
 Glass Car Screen - https://github.com/VantageXV/glass-car-screen
 OwnWave - https://github.com/ShikoMT/OwnWave

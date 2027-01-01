@@ -1,0 +1,38 @@
+{
+  "id": "flamingo-fm",
+  "name": "Flamingo FM",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mayxum",
+      "url": "https://github.com/mayxum"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Browse playlists and control music from a dedicated in-game radio station. Apple Music playback remains experimental.",
+  "url": "https://github.com/mayxum/flamingo-fm",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/mayxum/flamingo-fm",
+    "https://github.com/mayxum/flamingo-fm/releases/tag/v0.2.1"
+  ],
+  "related_mods": []
+}

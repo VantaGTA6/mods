@@ -1,0 +1,38 @@
+{
+  "id": "joybridge",
+  "name": "JoyBridge",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "00078x-boop",
+      "url": "https://github.com/00078x-boop"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "console"
+  ],
+  "description": "Launch a locally configured PCSX2 game from the console in Jason’s home and return to story mode with a controller. Requires your own copy.",
+  "url": "https://github.com/00078x-boop/JoyBridge",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/00078x-boop/JoyBridge",
+    "https://github.com/00078x-boop/JoyBridge/releases/tag/v0.2.4-preview"
+  ],
+  "related_mods": []
+}

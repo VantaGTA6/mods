@@ -6844,5 +6844,89 @@
     "version": "1.1.2",
     "date": "2026-12-26",
     "evidence": "https://github.com/zzXTion/PROJECT-OASIS/releases/tag/v1.1.2"
+  },
+  {
+    "id": "vicepeds",
+    "version": "1.0.6",
+    "date": "2026-12-21",
+    "evidence": "https://github.com/FrosttysBots/VicePeds/releases/tag/v1.0.6"
+  },
+  {
+    "id": "cardlab",
+    "version": "191.0",
+    "date": "2026-12-24",
+    "evidence": "https://github.com/tridec0der/CardLab/releases/tag/v191.0"
+  },
+  {
+    "id": "larp-gore-limit",
+    "version": "1.0.0",
+    "date": "2026-12-13",
+    "evidence": "https://github.com/Jose76Tron/larp-gore-limit/releases/tag/v1.0.0"
+  },
+  {
+    "id": "flamingo-fm",
+    "version": "0.2.1",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/mayxum/flamingo-fm/releases/tag/v0.2.1"
+  },
+  {
+    "id": "vibestation",
+    "version": "0.2.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/Temerarious/Vibestation/releases/tag/v0.2.0"
+  },
+  {
+    "id": "vice-city-fpv-by-bwcon",
+    "version": "1.1.0",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/bwcon/vice-city-fpv/releases/tag/v1.1.0"
+  },
+  {
+    "id": "joybridge",
+    "version": "0.2.4-preview",
+    "date": "2026-12-20",
+    "evidence": "https://github.com/00078x-boop/JoyBridge/releases/tag/v0.2.4-preview"
+  },
+  {
+    "id": "spotify-radio-by-alexguale0508",
+    "version": "2.0.1",
+    "date": "2026-12-12",
+    "evidence": "https://github.com/alexguale0508/LARP-SpotifyRadio/releases/tag/v2.0.1"
+  },
+  {
+    "id": "project-mandy",
+    "version": "1.6.0",
+    "date": "2026-12-31",
+    "evidence": "https://github.com/d8ahazard/ProjectMandy/releases/tag/v1.6.0"
+  },
+  {
+    "id": "vi-mod-loader",
+    "version": "beta-0.36.2",
+    "date": "2027-01-01",
+    "evidence": "https://github.com/flashierpeak/VIModLoader/releases/tag/beta-0.36.2"
+  },
+  {
+    "id": "game-menus",
+    "version": "start-menu-v1.8.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/jazzuui/Game-Menus/releases/tag/start-menu-v1.8.0"
+  },
+  {
+    "id": "game-menus",
+    "version": "manage-mods-v3.10.0",
+    "date": "2026-12-30",
+    "evidence": "https://github.com/jazzuui/Game-Menus/releases/tag/manage-mods-v3.10.0"
+  },
+  {
+    "id": "vodka-players",
+    "version": "1.0",
+    "date": "2026-12-15",
+    "evidence": "https://github.com/topicohunt/vodka-players/releases/tag/v1.0"
+  },
+  {
+    "id": "gta-native-subs",
+    "version": "1.3.2",
+    "date": "2026-12-17",
+    "evidence": "https://github.com/Zichun18-fk/gta-native-subs/releases/tag/v1.3.2"
   }
 ]

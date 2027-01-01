@@ -1,0 +1,40 @@
+{
+  "id": "gta-native-subs",
+  "name": "GTA Native Subs",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Zichun18-fk",
+      "url": "https://github.com/Zichun18-fk"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Display separate Chinese subtitles for radio, police and pedestrian dialogue using local audio matching. Requires a separate subtitle database. The preview uses a drawn background.",
+  "url": "https://github.com/Zichun18-fk/gta-native-subs",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Zichun18-fk/gta-native-subs",
+    "https://github.com/Zichun18-fk/gta-native-subs/releases/tag/v1.3.2"
+  ],
+  "related_mods": [
+    "gamesub-overlay"
+  ]
+}

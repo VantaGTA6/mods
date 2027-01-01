@@ -1,0 +1,38 @@
+{
+  "id": "larp-gore-limit",
+  "name": "Gore Limit for Larp",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Jose76Tron",
+      "url": "https://github.com/Jose76Tron"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "effects"
+  ],
+  "description": "Changes the cooldown and timing limits for limb damage in story mode. Designed for specific Larp builds.",
+  "url": "https://github.com/Jose76Tron/larp-gore-limit",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Jose76Tron/larp-gore-limit",
+    "https://github.com/Jose76Tron/larp-gore-limit/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

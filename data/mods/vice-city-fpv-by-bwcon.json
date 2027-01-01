@@ -1,0 +1,38 @@
+{
+  "id": "vice-city-fpv-by-bwcon",
+  "name": "Vice City FPV by bwcon",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "bwcon",
+      "url": "https://github.com/bwcon"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "drone"
+  ],
+  "description": "Fly a drone with Betaflight firmware, build custom race tracks and tune the controls using a radio transmitter.",
+  "url": "https://github.com/bwcon/vice-city-fpv",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/bwcon/vice-city-fpv",
+    "https://github.com/bwcon/vice-city-fpv/releases/tag/v1.1.0"
+  ],
+  "related_mods": []
+}

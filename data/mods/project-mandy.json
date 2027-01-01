@@ -1,0 +1,38 @@
+{
+  "id": "project-mandy",
+  "name": "Project Mandy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "d8ahazard",
+      "url": "https://github.com/d8ahazard"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "characters"
+  ],
+  "description": "Change character appearances, adjust how responders behave and experiment with telekinesis in story mode.",
+  "url": "https://github.com/d8ahazard/ProjectMandy",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/d8ahazard/ProjectMandy",
+    "https://github.com/d8ahazard/ProjectMandy/releases/tag/v1.6.0"
+  ],
+  "related_mods": []
+}

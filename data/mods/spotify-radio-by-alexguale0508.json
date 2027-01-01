@@ -1,0 +1,41 @@
+{
+  "id": "spotify-radio-by-alexguale0508",
+  "name": "Spotify Radio by alexguale0508",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "alexguale0508",
+      "url": "https://github.com/alexguale0508"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Use the WKTT slot to switch between Spotify desktop, YouTube Music through YTMDesktop and local files on Windows.",
+  "url": "https://github.com/alexguale0508/LARP-SpotifyRadio",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook",
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/alexguale0508/LARP-SpotifyRadio",
+    "https://github.com/alexguale0508/LARP-SpotifyRadio/releases/tag/v2.0.1"
+  ],
+  "related_mods": [
+    "spotify-radio"
+  ]
+}

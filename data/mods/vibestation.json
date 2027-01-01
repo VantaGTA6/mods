@@ -1,0 +1,38 @@
+{
+  "id": "vibestation",
+  "name": "VIbeStation",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Temerarious",
+      "url": "https://github.com/Temerarious"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "television"
+  ],
+  "description": "Turn the living room TV into an emulator shelf for games you supply yourself. Controller and full-screen modes are available.",
+  "url": "https://github.com/Temerarious/Vibestation",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Temerarious/Vibestation",
+    "https://github.com/Temerarious/Vibestation/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

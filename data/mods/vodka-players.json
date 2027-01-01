@@ -1,0 +1,38 @@
+{
+  "id": "vodka-players",
+  "name": "VODKA Players",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "topicohunt",
+      "url": "https://github.com/topicohunt"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "profiles"
+  ],
+  "description": "Keep separate story saves, settings and key bindings for each player on a shared Windows PC. Switching profiles restarts the game.",
+  "url": "https://github.com/topicohunt/vodka-players",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/topicohunt/vodka-players",
+    "https://github.com/topicohunt/vodka-players/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}
