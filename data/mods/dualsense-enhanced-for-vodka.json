@@ -1,0 +1,38 @@
+{
+  "id": "dualsense-enhanced-for-vodka",
+  "name": "DualSense Enhanced for Vodka",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Lvrmorgan",
+      "url": "https://github.com/Lvrmorgan"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Adds adaptive trigger feedback and recoil effects for USB DualSense controllers on Windows.",
+  "url": "https://github.com/Lvrmorgan/Vodka-DualSense-Enhanced",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Lvrmorgan/Vodka-DualSense-Enhanced",
+    "https://github.com/Lvrmorgan/Vodka-DualSense-Enhanced/releases/tag/v1.7.3"
+  ],
+  "related_mods": []
+}

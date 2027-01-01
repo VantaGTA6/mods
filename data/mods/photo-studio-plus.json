@@ -1,0 +1,38 @@
+{
+  "id": "photo-studio-plus",
+  "name": "Photo Studio PLUS",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "durg",
+      "url": "https://git.gtahub.st/durg"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "photography"
+  ],
+  "description": "Save a camera position and use photo mode and lens controls during supported cutscenes.",
+  "url": "https://git.gtahub.st/durg/Photo-Studio-PLUS",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/durg/Photo-Studio-PLUS",
+    "https://git.gtahub.st/durg/Photo-Studio-PLUS/releases/tag/v0.4.49"
+  ],
+  "related_mods": []
+}

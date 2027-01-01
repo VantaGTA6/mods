@@ -1,0 +1,38 @@
+{
+  "id": "mikanitt-vi-custom-stations",
+  "name": "Mikanitt VI Custom Stations",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mkssette",
+      "url": "https://github.com/mkssette"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Create local radio stations with bumpers and ads or mix your own tracks into existing stations.",
+  "url": "https://github.com/mkssette/Mikanitt-VI-Custom-Stations",
+  "license": "PolyForm Strict 1.0.0",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/mkssette/Mikanitt-VI-Custom-Stations",
+    "https://github.com/mkssette/Mikanitt-VI-Custom-Stations/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

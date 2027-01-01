@@ -18,9 +18,9 @@ Open `docs/index.html?tab=multiplayer` through a local server or use the Multipl
 
 ## Scope
 
-The 1 January 2027 catalog includes 1,538 projects across 15 categories. It covers 1332 mods, 161 tools, 44 frameworks and one multiplayer platform. Entries link to a project page or a reviewed creator demonstration labeled as a prototype. We do not distribute game files or installers.
+The 1 January 2027 catalog includes 1,565 projects across 15 categories. It covers 1356 mods, 164 tools, 44 frameworks and one multiplayer platform. Entries link to a project page or a reviewed creator demonstration labeled as a prototype. We do not distribute game files or installers.
 
-The catalog links to 442 upstream previews. The other 1096 cards use labeled SVG illustrations in the Vanta palette. Add an explicit slug and subject in `docs/covers.js` for new artwork. Only visible cards and their immediate neighbors request media. An upstream preview always takes priority over an illustration. Vanta Explorer and Vanta World Editor are separate Windows applications in [one toolkit](https://github.com/VantaGTA6/Vanta). The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
+The catalog links to 460 upstream previews. The other 1105 cards use labeled SVG illustrations in the Vanta palette. Add an explicit slug and subject in `docs/covers.js` for new artwork. Only visible cards and their immediate neighbors request media. An upstream preview always takes priority over an illustration. Vanta Explorer and Vanta World Editor are separate Windows applications in [one toolkit](https://github.com/VantaGTA6/Vanta). The third review added 180 projects and 114 dated release observations. See [review decisions](REVIEW.md) and [preview credits](docs/preview-credits.txt).
 
 We checked that newly listed repositories were public, nonempty and accessible under the expected project identity. A working link does not establish compatibility, download availability or security. The language refers to the primary repository language where reported by GitHub. Version observations without release dates are undated tags. Check the upstream license and third-party notices before reusing code.
 

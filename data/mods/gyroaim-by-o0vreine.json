@@ -1,0 +1,38 @@
+{
+  "id": "gyroaim-by-o0vreine",
+  "name": "GyroAim by o0vreine",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "o0vreine",
+      "url": "https://github.com/o0vreine"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "controls"
+  ],
+  "description": "Aim by tilting a DualSense, DualSense Edge or DualShock 4 without disabling the right stick.",
+  "url": "https://github.com/o0vreine/vodka-gyro-aim",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/o0vreine/vodka-gyro-aim",
+    "https://github.com/o0vreine/vodka-gyro-aim/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

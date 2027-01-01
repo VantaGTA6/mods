@@ -1,0 +1,38 @@
+{
+  "id": "project-oasis",
+  "name": "Project Oasis",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "zzXTion",
+      "url": "https://github.com/zzXTion"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "editing"
+  ],
+  "description": "Edit vehicle models in a 3D workshop and preview changes to individual parts.",
+  "url": "https://github.com/zzXTion/PROJECT-OASIS",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "JavaScript"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/zzXTion/PROJECT-OASIS",
+    "https://github.com/zzXTion/PROJECT-OASIS/releases/tag/v1.1.2"
+  ],
+  "related_mods": []
+}

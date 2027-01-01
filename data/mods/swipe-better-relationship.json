@@ -1,0 +1,38 @@
+{
+  "id": "swipe-better-relationship",
+  "name": "Swipe Better Relationship",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "luskinhamod",
+      "url": "https://git.gtahub.st/luskinhamod"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dating"
+  ],
+  "description": "Match, chat and arrange dates through the Swipe phone app in story mode.",
+  "url": "https://git.gtahub.st/luskinhamod/swipe-better-relationship",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/luskinhamod/swipe-better-relationship",
+    "https://git.gtahub.st/luskinhamod/swipe-better-relationship/releases/tag/v1.5.4-beta"
+  ],
+  "related_mods": []
+}

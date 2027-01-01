@@ -1,0 +1,40 @@
+{
+  "id": "vexar-discordport-vi",
+  "name": "Vexar DiscordPort VI",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "aliabdolalinezhad-boop",
+      "url": "https://github.com/aliabdolalinezhad-boop"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "discord"
+  ],
+  "description": "Extends LeonidaCord by Daimy with four Windows runtimes and automatic fallback when Discord rejects the primary activity.",
+  "url": "https://github.com/aliabdolalinezhad-boop/Vexar-DiscordPort-VI",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/aliabdolalinezhad-boop/Vexar-DiscordPort-VI",
+    "https://github.com/aliabdolalinezhad-boop/Vexar-DiscordPort-VI/releases/tag/v1.2.0"
+  ],
+  "related_mods": [
+    "leonidacord"
+  ]
+}

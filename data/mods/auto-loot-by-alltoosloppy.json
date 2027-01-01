@@ -1,0 +1,38 @@
+{
+  "id": "auto-loot-by-alltoosloppy",
+  "name": "Auto Loot by AllTooSloppy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AllTooSloppy",
+      "url": "https://git.gtahub.st/AllTooSloppy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "loot"
+  ],
+  "description": "Collect items from downed characters by walking over them. Version 0.1.1 may interfere with mission searches.",
+  "url": "https://git.gtahub.st/AllTooSloppy/auto-loot",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/AllTooSloppy/auto-loot",
+    "https://git.gtahub.st/AllTooSloppy/auto-loot/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

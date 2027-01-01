@@ -1,0 +1,38 @@
+{
+  "id": "organ-donor",
+  "name": "Organ Donor",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "sKarreku",
+      "url": "https://github.com/sKarreku"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "tuning"
+  ],
+  "description": "Swap engines and gearboxes in a Port Gellhorn garage and customize turbochargers and superchargers.",
+  "url": "https://github.com/sKarreku/organ-donor",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/sKarreku/organ-donor",
+    "https://github.com/sKarreku/organ-donor/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

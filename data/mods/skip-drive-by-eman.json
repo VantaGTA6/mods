@@ -1,0 +1,38 @@
+{
+  "id": "skip-drive-by-eman",
+  "name": "Skip Drive by Eman",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Eman",
+      "url": "https://git.gtahub.st/Eman"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "travel"
+  ],
+  "description": "Skip most of the journey when a partner is driving to a waypoint. The driver finishes the route on the road.",
+  "url": "https://git.gtahub.st/Eman/skip-drive",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/Eman/skip-drive",
+    "https://git.gtahub.st/Eman/skip-drive/releases/tag/v0.10.4"
+  ],
+  "related_mods": []
+}

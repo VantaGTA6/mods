@@ -1,0 +1,38 @@
+{
+  "id": "child-friendly-mod-by-alltoosloppy",
+  "name": "Child Friendly Mod by AllTooSloppy",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "AllTooSloppy",
+      "url": "https://git.gtahub.st/AllTooSloppy"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "dialogue"
+  ],
+  "description": "Filters dialogue and limits combat for calmer free roam. Some options are experimental and age suitability is not guaranteed.",
+  "url": "https://git.gtahub.st/AllTooSloppy/child-friendly-mod",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/AllTooSloppy/child-friendly-mod",
+    "https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/tag/v0.11.0"
+  ],
+  "related_mods": []
+}

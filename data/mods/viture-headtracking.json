@@ -1,0 +1,40 @@
+{
+  "id": "viture-headtracking",
+  "name": "VITURE Headtracking",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Mika-Diavola",
+      "url": "https://github.com/Mika-Diavola"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "camera"
+  ],
+  "description": "Move the camera using VITURE One or Pro XR glasses on Linux with automatic reconnection.",
+  "url": "https://github.com/Mika-Diavola/viture-headtrack",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": [
+    "VITURE One or Pro XR glasses"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Mika-Diavola/viture-headtrack",
+    "https://github.com/Mika-Diavola/viture-headtrack/releases/tag/v0.6.0"
+  ],
+  "related_mods": []
+}

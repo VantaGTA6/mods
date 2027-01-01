@@ -1,0 +1,40 @@
+{
+  "id": "real-places-for-pengvin",
+  "name": "Real Places for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "StrawberryEggRoll",
+      "url": "https://github.com/StrawberryEggRoll"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "localization"
+  ],
+  "description": "Replaces fictional location names in game text with Florida names using a separate implementation inspired by SFXenzo.",
+  "url": "https://github.com/StrawberryEggRoll/real-places",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/StrawberryEggRoll/real-places",
+    "https://github.com/StrawberryEggRoll/real-places/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "real-south-florida"
+  ]
+}

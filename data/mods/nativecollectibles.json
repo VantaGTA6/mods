@@ -1,0 +1,39 @@
+{
+  "id": "nativecollectibles",
+  "name": "NativeCollectibles",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xzalyp1314-alt",
+      "url": "https://github.com/xzalyp1314-alt"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "collectibles"
+  ],
+  "description": "Extends HiddenMapBlips by wuruoye with collectible locations on the story map and persistent hiding of collected items.",
+  "url": "https://github.com/xzalyp1314-alt/NativeCollectibles",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook",
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xzalyp1314-alt/NativeCollectibles",
+    "https://github.com/xzalyp1314-alt/NativeCollectibles/releases/tag/v1.7.7"
+  ],
+  "related_mods": []
+}

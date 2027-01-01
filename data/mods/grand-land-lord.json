@@ -1,0 +1,38 @@
+{
+  "id": "grand-land-lord",
+  "name": "Grand Land Lord",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "nw32nkk",
+      "url": "https://git.gtahub.st/nw32nkk"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing"
+  ],
+  "description": "Buy homes and take on the Handyman Special story mission in a property management expansion.",
+  "url": "https://git.gtahub.st/nw32nkk/grand-land-lord",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/nw32nkk/grand-land-lord",
+    "https://git.gtahub.st/nw32nkk/grand-land-lord/releases/tag/v0.2.0"
+  ],
+  "related_mods": []
+}

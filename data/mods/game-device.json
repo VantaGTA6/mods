@@ -1,0 +1,38 @@
+{
+  "id": "game-device",
+  "name": "Game DeVIce",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "StrawberryEggRoll",
+      "url": "https://git.gtahub.st/StrawberryEggRoll"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "minigames"
+  ],
+  "description": "Play games from your own cartridges on a virtual handheld. This test build addresses phone case conflicts.",
+  "url": "https://git.gtahub.st/StrawberryEggRoll/Game-DeVIce",
+  "license": "GPL-3.0",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Experimental",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/StrawberryEggRoll/Game-DeVIce",
+    "https://git.gtahub.st/StrawberryEggRoll/Game-DeVIce/releases/tag/v0.6.4-test.1"
+  ],
+  "related_mods": []
+}

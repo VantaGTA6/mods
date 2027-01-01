@@ -1,0 +1,40 @@
+{
+  "id": "speedometer-cyberpok",
+  "name": "SpeedoMeter Cyberpok",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Cyberp0k-01",
+      "url": "https://github.com/Cyberp0k-01"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "hud"
+  ],
+  "description": "Adds an analog speedometer and estimated gear and rev display to the driving HUD. Builds on StrawberryEggRoll's earlier design.",
+  "url": "https://github.com/Cyberp0k-01/SpeedoMeter_Cyberpok",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Cyberp0k-01/SpeedoMeter_Cyberpok",
+    "https://github.com/Cyberp0k-01/SpeedoMeter_Cyberpok/releases/tag/v1.0.0"
+  ],
+  "related_mods": [
+    "se-speedometer"
+  ]
+}

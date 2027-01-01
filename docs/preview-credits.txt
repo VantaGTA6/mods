@@ -202,6 +202,19 @@ SlimSpeedo - Copyright (c) 2026 mirrox1337
 Vice Patch - Copyright (c) 2026 Fernando F.
 Perfect Aim - Copyright (c) 2026 garuspl
 
+Maze Exhausts - Copyright (c) 2026 maze179 (Maze Exhausts, Maze Speedworks) / Copyright (c) 2026 Tokochev23 (Engine n' Drivetrain Swaps) / Copyright (c) 2026 Ethan Aldrich (ViceHook SDK) / Copyright (c) 2026 letilav0 (VISE)
+Tropicália FM - Copyright (c) 2026 Yasmim (ysmmfe) and the Tropicália FM contributors
+Yandex Music Radio - Copyright (c) 2026 jecknaguib-pixel
+Maze Wheels - Copyright (c) 2026 maze179 (Maze Wheels, Maze Speedworks) / Copyright (c) 2026 Tokochev23 (Engine n' Drivetrain Swaps) / Copyright (c) 2026 Ethan Aldrich (ViceHook SDK) / Copyright (c) 2026 letilav0 (VISE)
+GTAVIMap Native - Copyright (c) 2026 sizzlins
+Shades Up - Copyright (c) 2026 JokerXue (Shades Up contributions) / Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+Map Reveal - Copyright (c) 2026 nilszh
+ViceRedline - Copyright (c) 2026 paulohenriquekavasouza
+VI Jukebox - Copyright (c) 2026 Litchy
+Music for Every App - Copyright (c) 2026 c4k3ss
+Vexar DiscordPort VI - Copyright (c) 2026 Daimy
+Cloud Radio - Copyright (c) 2026 KyKu / Copyright (c) 2026 c4k3ss
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -335,3 +348,9 @@ VIbe Together - https://github.com/Temerarious/VIbe-Together
 OwlTrainer - https://github.com/rodrigovieira181-cpu/OwlTrainer
 Leonida Forge - https://github.com/Gokurotto35/leonida-forge
 Chiev VI - https://github.com/Lechefdev/chiev-vi
+Steadyscope - https://github.com/isidrosantiago/steadyscope
+Police Response Overhaul - https://github.com/cixxwastaken/police-response-overhaul
+Vice Air Radio - https://github.com/jon2281/Vice-Air-Radio
+LARP Music Assistant Radio - https://github.com/Garulf/larp-ma-radio
+Wardrobe Wheel - https://github.com/NoPantsDev/wardrobe-wheel
+SpeedoMeter Cyberpok - https://github.com/Cyberp0k-01/SpeedoMeter_Cyberpok

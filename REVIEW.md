@@ -192,3 +192,37 @@ Reviewed 38 additional projects with public release assets listed. Author statem
 - [PortalWorks](https://github.com/nfmous/PortalWorks/releases/tag/v0.22.5) · Author reports one PC tested with VISE 1.1.0.
 - [Good Boy by ekiy](https://github.com/alexsnap109-a11y/good-boy/releases/tag/v1.14.0) · Author tested LarpMoreBetter 0.9.1 and VISE 1.2.0.
 - [Simple Cinematic Camera Mod](https://github.com/embrayage/Simple-Cinematic-Camera-Mod/releases/tag/v0.3.1) · Author reports live testing on Vodka 0.7.0 DLSS5 Ultra Lab only.
+
+## 1 January 2027 · additional evidence review
+
+Added 27 projects with separate public releases. The notes below summarize author or community reports, not Vanta tests. Some reports cover earlier releases or specific configurations. No in-game testing by Vanta. Game DeVIce appears on multiple forges and is counted once. Skip Drive's alternate port was excluded. Auto Loot is linked to the tested release, not the newest.
+
+Linked 18 pinned project graphics, including 15 previously illustrated cards. See preview credits. A logo or banner does not document gameplay.
+
+- [Swipe Better Relationship](https://git.gtahub.st/luskinhamod/swipe-better-relationship/releases/tag/v1.5.4-beta) · Tested as Jason with keyboard and VISE 0.9.10. Beta.
+- [Auto Loot by AllTooSloppy](https://git.gtahub.st/AllTooSloppy/auto-loot/releases/tag/v0.1.1) · Author tested 0.1.1 on LMB. The newer 0.1.2 was only tested offline.
+- [Child Friendly Mod by AllTooSloppy](https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/tag/v0.11.0) · Author tested muted lines during calls and street conversations, not all options.
+- [Game DeVIce](https://git.gtahub.st/StrawberryEggRoll/Game-DeVIce/releases/tag/v0.6.4-test.1) · Author tested on foot as Jason with two phone cases on PengVIn nightly 179c929.
+- [Grand Land Lord](https://git.gtahub.st/nw32nkk/grand-land-lord/releases/tag/v0.2.0) · Tested with VISE 1.1.0. Coexistence with other housing mods untested.
+- [TapDat App](https://git.gtahub.st/GMC_MODDER/TapDat_App/releases/tag/0.00.1) · Author reports Larp More Better 0.8.1.
+- [Cash Editor by locketslunches](https://git.gtahub.st/locketslunches/cash-editor/releases/tag/v0.5.0) · Tested on Linux via GE-Proton and Vodka Continued 1.1.4.
+- [Photo Studio PLUS](https://git.gtahub.st/durg/Photo-Studio-PLUS/releases/tag/v0.4.49) · Author confirmed camera controls in two cutscenes. Not all scenes tested.
+- [Skip Drive by Eman](https://git.gtahub.st/Eman/skip-drive/releases/tag/v0.10.4) · Author tested with a controller and ViceHook 0.28.1. Mission rides untested.
+- [Homestead Kyty Loader](https://git.gtahub.st/luhf/homestead-kyty-loader/releases/tag/v0.1.0) · Author reports BC-250 and CachyOS, Homestead 0.5.2 and 0.4.1.
+- [Vexar DiscordPort VI](https://github.com/aliabdolalinezhad-boop/Vexar-DiscordPort-VI/releases/tag/v1.2.0) · Positive PortWatch build feedback. 1/1 positive votes across builds, 0 developer-flagged rows. [Build reports](https://portwatch-vi.xyz/mods/#vexar-discordport-vi)
+- [TheBigRadVIo](https://github.com/SixEyedVixen/TheBigRadVIo-Mod/releases/tag/v2.2.3) · Positive PortWatch build feedback. 2/2 positive votes across builds, 2 developer-flagged rows. [Build reports](https://portwatch-vi.xyz/mods/#thebigradvio)
+- [GyroAim by o0vreine](https://github.com/o0vreine/vodka-gyro-aim/releases/tag/v0.2.0) · Author reports Vodka Continued 1.1.0 Beta 2 and VODKA. Not all hardware tested.
+- [DualSense Enhanced for Vodka](https://github.com/Lvrmorgan/Vodka-DualSense-Enhanced/releases/tag/v1.7.3) · Author reports in-game DualSense testing.
+- [Organ Donor](https://github.com/sKarreku/organ-donor/releases/tag/v1.0.0) · Author confirms Larp More Better 0.8.1 with ViceHook.
+- [Mikanitt VI Custom Stations](https://github.com/mkssette/Mikanitt-VI-Custom-Stations/releases/tag/v1.0) · Author reports tests on Tequila and VODKA.
+- [Homestead Add-ons by novaaaax](https://github.com/novaaaax/homestead-addons/releases/tag/v1.2.0) · Author tested components separately, including squats with Jason and evenings at Belville House.
+- [SpeedoMeter Cyberpok](https://github.com/Cyberp0k-01/SpeedoMeter_Cyberpok/releases/tag/v1.0.0) · Author reports PengVIn 0.3.0 on Linux.
+- [VITURE Headtracking](https://github.com/Mika-Diavola/viture-headtrack/releases/tag/v0.6.0) · Author reports testing on Bazzite.
+- [Grand Theft Flappy](https://github.com/Grill-Cheese/Grand-Theft-Flappy/releases/tag/v0.15.0) · Author tested R15 on VIctoryBogdy 3.2.0 with VISE 1.1.0.
+- [Select Fire for PengVIn](https://github.com/timmymods/select-fire/releases/tag/v0.1.5) · Tested on offline PengVIn 0.3.1. Some control combinations remain untested.
+- [Fair Races Auto](https://github.com/devilflippy/FairRacesAuto/releases/tag/v1.0.2) · Author tested VODKA RDNA with the VISE 0.9.7 bridge.
+- [NativeCollectibles](https://github.com/xzalyp1314-alt/NativeCollectibles/releases/tag/v1.7.7) · Author reports testing the ViceHook build shipped with VISE 0.9.5.
+- [GPS 3D Navigation](https://github.com/xDevilRob/GTA-VI-GPS-3D/releases/tag/v0.1.0-beta.2) · Author provides in-game captures and reports verification of an earlier menu revision only.
+- [Cloud Radio](https://github.com/imkyku/gta-vi-soundcloud-radio/releases/tag/v0.1.4) · Audio playback confirmed on an earlier build with VODKA 0.7.7 only.
+- [Real Places for PengVIn](https://github.com/StrawberryEggRoll/real-places/releases/tag/v1.0.0) · Author tested on PengVIn 0.3.0.
+- [Project Oasis](https://github.com/zzXTion/PROJECT-OASIS/releases/tag/v1.1.2) · Author reports a real VODKA installation. Other launcher detection tested through simulations.

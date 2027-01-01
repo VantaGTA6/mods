@@ -1,0 +1,38 @@
+{
+  "id": "cash-editor-by-locketslunches",
+  "name": "Cash Editor by locketslunches",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "locketslunches",
+      "url": "https://git.gtahub.st/locketslunches"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "money"
+  ],
+  "description": "Set a target cash balance in story mode and refresh it through BuckMe or an ATM.",
+  "url": "https://git.gtahub.st/locketslunches/cash-editor",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/locketslunches/cash-editor",
+    "https://git.gtahub.st/locketslunches/cash-editor/releases/tag/v0.5.0"
+  ],
+  "related_mods": []
+}

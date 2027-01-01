@@ -1,0 +1,38 @@
+{
+  "id": "select-fire-for-pengvin",
+  "name": "Select Fire for PengVIn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "timmymods",
+      "url": "https://github.com/timmymods"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Choose firing modes per weapon and see the current selection on the weapon wheel and ammo display.",
+  "url": "https://github.com/timmymods/select-fire",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "Rust"
+  ],
+  "framework": [
+    "PengVIn"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/timmymods/select-fire",
+    "https://github.com/timmymods/select-fire/releases/tag/v0.1.5"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "homestead-kyty-loader",
+  "name": "Homestead Kyty Loader",
+  "kind": "Tool",
+  "authors": [
+    {
+      "name": "luhf",
+      "url": "https://git.gtahub.st/luhf"
+    }
+  ],
+  "category": "Tools & Utilities",
+  "tags": [
+    "compatibility"
+  ],
+  "description": "Loads supported PengVIn editions of Homestead on the PS5 game build running under Kyty. Requires Homestead separately.",
+  "url": "https://git.gtahub.st/luhf/homestead-kyty-loader",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": [
+    "Homestead"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/luhf/homestead-kyty-loader",
+    "https://git.gtahub.st/luhf/homestead-kyty-loader/releases/tag/v0.1.0"
+  ],
+  "related_mods": [
+    "homestead"
+  ]
+}

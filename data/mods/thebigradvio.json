@@ -1,0 +1,38 @@
+{
+  "id": "thebigradvio",
+  "name": "TheBigRadVIo",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "SixEyedVixen",
+      "url": "https://github.com/SixEyedVixen"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "music"
+  ],
+  "description": "Replaces WKTT with local music, Spotify or YouTube Music, including ytm-rs integration and controller support. Extends LARP-SpotifyRadio.",
+  "url": "https://github.com/SixEyedVixen/TheBigRadVIo-Mod",
+  "license": "GPL-3.0-or-later",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/SixEyedVixen/TheBigRadVIo-Mod",
+    "https://github.com/SixEyedVixen/TheBigRadVIo-Mod/releases/tag/v2.2.3"
+  ],
+  "related_mods": []
+}

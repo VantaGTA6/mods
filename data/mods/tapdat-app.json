@@ -1,0 +1,38 @@
+{
+  "id": "tapdat-app",
+  "name": "TapDat App",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GMC_MODDER",
+      "url": "https://git.gtahub.st/GMC_MODDER"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "dating"
+  ],
+  "description": "Create a dating profile on the in-game phone, find a match and go on a date.",
+  "url": "https://git.gtahub.st/GMC_MODDER/TapDat_App",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Release notes",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://git.gtahub.st/GMC_MODDER/TapDat_App",
+    "https://git.gtahub.st/GMC_MODDER/TapDat_App/releases/tag/0.00.1"
+  ],
+  "related_mods": []
+}

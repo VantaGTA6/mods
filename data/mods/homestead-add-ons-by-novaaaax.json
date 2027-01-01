@@ -1,0 +1,42 @@
+{
+  "id": "homestead-add-ons-by-novaaaax",
+  "name": "Homestead Add-ons by novaaaax",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "novaaaax",
+      "url": "https://github.com/novaaaax"
+    }
+  ],
+  "category": "Roleplay & Life",
+  "tags": [
+    "housing"
+  ],
+  "description": "Adds evening routines, a working squat rack and fridge stocking as separate options for Homestead.",
+  "url": "https://github.com/novaaaax/homestead-addons",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "Homestead"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/novaaaax/homestead-addons",
+    "https://github.com/novaaaax/homestead-addons/releases/tag/v1.2.0"
+  ],
+  "related_mods": [
+    "homestead"
+  ]
+}

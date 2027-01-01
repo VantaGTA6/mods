@@ -1,0 +1,40 @@
+{
+  "id": "fair-races-auto",
+  "name": "Fair Races Auto",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "devilflippy",
+      "url": "https://github.com/devilflippy"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "racing"
+  ],
+  "description": "Switches Fair Races speed settings depending on whether the driver is using a registered car or a loaner.",
+  "url": "https://github.com/devilflippy/FairRacesAuto",
+  "license": "unknown",
+  "source": "Available",
+  "language": [
+    "C"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "Fair Races 0.4.1 by har0x"
+  ],
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/devilflippy/FairRacesAuto",
+    "https://github.com/devilflippy/FairRacesAuto/releases/tag/v1.0.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gps-3d-navigation",
+  "name": "GPS 3D Navigation",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xDevilRob",
+      "url": "https://github.com/xDevilRob"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "navigation"
+  ],
+  "description": "Draws a route over the road using arrows or a segmented ribbon. The newest menu changes still need in-game validation.",
+  "url": "https://github.com/xDevilRob/GTA-VI-GPS-3D",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "unknown",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xDevilRob/GTA-VI-GPS-3D",
+    "https://github.com/xDevilRob/GTA-VI-GPS-3D/releases/tag/v0.1.0-beta.2"
+  ],
+  "related_mods": []
+}
