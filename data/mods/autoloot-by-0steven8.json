@@ -1,0 +1,44 @@
+{
+  "id": "autoloot-by-0steven8",
+  "name": "Autoloot by 0steven8",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "0steven8",
+      "url": "https://github.com/0steven8"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "loot"
+  ],
+  "description": "Collect loot at a distance using the Auto Loot 0.1.2 plugin by AllTooSloppy. Looting while driving or shooting and mission handling have only been simulated.",
+  "url": "https://github.com/0steven8/gta6-autoloot",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": [
+    "ViceHook 0.40.0+",
+    "AutoLoot.asi from Auto Loot 0.1.2"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Experimental",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/0steven8/gta6-autoloot",
+    "https://github.com/0steven8/gta6-autoloot/releases/tag/v0.2.0",
+    "https://git.gtahub.st/AllTooSloppy/auto-loot/releases/tag/v0.1.2"
+  ],
+  "related_mods": [
+    "auto-loot-by-alltoosloppy"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vise-weapons-indoors",
+  "name": "VISE Weapons Indoors",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "weicongx",
+      "url": "https://github.com/weicongx"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Draw and use weapons inside shops, safehouses and other interiors in story mode.",
+  "url": "https://github.com/weicongx/vise-weapons-indoors",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "C++"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 1.2.2+"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/weicongx/vise-weapons-indoors",
+    "https://github.com/weicongx/vise-weapons-indoors/releases/tag/v0.3.2"
+  ],
+  "related_mods": []
+}

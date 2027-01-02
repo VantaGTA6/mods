@@ -1,0 +1,40 @@
+{
+  "id": "vise-no-sweat",
+  "name": "VISE No Sweat",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "weicongx",
+      "url": "https://github.com/weicongx"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "character"
+  ],
+  "description": "Keep the player character dry during exertion while retaining wetness from rain, showers and swimming.",
+  "url": "https://github.com/weicongx/vise-no-sweat",
+  "license": "MIT",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 1.2.6"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/weicongx/vise-no-sweat",
+    "https://github.com/weicongx/vise-no-sweat/releases/tag/v1.0.0"
+  ],
+  "related_mods": []
+}

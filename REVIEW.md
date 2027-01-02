@@ -280,3 +280,12 @@ These are release checks and upstream reports. Vanta did not run the packages. P
 - [Chop Shop Job](https://github.com/SevenDueces/Chop-Shop---Job-Leonida-Menu---Release-v1/releases/tag/ChopShop) — second distribution by the same author. The README mentions 1.0.4 but the listed Leonida archive is named V1. Keep the existing version observation until a matching artifact is identified.
 
 Preview links point to upstream project revisions. No image files, installers, sounds or game models are included in this update. Credits identify the project sources. Code licenses do not grant rights to third-party artwork, audio or trademarks.
+
+## Release evidence · 2 January 2027
+
+These single-player entries document upstream experience on build 1.0.2.1. No game execution by Vanta. Versions identify public releases, not independent compatibility certifications.
+
+- [VISE No Sweat](https://github.com/weicongx/vise-no-sweat/releases/tag/v1.0.0) — The author observed zero sweat in game on Tequila Native 1.1.0 with VISE 1.2.6. Other clients are untested.
+- [VISE Weapons Indoors](https://github.com/weicongx/vise-weapons-indoors/releases/tag/v0.3.2) — The author reports weapon restrictions lifting on Tequila Native 1.1.0. Vodka Native support is inferred from source only.
+- [Impact VI](https://github.com/pablo6210/Impact-VI/releases/tag/v1.55) — The author tested on Tequila 1.0. Scripts have custom credit and non-sale terms, the shooting plugin is GPL-3.0-or-later and modified Enhanced Gore is PolyForm Noncommercial 1.0.0. Required Notice: Copyright (c) 2026 ChuangHoward902 (https://github.com/ChuangHoward902/gta6-enhanced-gore). No component distributed.
+- [Autoloot by 0steven8](https://github.com/0steven8/gta6-autoloot/releases/tag/v0.2.0) — The author reports using distance collection in game. Development environment was Vodka Continued 1.1.5 with ViceHook 0.40.1. Separate extension requiring the original plugin, not its proximity script.

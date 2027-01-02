@@ -7036,5 +7036,29 @@
     "version": "1.1",
     "date": "2027-01-01",
     "evidence": "https://github.com/Sakoxxsako/Skip_Cnf/releases/tag/v1.1"
+  },
+  {
+    "id": "vise-no-sweat",
+    "version": "1.0.0",
+    "date": "2027-01-02",
+    "evidence": "https://github.com/weicongx/vise-no-sweat/releases/tag/v1.0.0"
+  },
+  {
+    "id": "vise-weapons-indoors",
+    "version": "0.3.2",
+    "date": "2027-01-02",
+    "evidence": "https://github.com/weicongx/vise-weapons-indoors/releases/tag/v0.3.2"
+  },
+  {
+    "id": "impact-vi",
+    "version": "1.55",
+    "date": "2027-01-02",
+    "evidence": "https://github.com/pablo6210/Impact-VI/releases/tag/v1.55"
+  },
+  {
+    "id": "autoloot-by-0steven8",
+    "version": "0.2.0",
+    "date": "2027-01-02",
+    "evidence": "https://github.com/0steven8/gta6-autoloot/releases/tag/v0.2.0"
   }
 ]

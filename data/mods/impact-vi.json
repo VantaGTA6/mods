@@ -1,0 +1,42 @@
+{
+  "id": "impact-vi",
+  "name": "Impact VI",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "pablo6210",
+      "url": "https://github.com/pablo6210"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "physics"
+  ],
+  "description": "Tune reactions to hits, melee knockdowns and explosions using physics profiles. Includes gore. Component licenses differ and the pack cannot be sold.",
+  "url": "https://github.com/pablo6210/Impact-VI",
+  "license": "Custom terms",
+  "source": "Available",
+  "language": [
+    "Luau"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": [
+    "VISE 1.0+"
+  ],
+  "compatible_builds": [
+    "1.0.2.1"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/pablo6210/Impact-VI",
+    "https://github.com/pablo6210/Impact-VI/releases/tag/v1.55"
+  ],
+  "related_mods": [
+    "enhanced-gore"
+  ]
+}
