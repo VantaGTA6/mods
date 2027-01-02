@@ -1,0 +1,38 @@
+{
+  "id": "minispeed-vice",
+  "name": "MiniSpeed Vice",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "GZotov01",
+      "url": "https://github.com/GZotov01"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "hud"
+  ],
+  "description": "Show speed in km/h, gear and RPM next to the minimap. Hide the display on foot or while paused.",
+  "url": "https://github.com/GZotov01/MiniSpeed-Vice",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/GZotov01/MiniSpeed-Vice",
+    "https://github.com/GZotov01/MiniSpeed-Vice/releases/tag/v2.0.3"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "better-smokes",
+  "name": "Better Smokes",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xiejunpills-del",
+      "url": "https://github.com/xiejunpills-del"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "health"
+  ],
+  "description": "Configure how cigarettes, cigars and vapes affect health, stamina and focus in story mode.",
+  "url": "https://github.com/xiejunpills-del/BetterSmokes",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xiejunpills-del/BetterSmokes",
+    "https://github.com/xiejunpills-del/BetterSmokes/releases/tag/v1.1.0"
+  ],
+  "related_mods": [
+    "healthy-cigarettes"
+  ]
+}

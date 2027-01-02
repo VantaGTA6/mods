@@ -1,0 +1,38 @@
+{
+  "id": "gold-weapon-customizer",
+  "name": "Gold Weapon Customizer",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "54548787616",
+      "url": "https://github.com/54548787616"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Carry attachment choices from standard guns over to their collectible variants while keeping each variant’s finish.",
+  "url": "https://github.com/54548787616/gta6-gold-weapon-customizer",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/54548787616/gta6-gold-weapon-customizer",
+    "https://github.com/54548787616/gta6-gold-weapon-customizer/releases/tag/v3.0.2"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "fully-unfucked",
+  "name": "Fully Unfucked",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "VakeVX",
+      "url": "https://github.com/VakeVX"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "missions"
+  ],
+  "description": "Repair the duplicated Fully Catered mission that can block Chapter 4. Back up the save first. Version 3 requires ViceHook.",
+  "url": "https://github.com/VakeVX/fully-unfucked",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "ViceHook"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/VakeVX/fully-unfucked",
+    "https://github.com/VakeVX/fully-unfucked/releases/tag/v3.0.0"
+  ],
+  "related_mods": []
+}

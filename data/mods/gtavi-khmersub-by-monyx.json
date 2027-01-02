@@ -1,0 +1,38 @@
+{
+  "id": "gtavi-khmersub-by-monyx",
+  "name": "GTAVI KhmerSub by MonyX",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sokmony123",
+      "url": "https://github.com/Sokmony123"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "subtitles"
+  ],
+  "description": "Read story dialogue in Khmer with a fan translation and bundled font support. MIT covers the scripts. Bundled components have separate terms.",
+  "url": "https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX",
+    "https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.5.1"
+  ],
+  "related_mods": []
+}

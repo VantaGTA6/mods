@@ -1,0 +1,38 @@
+{
+  "id": "classic-respawn",
+  "name": "Classic Respawn",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xl3g3nd4ryx",
+      "url": "https://github.com/xl3g3nd4ryx"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "respawn"
+  ],
+  "description": "Respawn outside a nearby hospital after death or leave a police station without weapons after arrest. Both outcomes cost money.",
+  "url": "https://github.com/xl3g3nd4ryx/Classic-Respawn",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xl3g3nd4ryx/Classic-Respawn",
+    "https://github.com/xl3g3nd4ryx/Classic-Respawn/releases/tag/v1.0"
+  ],
+  "related_mods": []
+}

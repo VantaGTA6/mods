@@ -1,0 +1,38 @@
+{
+  "id": "vicerail",
+  "name": "ViceRail",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "mokkamokacaffe",
+      "url": "https://github.com/mokkamokacaffe"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "trains"
+  ],
+  "description": "Take over a moving train, drive metro and freight routes or ride as a passenger in story mode.",
+  "url": "https://github.com/mokkamokacaffe/ViceRail",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/mokkamokacaffe/ViceRail",
+    "https://github.com/mokkamokacaffe/ViceRail/releases/tag/v0.1.0"
+  ],
+  "related_mods": []
+}

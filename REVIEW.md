@@ -249,3 +249,34 @@ Public project evidence only. Release assets were listed, never executed. Code l
 - [Game Menus](https://github.com/jazzuui/Game-Menus/releases/tag/start-menu-v1.8.0) — One collection with two release tags. Author tested one setup on Vodka Continued 1.1.3. The MIT code license excludes the pictures.
 - [VODKA Players](https://github.com/topicohunt/vodka-players/releases/tag/v1.0) — The maintainer verified separate saves and profile switching on Windows with VODKA 0.7.5 and build 1.0.2.1.
 - [GTA Native Subs](https://github.com/Zichun18-fk/gta-native-subs/releases/tag/v1.3.2) — The author reports live audio matches for music, police and NPCs on VODKA. Uses the Veyra engine and is distinct from GameSub Overlay.
+
+## Release and image review · 1 January 2027
+
+Evidence below is from project authors. No game binaries were run by Vanta in this review. Versions identify the release inspected, not a guarantee of compatibility.
+
+- [Menu FPS Unlocker](https://github.com/davidbelesp/GTA-VI-MenuFPSUnlocker/releases/tag/v0.1.8) — The author reports unlock logs for v0.1.8 on Tequila Classic 0.7.2. The newer v0.1.10 mentioned in the README was not available under that tag.
+- [AutoDriveView](https://github.com/fjtb1989/AutoDriveView/releases/tag/v1.3.0) — The author confirmed camera transitions on Tequila Native 0.8.1 with an Xbox controller in a release candidate. The HUD shortcut was only simulated.
+- [Cheat Deck for Kerosene](https://github.com/Maxello1/kerosene-cheat-deck/releases/tag/v0.1.1) — The author saw 61 standard cheats unlocked on v0.1.0 with VODKA and Kerosene. Individual effects were not all verified. Super Jump failed. The author reports unchanged logic in v0.1.1.
+- [Audi RS6-R ABT](https://github.com/shapowed/GTA-6-Audi-RS6-Installer/releases/tag/v0.2.1-beta) — The author tried the car and installer with VODKA Continued and VISE 1.2.1. GPL terms cover the installer and scripts only. HarvinoiiD is credited for the car.
+- [GTAVI KhmerSub by MonyX](https://github.com/Sokmony123/GTA6-KhmerSub-Mod-by-MonyX/releases/tag/v5.5.1) — The author reports an in-game test on Larp More Better alongside the Multivia bike. On Vodka only installation and removal were tested. Bundled components retain their own licenses.
+- [ViceRail](https://github.com/mokkamokacaffe/ViceRail/releases/tag/v0.1.0) — The author lists tests with Kerosene 0.15.6-alpha and ViceHook 0.38.1 on Windows. No per-feature results.
+- [MiniSpeed Vice](https://github.com/GZotov01/MiniSpeed-Vice/releases/tag/v2.0.3) — The author confirms the HUD in game. Separate checks on Vodka and Suspect images only establish layout compatibility.
+- [KZT Realistic Weapons](https://github.com/xKZT7/KZT-Realistic-Weapons/releases/tag/v0.9.1-beta) — The author reports tests on Vodka and Vodka Continued. Audio rights are separate.
+- [Airlift](https://github.com/Paradox101/airlift/releases/tag/v1.2) — The author reports testing on Tequila Native with phone-kit. Optional garage integrations vary by version.
+- [Classic Respawn](https://github.com/xl3g3nd4ryx/Classic-Respawn/releases/tag/v1.0) — The author reports testing with VISE 1.2.5 on Vodka Continued 1.1.5.
+- [Better Smokes](https://github.com/xiejunpills-del/BetterSmokes/releases/tag/v1.1.0) — The author reports in-game testing on build 1.0.2.1 with Tequila and VODKA Continued.
+- [VI Album Radio](https://github.com/BOYNEWBEE/VI-Album-Radio/releases/tag/v0.1.3) — The English README lists a Windows x64 test on build 1.0.2.1 with VODKA and VISE 0.6.2. [Test notes](https://github.com/BOYNEWBEE/VI-Album-Radio/blob/ad527415671b3b9b6abc8160690948eb4d7bd357/README.en.md)
+- [Fully Unfucked](https://github.com/VakeVX/fully-unfucked/releases/tag/v3.0.0) — The compatibility guide reports an in-game repair on Windows with ViceHook 0.30.0. No Linux or macOS results. [Test notes](https://github.com/VakeVX/fully-unfucked/blob/834691f589f7f324cb26110593d5ebd0d89e5eda/docs/compatibility.md)
+
+## Repository and preview review · 2 January 2027
+
+These are release checks and upstream reports. Vanta did not run the packages. Project licenses do not necessarily cover game art or third-party assets.
+
+- [Gold Weapon Customizer](https://github.com/54548787616/gta6-gold-weapon-customizer/releases/tag/v3.0.2) — The author lists VISE 1.2.5 as tested on Vodka Continued and discusses plugin compatibility. No per-weapon gameplay results.
+- [BBC Continued](https://github.com/C1yHAX/bbc-continued/releases/tag/v1.0.4) — The author reports playing with both renderers on Vodka Continued 1.1. Counted as one collection, not separate entries for bundled features.
+- [Showroom Bros](https://github.com/JGtm/ShowroomBros/releases/tag/v0.1.0) — The author matched two modified cars against in-game ratings on Tequila Native 1.1.0 with VISE 1.2.1. Very large garages remain untested.
+- [Chancla](https://github.com/Brackyt/chancla/releases/tag/v1.2.0) — The author reports one console test on firmware 14.23 and game 01.003.001 using a repackaged copy. Retail copies remain unconfirmed.
+- [Skip_Cnf](https://github.com/Sakoxxsako/Skip_Cnf/releases/tag/v1.1) — The author lists CNF build ee424ca0e9 and Series X build 1.0.2.1 on Windows. This is a CNF-specific project, distinct from Faster Startup.
+- [Chop Shop Job](https://github.com/SevenDueces/Chop-Shop---Job-Leonida-Menu---Release-v1/releases/tag/ChopShop) — second distribution by the same author. The README mentions 1.0.4 but the listed Leonida archive is named V1. Keep the existing version observation until a matching artifact is identified.
+
+Preview links point to upstream project revisions. No image files, installers, sounds or game models are included in this update. Credits identify the project sources. Code licenses do not grant rights to third-party artwork, audio or trademarks.

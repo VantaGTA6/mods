@@ -1,0 +1,38 @@
+{
+  "id": "cheat-deck-for-kerosene",
+  "name": "Cheat Deck for Kerosene",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Maxello1",
+      "url": "https://github.com/Maxello1"
+    }
+  ],
+  "category": "Trainers & Menus",
+  "tags": [
+    "menus"
+  ],
+  "description": "Open the story cheat menu and select standard codes for automatic entry on the phone.",
+  "url": "https://github.com/Maxello1/kerosene-cheat-deck",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "Kerosene"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Maxello1/kerosene-cheat-deck",
+    "https://github.com/Maxello1/kerosene-cheat-deck/releases/tag/v0.1.1"
+  ],
+  "related_mods": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "audi-rs6-r-abt",
+  "name": "Audi RS6-R ABT",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "shapowed",
+      "url": "https://github.com/shapowed"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "cars"
+  ],
+  "description": "Add HarvinoiiD’s Audi wagon as a separate car based on the V-STR without replacing the original vehicle. The mirror indicators stay dark. GPL covers only the installer and scripts. The car requires separate permission.",
+  "url": "https://github.com/shapowed/GTA-6-Audi-RS6-Installer",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/shapowed/GTA-6-Audi-RS6-Installer",
+    "https://github.com/shapowed/GTA-6-Audi-RS6-Installer/releases/tag/v0.2.1-beta"
+  ],
+  "related_mods": []
+}

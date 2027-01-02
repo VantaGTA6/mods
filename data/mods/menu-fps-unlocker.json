@@ -1,0 +1,38 @@
+{
+  "id": "menu-fps-unlocker",
+  "name": "Menu FPS Unlocker",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "davidbelesp",
+      "url": "https://github.com/davidbelesp"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "menus"
+  ],
+  "description": "Remove the frame cap in the pause menu, tabs and full-screen map without changing gameplay frame generation.",
+  "url": "https://github.com/davidbelesp/GTA-VI-MenuFPSUnlocker",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/davidbelesp/GTA-VI-MenuFPSUnlocker",
+    "https://github.com/davidbelesp/GTA-VI-MenuFPSUnlocker/releases/tag/v0.1.8"
+  ],
+  "related_mods": []
+}

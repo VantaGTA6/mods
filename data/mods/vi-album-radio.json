@@ -1,0 +1,38 @@
+{
+  "id": "vi-album-radio",
+  "name": "VI Album Radio",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "BOYNEWBEE",
+      "url": "https://github.com/BOYNEWBEE"
+    }
+  ],
+  "category": "Music & Radio",
+  "tags": [
+    "radio"
+  ],
+  "description": "Give each local album its own tile in the radio bar. Change albums using the station controls in a vehicle or with headphones.",
+  "url": "https://github.com/BOYNEWBEE/VI-Album-Radio",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/BOYNEWBEE/VI-Album-Radio",
+    "https://github.com/BOYNEWBEE/VI-Album-Radio/releases/tag/v0.1.3"
+  ],
+  "related_mods": []
+}

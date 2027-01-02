@@ -1,0 +1,41 @@
+{
+  "id": "showroom-bros",
+  "name": "Showroom Bros",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "JGtm",
+      "url": "https://github.com/JGtm"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "garage"
+  ],
+  "description": "See photos and performance ratings of your own modified vehicles inside the Scooter Bros phone app.",
+  "url": "https://github.com/JGtm/ShowroomBros",
+  "license": "MIT",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/JGtm/ShowroomBros",
+    "https://github.com/JGtm/ShowroomBros/releases/tag/v0.1.0"
+  ],
+  "related_mods": [
+    "garage-lens",
+    "vicegaragepics"
+  ]
+}

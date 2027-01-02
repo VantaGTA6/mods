@@ -1,0 +1,40 @@
+{
+  "id": "skip-cnf",
+  "name": "Skip_Cnf",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Sakoxxsako",
+      "url": "https://github.com/Sakoxxsako"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "startup"
+  ],
+  "description": "Skip the CNF intro movies while keeping the account selection screen and story cutscenes.",
+  "url": "https://github.com/Sakoxxsako/Skip_Cnf",
+  "license": "GPL-3.0-or-later",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "unknown"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-02",
+  "sources": [
+    "https://github.com/Sakoxxsako/Skip_Cnf",
+    "https://github.com/Sakoxxsako/Skip_Cnf/releases/tag/v1.1"
+  ],
+  "related_mods": [
+    "faster-startup"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "airlift",
+  "name": "Airlift",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "Paradox101",
+      "url": "https://github.com/Paradox101"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "aircraft"
+  ],
+  "description": "Request delivery of an aircraft through a phone app. Requires Real Garages VI, Homestead or SKYPORT for aircraft ownership.",
+  "url": "https://github.com/Paradox101/airlift",
+  "license": "GPL-3.0",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/Paradox101/airlift",
+    "https://github.com/Paradox101/airlift/releases/tag/v1.2"
+  ],
+  "related_mods": [
+    "real-garages-vi"
+  ]
+}

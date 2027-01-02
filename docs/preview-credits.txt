@@ -1,6 +1,89 @@
 Vanta Mods — linked project UI previews
 MIT License
 
+Showroom Bros — Copyright (c) 2026 JGtm
+Copyright (c) 2026 Garage Lens contributors
+
+NetEase Cloud Music Phone App — Copyright (c) 2026 VideoStarVox
+Copyright (c) 2026 JINGHAN0711
+Copyright (c) 2026 HergeBechine
+
+Criminal Profile — Copyright (c) 2026 Emichuru
+
+The Baba Yaga Project — Copyright (c) 2026 The Baba Yaga Project
+
+Sit Anywhere — Copyright (c) 2026 carcinodehyde
+
+Engine n' Drivetrain Swaps — Copyright (c) 2026 Tokochev23
+
+More Outfits — Copyright (c) 2026 DarthPotato
+
+ViceGaragePics — Copyright (c) 2026 ViceGarage
+
+Quick Teleport — Copyright (c) 2026 shapowed
+
+HQ Cash Control — Copyright (c) 2026 Amirreza (Amirreza-HQ)
+
+Clutch No Gun — Copyright (c) 2026 shapowed
+
+Native Night Vision — Copyright (c) 2026 thisfkngletters
+
+Street Names — Copyright (c) 2026 the Street Names authors
+
+Maze Engines — Copyright (c) 2026 maze179 (Maze Engines)
+
+GTA 6 Speedometer — Copyright (c) 2026 speedometer contributors
+
+Car Copy — Copyright (c) 2026 shapowed
+
+elcon HUD — Copyright (c) 2026 eLcon
+
+Blood & Chrome — Copyright (c) 2026 Napo
+
+CaloriesEditor — Copyright (c) 2026 CaloriesEditor contributors
+
+Bigger Pouch — Copyright (c) 2026 huarata
+
+Armor Over Jacket — Copyright (c) 2026 kAly-59
+
+BikeStash — Copyright (c) 2026 matstar862
+
+Analog Driving — Copyright (c) 2026 JonAzzk
+
+Real Jewelry Stores — Copyright (c) 2026 Jonas (Real Jewelry Stores)
+
+Hunger and Thirst Overhaul — Copyright (c) 2026 srkoliveira
+
+Bumper Stickers — Copyright (c) 2026 the Bumper Stickers authors
+
+VInished — Copyright (c) 2026 Schrubbdiwupp & TARS
+
+Two-Car Garages — Copyright (c) 2026 the Two-Car Garages authors
+
+Fish Basket — Copyright (c) 2026 Patasnijak
+
+Back Seat Bags — Copyright (c) 2026 ZBGC
+
+VIve la Fête — Copyright (c) 2026 Schrubbdiwupp & TARS
+
+Spooner for Kerosene — Copyright (c) 2026 Kyuhl
+
+KeepMyHUD — Copyright (c) 2026 neocromicon
+
+RTZ No NPC — Copyright (c) 2026 RTZ
+
+Keep Body Armor Visible — Copyright (c) 2026 Yuskay0
+
+Car Transport — Copyright (c) 2026 srkoliveira
+
+Bodycam — Copyright (c) 2026 arefloid
+
+Paws & Found — Copyright (c) 2026 CapraCoding
+
+Auto Jacket Restore — Copyright (c) 2026 kAly
+
+Fair Profile — Copyright (c) 2026 the Fair Profile authors
+
 GTA 6 Snow Mod Preset Builder — Copyright (c) 2026 MSWoodward
 
 Karma Control — Copyright (c) 2026 fartcannon420
@@ -246,6 +329,25 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Other linked previews from projects using GPLv3 (see upstream terms)
+Chancla - https://github.com/Brackyt/chancla
+BBC Continued - https://github.com/C1yHAX/bbc-continued
+VI Menu - https://github.com/dazacode/vi-menu
+SE Speedometer - https://github.com/StrawberryEggRoll/SE-Speedometer
+Grapple Throw - https://github.com/CluckinDev/grapple-throw-gta6
+Leonida Loadouts - https://github.com/hisenbergburgendy-ops/Leonida-Loadouts
+GTA 6 Split Screen - https://github.com/xolde50-spec/GTA6-Split-Screen
+Living Large - https://github.com/kazmodding/LivingLarge
+BodySurgery - https://github.com/f0rreta/BodySurgery
+Raindomizer GTA VI - https://github.com/NWeyrichR/Raindomizer-GTA-VI
+Immersive Reload - https://github.com/kazmodding/ImmersiveReload
+Leonida Sense - https://github.com/hisenbergburgendy-ops/Leonida-Sense
+Club VYB Free Roam - https://github.com/olafix52/club-vyb-free-roam
+FireRate - https://github.com/kazmodding/FireRate
+Animations - https://github.com/CluckinDev/animations-gta6
+Pickpocket - https://github.com/CluckinDev/pickpocket-gta6
+LeonUber - https://github.com/Jonathan29200/LeonUber
+Motels & Hotels - https://github.com/CluckinDev/motels-and-hotels-gta6
+Airlift - https://github.com/Paradox101/airlift (project cover by Paradox101)
 GTA Native Subs - https://github.com/Zichun18-fk/gta-native-subs (subtitle layout demo with a drawn background)
 VODKA Players - https://github.com/topicohunt/vodka-players (profile picker)
 VIModLoader - https://github.com/flashierpeak/VIModLoader (project logo)

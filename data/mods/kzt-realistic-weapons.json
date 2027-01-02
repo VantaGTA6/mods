@@ -1,0 +1,38 @@
+{
+  "id": "kzt-realistic-weapons",
+  "name": "KZT Realistic Weapons",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "xKZT7",
+      "url": "https://github.com/xKZT7"
+    }
+  ],
+  "category": "Gameplay",
+  "tags": [
+    "weapons"
+  ],
+  "description": "Change weapon sounds, muzzle flashes and smoke in story mode. The sound effects are licensed for this mod only.",
+  "url": "https://github.com/xKZT7/KZT-Realistic-Weapons",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Beta",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/xKZT7/KZT-Realistic-Weapons",
+    "https://github.com/xKZT7/KZT-Realistic-Weapons/releases/tag/v0.9.1-beta"
+  ],
+  "related_mods": []
+}

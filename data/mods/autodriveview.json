@@ -1,0 +1,40 @@
+{
+  "id": "autodriveview",
+  "name": "AutoDriveView",
+  "kind": "Mod",
+  "authors": [
+    {
+      "name": "fjtb1989",
+      "url": "https://github.com/fjtb1989"
+    }
+  ],
+  "category": "Vehicles",
+  "tags": [
+    "camera"
+  ],
+  "description": "Switch to first person when entering a vehicle and back to third person on exit. Use the left stick to look into turns.",
+  "url": "https://github.com/fjtb1989/AutoDriveView",
+  "license": "unknown",
+  "source": "unknown",
+  "language": [
+    "unknown"
+  ],
+  "framework": [
+    "VISE"
+  ],
+  "dependencies": null,
+  "compatible_builds": [
+    "unknown"
+  ],
+  "mode": "Single-player",
+  "stage": "Released",
+  "verification": "Author documentation",
+  "verified_at": "2027-01-01",
+  "sources": [
+    "https://github.com/fjtb1989/AutoDriveView",
+    "https://github.com/fjtb1989/AutoDriveView/releases/tag/v1.3.0"
+  ],
+  "related_mods": [
+    "driveview"
+  ]
+}

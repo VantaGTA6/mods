@@ -31,10 +31,12 @@
   "mode": "Single-player",
   "stage": "Released",
   "verification": "Author documentation",
-  "verified_at": "2027-01-01",
+  "verified_at": "2027-01-02",
   "sources": [
     "https://github.com/SevenDueces/Chop-Shop-Job",
-    "https://github.com/SevenDueces/Chop-Shop-Job/releases/tag/ChopShop"
+    "https://github.com/SevenDueces/Chop-Shop-Job/releases/tag/ChopShop",
+    "https://github.com/SevenDueces/Chop-Shop---Job-Leonida-Menu---Release-v1",
+    "https://github.com/SevenDueces/Chop-Shop---Job-Leonida-Menu---Release-v1/releases/tag/ChopShop"
   ],
   "related_mods": []
 }
